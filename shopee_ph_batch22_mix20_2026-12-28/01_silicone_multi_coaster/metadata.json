@@ -73,10 +73,10 @@
   "category": "Home & Living > Kitchen & Dining > Coasters",
   "category_id": "101213",
   "parent_sku": "EBT-B22-R01-SILICONE-COASTER",
-  "krw_price": 10192,
-  "krw_price_formula": "target_price_php 490 × 20.8 = 10192원 (1 PHP = 20.8원 기준)",
-  "target_price_php": 490,
-  "target_php": 490,
+  "krw_price": 12272,
+  "krw_price_formula": "target_price_php 590 × 20.8 = 12272원 (1 PHP = 20.8원 기준)",
+  "target_price_php": 590,
+  "target_php": 590,
   "hidden_fee_php": 61,
   "weight_kg": 0.15,
   "dims_cm": {
@@ -96,7 +96,7 @@
   "target_markets": [
     "PH"
   ],
-  "cogs_krw": 2920,
+  "cogs_krw": 5050,
   "stock": 50,
   "specs": {
     "product": "Korean Silicone Multi Coaster",
@@ -120,8 +120,8 @@
     "home decor"
   ],
   "weight_basis": "0.15 kg — coaster about 40 g each with packing; parcel 13×13×3 cm (volumetric 85 g).",
-  "notes": "PH target ₱490 (fees 19.84%+₱5, SLS ₱61 at 150 g): net +3,577원 (35.1%). COGS 2,920원 (1,920 + 3,000/3, MOQ 3).",
-  "sourcing_note": "국산 실리콘 다용도 컵받침(도매 1,920원 · MOQ 3 · 배송 3,000원 → 개당 2,920원) · 6색 · 지성아이엔씨 제조 · 국산.",
+  "notes": "PH target ₱590 (fees 19.84%+₱5, SLS ₱61 at 150 g): net +3,114원 (25.4%). COGS 5,050원 (3,550 + 3,000/2, MOQ 2). Seller end date 2027-01-21 — confirm before ordering.",
+  "sourcing_note": "국산 실리콘 다용도 컵받침(도매 3,550원 · MOQ 2 · 배송 3,000원 → 개당 5,050원) · 6색 · 지성아이엔씨 · 국산.",
   "sourcing_batch": "shopee_ph_batch22_mix20_2026-12-28",
   "index": 1,
   "folder": "01_silicone_multi_coaster",

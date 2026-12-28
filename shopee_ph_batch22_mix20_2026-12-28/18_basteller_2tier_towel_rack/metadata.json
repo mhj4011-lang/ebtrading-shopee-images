@@ -77,17 +77,17 @@
   "krw_price_formula": "target_price_php 1690 × 20.8 = 35152원 (1 PHP = 20.8원 기준)",
   "target_price_php": 1690,
   "target_php": 1690,
-  "hidden_fee_php": 246,
+  "hidden_fee_php": 238,
   "weight_kg": 0.7,
   "dims_cm": {
-    "w": 45,
-    "l": 15,
-    "h": 10
+    "w": 46,
+    "l": 16,
+    "h": 6
   },
   "package_size_cm": {
-    "length": 15,
-    "width": 45,
-    "height": 10,
+    "length": 16,
+    "width": 46,
+    "height": 6,
     "note": "Packed parcel size — confirm before shipping."
   },
   "dts_days": 1,
@@ -119,8 +119,8 @@
     "made in korea",
     "bathroom storage"
   ],
-  "weight_basis": "0.70 kg — steel rack about 520 g with fittings and box.",
-  "notes": "PH target ₱1,690 (fees 19.84%+₱5, SLS ₱246 at 700 g): net +5,657원 (16.1%). COGS 17,000원.",
+  "weight_basis": "0.70 kg — steel rack about 520 g with fittings and box; parcel 46×16×6 cm (volumetric 736 g billed).",
+  "notes": "PH target ₱1,690 (fees 19.84%+₱5, SLS ₱238 for a 740 g billed parcel 46×16×6 cm): net +5,822원 (16.6%). COGS 17,000원.",
   "sourcing_note": "바스텔러 국산 무타공 욕실 스텐 2단 수건 선반 · 국내 17,000원 · 제조국 국산.",
   "sourcing_batch": "shopee_ph_batch22_mix20_2026-12-28",
   "index": 18,

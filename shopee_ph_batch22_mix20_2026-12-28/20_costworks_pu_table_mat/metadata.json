@@ -73,19 +73,19 @@
   "category": "Home & Living > Kitchenware > Tableware & Serving",
   "category_id": "101213",
   "parent_sku": "EBT-B22-F10-PU-TABLE-MAT",
-  "krw_price": 22672,
-  "krw_price_formula": "target_price_php 1090 × 20.8 = 22672원 (1 PHP = 20.8원 기준)",
-  "target_price_php": 1090,
-  "target_php": 1090,
-  "hidden_fee_php": 106,
+  "krw_price": 24752,
+  "krw_price_formula": "target_price_php 1190 × 20.8 = 24752원 (1 PHP = 20.8원 기준)",
+  "target_price_php": 1190,
+  "target_php": 1190,
+  "hidden_fee_php": 166,
   "weight_kg": 0.3,
   "dims_cm": {
     "w": 45,
-    "l": 35,
+    "l": 33,
     "h": 2
   },
   "package_size_cm": {
-    "length": 35,
+    "length": 33,
     "width": 45,
     "height": 2,
     "note": "Packed parcel size — confirm before shipping."
@@ -119,8 +119,8 @@
     "made in korea",
     "table decor"
   ],
-  "weight_basis": "0.30 kg — mat about 200 g plus carton.",
-  "notes": "PH target ₱1,090 (fees 19.84%+₱5, SLS ₱106 at 300 g): net +3,665원 (16.2%). COGS 11,900원.",
+  "weight_basis": "0.30 kg — mat about 200 g plus carton; parcel 45×33×2 cm (volumetric 495 g billed).",
+  "notes": "PH target ₱1,190 (fees 19.84%+₱5, SLS ₱166 for a 500 g billed parcel 45×33×2 cm): net +4,084원 (16.5%). COGS 11,900원.",
   "sourcing_note": "코스트웍스 국내생산 가죽(PU) 테이블매트 18색 · 국내 11,900원 · 제조국 국산(경기 안산).",
   "sourcing_batch": "shopee_ph_batch22_mix20_2026-12-28",
   "index": 20,

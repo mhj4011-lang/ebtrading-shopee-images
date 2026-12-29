@@ -1,0 +1,173 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "VN",
+    "MY",
+    "TH"
+  ],
+  "brand": "SEOUL SELECT",
+  "title": "Kimony Spomax Korean Tennis Overgrip 12 pcs | Hybrid Pro Racket Grip Tape | Sweat-Absorbent Anti-Slip | Made in Korea",
+  "desc_parts": {
+    "hook": "A 12-PACK OF KOREAN-MADE TENNIS OVERGRIP THAT RESTORES TACK AND CUSHION ON OLD GRIPS.",
+    "range": "TENNIS · BADMINTON · SQUASH · PICKLEBALL — ONE OVERGRIP PACK, MANY WAYS TO USE IT.",
+    "lead": "Racket grips go slick long before the string breaks. The Spomax Hybrid Pro overgrip is a Korean-made polyurethane tape, 27 mm wide and 1,150 mm long, that wraps over the old grip to bring back a dry, tacky feel. This pack contains 12 grips — 10 + 2 bonus — enough to re-grip your racket through the season, or to split with a partner.",
+    "benefits": [
+      [
+        "12 grips in one pack",
+        "Ten grips plus two bonus — enough for a full season of re-gripping."
+      ],
+      [
+        "Sweat-absorbent PU surface",
+        "A dry, tacky surface that grips the hand as the match heats up."
+      ],
+      [
+        "27 mm × 1150 mm",
+        "A standard overgrip size that fits tennis, badminton, squash and pickleball rackets."
+      ],
+      [
+        "Easy wrap-over install",
+        "Wrap it over the existing grip — no glue, no tools, about a minute per racket."
+      ],
+      [
+        "Made in Korea",
+        "Made in Korea for Spomax (Kimony) — 938 Korean reviews."
+      ]
+    ],
+    "multi_use": [
+      "Tennis",
+      "Badminton",
+      "Squash",
+      "Pickleball",
+      "Club play",
+      "Re-grip"
+    ],
+    "also_uses": "Spomax Hybrid Pro overgrip · 12 grips (10+2) · made in Korea.",
+    "getting": "1 x Spomax Hybrid Pro overgrip pack — 12 grips.",
+    "how_to_use": [
+      [
+        "Peel",
+        "Remove the tape end and hold the grip at the butt cap."
+      ],
+      [
+        "Wrap",
+        "Wind the tape up the handle, overlapping each turn by about a third."
+      ],
+      [
+        "Finish",
+        "Press the end tape down firmly and play."
+      ]
+    ],
+    "when": [
+      "Before matches · when a grip turns slick · team and club play.",
+      "At the court, the club and the garage before a match."
+    ],
+    "specs": "1 x Spomax Hybrid Pro overgrip pack — 12 grips (10 + 2) · 27 mm × 1150 mm · made in Korea",
+    "care": "Keep the pack sealed until use. Store flat in a cool, dry place.",
+    "keywords": [
+      "tennis overgrip",
+      "racket grip",
+      "overgrip 12",
+      "kimony",
+      "spomax",
+      "badminton grip",
+      "squash grip",
+      "tennis grip tape",
+      "korean overgrip",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.15,
+  "dims_cm": {
+    "w": 16,
+    "l": 10,
+    "h": 3
+  },
+  "package_size_cm": {
+    "length": 10,
+    "width": 16,
+    "height": 3,
+    "note": "ESTIMATE for one sealed 12-grip pack — measure before shipping."
+  },
+  "target_sgd": 23.9,
+  "target_myr": 72.9,
+  "target_vnd": 499000,
+  "target_thb": 645,
+  "krw_price": 25167,
+  "krw_price_formula": "SG S$23.9 × 1053 = 25167원 (reference; list price per market below)",
+  "prices": {
+    "SG": 23.9,
+    "VN": 499000,
+    "MY": 72.9,
+    "TH": 645
+  },
+  "net_krw": {
+    "SG": 4560,
+    "VN": 3922,
+    "MY": 3917,
+    "TH": 4220
+  },
+  "margin_pct": {
+    "SG": 18.1,
+    "VN": 15.1,
+    "MY": 15.8,
+    "TH": 15.5
+  },
+  "cogs_krw": 13500,
+  "billed_g": 150,
+  "vol_g": 80,
+  "category": "Sports & Outdoors > Racket Sports > Tennis > Others",
+  "category_id": "",
+  "parent_sku": "EBT-B54-02-KIMONY-OVERGRIP-12",
+  "specs": {
+    "product": "Spomax Hybrid Pro tennis overgrip (SH-1200)",
+    "contents": "12 grips per pack (10 + 2)",
+    "material": "Polyurethane",
+    "size": "Width 27 mm · thickness 0.63 mm · length 1,150 mm",
+    "use": "Tennis, badminton, squash, pickleball",
+    "type": "Overgrip (wraps over the existing grip)",
+    "origin": "Republic of Korea",
+    "brand": "Spomax (Kimony)",
+    "colour": "See option"
+  },
+  "keywords": [
+    "tennis overgrip",
+    "racket grip",
+    "overgrip 12",
+    "kimony",
+    "spomax",
+    "badminton grip",
+    "squash grip",
+    "tennis grip tape",
+    "korean overgrip",
+    "made in korea"
+  ],
+  "sourcing_note": "네이버 쇼핑 키모니 · 스포맥스 국산 테니스그립 오버 라켓 테이프 12개입 · 13,500원 · 리뷰 938 · ★4.81",
+  "notes": "제조사 키모니 · 원산지 한국 · 우레탄 합성수지 · 12개입(10+2) · 27mm×1150mm · 상시가 13,500원. 무게·치수 추정.",
+  "sourcing_batch": "shopee_4mkt_krbest_batch54_2026-12-29",
+  "local_price_evidence": "SG Shopee search \"tennis overgrip\" (2026-12-29): premium anchor Wilson 60PCS Tennis Overgrip S$54.39, YONEX AC102EX 3pcs S$14.90 (SG), Wilson PRO OVERGRIP 3-Pack S$15.00 (SG), Karakal PU Super 12pcs S$14.64. 1.5x premium anchor S$54.39 = S$81.59 ≥ our S$23.9. Anchor URL: https://shopee.sg/search?keyword=tennis%20overgrip",
+  "bestseller_rank": "네이버 쇼핑 키모니 · 스포맥스 국산 테니스그립 오버 라켓 테이프 12개입 · 13,500원 · 리뷰 938 · ★4.81 (2026-12-29)",
+  "source_platform": "Naver",
+  "claim_badge": "HYBRID PRO · SWEAT ABSORBENT · ANTI-SLIP",
+  "index": 2,
+  "folder": "02_kimony_spomax_tennis_overgrip_12p",
+  "slug": "kimony_spomax_tennis_overgrip_12p",
+  "mode": "living",
+  "description": "A 12-PACK OF KOREAN-MADE TENNIS OVERGRIP THAT RESTORES TACK AND CUSHION ON OLD GRIPS.\nTENNIS · BADMINTON · SQUASH · PICKLEBALL — ONE OVERGRIP PACK, MANY WAYS TO USE IT.\nRacket grips go slick long before the string breaks. The Spomax Hybrid Pro overgrip is a Korean-made polyurethane tape, 27 mm wide and 1,150 mm long, that wraps over the old grip to bring back a dry, tacky feel. This pack contains 12 grips — 10 + 2 bonus — enough to re-grip your racket through the season, or to split with a partner.\n\nWHY YOU'LL LOVE IT\n· 12 grips in one pack — Ten grips plus two bonus — enough for a full season of re-gripping.\n· Sweat-absorbent PU surface — A dry, tacky surface that grips the hand as the match heats up.\n· 27 mm × 1150 mm — A standard overgrip size that fits tennis, badminton, squash and pickleball rackets.\n· Easy wrap-over install — Wrap it over the existing grip — no glue, no tools, about a minute per racket.\n· Made in Korea — Made in Korea for Spomax (Kimony) — 938 Korean reviews.\n\nMANY WAYS TO USE IT\n· Tennis\n· Badminton\n· Squash\n· Pickleball\n· Club play\n· Re-grip\n\nSpomax Hybrid Pro overgrip · 12 grips (10+2) · made in Korea.\n\nWHAT YOU GET\n1 x Spomax Hybrid Pro overgrip pack — 12 grips.\n\nHOW TO USE\n1. Peel — Remove the tape end and hold the grip at the butt cap.\n2. Wrap — Wind the tape up the handle, overlapping each turn by about a third.\n3. Finish — Press the end tape down firmly and play.\n\nWHEN IT'S BEST\n· Before matches · when a grip turns slick · team and club play.\n· At the court, the club and the garage before a match.\n\nSIZE & SPECS\n1 x Spomax Hybrid Pro overgrip pack — 12 grips (10 + 2) · 27 mm × 1150 mm · made in Korea\n\nCARE & CAUTIONS\nKeep the pack sealed until use. Store flat in a cool, dry place.\n\nKeywords: tennis overgrip, racket grip, overgrip 12, kimony, spomax, badminton grip, squash grip, tennis grip tape, korean overgrip, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  }
+}

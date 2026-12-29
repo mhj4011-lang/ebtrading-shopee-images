@@ -1,0 +1,173 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "VN",
+    "MY",
+    "TH"
+  ],
+  "brand": "SEOUL SELECT",
+  "title": "Mihwa Music Boy Korean Harmonica 10-Hole Diatonic | 20-Tone Mouth Organ with Case | Blues Harp | Made in Korea",
+  "desc_parts": {
+    "hook": "A KOREAN-MADE 10-HOLE DIATONIC HARMONICA — 20 TONES, METAL COVER, HARD CASE INCLUDED.",
+    "range": "HOBBY · BAND PLAY · GIFT · TRAVEL — ONE HARMONICA, MANY WAYS TO USE IT.",
+    "lead": "A harmonica fits in a pocket and plays anywhere. The Mihwa Music Boy is a 10-hole diatonic model made in Korea: 20 reeds, a metal cover and a plastic comb, about 10.5 cm long. It comes in a hard case with a cloth and a note-layout sheet, so a beginner can start and a player gets a solid, repairable instrument.",
+    "benefits": [
+      [
+        "10 holes, 20 tones",
+        "A standard 10-hole diatonic blues layout — 20 reeds tuned in a major key."
+      ],
+      [
+        "Metal cover, plastic comb",
+        "A silver-tone metal cover over a plastic comb for a clean, stable tone."
+      ],
+      [
+        "Pocket size, 70 g",
+        "About 10.5 cm long and 70 g — it rides in a shirt pocket."
+      ],
+      [
+        "Hard case included",
+        "Ships in a hard case with a cleaning cloth and a note-layout sheet."
+      ],
+      [
+        "Made in Korea by Mihwa",
+        "A Korean harmonica maker — 220 Korean reviews."
+      ]
+    ],
+    "multi_use": [
+      "Hobby",
+      "Band play",
+      "Gift",
+      "Travel",
+      "Study",
+      "Campfire"
+    ],
+    "also_uses": "Mihwa Music Boy harmonica · 10 hole · 20 tone · made in Korea.",
+    "getting": "1 x Mihwa Music Boy harmonica · hard case · cloth · note sheet.",
+    "how_to_use": [
+      [
+        "Unbox",
+        "Open the case and check the note layout sheet."
+      ],
+      [
+        "Play",
+        "Hold the harmonica in your left hand and draw and blow the holes."
+      ],
+      [
+        "Clean",
+        "Tap out moisture and wipe the cover after playing; store it in the case."
+      ]
+    ],
+    "when": [
+      "Practice · travel · gifts · campfire nights.",
+      "At home, in a band, on the road and at a campfire."
+    ],
+    "specs": "1 x Mihwa Music Boy 10-hole diatonic harmonica · hard case · cloth · note layout · made in Korea",
+    "care": "Warm the harmonica in your hands before the first note. Keep it in the hard case after playing; tap out moisture.",
+    "keywords": [
+      "harmonica",
+      "diatonic harmonica",
+      "10 hole harmonica",
+      "blues harp",
+      "mouth organ",
+      "korean harmonica",
+      "mihwa",
+      "music boy",
+      "kids harmonica",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.1,
+  "dims_cm": {
+    "w": 14,
+    "l": 6,
+    "h": 3
+  },
+  "package_size_cm": {
+    "length": 6,
+    "width": 14,
+    "height": 3,
+    "note": "ESTIMATE for one cased harmonica — measure before shipping."
+  },
+  "target_sgd": 30.9,
+  "target_myr": 96.9,
+  "target_vnd": 666000,
+  "target_thb": 845,
+  "krw_price": 32538,
+  "krw_price_formula": "SG S$30.9 × 1053 = 32538원 (reference; list price per market below)",
+  "prices": {
+    "SG": 30.9,
+    "VN": 666000,
+    "MY": 96.9,
+    "TH": 845
+  },
+  "net_krw": {
+    "SG": 5353,
+    "VN": 5221,
+    "MY": 5139,
+    "TH": 5304
+  },
+  "margin_pct": {
+    "SG": 16.5,
+    "VN": 15.1,
+    "MY": 15.6,
+    "TH": 14.8
+  },
+  "cogs_krw": 19000,
+  "billed_g": 100,
+  "vol_g": 42,
+  "category": "Toys, Kids & Babies > Musical Instruments > Others",
+  "category_id": "",
+  "parent_sku": "EBT-B54-03-MIHWA-HARMONICA-10H",
+  "specs": {
+    "product": "Mihwa Music Boy 10-hole diatonic harmonica",
+    "holes___tones": "10 holes · 20 tones",
+    "material": "Metal cover, plastic comb",
+    "size___weight": "About 10.5 × 3 × 2 cm · 70 g",
+    "in_the_box": "Harmonica, hard case, cloth, note-layout sheet",
+    "use": "Hobby, study, band, gift",
+    "origin": "Republic of Korea",
+    "maker": "Mihwa",
+    "care": "Tap out moisture, wipe the cover, store in the case"
+  },
+  "keywords": [
+    "harmonica",
+    "diatonic harmonica",
+    "10 hole harmonica",
+    "blues harp",
+    "mouth organ",
+    "korean harmonica",
+    "mihwa",
+    "music boy",
+    "kids harmonica",
+    "made in korea"
+  ],
+  "sourcing_note": "네이버 쇼핑 미화 · 미화 뮤직보이 10홀 다이아토닉 하모니카 1개 · 19,000원 · 리뷰 220 · ★4.80",
+  "notes": "제조사 미화 · 원산지 대한민국 · 금속/플라스틱 · 10홀 20음 · 10.5×3×2cm · 70g · 케이스·융·설명서 포함 · 상시가 19,000원.",
+  "sourcing_batch": "shopee_4mkt_krbest_batch54_2026-12-29",
+  "local_price_evidence": "SG Shopee search \"harmonica\" (2026-12-29): premium anchors — Suzuki Harmonica Harpmaster MR-200 Made in Japan S$51.90 (SG), EASTTOP 008K S$30.31, SUZUKI STUDY 24-hole S$20.07. 1.5x premium anchor S$51.90 = S$77.85 ≥ our S$30.9. Anchor URL: https://shopee.sg/search?keyword=harmonica",
+  "bestseller_rank": "네이버 쇼핑 미화 · 미화 뮤직보이 10홀 다이아토닉 하모니카 1개 · 19,000원 · 리뷰 220 · ★4.80 (2026-12-29)",
+  "source_platform": "Naver",
+  "claim_badge": "DIATONIC · 20 TONE · WITH CASE",
+  "index": 3,
+  "folder": "03_mihwa_musicboy_harmonica_10hole",
+  "slug": "mihwa_musicboy_harmonica_10hole",
+  "mode": "living",
+  "description": "A KOREAN-MADE 10-HOLE DIATONIC HARMONICA — 20 TONES, METAL COVER, HARD CASE INCLUDED.\nHOBBY · BAND PLAY · GIFT · TRAVEL — ONE HARMONICA, MANY WAYS TO USE IT.\nA harmonica fits in a pocket and plays anywhere. The Mihwa Music Boy is a 10-hole diatonic model made in Korea: 20 reeds, a metal cover and a plastic comb, about 10.5 cm long. It comes in a hard case with a cloth and a note-layout sheet, so a beginner can start and a player gets a solid, repairable instrument.\n\nWHY YOU'LL LOVE IT\n· 10 holes, 20 tones — A standard 10-hole diatonic blues layout — 20 reeds tuned in a major key.\n· Metal cover, plastic comb — A silver-tone metal cover over a plastic comb for a clean, stable tone.\n· Pocket size, 70 g — About 10.5 cm long and 70 g — it rides in a shirt pocket.\n· Hard case included — Ships in a hard case with a cleaning cloth and a note-layout sheet.\n· Made in Korea by Mihwa — A Korean harmonica maker — 220 Korean reviews.\n\nMANY WAYS TO USE IT\n· Hobby\n· Band play\n· Gift\n· Travel\n· Study\n· Campfire\n\nMihwa Music Boy harmonica · 10 hole · 20 tone · made in Korea.\n\nWHAT YOU GET\n1 x Mihwa Music Boy harmonica · hard case · cloth · note sheet.\n\nHOW TO USE\n1. Unbox — Open the case and check the note layout sheet.\n2. Play — Hold the harmonica in your left hand and draw and blow the holes.\n3. Clean — Tap out moisture and wipe the cover after playing; store it in the case.\n\nWHEN IT'S BEST\n· Practice · travel · gifts · campfire nights.\n· At home, in a band, on the road and at a campfire.\n\nSIZE & SPECS\n1 x Mihwa Music Boy 10-hole diatonic harmonica · hard case · cloth · note layout · made in Korea\n\nCARE & CAUTIONS\nWarm the harmonica in your hands before the first note. Keep it in the hard case after playing; tap out moisture.\n\nKeywords: harmonica, diatonic harmonica, 10 hole harmonica, blues harp, mouth organ, korean harmonica, mihwa, music boy, kids harmonica, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  }
+}

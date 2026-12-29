@@ -1,0 +1,173 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "VN",
+    "MY",
+    "TH"
+  ],
+  "brand": "SEOUL SELECT",
+  "title": "Happy Heart Korean UV Blocking Parasol | Oil-Painting Sun Umbrella 3-Fold | Sun & Rain | Made in Korea",
+  "desc_parts": {
+    "hook": "A KOREAN-MADE UV-BLOCKING PARASOL WITH A SUNFLOWER PRINT — SUN UMBRELLA AND RAIN UMBRELLA IN ONE.",
+    "range": "COMMUTE · BEACH · PARK · TRAVEL — ONE PARASOL, MANY WAYS TO USE IT.",
+    "lead": "In the equatorial sun a plain umbrella only shades; a UV-blocking canopy blocks the rays too. The Happy Heart parasol is a Korean-made 3-fold sun umbrella with a black-coated, UV-blocking canopy and a sunflower print panel. When the afternoon rain comes it works as a rain umbrella, and it folds down to bag size for a commute or a beach day.",
+    "benefits": [
+      [
+        "UV-blocking canopy",
+        "A black-coated canopy blocks the sun's UV rays on bright days."
+      ],
+      [
+        "Sun and rain in one",
+        "A water-repellent finish means it handles an afternoon shower too."
+      ],
+      [
+        "Painting print panel",
+        "A sunflower print panel turns the umbrella into an accessory."
+      ],
+      [
+        "Folds to bag size",
+        "A 3-fold frame that fits a tote or backpack."
+      ],
+      [
+        "Made in Korea, Daegu",
+        "A Daegu umbrella maker — 311 Korean reviews."
+      ]
+    ],
+    "multi_use": [
+      "Commute",
+      "Beach",
+      "Park",
+      "Travel",
+      "Outdoor work",
+      "Gift"
+    ],
+    "also_uses": "Happy Heart UV-blocking parasol · 3-fold · sunflower print · made in Korea.",
+    "getting": "1 x Happy Heart 3-fold parasol (chosen print).",
+    "how_to_use": [
+      [
+        "Open",
+        "Slide the runner up until the frame clicks open."
+      ],
+      [
+        "Shade",
+        "Tilt the canopy for sun or hold it upright in rain."
+      ],
+      [
+        "Dry",
+        "Open it fully to dry before folding it away."
+      ]
+    ],
+    "when": [
+      "Strong sun · beach days · rainy season.",
+      "On the commute, at the beach, in the park and on trips."
+    ],
+    "specs": "1 x Happy Heart 3-fold UV-blocking parasol (chosen print) · made in Korea",
+    "care": "Open the frame fully before first use. Dry it fully before folding; store in a bag.",
+    "keywords": [
+      "uv umbrella",
+      "parasol",
+      "sun umbrella",
+      "uv blocking umbrella",
+      "folding parasol",
+      "sunflower umbrella",
+      "korean umbrella",
+      "rain umbrella",
+      "beach umbrella",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.35,
+  "dims_cm": {
+    "w": 30,
+    "l": 10,
+    "h": 6
+  },
+  "package_size_cm": {
+    "length": 10,
+    "width": 30,
+    "height": 6,
+    "note": "ESTIMATE for one folded parasol — measure before shipping."
+  },
+  "target_sgd": 33.9,
+  "target_myr": 105.9,
+  "target_vnd": 708000,
+  "target_thb": 925,
+  "krw_price": 35697,
+  "krw_price_formula": "SG S$33.9 × 1053 = 35697원 (reference; list price per market below)",
+  "prices": {
+    "SG": 33.9,
+    "VN": 708000,
+    "MY": 105.9,
+    "TH": 925
+  },
+  "net_krw": {
+    "SG": 5863,
+    "VN": 5529,
+    "MY": 5781,
+    "TH": 5866
+  },
+  "margin_pct": {
+    "SG": 16.4,
+    "VN": 15.0,
+    "MY": 16.0,
+    "TH": 15.0
+  },
+  "cogs_krw": 18900,
+  "billed_g": 350,
+  "vol_g": 300,
+  "category": "Fashion Accessories > Umbrellas > Parasols",
+  "category_id": "",
+  "parent_sku": "EBT-B54-06-HAPPYHEART-PARASOL",
+  "specs": {
+    "product": "Happy Heart UV-blocking parasol",
+    "type": "3-fold sun / rain umbrella",
+    "canopy": "UV-blocking black coating, sunflower print",
+    "frame": "3-fold compact",
+    "use": "Commute, beach, park, travel",
+    "origin": "Republic of Korea (Daegu)",
+    "brand": "Happy Heart",
+    "care": "Air dry before folding",
+    "in_the_box": "1 parasol"
+  },
+  "keywords": [
+    "uv umbrella",
+    "parasol",
+    "sun umbrella",
+    "uv blocking umbrella",
+    "folding parasol",
+    "sunflower umbrella",
+    "korean umbrella",
+    "rain umbrella",
+    "beach umbrella",
+    "made in korea"
+  ],
+  "sourcing_note": "네이버 쇼핑 해피하트 · [명화] 국산 양산 암막 UV차단 우산 겸용 우양산 26종 · 18,900원 · 리뷰 311 · ★4.59",
+  "notes": "제조·판매 해피하트(대구 동구) · 국산 암막 UV차단 우양산(3단 접이식) · 26종 명화 프린트 중 선택 · 상시가 18,900원. 무게·치수 추정.",
+  "sourcing_batch": "shopee_4mkt_krbest_batch54_2026-12-29",
+  "local_price_evidence": "SG Shopee search \"uv umbrella sun protection\" (2026-12-29): premium anchors — LILAC Lightweight UV Umbrella 220g S$24.97 (Japan), Waterfront POKEFLAT UV Sunshade foldable umbrella S$22.74 (Japan), SG 16-rib UPF50+ umbrella S$18.90. 1.5x premium anchor S$24.97 = S$37.46 ≥ our S$33.9. Anchor URL: https://shopee.sg/LILAC-Lightweight-UV-Umbrella-220g-Compact-Sun-Rain-Folding-Umbrella-%F0%9F%87%AF%F0%9F%87%B5-Twin-Pack-Options-A-Moment-of-Japan-%F0%9F%87%AF%F0%9F%87%B5-i.1765786844.48162366975",
+  "bestseller_rank": "네이버 쇼핑 해피하트 · [명화] 국산 양산 암막 UV차단 우산 겸용 우양산 26종 · 18,900원 · 리뷰 311 · ★4.59 (2026-12-29)",
+  "source_platform": "Naver",
+  "claim_badge": "SUN & RAIN · UV BLOCK · SUNFLOWER PRINT",
+  "index": 6,
+  "folder": "06_happyheart_uv_blocking_parasol",
+  "slug": "happyheart_uv_blocking_parasol",
+  "mode": "living",
+  "description": "A KOREAN-MADE UV-BLOCKING PARASOL WITH A SUNFLOWER PRINT — SUN UMBRELLA AND RAIN UMBRELLA IN ONE.\nCOMMUTE · BEACH · PARK · TRAVEL — ONE PARASOL, MANY WAYS TO USE IT.\nIn the equatorial sun a plain umbrella only shades; a UV-blocking canopy blocks the rays too. The Happy Heart parasol is a Korean-made 3-fold sun umbrella with a black-coated, UV-blocking canopy and a sunflower print panel. When the afternoon rain comes it works as a rain umbrella, and it folds down to bag size for a commute or a beach day.\n\nWHY YOU'LL LOVE IT\n· UV-blocking canopy — A black-coated canopy blocks the sun's UV rays on bright days.\n· Sun and rain in one — A water-repellent finish means it handles an afternoon shower too.\n· Painting print panel — A sunflower print panel turns the umbrella into an accessory.\n· Folds to bag size — A 3-fold frame that fits a tote or backpack.\n· Made in Korea, Daegu — A Daegu umbrella maker — 311 Korean reviews.\n\nMANY WAYS TO USE IT\n· Commute\n· Beach\n· Park\n· Travel\n· Outdoor work\n· Gift\n\nHappy Heart UV-blocking parasol · 3-fold · sunflower print · made in Korea.\n\nWHAT YOU GET\n1 x Happy Heart 3-fold parasol (chosen print).\n\nHOW TO USE\n1. Open — Slide the runner up until the frame clicks open.\n2. Shade — Tilt the canopy for sun or hold it upright in rain.\n3. Dry — Open it fully to dry before folding it away.\n\nWHEN IT'S BEST\n· Strong sun · beach days · rainy season.\n· On the commute, at the beach, in the park and on trips.\n\nSIZE & SPECS\n1 x Happy Heart 3-fold UV-blocking parasol (chosen print) · made in Korea\n\nCARE & CAUTIONS\nOpen the frame fully before first use. Dry it fully before folding; store in a bag.\n\nKeywords: uv umbrella, parasol, sun umbrella, uv blocking umbrella, folding parasol, sunflower umbrella, korean umbrella, rain umbrella, beach umbrella, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  }
+}

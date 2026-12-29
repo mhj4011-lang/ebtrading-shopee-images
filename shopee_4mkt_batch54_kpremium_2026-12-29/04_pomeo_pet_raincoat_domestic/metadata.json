@@ -1,0 +1,173 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "VN",
+    "MY",
+    "TH"
+  ],
+  "brand": "SEOUL SELECT",
+  "title": "Pomeo Korean Dog Raincoat | Waterproof Lightweight Pet Raincoat with Hood | Beige or Pink | Made in Korea",
+  "desc_parts": {
+    "hook": "A KOREAN-MADE LIGHTWEIGHT DOG RAINCOAT WITH A HOOD — FOR WET-MORNING WALKS.",
+    "range": "DAILY WALK · RAINY SEASON · TRAVEL · PARK — ONE DOG RAINCOAT, MANY WAYS TO USE IT.",
+    "lead": "Rain does not cancel the walk. The Pomeo dog raincoat is a light Korean-made poncho: a polyurethane outer, a polyester lining and a hood that keep the back and chest dry. It folds small enough for a walk bag, the hood keeps rain off the head and neck, and it comes in beige or pink.",
+    "benefits": [
+      [
+        "Waterproof outer",
+        "A polyurethane outer keeps rain off the back and chest on wet walks."
+      ],
+      [
+        "Hood included",
+        "The hood covers the head and neck where rain hits first."
+      ],
+      [
+        "Lightweight poncho cut",
+        "A light, loose poncho shape that is easy to put on and does not weigh the dog down."
+      ],
+      [
+        "Folds small",
+        "Roll it into a walk bag or pocket for rainy-season walks."
+      ],
+      [
+        "Made in Korea",
+        "Manufactured in Korea by Pomeo for small and medium dogs."
+      ]
+    ],
+    "multi_use": [
+      "Daily walk",
+      "Rainy season",
+      "Travel",
+      "Park",
+      "Night walk",
+      "Vet visit"
+    ],
+    "also_uses": "Pomeo dog raincoat · hooded · PU shell · made in Korea.",
+    "getting": "1 x Pomeo dog raincoat with hood (chosen colour/size).",
+    "how_to_use": [
+      [
+        "Hood on",
+        "Place the hood over the dog's head."
+      ],
+      [
+        "Fasten",
+        "Wrap the poncho over the back and fasten the chest strap."
+      ],
+      [
+        "Adjust",
+        "Check the hem length and head out for a walk."
+      ]
+    ],
+    "when": [
+      "Rainy mornings · monsoon season · travel.",
+      "On the sidewalk, in the park and on rainy-season trips."
+    ],
+    "specs": "1 x Pomeo dog raincoat with hood · polyurethane outer / polyester lining · made in Korea",
+    "care": "Measure the dog's back length before choosing a size. Roll it up and keep it in the walk bag.",
+    "keywords": [
+      "dog raincoat",
+      "pet raincoat",
+      "dog poncho",
+      "puppy raincoat",
+      "waterproof dog coat",
+      "dog rain jacket with hood",
+      "korean pet",
+      "pomeo",
+      "small dog raincoat",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.15,
+  "dims_cm": {
+    "w": 22,
+    "l": 16,
+    "h": 4
+  },
+  "package_size_cm": {
+    "length": 16,
+    "width": 22,
+    "height": 4,
+    "note": "ESTIMATE for one folded raincoat — measure before shipping."
+  },
+  "target_sgd": 35.9,
+  "target_myr": 110.9,
+  "target_vnd": 752000,
+  "target_thb": 965,
+  "krw_price": 37803,
+  "krw_price_formula": "SG S$35.9 × 1053 = 37803원 (reference; list price per market below)",
+  "prices": {
+    "SG": 35.9,
+    "VN": 752000,
+    "MY": 110.9,
+    "TH": 965
+  },
+  "net_krw": {
+    "SG": 6467,
+    "VN": 5874,
+    "MY": 5915,
+    "TH": 5987
+  },
+  "margin_pct": {
+    "SG": 17.1,
+    "VN": 15.0,
+    "MY": 15.6,
+    "TH": 14.7
+  },
+  "cogs_krw": 20900,
+  "billed_g": 240,
+  "vol_g": 235,
+  "category": "Pets > Pet Clothing > Dog Clothing",
+  "category_id": "",
+  "parent_sku": "EBT-B54-04-POMEO-DOG-RAINCOAT",
+  "specs": {
+    "product": "Pomeo dog raincoat with hood",
+    "outer": "Polyurethane 100%",
+    "lining": "Polyester 100%",
+    "colours": "Beige, pink",
+    "type": "Lightweight hooded poncho raincoat",
+    "maker": "Pomeo (IL)",
+    "origin": "Republic of Korea",
+    "use": "Small and medium dogs, rainy walks",
+    "care": "Wipe clean, hang dry"
+  },
+  "keywords": [
+    "dog raincoat",
+    "pet raincoat",
+    "dog poncho",
+    "puppy raincoat",
+    "waterproof dog coat",
+    "dog rain jacket with hood",
+    "korean pet",
+    "pomeo",
+    "small dog raincoat",
+    "made in korea"
+  ],
+  "sourcing_note": "네이버 쇼핑 포미오 공식 · 포미오 휴대용 강아지우비 강아지비옷 국내산 베이지 · 20,900원 · 리뷰 1 · ★5.0 (펫프렌즈·쿠팡 국내생산 병행 확인)",
+  "notes": "제조자 아이엘(포미오) · 제조국 대한민국 · 겉면 폴리우레탄 100% / 안면 폴리에스터 100% · 베이지/핑크 · 상시가 20,900원. 무게·치수 추정.",
+  "sourcing_batch": "shopee_4mkt_krbest_batch54_2026-12-29",
+  "local_price_evidence": "SG Shopee search \"dog raincoat\" (2026-12-29): premium anchor Ruffwear Sun Shower Dog Raincoat (3 Colours) S$95.89 (SG seller), then SG dog raincoats S$11.58–16.40. 1.5x premium anchor S$95.89 = S$143.8 ≥ our S$35.9. Anchor URL: https://shopee.sg/search?keyword=dog%20raincoat",
+  "bestseller_rank": "네이버 쇼핑 포미오 공식 · 포미오 휴대용 강아지우비 강아지비옷 국내산 베이지 · 20,900원 · ★5.0 (2026-12-29)",
+  "source_platform": "Naver",
+  "claim_badge": "LIGHTWEIGHT · WITH HOOD · BEIGE / PINK",
+  "index": 4,
+  "folder": "04_pomeo_pet_raincoat_domestic",
+  "slug": "pomeo_pet_raincoat_domestic",
+  "mode": "living",
+  "description": "A KOREAN-MADE LIGHTWEIGHT DOG RAINCOAT WITH A HOOD — FOR WET-MORNING WALKS.\nDAILY WALK · RAINY SEASON · TRAVEL · PARK — ONE DOG RAINCOAT, MANY WAYS TO USE IT.\nRain does not cancel the walk. The Pomeo dog raincoat is a light Korean-made poncho: a polyurethane outer, a polyester lining and a hood that keep the back and chest dry. It folds small enough for a walk bag, the hood keeps rain off the head and neck, and it comes in beige or pink.\n\nWHY YOU'LL LOVE IT\n· Waterproof outer — A polyurethane outer keeps rain off the back and chest on wet walks.\n· Hood included — The hood covers the head and neck where rain hits first.\n· Lightweight poncho cut — A light, loose poncho shape that is easy to put on and does not weigh the dog down.\n· Folds small — Roll it into a walk bag or pocket for rainy-season walks.\n· Made in Korea — Manufactured in Korea by Pomeo for small and medium dogs.\n\nMANY WAYS TO USE IT\n· Daily walk\n· Rainy season\n· Travel\n· Park\n· Night walk\n· Vet visit\n\nPomeo dog raincoat · hooded · PU shell · made in Korea.\n\nWHAT YOU GET\n1 x Pomeo dog raincoat with hood (chosen colour/size).\n\nHOW TO USE\n1. Hood on — Place the hood over the dog's head.\n2. Fasten — Wrap the poncho over the back and fasten the chest strap.\n3. Adjust — Check the hem length and head out for a walk.\n\nWHEN IT'S BEST\n· Rainy mornings · monsoon season · travel.\n· On the sidewalk, in the park and on rainy-season trips.\n\nSIZE & SPECS\n1 x Pomeo dog raincoat with hood · polyurethane outer / polyester lining · made in Korea\n\nCARE & CAUTIONS\nMeasure the dog's back length before choosing a size. Roll it up and keep it in the walk bag.\n\nKeywords: dog raincoat, pet raincoat, dog poncho, puppy raincoat, waterproof dog coat, dog rain jacket with hood, korean pet, pomeo, small dog raincoat, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  }
+}

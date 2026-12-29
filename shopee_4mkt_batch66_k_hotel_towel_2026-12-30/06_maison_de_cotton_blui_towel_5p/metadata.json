@@ -1,0 +1,182 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "MY",
+    "TH"
+  ],
+  "brand": "SEOUL SELECT",
+  "title": "Korean Maison de Cotton 'Blui' Hotel Towel Gift Set 40x80cm 190g x 5 | 40s Combed Cotton Puppy Designs | Made in Korea",
+  "desc_parts": {
+    "hook": "MAISON DE COTTON 'BLUI' HOTEL TOWELS — FIVE PUPPY DESIGNS, 40S COMBED COTTON, 190 G × 5, GIFT BOX, MADE IN KOREA.",
+    "range": "GIFT SET · GUEST ROOM · KIDS' BATH · BATHROOM SHELF — ONE BLUI TOWEL GIFT SET, MANY WAYS TO USE IT.",
+    "lead": "Maison de Cotton's Blui set turns a hotel towel into a gift: five 190 g towels in 40s combed cotton, each printed with a different Blui puppy design in blue and cream, folded into a ribbon-tied gift box. The weave is soft and absorbent, the print sits on a combed cotton surface that stays smooth after washing, and the 40 × 80 cm size is the Korean hotel standard. Made in Korea — 784 Korean reviews at ★4.96, the single-towel version has 3,777.",
+    "benefits": [
+      [
+        "Five Blui designs",
+        "Puppy print, gingham check, line-art puppy, square dot and flower — one of each."
+      ],
+      [
+        "40s combed cotton · 190 g",
+        "Combed yarn for a soft, smooth surface at a hotel weight."
+      ],
+      [
+        "Gift box & ribbon",
+        "Folded in a Maison de Cotton gift box with a black ribbon — ready to give."
+      ],
+      [
+        "40 × 80 cm",
+        "The standard Korean face-towel size, printed edge to edge."
+      ],
+      [
+        "784 Korean reviews",
+        "★4.96 on the Korean set listing; the single towel has 3,777 reviews."
+      ]
+    ],
+    "multi_use": [
+      "Gift set",
+      "Guest room",
+      "Kids' bath",
+      "Bathroom shelf",
+      "Housewarming",
+      "Photo prop"
+    ],
+    "also_uses": "Korean Blui hotel towel · 40 × 80 cm · 190 g · 5 designs · gift box & ribbon · made in Korea.",
+    "getting": "5 × Korean Blui hotel towel (40 × 80 cm, 190 g each — 5 designs) in a ribbon-tied gift box.",
+    "how_to_use": [
+      [
+        "Open the box",
+        "Five designs folded inside a ribbon-tied gift box."
+      ],
+      [
+        "Use & hang",
+        "Hang on a rail after use; the combed cotton dries evenly."
+      ],
+      [
+        "Wash & re-use",
+        "Machine wash warm inside out; skip bleach to keep the print bright."
+      ]
+    ],
+    "when": [
+      "Gift set · guest room · kids' bath · bathroom shelf.",
+      "Guest room, kids' bath, housewarming gift, K-design gift."
+    ],
+    "specs": "5 × Korean Blui hotel towel — 40 × 80 cm · 190 g each · 5 puppy designs · 40s combed cotton · gift box · made in Korea",
+    "care": "Wash inside out once before first use. Hang to dry; fold into the box for gifting.",
+    "keywords": [
+      "korean towel",
+      "character towel",
+      "puppy towel",
+      "hotel towel gift set",
+      "combed cotton towel",
+      "40s towel",
+      "korean gift",
+      "kawaii towel",
+      "made in korea",
+      "towel gift box"
+    ]
+  },
+  "weight_kg": 1.05,
+  "dims_cm": {
+    "w": 32,
+    "l": 26,
+    "h": 8
+  },
+  "package_size_cm": {
+    "length": 26,
+    "width": 32,
+    "height": 8,
+    "note": "Compressed 5-towel gift box in a mailer — estimate, measure before shipping."
+  },
+  "target_sgd": 89.9,
+  "target_myr": 205.9,
+  "target_vnd": 1303000,
+  "target_thb": 1685,
+  "krw_price": 94665,
+  "krw_price_formula": "SG S$89.9 × 1053 = 94665원 (reference; list price per market below)",
+  "prices": {
+    "SG": 89.9,
+    "VN": 1303000,
+    "MY": 205.9,
+    "TH": 1685
+  },
+  "net_krw": {
+    "SG": 27593,
+    "VN": 4031,
+    "MY": 4257,
+    "TH": 4389
+  },
+  "net_krw_std": {
+    "SG": 8329,
+    "VN": -12908,
+    "MY": -11442,
+    "TH": -14855
+  },
+  "margin_pct": {
+    "SG": 29.1,
+    "VN": 5.9,
+    "MY": 6.1,
+    "TH": 6.2
+  },
+  "margin_pct_std": {
+    "SG": 8.8,
+    "VN": -19.1,
+    "MY": -16.3,
+    "TH": -20.8
+  },
+  "cogs_krw": 57000,
+  "billed_g": 1110,
+  "vol_g": 1109,
+  "category": "Home & Living > Bathrooms > Towels & Bathrobe > Bath Towels",
+  "category_id": "101790",
+  "parent_sku": "EBT-B66-06-KR-BLUI-TOWEL-5P",
+  "specs": {
+    "product": "Korean Blui hotel towel gift set",
+    "size": "40 × 80 cm per towel",
+    "weight": "190 g each (5 pc)",
+    "material": "100% cotton, 40s combed cotton",
+    "colour": "Blue & cream — 5 Blui designs",
+    "quantity": "5 towels in a gift box",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "korean towel",
+    "character towel",
+    "puppy towel",
+    "hotel towel gift set",
+    "combed cotton towel",
+    "40s towel",
+    "korean gift",
+    "kawaii towel",
+    "made in korea",
+    "towel gift box"
+  ],
+  "sourcing_note": "네이버 쇼핑 메종드코튼 블루 5매 쇼핑백 비숑 블루 핸드 호텔타월 선물세트 코마 40수 국내생산 · 57,000원 · 리뷰 784 · ★4.96 (2026-12-30); 1매 11,000원 · 리뷰 3,777 · ★4.9",
+  "notes": "메종드코튼 블루이(비숑) 5매 선물세트 · 코마 40수 190g · 40×80cm · 국산((주)비엠월드) · 57,000원. 무게·치수 추정(5×190g).",
+  "sourcing_batch": "shopee_4mkt_batch66_k_hotel_towel_2026-12-30",
+  "local_price_evidence": "Lazada SG (browser 실측, 2026-12-30) 'hotel bath towel korean' · 'bath towel': Songwol (松月) hotel towel S$13.99–27.13 per towel (Gmarket Korea), Songwol Hotel Collection Classic Mini Bath S$25.50, Man-Sa-Hyeong-Tong S$24.85–25.01; SG/China mass towels S$2.30–15. Our S$89.9 for five 40s combed cotton 190 g character-print towels in a gift box (≈ S$18.0 per towel) is below the Songwol Hotel Collection Classic Mini Bath S$25.50 and within 1.5× of the lowest Korean single-towel listing (S$13.99 × 1.5 = S$20.99 per towel).",
+  "bestseller_rank": "네이버 쇼핑 메종드코튼 블루 5매 쇼핑백 비숑 블루 핸드 호텔타월 선물세트 코마 40수 국내생산 · 57,000원 · 리뷰 784 · ★4.96 (2026-12-30); 1매 11,000원 · 리뷰 3,777 · ★4.9 교차",
+  "source_platform": "Naver",
+  "claim_badge": "BLUI · 40S COMBED · 190 G × 5",
+  "index": 6,
+  "folder": "06_maison_de_cotton_blui_towel_5p",
+  "slug": "maison_de_cotton_blui_towel_5p",
+  "mode": "living",
+  "description": "MAISON DE COTTON 'BLUI' HOTEL TOWELS — FIVE PUPPY DESIGNS, 40S COMBED COTTON, 190 G × 5, GIFT BOX, MADE IN KOREA.\nGIFT SET · GUEST ROOM · KIDS' BATH · BATHROOM SHELF — ONE BLUI TOWEL GIFT SET, MANY WAYS TO USE IT.\nMaison de Cotton's Blui set turns a hotel towel into a gift: five 190 g towels in 40s combed cotton, each printed with a different Blui puppy design in blue and cream, folded into a ribbon-tied gift box. The weave is soft and absorbent, the print sits on a combed cotton surface that stays smooth after washing, and the 40 × 80 cm size is the Korean hotel standard. Made in Korea — 784 Korean reviews at ★4.96, the single-towel version has 3,777.\n\nWHY YOU'LL LOVE IT\n· Five Blui designs — Puppy print, gingham check, line-art puppy, square dot and flower — one of each.\n· 40s combed cotton · 190 g — Combed yarn for a soft, smooth surface at a hotel weight.\n· Gift box & ribbon — Folded in a Maison de Cotton gift box with a black ribbon — ready to give.\n· 40 × 80 cm — The standard Korean face-towel size, printed edge to edge.\n· 784 Korean reviews — ★4.96 on the Korean set listing; the single towel has 3,777 reviews.\n\nMANY WAYS TO USE IT\n· Gift set\n· Guest room\n· Kids' bath\n· Bathroom shelf\n· Housewarming\n· Photo prop\n\nKorean Blui hotel towel · 40 × 80 cm · 190 g · 5 designs · gift box & ribbon · made in Korea.\n\nWHAT YOU GET\n5 × Korean Blui hotel towel (40 × 80 cm, 190 g each — 5 designs) in a ribbon-tied gift box.\n\nHOW TO USE\n1. Open the box — Five designs folded inside a ribbon-tied gift box.\n2. Use & hang — Hang on a rail after use; the combed cotton dries evenly.\n3. Wash & re-use — Machine wash warm inside out; skip bleach to keep the print bright.\n\nWHEN IT'S BEST\n· Gift set · guest room · kids' bath · bathroom shelf.\n· Guest room, kids' bath, housewarming gift, K-design gift.\n\nSIZE & SPECS\n5 × Korean Blui hotel towel — 40 × 80 cm · 190 g each · 5 puppy designs · 40s combed cotton · gift box · made in Korea\n\nCARE & CAUTIONS\nWash inside out once before first use. Hang to dry; fold into the box for gifting.\n\nKeywords: korean towel, character towel, puppy towel, hotel towel gift set, combed cotton towel, 40s towel, korean gift, kawaii towel, made in korea, towel gift box",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  }
+}

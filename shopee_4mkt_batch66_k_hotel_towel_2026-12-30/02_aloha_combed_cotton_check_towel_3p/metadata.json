@@ -1,0 +1,183 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "VN",
+    "MY",
+    "TH"
+  ],
+  "brand": "SEOUL SELECT",
+  "title": "Korean 40s Combed Cotton Hotel Towel Set 40x80cm 200g x 3 | Check & Stripe Yarn-Dyed | Made in Korea",
+  "desc_parts": {
+    "hook": "40S COMBED COTTON HOTEL TOWELS — 200 G EACH, CHECK & STRIPE, 3 PIECES, MADE IN KOREA.",
+    "range": "DAILY SHOWER · FACE WASH · GUEST ROOM · BATHROOM SHELF — ONE COMBED COTTON TOWEL SET, MANY WAYS TO USE IT.",
+    "lead": "40s combed cotton is combed to remove short fibres, which is why hotel towels feel softer and absorb faster. This Korean set gives you three 200 g towels — two woven in a caramel-and-sky check and one in a matching stripe — each 40 × 80 cm. The weave is dense enough for daily showers yet dries quickly on a rail. Made in Korea — 685 Korean reviews at ★4.81.",
+    "benefits": [
+      [
+        "40s combed cotton",
+        "Combed yarn removes short fibres — softer hand, faster absorbency."
+      ],
+      [
+        "200 g each · 3 towels",
+        "Hotel-weight thickness in a set of three: two checks and one stripe."
+      ],
+      [
+        "40 × 80 cm",
+        "The standard Korean face-towel size — wraps an adult comfortably."
+      ],
+      [
+        "Yarn-dyed pattern",
+        "The check and stripe are woven in, not printed — they stay after many washes."
+      ],
+      [
+        "685 Korean reviews",
+        "★4.81 from 685 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Daily shower",
+      "Face wash",
+      "Guest room",
+      "Bathroom shelf",
+      "Hair towel",
+      "Spa at home"
+    ],
+    "also_uses": "Korean 40s combed cotton towel · 40 × 80 cm · 200 g · 3 pc set · made in Korea.",
+    "getting": "3 × Korean 40s combed cotton towel (40 × 80 cm, 200 g each — 2 check + 1 stripe).",
+    "how_to_use": [
+      [
+        "Wash first",
+        "Wash the three towels once on their own before first use."
+      ],
+      [
+        "Use & hang",
+        "Hang on a rail after each shower so the cotton dries evenly."
+      ],
+      [
+        "Wash & re-use",
+        "Machine wash warm with mild detergent; avoid bleach to keep the colours."
+      ]
+    ],
+    "when": [
+      "Daily shower · face wash · guest room · hair towel · spa at home.",
+      "Bathroom rail, guest room, spa night at home."
+    ],
+    "specs": "3 × Korean 40s combed cotton hotel towel — 40 × 80 cm · 200 g each · check & stripe · made in Korea",
+    "care": "Wash once on its own before first use. Hang to dry; fold into a stack when dry.",
+    "keywords": [
+      "korean towel",
+      "combed cotton towel",
+      "hotel towel",
+      "40s towel",
+      "check towel",
+      "stripe towel",
+      "face towel set",
+      "200g towel",
+      "made in korea",
+      "bath towel set"
+    ]
+  },
+  "weight_kg": 0.62,
+  "dims_cm": {
+    "w": 28,
+    "l": 22,
+    "h": 6
+  },
+  "package_size_cm": {
+    "length": 22,
+    "width": 28,
+    "height": 6,
+    "note": "Compressed 3-towel pack in a mailer — estimate, measure before shipping."
+  },
+  "target_sgd": 29.9,
+  "target_myr": 86.9,
+  "target_vnd": 557000,
+  "target_thb": 715,
+  "krw_price": 31485,
+  "krw_price_formula": "SG S$29.9 × 1053 = 31485원 (reference; list price per market below)",
+  "prices": {
+    "SG": 29.9,
+    "VN": 557000,
+    "MY": 86.9,
+    "TH": 715
+  },
+  "net_krw": {
+    "SG": 1841,
+    "VN": 536,
+    "MY": 587,
+    "TH": 570
+  },
+  "net_krw_std": {
+    "SG": -4567,
+    "VN": -6705,
+    "MY": -6038,
+    "TH": -7596
+  },
+  "margin_pct": {
+    "SG": 5.8,
+    "VN": 1.9,
+    "MY": 2.0,
+    "TH": 1.9
+  },
+  "margin_pct_std": {
+    "SG": -14.5,
+    "VN": -23.1,
+    "MY": -20.4,
+    "TH": -25.1
+  },
+  "cogs_krw": 23700,
+  "billed_g": 620,
+  "vol_g": 616,
+  "category": "Home & Living > Bathrooms > Towels & Bathrobe > Bath Towels",
+  "category_id": "101790",
+  "parent_sku": "EBT-B66-02-KR-ALOHA-COTTON-3P",
+  "specs": {
+    "product": "Korean 40s combed cotton towel set",
+    "size": "40 × 80 cm per towel",
+    "weight": "200 g each (3 pc)",
+    "material": "100% cotton, 40s combed cotton",
+    "colour": "Caramel check · sky check · caramel stripe",
+    "quantity": "3 towels",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "korean towel",
+    "combed cotton towel",
+    "hotel towel",
+    "40s towel",
+    "check towel",
+    "stripe towel",
+    "face towel set",
+    "200g towel",
+    "made in korea",
+    "bath towel set"
+  ],
+  "sourcing_note": "네이버 쇼핑 알로하타올 · 알로하코튼 고급수건 40수 코마사 호텔타올 체크 스트라이프수건 3매세트 · 23,700원 · 리뷰 685 · ★4.81 (2026-12-30)",
+  "notes": "알로하코튼 40수 코마사 체크 스트라이프 3매세트 · 국산 · 23,700원. 무게·치수 추정(3×200g).",
+  "sourcing_batch": "shopee_4mkt_batch66_k_hotel_towel_2026-12-30",
+  "local_price_evidence": "Lazada SG (browser 실측, 2026-12-30) 'hotel bath towel korean' · 'bath towel': Songwol (松月) hotel towel S$13.99–27.13 per towel (Gmarket Korea), Man-Sa-Hyeong-Tong S$24.85–25.01; SG/China mass towels S$2.30–15. Our S$29.9 for THREE 40s combed cotton 200 g towels (≈ S$10.0 per towel) sits below the lowest Korean single-towel listing S$13.99.",
+  "bestseller_rank": "네이버 쇼핑 알로하타올 · 알로하코튼 고급수건 40수 코마사 호텔타올 체크 스트라이프수건 3매세트 · 23,700원 · 리뷰 685 · ★4.81 (2026-12-30)",
+  "source_platform": "Naver",
+  "claim_badge": "40S COMBED COTTON · 200 G × 3",
+  "index": 2,
+  "folder": "02_aloha_combed_cotton_check_towel_3p",
+  "slug": "aloha_combed_cotton_check_towel_3p",
+  "mode": "living",
+  "description": "40S COMBED COTTON HOTEL TOWELS — 200 G EACH, CHECK & STRIPE, 3 PIECES, MADE IN KOREA.\nDAILY SHOWER · FACE WASH · GUEST ROOM · BATHROOM SHELF — ONE COMBED COTTON TOWEL SET, MANY WAYS TO USE IT.\n40s combed cotton is combed to remove short fibres, which is why hotel towels feel softer and absorb faster. This Korean set gives you three 200 g towels — two woven in a caramel-and-sky check and one in a matching stripe — each 40 × 80 cm. The weave is dense enough for daily showers yet dries quickly on a rail. Made in Korea — 685 Korean reviews at ★4.81.\n\nWHY YOU'LL LOVE IT\n· 40s combed cotton — Combed yarn removes short fibres — softer hand, faster absorbency.\n· 200 g each · 3 towels — Hotel-weight thickness in a set of three: two checks and one stripe.\n· 40 × 80 cm — The standard Korean face-towel size — wraps an adult comfortably.\n· Yarn-dyed pattern — The check and stripe are woven in, not printed — they stay after many washes.\n· 685 Korean reviews — ★4.81 from 685 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Daily shower\n· Face wash\n· Guest room\n· Bathroom shelf\n· Hair towel\n· Spa at home\n\nKorean 40s combed cotton towel · 40 × 80 cm · 200 g · 3 pc set · made in Korea.\n\nWHAT YOU GET\n3 × Korean 40s combed cotton towel (40 × 80 cm, 200 g each — 2 check + 1 stripe).\n\nHOW TO USE\n1. Wash first — Wash the three towels once on their own before first use.\n2. Use & hang — Hang on a rail after each shower so the cotton dries evenly.\n3. Wash & re-use — Machine wash warm with mild detergent; avoid bleach to keep the colours.\n\nWHEN IT'S BEST\n· Daily shower · face wash · guest room · hair towel · spa at home.\n· Bathroom rail, guest room, spa night at home.\n\nSIZE & SPECS\n3 × Korean 40s combed cotton hotel towel — 40 × 80 cm · 200 g each · check & stripe · made in Korea\n\nCARE & CAUTIONS\nWash once on its own before first use. Hang to dry; fold into a stack when dry.\n\nKeywords: korean towel, combed cotton towel, hotel towel, 40s towel, check towel, stripe towel, face towel set, 200g towel, made in korea, bath towel set",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "VN",
+    "MY",
+    "TH"
+  ],
+  "brand": "SEOUL SELECT",
+  "title": "Korean Bamboo-Yarn Face Towel Set 40x80cm 180g x 4 | Check & Stripe Ribbon-Tied Gift Set | Made in Korea",
+  "desc_parts": {
+    "hook": "FOUR BAMBOO-YARN FACE TOWELS — FOREST CHECK & MUSTARD STRIPE, 180 G EACH, RIBBON-TIED, MADE IN KOREA.",
+    "range": "DAILY FACE WASH · FAMILY BATHROOM · HOUSEWARMING GIFT · KIDS' BATH — ONE BAMBOO FACE TOWEL SET, MANY WAYS TO USE IT.",
+    "lead": "Bamboo yarn is the reason these towels stay soft in a humid bathroom and shed little lint. Each is 180 g and 40 × 80 cm, woven in a 30s bamboo weave — two in forest-green check and two in a mustard stripe. The set arrives tied with a ribbon, so it works as a housewarming or holiday gift without extra wrapping. The maker holds Korean patents for antibacterial towel and yarn manufacturing. Made in Korea — 2,985 Korean reviews at ★4.82.",
+    "benefits": [
+      [
+        "Bamboo yarn · 180 g",
+        "Soft, cool bamboo-blend yarn at a 180 g hotel weight."
+      ],
+      [
+        "Check & stripe · ribbon tie",
+        "Two forest check and two mustard stripe towels, tied with a ribbon."
+      ],
+      [
+        "Low-dust weave",
+        "Sheds little lint — good for face washing and for people with sensitive skin."
+      ],
+      [
+        "Patent & OEKO-TEX",
+        "The maker holds Korean antibacterial-yarn patents and OEKO-TEX certification."
+      ],
+      [
+        "2,985 Korean reviews",
+        "★4.82 from 2,985 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Daily face wash",
+      "Family bathroom",
+      "Housewarming gift",
+      "Kids' bath",
+      "Hand towel",
+      "Guest room"
+    ],
+    "also_uses": "Korean bamboo-yarn face towel · 40 × 80 cm · 180 g · 4 pc ribbon-tied set · made in Korea.",
+    "getting": "4 × Korean bamboo-yarn face towel (40 × 80 cm, 180 g each — 2 check + 2 stripe, ribbon-tied).",
+    "how_to_use": [
+      [
+        "Unpack & wash",
+        "Wash the set once on its own before first use."
+      ],
+      [
+        "Use & hang",
+        "Hang on a rail after use — bamboo yarn dries quickly."
+      ],
+      [
+        "Wash & re-use",
+        "Machine wash warm, mild detergent, no bleach; skip softener."
+      ]
+    ],
+    "when": [
+      "Daily face wash · family bathroom · housewarming gift · kids' bath.",
+      "Family bathroom, guest room, kids' bath time, housewarming gift."
+    ],
+    "specs": "4 × Korean bamboo-yarn face towel — 40 × 80 cm · 180 g each · check & stripe · ribbon-tied set · made in Korea",
+    "care": "Wash once on its own before first use. Hang to dry; fold and stack when dry.",
+    "keywords": [
+      "korean towel",
+      "bamboo towel",
+      "face towel",
+      "hotel towel",
+      "180g towel",
+      "check towel",
+      "gift towel set",
+      "low lint towel",
+      "made in korea towel",
+      "ribbon towel set"
+    ]
+  },
+  "weight_kg": 0.75,
+  "dims_cm": {
+    "w": 30,
+    "l": 24,
+    "h": 6
+  },
+  "package_size_cm": {
+    "length": 24,
+    "width": 30,
+    "height": 6,
+    "note": "Compressed 4-towel pack with ribbon in a mailer — estimate, measure before shipping."
+  },
+  "target_sgd": 29.9,
+  "target_myr": 90.9,
+  "target_vnd": 575000,
+  "target_thb": 745,
+  "krw_price": 31485,
+  "krw_price_formula": "SG S$29.9 × 1053 = 31485원 (reference; list price per market below)",
+  "prices": {
+    "SG": 29.9,
+    "VN": 575000,
+    "MY": 90.9,
+    "TH": 745
+  },
+  "net_krw": {
+    "SG": 565,
+    "VN": 549,
+    "MY": 814,
+    "TH": 614
+  },
+  "net_krw_std": {
+    "SG": -5842,
+    "VN": -6926,
+    "MY": -6117,
+    "TH": -7894
+  },
+  "margin_pct": {
+    "SG": 1.8,
+    "VN": 1.8,
+    "MY": 2.6,
+    "TH": 1.9
+  },
+  "margin_pct_std": {
+    "SG": -18.6,
+    "VN": -23.2,
+    "MY": -19.7,
+    "TH": -25.0
+  },
+  "cogs_krw": 23880,
+  "billed_g": 750,
+  "vol_g": 720,
+  "category": "Home & Living > Bathrooms > Towels & Bathrobe > Bath Towels",
+  "category_id": "101790",
+  "parent_sku": "EBT-B66-03-KR-BAMUTOWEL-4P",
+  "specs": {
+    "product": "Korean bamboo-yarn face towel set",
+    "size": "40 × 80 cm per towel",
+    "weight": "180 g each (4 pc)",
+    "material": "Bamboo-blend yarn (30s)",
+    "colour": "Forest check × 2 · mustard stripe × 2",
+    "quantity": "4 towels, ribbon-tied",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "korean towel",
+    "bamboo towel",
+    "face towel",
+    "hotel towel",
+    "180g towel",
+    "check towel",
+    "gift towel set",
+    "low lint towel",
+    "made in korea towel",
+    "ribbon towel set"
+  ],
+  "sourcing_note": "네이버 쇼핑 바무타올 · 국산 고급 호텔 수건 먼지없는 대나무 뱀부 페이스 타올 답례품 스트라이프 체크 4매 세트 · 23,880원 · 리뷰 2,985 · ★4.82 (2026-12-30)",
+  "notes": "바무타올 뱀부얀 30수 40×80cm 180g 4매 세트 · 국산(대전) · 제조사 무한타올 · 23,880원(정가 32,800원). 무게·치수 추정.",
+  "sourcing_batch": "shopee_4mkt_batch66_k_hotel_towel_2026-12-30",
+  "local_price_evidence": "Lazada SG (browser 실측, 2026-12-30) 'hotel bath towel korean' · 'bath towel': Songwol (松月) hotel towel S$13.99–27.13 per towel, Man-Sa-Hyeong-Tong S$24.85–25.01; SG/China mass towels S$2.30–15. Our S$29.9 for FOUR 180 g bamboo-yarn towels (≈ S$7.5 per towel) is far below the lowest Korean single-towel listing S$13.99.",
+  "bestseller_rank": "네이버 쇼핑 바무타올 · 국산 고급 호텔 수건 먼지없는 대나무 뱀부 페이스 타올 답례품 스트라이프 체크 4매 세트 · 23,880원 · 리뷰 2,985 · ★4.82 (2026-12-30)",
+  "source_platform": "Naver",
+  "claim_badge": "BAMBOO YARN · 180 G × 4",
+  "index": 3,
+  "folder": "03_bamutowel_bamboo_face_towel_4p",
+  "slug": "bamutowel_bamboo_face_towel_4p",
+  "mode": "living",
+  "description": "FOUR BAMBOO-YARN FACE TOWELS — FOREST CHECK & MUSTARD STRIPE, 180 G EACH, RIBBON-TIED, MADE IN KOREA.\nDAILY FACE WASH · FAMILY BATHROOM · HOUSEWARMING GIFT · KIDS' BATH — ONE BAMBOO FACE TOWEL SET, MANY WAYS TO USE IT.\nBamboo yarn is the reason these towels stay soft in a humid bathroom and shed little lint. Each is 180 g and 40 × 80 cm, woven in a 30s bamboo weave — two in forest-green check and two in a mustard stripe. The set arrives tied with a ribbon, so it works as a housewarming or holiday gift without extra wrapping. The maker holds Korean patents for antibacterial towel and yarn manufacturing. Made in Korea — 2,985 Korean reviews at ★4.82.\n\nWHY YOU'LL LOVE IT\n· Bamboo yarn · 180 g — Soft, cool bamboo-blend yarn at a 180 g hotel weight.\n· Check & stripe · ribbon tie — Two forest check and two mustard stripe towels, tied with a ribbon.\n· Low-dust weave — Sheds little lint — good for face washing and for people with sensitive skin.\n· Patent & OEKO-TEX — The maker holds Korean antibacterial-yarn patents and OEKO-TEX certification.\n· 2,985 Korean reviews — ★4.82 from 2,985 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Daily face wash\n· Family bathroom\n· Housewarming gift\n· Kids' bath\n· Hand towel\n· Guest room\n\nKorean bamboo-yarn face towel · 40 × 80 cm · 180 g · 4 pc ribbon-tied set · made in Korea.\n\nWHAT YOU GET\n4 × Korean bamboo-yarn face towel (40 × 80 cm, 180 g each — 2 check + 2 stripe, ribbon-tied).\n\nHOW TO USE\n1. Unpack & wash — Wash the set once on its own before first use.\n2. Use & hang — Hang on a rail after use — bamboo yarn dries quickly.\n3. Wash & re-use — Machine wash warm, mild detergent, no bleach; skip softener.\n\nWHEN IT'S BEST\n· Daily face wash · family bathroom · housewarming gift · kids' bath.\n· Family bathroom, guest room, kids' bath time, housewarming gift.\n\nSIZE & SPECS\n4 × Korean bamboo-yarn face towel — 40 × 80 cm · 180 g each · check & stripe · ribbon-tied set · made in Korea\n\nCARE & CAUTIONS\nWash once on its own before first use. Hang to dry; fold and stack when dry.\n\nKeywords: korean towel, bamboo towel, face towel, hotel towel, 180g towel, check towel, gift towel set, low lint towel, made in korea towel, ribbon towel set",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  }
+}

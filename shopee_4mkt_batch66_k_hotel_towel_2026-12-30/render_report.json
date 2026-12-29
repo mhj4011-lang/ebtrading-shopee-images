@@ -1,0 +1,487 @@
+{
+  "generated_at": "2026-12-30T02:20:37+09:00",
+  "spec": "/workspace/work/b66_build/batch_spec.json",
+  "out_root": "/workspace/downloads/shopee_4mkt_batch66_k_hotel_towel_2026-12-30",
+  "strict": true,
+  "guard_source": "imported from /workspace/work/shopee_mass_upload/build_mass_upload.py",
+  "products": [
+    {
+      "folder": "01_suminmom_bamboo_yarn_towel_5p",
+      "mode": "living",
+      "seconds": 1.38,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "01_suminmom_bamboo_yarn_towel_5p:02",
+          "where": "p02.big",
+          "msg": "36->35.0pt width 322/322 :: '200 g each · 5 towels'"
+        },
+        {
+          "page": "01_suminmom_bamboo_yarn_towel_5p:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->9.9pt width 312/322 :: 'Bamboo yarn · antibacterial · low-lint · 40 × 80 cm · made i'"
+        },
+        {
+          "page": "01_suminmom_bamboo_yarn_towel_5p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 318/322 :: 'Hotel-weight thickness — five towels, enough for the shelf o'"
+        },
+        {
+          "page": "01_suminmom_bamboo_yarn_towel_5p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 294/322 :: 'Bamboo-blend yarn feels cool and soft, and stays comfortable'"
+        },
+        {
+          "page": "01_suminmom_bamboo_yarn_towel_5p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 310/322 :: 'The yarn carries an antibacterial finish so towels stay fres'"
+        },
+        {
+          "page": "01_suminmom_bamboo_yarn_towel_5p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 309/322 :: 'Sheds far less lint on the face than ordinary cotton — good '"
+        },
+        {
+          "page": "01_suminmom_bamboo_yarn_towel_5p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 295/322 :: '★4.86 from 921 buyers on the Korean listing — the single-tow'"
+        },
+        {
+          "page": "01_suminmom_bamboo_yarn_towel_5p:03",
+          "where": "p03.sub",
+          "msg": "14.5->12.1pt lines=2 end=217/232 :: 'Five 200 g face towels woven from bamboo yarn: soft in the h'"
+        },
+        {
+          "page": "01_suminmom_bamboo_yarn_towel_5p:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & DETAILS · KOREAN BAMBOO-YARN HOTEL TOWEL, 5-PIECE SET · 40 ×…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 104,
+        "desc_len": 2224,
+        "krw_price": 31485,
+        "category_id": "101790",
+        "dims_cm": {
+          "w": 32,
+          "l": 26,
+          "h": 7
+        },
+        "weight_kg": 1.05,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "VN",
+          "MY",
+          "TH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 297
+    },
+    {
+      "folder": "02_aloha_combed_cotton_check_towel_3p",
+      "mode": "living",
+      "seconds": 0.68,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "02_aloha_combed_cotton_check_towel_3p:02",
+          "where": "p02.headline",
+          "msg": "34->29.5pt width 888/888 :: '40s combed cotton hotel towels — check and stripe, three to '"
+        },
+        {
+          "page": "02_aloha_combed_cotton_check_towel_3p:02",
+          "where": "p02.big",
+          "msg": "36->24.0pt width 322/322 :: '40s combed cotton · 200 g × 3'"
+        },
+        {
+          "page": "02_aloha_combed_cotton_check_towel_3p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 311/322 :: 'Combed yarn removes short fibres — softer hand, faster absor'"
+        },
+        {
+          "page": "02_aloha_combed_cotton_check_towel_3p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 304/322 :: 'The standard Korean face-towel size — wraps an adult comfort'"
+        },
+        {
+          "page": "02_aloha_combed_cotton_check_towel_3p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 299/322 :: 'The check and stripe are woven in, not printed — they stay a'"
+        },
+        {
+          "page": "02_aloha_combed_cotton_check_towel_3p:03",
+          "where": "p03.headline",
+          "msg": "30->29.5pt width 888/888 :: '40s combed cotton hotel towels — check and stripe, three to '"
+        },
+        {
+          "page": "02_aloha_combed_cotton_check_towel_3p:04",
+          "where": "p04.headline",
+          "msg": "31->27.0pt width 883/888 :: '40s combed cotton, yarn-dyed check — what makes this towel d'"
+        },
+        {
+          "page": "02_aloha_combed_cotton_check_towel_3p:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.0pt kicker :: REAL PRODUCT & DETAILS · KOREAN 40S COMBED COTTON HOTEL TOWEL, 3-PIECE SET ·…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 100,
+        "desc_len": 2039,
+        "krw_price": 31485,
+        "category_id": "101790",
+        "dims_cm": {
+          "w": 28,
+          "l": 22,
+          "h": 6
+        },
+        "weight_kg": 0.62,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "VN",
+          "MY",
+          "TH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 285
+    },
+    {
+      "folder": "03_bamutowel_bamboo_face_towel_4p",
+      "mode": "living",
+      "seconds": 0.7,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "03_bamutowel_bamboo_face_towel_4p:02",
+          "where": "p02.kicker",
+          "msg": "12.5->12.0pt kicker :: MADE IN KOREA · BAMUTOWEL KOREAN BAMBOO-YARN FACE TOWEL SET — CHECK…"
+        },
+        {
+          "page": "03_bamutowel_bamboo_face_towel_4p:02",
+          "where": "p02.headline",
+          "msg": "34->33.0pt width 883/888 :: 'Bamboo-yarn face towels — check and stripe, four to a set.'"
+        },
+        {
+          "page": "03_bamutowel_bamboo_face_towel_4p:02",
+          "where": "p02.big",
+          "msg": "36->30.5pt width 322/322 :: '180 g × 4 · bamboo yarn'"
+        },
+        {
+          "page": "03_bamutowel_bamboo_face_towel_4p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 311/322 :: 'Sheds little lint — good for face washing and for people wit'"
+        },
+        {
+          "page": "03_bamutowel_bamboo_face_towel_4p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 302/322 :: 'The maker holds Korean antibacterial-yarn patents and OEKO-T'"
+        },
+        {
+          "page": "03_bamutowel_bamboo_face_towel_4p:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.7pt lines=2 end=216/232 :: 'Four 180 g face towels in bamboo yarn: two woven in a forest'"
+        },
+        {
+          "page": "03_bamutowel_bamboo_face_towel_4p:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.0pt kicker :: REAL PRODUCT & DETAILS · KOREAN BAMBOO-YARN FACE TOWEL, 4-PIECE GIFT-TIED SE…"
+        },
+        {
+          "page": "03_bamutowel_bamboo_face_towel_4p:08",
+          "where": "p08.uses",
+          "msg": "12.5->11.5pt width 881/888 :: 'DAILY FACE WASH   ·   FAMILY BATHROOM   ·   HOUSEWARMING GIF'"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 104,
+        "desc_len": 2198,
+        "krw_price": 31485,
+        "category_id": "101790",
+        "dims_cm": {
+          "w": 30,
+          "l": 24,
+          "h": 6
+        },
+        "weight_kg": 0.75,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "VN",
+          "MY",
+          "TH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 291
+    },
+    {
+      "folder": "04_ordinarity_combed_cotton_face_towel_5p",
+      "mode": "living",
+      "seconds": 0.68,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "04_ordinarity_combed_cotton_face_towel_5p:02",
+          "where": "p02.big",
+          "msg": "36->34.5pt width 320/322 :: '45 × 90 cm · 250 g × 5'"
+        },
+        {
+          "page": "04_ordinarity_combed_cotton_face_towel_5p:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->9.9pt width 312/322 :: 'Premium 40s combed cotton · compact · larger size · made in '"
+        },
+        {
+          "page": "04_ordinarity_combed_cotton_face_towel_5p:03",
+          "where": "p03.sub",
+          "msg": "14.5->12.1pt lines=2 end=217/232 :: 'Five face towels woven from premium 40s combed cotton in a c'"
+        },
+        {
+          "page": "04_ordinarity_combed_cotton_face_towel_5p:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.0pt kicker :: REAL PRODUCT & DETAILS · KOREAN PREMIUM 40S COMBED COTTON FACE TOWEL, 5-PIEC…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 109,
+        "desc_len": 2061,
+        "krw_price": 63075,
+        "category_id": "101790",
+        "dims_cm": {
+          "w": 34,
+          "l": 26,
+          "h": 8
+        },
+        "weight_kg": 1.3,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "MY",
+          "TH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 286
+    },
+    {
+      "folder": "05_amenity_days_dyed_towel_5p",
+      "mode": "living",
+      "seconds": 0.71,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "05_amenity_days_dyed_towel_5p:02",
+          "where": "p02.headline",
+          "msg": "34->31.0pt width 853/888 :: 'Yarn-dyed 40s combed cotton — five patterns in one gift box.'"
+        },
+        {
+          "page": "05_amenity_days_dyed_towel_5p:02",
+          "where": "p02.big",
+          "msg": "36->24.0pt width 321/322 :: '40s combed cotton · 200 g × 5'"
+        },
+        {
+          "page": "05_amenity_days_dyed_towel_5p:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->10.4pt width 305/322 :: 'Yarn-dyed 5 patterns · 40 × 85 cm · boxed set · made in Kore'"
+        },
+        {
+          "page": "05_amenity_days_dyed_towel_5p:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: \"Five towels in five yarn-dyed patterns from Amenity Towel's \""
+        },
+        {
+          "page": "05_amenity_days_dyed_towel_5p:05",
+          "where": "p05.kicker",
+          "msg": "12.5->10.5pt kicker :: REAL PRODUCT & DETAILS · KOREAN YARN-DYED 40S COMBED COTTON TOWEL SET, 5 COL…"
+        },
+        {
+          "page": "05_amenity_days_dyed_towel_5p:08",
+          "where": "p08.uses",
+          "msg": "12.5->12.0pt width 862/888 :: 'FAMILY BATHROOM   ·   FACE WASH   ·   HOUSEWARMING GIFT   · '"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 99,
+        "desc_len": 2109,
+        "krw_price": 66234,
+        "category_id": "101790",
+        "dims_cm": {
+          "w": 32,
+          "l": 26,
+          "h": 7
+        },
+        "weight_kg": 1.05,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "MY",
+          "TH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 289
+    },
+    {
+      "folder": "06_maison_de_cotton_blui_towel_5p",
+      "mode": "living",
+      "seconds": 0.7,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "06_maison_de_cotton_blui_towel_5p:02",
+          "where": "p02.headline",
+          "msg": "34->28.0pt width 888/888 :: 'Blui the puppy on 40s combed cotton — five hotel towels in a'"
+        },
+        {
+          "page": "06_maison_de_cotton_blui_towel_5p:02",
+          "where": "p02.big",
+          "msg": "36->24.0pt width 317/322 :: '40s combed cotton · 190 g × 5'"
+        },
+        {
+          "page": "06_maison_de_cotton_blui_towel_5p:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->9.9pt width 318/322 :: 'Blui puppy designs · gift box & ribbon · 40 × 80 cm · made i'"
+        },
+        {
+          "page": "06_maison_de_cotton_blui_towel_5p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 290/322 :: 'Puppy print, gingham check, line-art puppy, square dot and f'"
+        },
+        {
+          "page": "06_maison_de_cotton_blui_towel_5p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 307/322 :: 'Folded in a Maison de Cotton gift box with a black ribbon — '"
+        },
+        {
+          "page": "06_maison_de_cotton_blui_towel_5p:03",
+          "where": "p03.headline",
+          "msg": "30->28.0pt width 888/888 :: 'Blui the puppy on 40s combed cotton — five hotel towels in a'"
+        },
+        {
+          "page": "06_maison_de_cotton_blui_towel_5p:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'A Korean gift set of five 190 g hotel towels, each printed w'"
+        },
+        {
+          "page": "06_maison_de_cotton_blui_towel_5p:04",
+          "where": "p04.headline",
+          "msg": "31->28.0pt width 864/888 :: 'Five Blui designs in combed cotton — what makes this set dif'"
+        },
+        {
+          "page": "06_maison_de_cotton_blui_towel_5p:05",
+          "where": "p05.kicker",
+          "msg": "12.5->10.5pt kicker :: REAL PRODUCT & DETAILS · KOREAN CHARACTER-PRINT 40S COMBED COTTON HOTEL TOWE…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 118,
+        "desc_len": 2210,
+        "krw_price": 94665,
+        "category_id": "101790",
+        "dims_cm": {
+          "w": 32,
+          "l": 26,
+          "h": 8
+        },
+        "weight_kg": 1.05,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "MY",
+          "TH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 289
+    }
+  ],
+  "warnings": [],
+  "summary": {
+    "products": 6,
+    "elapsed_seconds": 4.96,
+    "overflows": 0,
+    "auto_shrinks": 44,
+    "guard_findings": 0,
+    "comparison_sheet": "/workspace/downloads/shopee_4mkt_batch66_k_hotel_towel_2026-12-30/00_comparison_thumbs_vs_sample.jpg"
+  }
+}

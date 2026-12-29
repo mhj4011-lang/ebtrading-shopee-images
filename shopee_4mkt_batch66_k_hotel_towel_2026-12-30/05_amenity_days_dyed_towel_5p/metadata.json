@@ -1,0 +1,182 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "MY",
+    "TH"
+  ],
+  "brand": "SEOUL SELECT",
+  "title": "Korean Yarn-Dyed 40s Combed Cotton Towel Set 40x85cm 200g x 5 | 5 Patterns Gift Box | Made in Korea",
+  "desc_parts": {
+    "hook": "YARN-DYED 40S COMBED COTTON TOWELS — FIVE PATTERNS, 200 G EACH, 40 × 85 CM, GIFT-BOXED, MADE IN KOREA.",
+    "range": "FAMILY BATHROOM · FACE WASH · HOUSEWARMING GIFT · GUEST ROOM — ONE DYED DAYS TOWEL SET, MANY WAYS TO USE IT.",
+    "lead": "Yarn-dyed towels are woven from coloured thread, so the pattern goes all the way through the cotton and keeps its colour wash after wash. This Days Collection set from Amenity Towel puts five patterns — butter yellow, coral stripe, gingham check and two more — in one gift box. Each towel is 200 g, 40 × 85 cm and woven from 40s combed cotton that feels soft and absorbs fast. Made in Korea — 1,357 Korean reviews at ★4.88.",
+    "benefits": [
+      [
+        "Yarn-dyed · 5 patterns",
+        "Colour woven through the thread — it stays after many washes."
+      ],
+      [
+        "40s combed cotton · 200 g",
+        "Combed yarn at a hotel weight: soft, dense and quick to absorb."
+      ],
+      [
+        "40 × 85 cm",
+        "Five centimetres longer than a standard 40 × 80 cm face towel."
+      ],
+      [
+        "Five-towel gift box",
+        "Five different patterns in one box — easy to split or gift."
+      ],
+      [
+        "1,357 Korean reviews",
+        "★4.88 from 1,357 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Family bathroom",
+      "Face wash",
+      "Housewarming gift",
+      "Guest room",
+      "Kids' bath",
+      "Hair towel"
+    ],
+    "also_uses": "Korean yarn-dyed face towel · 40 × 85 cm · 200 g · 5 patterns · boxed · made in Korea.",
+    "getting": "5 × Korean yarn-dyed face towel (40 × 85 cm, 200 g each — 5 patterns, boxed).",
+    "how_to_use": [
+      [
+        "Unpack & wash",
+        "Wash the set once on its own before first use."
+      ],
+      [
+        "Use & hang",
+        "Hang on a rail after use; the cotton dries evenly."
+      ],
+      [
+        "Wash & re-use",
+        "Wash with like colours; do not use bleach or fabric softener."
+      ]
+    ],
+    "when": [
+      "Daily face wash · family bathroom · housewarming gift · guest room.",
+      "Family bathroom, guest room, housewarming gift, kids' bath."
+    ],
+    "specs": "5 × Korean yarn-dyed face towel — 40 × 85 cm · 200 g each · 5 patterns · 40s combed cotton · made in Korea",
+    "care": "Wash alone on its own before first use. Hang to dry; fold into a stack when dry.",
+    "keywords": [
+      "korean towel",
+      "yarn dyed towel",
+      "striped towel",
+      "check towel",
+      "hotel towel",
+      "40s towel",
+      "200g towel",
+      "face towel gift box",
+      "made in korea",
+      "towel set 5"
+    ]
+  },
+  "weight_kg": 1.05,
+  "dims_cm": {
+    "w": 32,
+    "l": 26,
+    "h": 7
+  },
+  "package_size_cm": {
+    "length": 26,
+    "width": 32,
+    "height": 7,
+    "note": "Compressed 5-towel box in a mailer — estimate, measure before shipping."
+  },
+  "target_sgd": 62.9,
+  "target_myr": 142.9,
+  "target_vnd": 897000,
+  "target_thb": 1175,
+  "krw_price": 66234,
+  "krw_price_formula": "SG S$62.9 × 1053 = 66234원 (reference; list price per market below)",
+  "prices": {
+    "SG": 62.9,
+    "VN": 897000,
+    "MY": 142.9,
+    "TH": 1175
+  },
+  "net_krw": {
+    "SG": 20567,
+    "VN": 4007,
+    "MY": 4116,
+    "TH": 4183
+  },
+  "net_krw_std": {
+    "SG": 7089,
+    "VN": -7654,
+    "MY": -6780,
+    "TH": -9236
+  },
+  "margin_pct": {
+    "SG": 31.1,
+    "VN": 8.6,
+    "MY": 8.4,
+    "TH": 8.4
+  },
+  "margin_pct_std": {
+    "SG": 10.7,
+    "VN": -16.4,
+    "MY": -13.9,
+    "TH": -18.6
+  },
+  "cogs_krw": 36100,
+  "billed_g": 1050,
+  "vol_g": 971,
+  "category": "Home & Living > Bathrooms > Towels & Bathrobe > Bath Towels",
+  "category_id": "101790",
+  "parent_sku": "EBT-B66-05-KR-AMENITY-DAYS-5P",
+  "specs": {
+    "product": "Korean yarn-dyed face towel set",
+    "size": "40 × 85 cm (±2 cm) per towel",
+    "weight": "200 g each (5 pc)",
+    "material": "100% cotton, 40s combed cotton yarn-dyed",
+    "colour": "Butter yellow · coral stripe · gingham · 2 more",
+    "quantity": "5 towels, boxed",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "korean towel",
+    "yarn dyed towel",
+    "striped towel",
+    "check towel",
+    "hotel towel",
+    "40s towel",
+    "200g towel",
+    "face towel gift box",
+    "made in korea",
+    "towel set 5"
+  ],
+  "sourcing_note": "네이버 쇼핑 어메니티타올 · 선염 데이즈컬렉션 세면타올 40수 200g x 5장 세트 · 36,100원 · 리뷰 1,357 · ★4.88 (2026-12-30) · 제조자 (주)디오디 · 40×85cm(±2cm) · 국산",
+  "notes": "어메니티타올 선염 데이즈컬렉션 세면타올 40수 200g 5장 세트 · 국산(주식회사 디오디) · 36,100원 · 40×85cm ±2cm. 무게·치수 추정(5×200g).",
+  "sourcing_batch": "shopee_4mkt_batch66_k_hotel_towel_2026-12-30",
+  "local_price_evidence": "Lazada SG (browser 실측, 2026-12-30) 'hotel bath towel korean' · 'bath towel': Songwol (松月) hotel towel S$13.99–27.13 per towel (Gmarket Korea), Songwol Hotel Collection Classic Mini Bath S$25.50, Man-Sa-Hyeong-Tong S$24.85–25.01; SG/China mass towels S$2.30–15. Our S$62.9 for five 40s combed cotton 200 g 40×85 cm towels (≈ S$12.6 per towel) sits below the lowest Korean single-towel listing S$13.99; 1.5× cap of that listing is S$20.99 per towel.",
+  "bestseller_rank": "네이버 쇼핑 어메니티타올 · 선염 데이즈컬렉션 세면타올 40수 200g x 5장 세트 · 36,100원 · 리뷰 1,357 · ★4.88 (2026-12-30)",
+  "source_platform": "Naver",
+  "claim_badge": "YARN-DYED · 200 G × 5",
+  "index": 5,
+  "folder": "05_amenity_days_dyed_towel_5p",
+  "slug": "amenity_days_dyed_towel_5p",
+  "mode": "living",
+  "description": "YARN-DYED 40S COMBED COTTON TOWELS — FIVE PATTERNS, 200 G EACH, 40 × 85 CM, GIFT-BOXED, MADE IN KOREA.\nFAMILY BATHROOM · FACE WASH · HOUSEWARMING GIFT · GUEST ROOM — ONE DYED DAYS TOWEL SET, MANY WAYS TO USE IT.\nYarn-dyed towels are woven from coloured thread, so the pattern goes all the way through the cotton and keeps its colour wash after wash. This Days Collection set from Amenity Towel puts five patterns — butter yellow, coral stripe, gingham check and two more — in one gift box. Each towel is 200 g, 40 × 85 cm and woven from 40s combed cotton that feels soft and absorbs fast. Made in Korea — 1,357 Korean reviews at ★4.88.\n\nWHY YOU'LL LOVE IT\n· Yarn-dyed · 5 patterns — Colour woven through the thread — it stays after many washes.\n· 40s combed cotton · 200 g — Combed yarn at a hotel weight: soft, dense and quick to absorb.\n· 40 × 85 cm — Five centimetres longer than a standard 40 × 80 cm face towel.\n· Five-towel gift box — Five different patterns in one box — easy to split or gift.\n· 1,357 Korean reviews — ★4.88 from 1,357 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Family bathroom\n· Face wash\n· Housewarming gift\n· Guest room\n· Kids' bath\n· Hair towel\n\nKorean yarn-dyed face towel · 40 × 85 cm · 200 g · 5 patterns · boxed · made in Korea.\n\nWHAT YOU GET\n5 × Korean yarn-dyed face towel (40 × 85 cm, 200 g each — 5 patterns, boxed).\n\nHOW TO USE\n1. Unpack & wash — Wash the set once on its own before first use.\n2. Use & hang — Hang on a rail after use; the cotton dries evenly.\n3. Wash & re-use — Wash with like colours; do not use bleach or fabric softener.\n\nWHEN IT'S BEST\n· Daily face wash · family bathroom · housewarming gift · guest room.\n· Family bathroom, guest room, housewarming gift, kids' bath.\n\nSIZE & SPECS\n5 × Korean yarn-dyed face towel — 40 × 85 cm · 200 g each · 5 patterns · 40s combed cotton · made in Korea\n\nCARE & CAUTIONS\nWash alone on its own before first use. Hang to dry; fold into a stack when dry.\n\nKeywords: korean towel, yarn dyed towel, striped towel, check towel, hotel towel, 40s towel, 200g towel, face towel gift box, made in korea, towel set 5",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  }
+}

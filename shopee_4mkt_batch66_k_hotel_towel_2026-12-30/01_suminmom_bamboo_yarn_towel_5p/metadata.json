@@ -1,0 +1,183 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "VN",
+    "MY",
+    "TH"
+  ],
+  "brand": "SEOUL SELECT",
+  "title": "Korean Bamboo-Yarn Hotel Towel Set 40x80cm 200g x 5 | Antibacterial Low-Lint Face Towels | Made in Korea",
+  "desc_parts": {
+    "hook": "FIVE BAMBOO-YARN HOTEL TOWELS — 200 G EACH, LOW-LINT, ANTIBACTERIAL, MADE IN KOREA.",
+    "range": "DAILY FACE WASH · HAND TOWEL · GUEST ROOM · KIDS' BATH — ONE BAMBOO TOWEL SET, MANY WAYS TO USE IT.",
+    "lead": "Hotel towels feel thick because they weigh more — these are 200 g each, woven from bamboo yarn that stays soft in humidity and sheds far less lint than ordinary cotton. Five towels in one set covers a bathroom shelf or a guest room, and the 40 × 80 cm size wraps around an adult comfortably. The yarn carries an antibacterial finish, so towels stay fresher between washes. Made in Korea — 921 Korean reviews at ★4.86.",
+    "benefits": [
+      [
+        "200 g each · 5 towels",
+        "Hotel-weight thickness — five towels, enough for the shelf or a guest room."
+      ],
+      [
+        "Bamboo yarn",
+        "Bamboo-blend yarn feels cool and soft, and stays comfortable in a humid bathroom."
+      ],
+      [
+        "Antibacterial finish",
+        "The yarn carries an antibacterial finish so towels stay fresher longer."
+      ],
+      [
+        "Low-lint weave",
+        "Sheds far less lint on the face than ordinary cotton — good for daily face washing."
+      ],
+      [
+        "921 Korean reviews",
+        "★4.86 from 921 buyers on the Korean listing — the single-towel version has 7,146 reviews."
+      ]
+    ],
+    "multi_use": [
+      "Daily face wash",
+      "Hand towel",
+      "Guest room",
+      "Kids' bath",
+      "Gym bag",
+      "Hair drying"
+    ],
+    "also_uses": "Korean bamboo-yarn towel · 40 × 80 cm · 200 g · 5 pc set · made in Korea.",
+    "getting": "5 × Korean bamboo-yarn towel (40 × 80 cm, 200 g each, soft grey).",
+    "how_to_use": [
+      [
+        "Unpack & wash",
+        "Wash the towels once on their own before first use to open up the yarn."
+      ],
+      [
+        "Use & hang",
+        "Hang on a rail after use — bamboo yarn dries quickly in a ventilated bathroom."
+      ],
+      [
+        "Wash & re-use",
+        "Machine wash warm with mild detergent; skip fabric softener to keep absorbency."
+      ]
+    ],
+    "when": [
+      "Daily face wash · hand towel · guest room · kids' bath · gym bag.",
+      "Bathroom shelf, guest room, kids' bath time, gym bag."
+    ],
+    "specs": "5 × Korean bamboo-yarn hotel towel — 40 × 80 cm · 200 g each · antibacterial bamboo yarn · made in Korea",
+    "care": "Wash once on its own before first use. Hang to dry in a ventilated bathroom; fold and stack when dry.",
+    "keywords": [
+      "korean towel",
+      "bamboo towel",
+      "hotel towel",
+      "face towel",
+      "bath towel",
+      "200g towel",
+      "antibacterial towel",
+      "low lint towel",
+      "made in korea towel",
+      "towel set 5"
+    ]
+  },
+  "weight_kg": 1.05,
+  "dims_cm": {
+    "w": 32,
+    "l": 26,
+    "h": 7
+  },
+  "package_size_cm": {
+    "length": 26,
+    "width": 32,
+    "height": 7,
+    "note": "Compressed 5-towel pack in a mailer — estimate, measure before shipping."
+  },
+  "target_sgd": 29.9,
+  "target_myr": 85.9,
+  "target_vnd": 525000,
+  "target_thb": 715,
+  "krw_price": 31485,
+  "krw_price_formula": "SG S$29.9 × 1053 = 31485원 (reference; list price per market below)",
+  "prices": {
+    "SG": 29.9,
+    "VN": 525000,
+    "MY": 85.9,
+    "TH": 715
+  },
+  "net_krw": {
+    "SG": 1668,
+    "VN": 513,
+    "MY": 529,
+    "TH": 561
+  },
+  "net_krw_std": {
+    "SG": -4739,
+    "VN": -6312,
+    "MY": -6020,
+    "TH": -7605
+  },
+  "margin_pct": {
+    "SG": 5.3,
+    "VN": 1.9,
+    "MY": 1.8,
+    "TH": 1.9
+  },
+  "margin_pct_std": {
+    "SG": -15.1,
+    "VN": -23.1,
+    "MY": -20.6,
+    "TH": -25.1
+  },
+  "cogs_krw": 20250,
+  "billed_g": 1050,
+  "vol_g": 971,
+  "category": "Home & Living > Bathrooms > Towels & Bathrobe > Bath Towels",
+  "category_id": "101790",
+  "parent_sku": "EBT-B66-01-KR-BAMBOO-TOWEL-5P",
+  "specs": {
+    "product": "Korean bamboo-yarn hotel towel set",
+    "size": "40 × 80 cm per towel",
+    "weight": "200 g each (5 pc)",
+    "material": "Bamboo-blend yarn, antibacterial finish",
+    "colour": "Soft grey",
+    "quantity": "5 towels",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "korean towel",
+    "bamboo towel",
+    "hotel towel",
+    "face towel",
+    "bath towel",
+    "200g towel",
+    "antibacterial towel",
+    "low lint towel",
+    "made in korea towel",
+    "towel set 5"
+  ],
+  "sourcing_note": "네이버 쇼핑 수민맘 · 국산 항균 뱀부얀 프리미엄 200g 먼지없는 뱀부 수건 뱀부타올 5P · 20,250원 · 리뷰 921 · ★4.86 (2026-12-30) · 단품 4,100원 · 리뷰 7,146 · ★4.80",
+  "notes": "수민맘 뱀부얀 200g 5P · 국산 · 뱀부얀(대나무원사) · 5P 20,250원. 무게·치수 추정(5×200g).",
+  "sourcing_batch": "shopee_4mkt_batch66_k_hotel_towel_2026-12-30",
+  "local_price_evidence": "Lazada SG (browser 실측, 2026-12-30) 'hotel bath towel korean' · 'bath towel': Songwol (松月) hotel towel listings from Gmarket Korea S$17.97–27.13 per towel, Songwol heavy plain 190g S$13.99, Man-Sa-Hyeong-Tong hotel towel S$24.85–25.01; SG/China mass towels S$2.30–15. Our S$29.9 for FIVE 200 g bamboo-yarn towels (≈ S$6.0 per towel) is far below the lowest Korean single-towel listing S$13.99.",
+  "bestseller_rank": "네이버 쇼핑 수민맘 · 국산 항균 뱀부얀 프리미엄 200g 먼지없는 뱀부 수건 뱀부타올 5P · 20,250원 · 리뷰 921 · ★4.86 (2026-12-30); 단품 4,100원 · 리뷰 7,146 · ★4.80 교차",
+  "source_platform": "Naver",
+  "claim_badge": "200 G × 5 · BAMBOO YARN",
+  "index": 1,
+  "folder": "01_suminmom_bamboo_yarn_towel_5p",
+  "slug": "suminmom_bamboo_yarn_towel_5p",
+  "mode": "living",
+  "description": "FIVE BAMBOO-YARN HOTEL TOWELS — 200 G EACH, LOW-LINT, ANTIBACTERIAL, MADE IN KOREA.\nDAILY FACE WASH · HAND TOWEL · GUEST ROOM · KIDS' BATH — ONE BAMBOO TOWEL SET, MANY WAYS TO USE IT.\nHotel towels feel thick because they weigh more — these are 200 g each, woven from bamboo yarn that stays soft in humidity and sheds far less lint than ordinary cotton. Five towels in one set covers a bathroom shelf or a guest room, and the 40 × 80 cm size wraps around an adult comfortably. The yarn carries an antibacterial finish, so towels stay fresher between washes. Made in Korea — 921 Korean reviews at ★4.86.\n\nWHY YOU'LL LOVE IT\n· 200 g each · 5 towels — Hotel-weight thickness — five towels, enough for the shelf or a guest room.\n· Bamboo yarn — Bamboo-blend yarn feels cool and soft, and stays comfortable in a humid bathroom.\n· Antibacterial finish — The yarn carries an antibacterial finish so towels stay fresher longer.\n· Low-lint weave — Sheds far less lint on the face than ordinary cotton — good for daily face washing.\n· 921 Korean reviews — ★4.86 from 921 buyers on the Korean listing — the single-towel version has 7,146 reviews.\n\nMANY WAYS TO USE IT\n· Daily face wash\n· Hand towel\n· Guest room\n· Kids' bath\n· Gym bag\n· Hair drying\n\nKorean bamboo-yarn towel · 40 × 80 cm · 200 g · 5 pc set · made in Korea.\n\nWHAT YOU GET\n5 × Korean bamboo-yarn towel (40 × 80 cm, 200 g each, soft grey).\n\nHOW TO USE\n1. Unpack & wash — Wash the towels once on their own before first use to open up the yarn.\n2. Use & hang — Hang on a rail after use — bamboo yarn dries quickly in a ventilated bathroom.\n3. Wash & re-use — Machine wash warm with mild detergent; skip fabric softener to keep absorbency.\n\nWHEN IT'S BEST\n· Daily face wash · hand towel · guest room · kids' bath · gym bag.\n· Bathroom shelf, guest room, kids' bath time, gym bag.\n\nSIZE & SPECS\n5 × Korean bamboo-yarn hotel towel — 40 × 80 cm · 200 g each · antibacterial bamboo yarn · made in Korea\n\nCARE & CAUTIONS\nWash once on its own before first use. Hang to dry in a ventilated bathroom; fold and stack when dry.\n\nKeywords: korean towel, bamboo towel, hotel towel, face towel, bath towel, 200g towel, antibacterial towel, low lint towel, made in korea towel, towel set 5",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  }
+}

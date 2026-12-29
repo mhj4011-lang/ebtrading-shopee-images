@@ -1,0 +1,182 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "MY",
+    "TH"
+  ],
+  "brand": "SEOUL SELECT",
+  "title": "Korean Classic 40s Combed Cotton Face Towel Set 45x90cm 250g x 5 | Compact Weave Hotel Towels | Made in Korea",
+  "desc_parts": {
+    "hook": "PREMIUM 40S COMBED COTTON FACE TOWELS — 45 × 90 CM, 250 G EACH, FIVE TO A SET, MADE IN KOREA.",
+    "range": "SHOWER TOWEL · FACE WASH · HAIR TOWEL · GUEST ROOM — ONE CLASSIC FACE TOWEL SET, MANY WAYS TO USE IT.",
+    "lead": "Most Korean face towels are 40 × 80 cm and 200 g. This Ordinarity set steps up to 45 × 90 cm and 250 g in a compact 40s combed-cotton weave — longer, heavier and denser, so it wraps fully over the shoulders and absorbs a soaked hairline in one pass. Five towels in one set, in soft neutral colours with a woven brand label. Made in Korea — 555 Korean reviews at ★4.80.",
+    "benefits": [
+      [
+        "250 g · 45 × 90 cm",
+        "Bigger and heavier than a standard 40 × 80 cm / 200 g face towel."
+      ],
+      [
+        "40s combed cotton, compact",
+        "Fine combed yarn in a compact weave — dense, soft and absorbent."
+      ],
+      [
+        "Five-towel set",
+        "Enough to rotate the whole bathroom shelf in one order."
+      ],
+      [
+        "Woven brand label",
+        "A small sewn label — the tidy detail you see on hotel towels."
+      ],
+      [
+        "555 Korean reviews",
+        "★4.80 from 555 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Shower towel",
+      "Face wash",
+      "Hair towel",
+      "Guest room",
+      "Spa at home",
+      "Weekend trip"
+    ],
+    "also_uses": "Korean classic face towel · 45 × 90 cm · 250 g · 5 pc set · 40s combed cotton · made in Korea.",
+    "getting": "5 × Korean classic face towel (45 × 90 cm, 250 g each, 40s combed cotton).",
+    "how_to_use": [
+      [
+        "Wash first",
+        "Wash the set once on its own before first use — the cotton blooms."
+      ],
+      [
+        "Wrap & dry",
+        "The 45 × 90 cm size wraps over the shoulders after a shower."
+      ],
+      [
+        "Wash & re-use",
+        "Machine wash warm with mild detergent; skip softener and bleach."
+      ]
+    ],
+    "when": [
+      "Shower · face wash · hair towel · guest room · spa at home.",
+      "Main bathroom, guest bathroom, spa night at home, weekend trips."
+    ],
+    "specs": "5 × Korean classic face towel — 45 × 90 cm · 250 g each · 40s combed cotton compact weave · made in Korea",
+    "care": "Wash once on its own before first use. Hang to dry; fold into a stack when dry.",
+    "keywords": [
+      "korean towel",
+      "combed cotton towel",
+      "hotel towel",
+      "face towel set",
+      "45x90 towel",
+      "250g towel",
+      "large face towel",
+      "bath towel",
+      "made in korea",
+      "premium towel"
+    ]
+  },
+  "weight_kg": 1.3,
+  "dims_cm": {
+    "w": 34,
+    "l": 26,
+    "h": 8
+  },
+  "package_size_cm": {
+    "length": 26,
+    "width": 34,
+    "height": 8,
+    "note": "Compressed 5-towel pack in a mailer — estimate, measure before shipping."
+  },
+  "target_sgd": 59.9,
+  "target_myr": 137.9,
+  "target_vnd": 844000,
+  "target_thb": 1135,
+  "krw_price": 63075,
+  "krw_price_formula": "SG S$59.9 × 1053 = 63075원 (reference; list price per market below)",
+  "prices": {
+    "SG": 59.9,
+    "VN": 844000,
+    "MY": 137.9,
+    "TH": 1135
+  },
+  "net_krw": {
+    "SG": 18852,
+    "VN": 4021,
+    "MY": 4120,
+    "TH": 4029
+  },
+  "net_krw_std": {
+    "SG": 6017,
+    "VN": -6951,
+    "MY": -6395,
+    "TH": -8933
+  },
+  "margin_pct": {
+    "SG": 29.9,
+    "VN": 9.2,
+    "MY": 8.8,
+    "TH": 8.4
+  },
+  "margin_pct_std": {
+    "SG": 9.5,
+    "VN": -15.8,
+    "MY": -13.6,
+    "TH": -18.6
+  },
+  "cogs_krw": 32550,
+  "billed_g": 1300,
+  "vol_g": 1179,
+  "category": "Home & Living > Bathrooms > Towels & Bathrobe > Bath Towels",
+  "category_id": "101790",
+  "parent_sku": "EBT-B66-04-KR-ORDINARITY-5P",
+  "specs": {
+    "product": "Korean classic face towel set",
+    "size": "45 × 90 cm per towel",
+    "weight": "250 g each (5 pc)",
+    "material": "100% cotton, 40s combed cotton compact weave",
+    "colour": "Snow · sand · anthracite",
+    "quantity": "5 towels",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "korean towel",
+    "combed cotton towel",
+    "hotel towel",
+    "face towel set",
+    "45x90 towel",
+    "250g towel",
+    "large face towel",
+    "bath towel",
+    "made in korea",
+    "premium towel"
+  ],
+  "sourcing_note": "네이버 쇼핑 오디너리티 · 40수 고급 호텔수건 페이스타올 5장 세트 · 32,550원 · 리뷰 555 · ★4.80 (2026-12-30) · 오디너리티 공식몰 클래식 페이스타월 5P: 45×90cm · 250g · 40수 코마사 · 대한민국",
+  "notes": "오디너리티 클래식 페이스타월 5P · 45×90cm · 250g · 40수 코마사 컴팩트 · 국산. 무게·치수 추정(5×250g).",
+  "sourcing_batch": "shopee_4mkt_batch66_k_hotel_towel_2026-12-30",
+  "local_price_evidence": "Lazada SG (browser 실측, 2026-12-30) 'hotel bath towel korean' · 'bath towel': Songwol (松月) hotel towel S$13.99–27.13 per towel (Groomarket Korea), Songwol Hotel Collection Classic Mini Bath S$25.50, Man-Sa-Hyeong-Tong S$24.85–25.01; SG/China mass towels S$2.30–15 (Easyhome S$2.36, KUMOKUMO S$8.45, Canopy 2pcs S$20.89, Mastex hotel-quality S$15). Our S$59.9 for five 250 g 45×90 cm towels (≈ S$12.0 per towel, 25% larger) sits below the lowest Korean single-towel listing S$13.99; 1.5× cap of that listing is S$20.99 per towel.",
+  "bestseller_rank": "네이버 쇼핑 오디너리티 · 40수 고급 호텔수건 페이스타올 5장 세트 · 32,550원 · 리뷰 555 · ★4.80 (2026-12-30)",
+  "source_platform": "Naver",
+  "claim_badge": "45 × 90 CM · 250 G × 5",
+  "index": 4,
+  "folder": "04_ordinarity_combed_cotton_face_towel_5p",
+  "slug": "ordinarity_combed_cotton_face_towel_5p",
+  "mode": "living",
+  "description": "PREMIUM 40S COMBED COTTON FACE TOWELS — 45 × 90 CM, 250 G EACH, FIVE TO A SET, MADE IN KOREA.\nSHOWER TOWEL · FACE WASH · HAIR TOWEL · GUEST ROOM — ONE CLASSIC FACE TOWEL SET, MANY WAYS TO USE IT.\nMost Korean face towels are 40 × 80 cm and 200 g. This Ordinarity set steps up to 45 × 90 cm and 250 g in a compact 40s combed-cotton weave — longer, heavier and denser, so it wraps fully over the shoulders and absorbs a soaked hairline in one pass. Five towels in one set, in soft neutral colours with a woven brand label. Made in Korea — 555 Korean reviews at ★4.80.\n\nWHY YOU'LL LOVE IT\n· 250 g · 45 × 90 cm — Bigger and heavier than a standard 40 × 80 cm / 200 g face towel.\n· 40s combed cotton, compact — Fine combed yarn in a compact weave — dense, soft and absorbent.\n· Five-towel set — Enough to rotate the whole bathroom shelf in one order.\n· Woven brand label — A small sewn label — the tidy detail you see on hotel towels.\n· 555 Korean reviews — ★4.80 from 555 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Shower towel\n· Face wash\n· Hair towel\n· Guest room\n· Spa at home\n· Weekend trip\n\nKorean classic face towel · 45 × 90 cm · 250 g · 5 pc set · 40s combed cotton · made in Korea.\n\nWHAT YOU GET\n5 × Korean classic face towel (45 × 90 cm, 250 g each, 40s combed cotton).\n\nHOW TO USE\n1. Wash first — Wash the set once on its own before first use — the cotton blooms.\n2. Wrap & dry — The 45 × 90 cm size wraps over the shoulders after a shower.\n3. Wash & re-use — Machine wash warm with mild detergent; skip softener and bleach.\n\nWHEN IT'S BEST\n· Shower · face wash · hair towel · guest room · spa at home.\n· Main bathroom, guest bathroom, spa night at home, weekend trips.\n\nSIZE & SPECS\n5 × Korean classic face towel — 45 × 90 cm · 250 g each · 40s combed cotton compact weave · made in Korea\n\nCARE & CAUTIONS\nWash once on its own before first use. Hang to dry; fold into a stack when dry.\n\nKeywords: korean towel, combed cotton towel, hotel towel, face towel set, 45x90 towel, 250g towel, large face towel, bath towel, made in korea, premium towel",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  }
+}

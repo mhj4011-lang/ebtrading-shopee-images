@@ -1,0 +1,226 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "EGARDEN",
+  "title": "EGARDEN Traveler Passport Wallet | RFID Blocking Travel Organizer for 4 Passports, Card & Bill Slots | 70g | Made in Korea",
+  "desc_parts": {
+    "hook": "TRAVELER PASSPORT WALLET — RFID SHIELDING, HOLDS 4 PASSPORTS, CARD & BILL SLOTS, 70 G, 4,151 KOREAN REVIEWS.",
+    "range": "FAMILY PASSPORTS · BOARDING PASS · CARD & CASH · COINS & RECEIPTS — ONE PASSPORT WALLET, MANY WAYS TO USE IT.",
+    "lead": "EGARDEN Traveler Passport is a Korean-made travel wallet with an RFID shielding lining. Four passport slots hold the whole family's documents, while card slots, a separate bill compartment, a hidden pocket and a mesh zip pocket keep cards, cash and coins apart. Nylon outer, 15×11×2 cm, 70 g. 4,151 Korean reviews at ★4.85.",
+    "benefits": [
+      [
+        "RFID shielding lining",
+        "RFID shielding fabric lines the wallet to block wireless scanning."
+      ],
+      [
+        "Up to 4 passports",
+        "Four passport slots keep the family's documents together."
+      ],
+      [
+        "Cards & cash",
+        "Card slots, a separate bill section and a hidden pocket."
+      ],
+      [
+        "Mesh zip pocket",
+        "A zipped mesh pocket for coins, SIM cards or receipts."
+      ],
+      [
+        "70 g · slim 15×11×2 cm",
+        "Light and slim enough for a bag or a crossbody strap."
+      ]
+    ],
+    "multi_use": [
+      "Family passports",
+      "Boarding pass",
+      "Card & cash",
+      "Coins & receipts",
+      "Daily wallet",
+      "Gift for travellers"
+    ],
+    "also_uses": "EGARDEN Traveler Passport · nylon · RFID shielding · 70 g · made in Korea.",
+    "getting": "1 × EGARDEN Traveler Passport wallet (70 g · 15 × 11 × 2 cm).",
+    "how_to_use": [
+      [
+        "Slide in passports",
+        "Open the wallet and slip each passport into its slot."
+      ],
+      [
+        "Sort cards & cash",
+        "Use the card slots and the separate bill section."
+      ],
+      [
+        "Zip small items",
+        "Close coins and receipts in the mesh zip pocket, then zip the wallet."
+      ]
+    ],
+    "when": [
+      "Family trips · flights · hotels · daily carry.",
+      "Inside a carry-on, tote or crossbody bag while travelling."
+    ],
+    "specs": "1 × EGARDEN Traveler Passport wallet · nylon outer · RFID shielding · made in Korea",
+    "care": "Check the strap or crossbody strap is bought separately if you want to hang it. Close the zip and store in a dry drawer between trips.",
+    "keywords": [
+      "passport wallet",
+      "passport holder",
+      "rfid wallet",
+      "travel wallet",
+      "passport organizer",
+      "travel document organizer",
+      "family passport case",
+      "korean wallet",
+      "egarden",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.07,
+  "dims_cm": {
+    "w": 16,
+    "l": 12,
+    "h": 3
+  },
+  "package_size_cm": {
+    "length": 12,
+    "width": 16,
+    "height": 3,
+    "note": "ESTIMATE for one slim passport wallet in a small box — measured product weight 70 g."
+  },
+  "target_sgd": 42.9,
+  "target_myr": 131.9,
+  "target_vnd": 898000,
+  "target_php": 2069,
+  "krw_price": 45174,
+  "krw_price_formula": "SG S$42.9 × 1053 = 45174원 (reference; list price per market below)",
+  "prices": {
+    "SG": 42.9,
+    "PH": 2069,
+    "MY": 131.9,
+    "VN": 898000,
+    "BR": 171.9,
+    "MX": 649
+  },
+  "net_krw": {
+    "SG": 6417,
+    "PH": 5466,
+    "MY": 5406,
+    "VN": 5269,
+    "BR": 5481,
+    "MX": 6508
+  },
+  "net_krw_std": {
+    "SG": 6417,
+    "PH": 5466,
+    "MY": 5406,
+    "VN": 5269,
+    "BR": 5481,
+    "MX": 6508
+  },
+  "margin_pct": {
+    "SG": 14.2,
+    "PH": 12.7,
+    "MY": 12.0,
+    "VN": 11.3,
+    "BR": 12.3,
+    "MX": 13.2
+  },
+  "margin_pct_std": {
+    "SG": 14.2,
+    "PH": 12.7,
+    "MY": 12.0,
+    "VN": 11.3,
+    "BR": 12.3,
+    "MX": 13.2
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 39.9,
+    "PH": 1959,
+    "MY": 124.9,
+    "VN": 853000,
+    "BR": 162.9,
+    "MX": 609
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 3901,
+    "PH": 3504,
+    "MY": 3552,
+    "VN": 3514,
+    "BR": 3549,
+    "MX": 3989
+  },
+  "cogs_krw": 28000,
+  "billed_g": 100,
+  "vol_g": 96,
+  "category": "Travel & Luggage > Travel Accessories > Passport Holders & Covers",
+  "category_id": "100324",
+  "parent_sku": "EBT-B91-05-KR-EGD-TRPS",
+  "specs": {
+    "product": "EGARDEN Traveler Passport",
+    "size": "15 × 11 × 2 cm",
+    "weight": "70 g",
+    "material": "Nylon 100% outer · polyester lining",
+    "function": "RFID shielding fabric",
+    "inside": "4 passport slots · card slots · bill pocket · hidden pocket · mesh zip pocket",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "passport wallet",
+    "passport holder",
+    "rfid wallet",
+    "travel wallet",
+    "passport organizer",
+    "travel document organizer",
+    "family passport case",
+    "korean wallet",
+    "egarden",
+    "made in korea"
+  ],
+  "sourcing_note": "에가든 트래블러 패스포트 안티스키밍 여권지갑 · 28,000원 · 리뷰 4,151 · ★4.85 (2026-12-31)",
+  "notes": "에가든 트래블러 패스포트 · 제조국 국산(국내 제작) · 15×11×2cm · 70g · 나일론 100%/폴리에스터 안감 · RFID 차폐 원단 · 여권 최대 4개 · 생활 발수.",
+  "sourcing_batch": "shopee_batch91_k_acc_pouch_6mkt_2026-12-31",
+  "local_price_evidence": "Naver listing 28,000원, 4,151 reviews, ★4.85; official egarden.co.kr 39,900원 (list 59,000원), 국내 제작, 15×11×2 cm, 70 g; Musinsa 4.8 (70 reviews); Kolon Mall 59,000원.",
+  "bestseller_rank": "에가든 트래블러 패스포트 안티스키밍 여권지갑 · 28,000원 · 리뷰 4,151 · ★4.85 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "RFID · 4 PASSPORTS · 70 G",
+  "index": 5,
+  "folder": "05_egarden_traveler_passport_rfid",
+  "slug": "egarden_traveler_passport_rfid",
+  "mode": "bag",
+  "description": "TRAVELER PASSPORT WALLET — RFID SHIELDING, HOLDS 4 PASSPORTS, CARD & BILL SLOTS, 70 G, 4,151 KOREAN REVIEWS.\nFAMILY PASSPORTS · BOARDING PASS · CARD & CASH · COINS & RECEIPTS — ONE PASSPORT WALLET, MANY WAYS TO USE IT.\nEGARDEN Traveler Passport is a Korean-made travel wallet with an RFID shielding lining. Four passport slots hold the whole family's documents, while card slots, a separate bill compartment, a hidden pocket and a mesh zip pocket keep cards, cash and coins apart. Nylon outer, 15×11×2 cm, 70 g. 4,151 Korean reviews at ★4.85.\n\nWHY YOU'LL LOVE IT\n· RFID shielding lining — RFID shielding fabric lines the wallet to block wireless scanning.\n· Up to 4 passports — Four passport slots keep the family's documents together.\n· Cards & cash — Card slots, a separate bill section and a hidden pocket.\n· Mesh zip pocket — A zipped mesh pocket for coins, SIM cards or receipts.\n· 70 g · slim 15×11×2 cm — Light and slim enough for a bag or a crossbody strap.\n\nMANY WAYS TO USE IT\n· Family passports\n· Boarding pass\n· Card & cash\n· Coins & receipts\n· Daily wallet\n· Gift for travellers\n\nEGARDEN Traveler Passport · nylon · RFID shielding · 70 g · made in Korea.\n\nWHAT YOU GET\n1 × EGARDEN Traveler Passport wallet (70 g · 15 × 11 × 2 cm).\n\nHOW TO USE\n1. Slide in passports — Open the wallet and slip each passport into its slot.\n2. Sort cards & cash — Use the card slots and the separate bill section.\n3. Zip small items — Close coins and receipts in the mesh zip pocket, then zip the wallet.\n\nWHEN IT'S BEST\n· Family trips · flights · hotels · daily carry.\n· Inside a carry-on, tote or crossbody bag while travelling.\n\nSIZE & SPECS\n1 × EGARDEN Traveler Passport wallet · nylon outer · RFID shielding · made in Korea\n\nCARE & CAUTIONS\nCheck the strap or crossbody strap is bought separately if you want to hang it. Close the zip and store in a dry drawer between trips.\n\nKeywords: passport wallet, passport holder, rfid wallet, travel wallet, passport organizer, travel document organizer, family passport case, korean wallet, egarden, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + pockets & details, real product",
+    "05": "Real product & details — 3 photos, stats, where it goes",
+    "06": "How to use & carry — 3 steps, care tips, where it goes (3 photos)",
+    "07": "Size & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to carry it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8257x-mxcsnrt23vha1b",
+    "sg-11134201-8259k-mxcsnrtjgwlwfc",
+    "sg-11134201-825ad-mxcsnrtbqs5u56",
+    "sg-11134201-8257t-mxcsnrsm3yms55",
+    "sg-11134201-825a2-mxcsnrt9abyv70",
+    "sg-11134201-82584-mxcsnsvyk2l2ef",
+    "sg-11134201-82590-mxcsnsud302b6a",
+    "sg-11134201-825at-mxcsnszj083mf3",
+    "sg-11134201-825ai-mxcsnsxbg45xf0"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "FUNNYMADE",
+  "title": "FUNNYMADE Canvas Book Pouch | Korean Cotton Zip Sleeve for B5 Books, Diary & Small Tablet 22×16cm | Made in Korea",
+  "desc_parts": {
+    "hook": "CANVAS BOOK POUCH — COTTON CANVAS, 22 × 16 CM, ZIP TOP, INNER POCKET, 151 KOREAN REVIEWS, MADE IN KOREA.",
+    "range": "DIARY & JOURNAL · B5 BOOKS · SMALL TABLET · STATIONERY POUCH — ONE CANVAS BOOK POUCH, MANY WAYS TO USE IT.",
+    "lead": "FUNNYMADE Canvas Book Pouch is a Korean-made zip sleeve in cotton canvas, 22×16 cm. A B5 diary or notebook and small tablets up to about 21 cm tall fit inside, an inner pocket holds stickers, cards or loose notes, and the pouch folds flat when empty. Slips into a tote, backpack or suitcase. 151 Korean reviews at ★4.84.",
+    "benefits": [
+      [
+        "Cotton canvas",
+        "A sturdy cotton canvas body with a soft matte finish."
+      ],
+      [
+        "22 × 16 cm · B5 size",
+        "Fits B5 notebooks, diaries and small tablets."
+      ],
+      [
+        "Zip top",
+        "A zip keeps the book and small items inside."
+      ],
+      [
+        "Inner pocket",
+        "An inner pocket for stickers, cards and loose notes."
+      ],
+      [
+        "151 Korean reviews",
+        "★4.84 from 151 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Diary & journal",
+      "B5 books",
+      "Small tablet",
+      "Stationery pouch",
+      "Travel journal",
+      "Gift"
+    ],
+    "also_uses": "FUNNYMADE Canvas Book Pouch · cotton canvas · 22 × 16 cm · made in Korea.",
+    "getting": "1 × FUNNYMADE Canvas Book Pouch (22 × 16 cm).",
+    "how_to_use": [
+      [
+        "Check the size",
+        "Compare your book with the 22 × 16 cm pouch."
+      ],
+      [
+        "Slide in",
+        "Put the book in and tuck stickers or cards in the inner pocket."
+      ],
+      [
+        "Zip closed",
+        "Close the zip and drop it into your bag."
+      ]
+    ],
+    "when": [
+      "Study · café · travel journal · daily commute.",
+      "Inside a tote, backpack or suitcase — for books, diaries and small tablets."
+    ],
+    "specs": "1 × FUNNYMADE Canvas Book Pouch · cotton canvas · 22 × 16 cm · zip top · made in Korea",
+    "care": "Check the size of your book against the 22 × 16 cm pouch first. Keep clean and dry; fold flat when not in use.",
+    "keywords": [
+      "book pouch",
+      "book sleeve",
+      "canvas pouch",
+      "b5 pouch",
+      "diary pouch",
+      "notebook sleeve",
+      "stationery pouch",
+      "korean pouch",
+      "funnymade",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.12,
+  "dims_cm": {
+    "w": 25,
+    "l": 20,
+    "h": 3
+  },
+  "package_size_cm": {
+    "length": 20,
+    "width": 25,
+    "height": 3,
+    "note": "ESTIMATE for one flat canvas book pouch in a mailer — measure before shipping."
+  },
+  "target_sgd": 29.9,
+  "target_myr": 90.9,
+  "target_vnd": 611000,
+  "target_php": 1419,
+  "krw_price": 31485,
+  "krw_price_formula": "SG S$29.9 × 1053 = 31485원 (reference; list price per market below)",
+  "prices": {
+    "SG": 29.9,
+    "PH": 1419,
+    "MY": 90.9,
+    "VN": 611000,
+    "BR": 142.9,
+    "MX": 529
+  },
+  "net_krw": {
+    "SG": 5750,
+    "PH": 4863,
+    "MY": 4946,
+    "VN": 4718,
+    "BR": 5302,
+    "MX": 5879
+  },
+  "net_krw_std": {
+    "SG": 5750,
+    "PH": 4863,
+    "MY": 4946,
+    "VN": 4718,
+    "BR": 5302,
+    "MX": 5879
+  },
+  "margin_pct": {
+    "SG": 18.3,
+    "PH": 16.5,
+    "MY": 16.0,
+    "VN": 14.8,
+    "BR": 14.3,
+    "MX": 14.6
+  },
+  "margin_pct_std": {
+    "SG": 18.3,
+    "PH": 16.5,
+    "MY": 16.0,
+    "VN": 14.8,
+    "BR": 14.3,
+    "MX": 14.6
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 27.9,
+    "PH": 1339,
+    "MY": 85.9,
+    "VN": 580000,
+    "BR": 134.9,
+    "MX": 499
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 4073,
+    "PH": 3529,
+    "MY": 3622,
+    "VN": 3509,
+    "BR": 3585,
+    "MX": 3989
+  },
+  "cogs_krw": 16500,
+  "billed_g": 250,
+  "vol_g": 250,
+  "category": "Stationery > Notebooks & Papers > Book Covers",
+  "category_id": "101372",
+  "parent_sku": "EBT-B91-08-KR-FNM-CBKP",
+  "specs": {
+    "product": "FUNNYMADE Canvas Book Pouch",
+    "size": "22 × 16 cm",
+    "material": "Cotton canvas",
+    "closure": "Zip top",
+    "pocket": "Inner pocket",
+    "care": "Spot clean · air dry",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "book pouch",
+    "book sleeve",
+    "canvas pouch",
+    "b5 pouch",
+    "diary pouch",
+    "notebook sleeve",
+    "stationery pouch",
+    "korean pouch",
+    "funnymade",
+    "made in korea"
+  ],
+  "sourcing_note": "퍼니메이드 캔버스 책 파우치 · 16,500원 · 리뷰 151 · ★4.84 (2026-12-31)",
+  "notes": "퍼니메이드 캔버스 책 파우치(북파우치) · 제조국 대한민국 · cotton 100% · 220×160mm · 지퍼 · 안쪽 포켓 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch91_k_acc_pouch_6mkt_2026-12-31",
+  "local_price_evidence": "Naver listing 16,500원 (list 27,000원), 151 reviews, ★4.84; 퍼니메이드 공식/텐바이텐 제조국 대한민국, cotton, 220×160 mm 파우치 사이즈; 29CM 판매.",
+  "bestseller_rank": "퍼니메이드 캔버스 책 파우치 · 16,500원 · 리뷰 151 · ★4.84 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "COTTON CANVAS · 22 × 16 CM",
+  "index": 8,
+  "folder": "08_funnymade_canvas_book_pouch",
+  "slug": "funnymade_canvas_book_pouch",
+  "mode": "bag",
+  "description": "CANVAS BOOK POUCH — COTTON CANVAS, 22 × 16 CM, ZIP TOP, INNER POCKET, 151 KOREAN REVIEWS, MADE IN KOREA.\nDIARY & JOURNAL · B5 BOOKS · SMALL TABLET · STATIONERY POUCH — ONE CANVAS BOOK POUCH, MANY WAYS TO USE IT.\nFUNNYMADE Canvas Book Pouch is a Korean-made zip sleeve in cotton canvas, 22×16 cm. A B5 diary or notebook and small tablets up to about 21 cm tall fit inside, an inner pocket holds stickers, cards or loose notes, and the pouch folds flat when empty. Slips into a tote, backpack or suitcase. 151 Korean reviews at ★4.84.\n\nWHY YOU'LL LOVE IT\n· Cotton canvas — A sturdy cotton canvas body with a soft matte finish.\n· 22 × 16 cm · B5 size — Fits B5 notebooks, diaries and small tablets.\n· Zip top — A zip keeps the book and small items inside.\n· Inner pocket — An inner pocket for stickers, cards and loose notes.\n· 151 Korean reviews — ★4.84 from 151 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Diary & journal\n· B5 books\n· Small tablet\n· Stationery pouch\n· Travel journal\n· Gift\n\nFUNNYMADE Canvas Book Pouch · cotton canvas · 22 × 16 cm · made in Korea.\n\nWHAT YOU GET\n1 × FUNNYMADE Canvas Book Pouch (22 × 16 cm).\n\nHOW TO USE\n1. Check the size — Compare your book with the 22 × 16 cm pouch.\n2. Slide in — Put the book in and tuck stickers or cards in the inner pocket.\n3. Zip closed — Close the zip and drop it into your bag.\n\nWHEN IT'S BEST\n· Study · café · travel journal · daily commute.\n· Inside a tote, backpack or suitcase — for books, diaries and small tablets.\n\nSIZE & SPECS\n1 × FUNNYMADE Canvas Book Pouch · cotton canvas · 22 × 16 cm · zip top · made in Korea\n\nCARE & CAUTIONS\nCheck the size of your book against the 22 × 16 cm pouch first. Keep clean and dry; fold flat when not in use.\n\nKeywords: book pouch, book sleeve, canvas pouch, b5 pouch, diary pouch, notebook sleeve, stationery pouch, korean pouch, funnymade, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + pockets & details, real product",
+    "05": "Real product & details — 3 photos, stats, where it goes",
+    "06": "How to use & carry — 3 steps, care tips, where it goes (3 photos)",
+    "07": "Size & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to carry it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8258j-mxcsnyjp7e3905",
+    "sg-11134201-825a4-mxcsnyk0ip7k41",
+    "sg-11134201-825b8-mxcsnykx3mza11",
+    "sg-11134201-825af-mxcsnylmqi2o05",
+    "sg-11134201-825b9-mxcsnykbk9i05e",
+    "sg-11134201-825a9-mxcsnzkz0c2ob8",
+    "sg-11134201-8257t-mxcsnzm22g3k5d",
+    "sg-11134201-8258x-mxcsnzlexhcvd3",
+    "sg-11134201-8257v-mxcsnzt0q0bdfe"
+  ]
+}

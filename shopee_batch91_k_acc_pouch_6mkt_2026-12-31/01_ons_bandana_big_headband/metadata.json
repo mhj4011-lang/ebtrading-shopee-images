@@ -1,0 +1,233 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "ONS",
+  "title": "ONS Korean Bandana BIG Headband 1pc | Wide Paisley Cotton Hairband with Twist Front | Unisex | Made in Korea",
+  "desc_parts": {
+    "hook": "BANDANA BIG HEADBAND — PAISLEY COTTON, WIDE TWIST FRONT, 4,697 KOREAN REVIEWS, MADE IN KOREA.",
+    "range": "WASH & SKINCARE · WORKOUT & RUNNING · DAILY HAIR STYLING · BAD HAIR DAY — ONE BANDANA HEADBAND, MANY WAYS TO USE IT.",
+    "lead": "ONS Bandana BIG Headband is a Korean-made wide hairband in cotton with an all-over paisley bandana print. The twisted front gives the look of a folded scarf, while the wide band keeps hair off the face during washing, workouts or a busy morning. One size, unisex. 4,697 Korean reviews at ★4.83.",
+    "benefits": [
+      [
+        "Korean cotton band",
+        "Made in Korea from soft cotton with a wide band that holds hair back."
+      ],
+      [
+        "Paisley bandana print",
+        "An all-over paisley pattern in a classic bandana style."
+      ],
+      [
+        "Twist front",
+        "The folded twist at the front sits like a scarf across the hairline."
+      ],
+      [
+        "One size, unisex",
+        "Stretch fit for women and men."
+      ],
+      [
+        "4,697 Korean reviews",
+        "★4.83 from 4,697 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Wash & skincare",
+      "Workout & running",
+      "Daily hair styling",
+      "Bad hair day",
+      "Travel & beach",
+      "Gift"
+    ],
+    "also_uses": "ONS Bandana BIG Headband · 1 pc · cotton · made in Korea.",
+    "getting": "1 × ONS Bandana BIG Headband (1 pc).",
+    "how_to_use": [
+      [
+        "Place at the hairline",
+        "Slide the band onto the head with the twist at the front."
+      ],
+      [
+        "Pull back",
+        "Push the band back to cover the hairline and the top of the ears."
+      ],
+      [
+        "Adjust",
+        "Tuck loose strands and set the width to your liking."
+      ]
+    ],
+    "when": [
+      "Face wash · skincare routine · workouts · hair styling · travel.",
+      "Hairline, forehead and behind the ears — at home, the gym or on the beach."
+    ],
+    "specs": "1 × ONS Bandana BIG Headband · cotton · paisley print · made in Korea",
+    "care": "Hand wash once before first wear. Fold and keep in a drawer away from direct sunlight.",
+    "keywords": [
+      "bandana headband",
+      "hairband",
+      "wide headband",
+      "paisley headband",
+      "korean headband",
+      "cloth hairband",
+      "sports headband",
+      "washing headband",
+      "ons",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.05,
+  "dims_cm": {
+    "w": 14,
+    "l": 18,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 18,
+    "width": 14,
+    "height": 2,
+    "note": "ESTIMATE for one folded cotton headband in a small mailer — measure before shipping."
+  },
+  "target_sgd": 9.9,
+  "target_myr": 29.9,
+  "target_vnd": 208000,
+  "target_php": 469,
+  "krw_price": 10425,
+  "krw_price_formula": "SG S$9.9 × 1053 = 10425원 (reference; list price per market below)",
+  "prices": {
+    "SG": 9.9,
+    "PH": 469,
+    "MY": 29.9,
+    "VN": 208000,
+    "BR": 44.9,
+    "MX": 199
+  },
+  "net_krw": {
+    "SG": 1833,
+    "PH": 624,
+    "MY": 1080,
+    "VN": 812,
+    "BR": 150,
+    "MX": 183
+  },
+  "net_krw_std": {
+    "SG": 3924,
+    "PH": 3621,
+    "MY": 3574,
+    "VN": 3516,
+    "BR": 3581,
+    "MX": 3648
+  },
+  "margin_pct": {
+    "SG": 29.5,
+    "PH": 12.6,
+    "MY": 19.9,
+    "VN": 15.0,
+    "BR": 2.4,
+    "MX": 2.0
+  },
+  "margin_pct_std": {
+    "SG": 37.6,
+    "PH": 37.1,
+    "MY": 35.1,
+    "VN": 32.5,
+    "BR": 30.7,
+    "MX": 24.1
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 5.9,
+    "PH": 239,
+    "MY": 15.9,
+    "VN": 104000,
+    "BR": 23.9,
+    "MX": 119
+  },
+  "bait_discount_pct": {
+    "SG": 40.4,
+    "PH": 49.0,
+    "MY": 46.8,
+    "VN": 50.0,
+    "BR": 46.8,
+    "MX": 40.2
+  },
+  "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 2900,
+  "billed_g": 90,
+  "vol_g": 84,
+  "category": "Fashion Accessories > Hair Accessories > Headbands",
+  "category_id": "100145",
+  "parent_sku": "EBT-B91-01-KR-ONS-BGBH",
+  "specs": {
+    "product": "ONS Bandana BIG Headband",
+    "material": "Cotton",
+    "pattern": "Paisley bandana print",
+    "fit": "One size · unisex",
+    "style": "Wide band · twist front",
+    "care": "Hand wash · dry flat",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "bandana headband",
+    "hairband",
+    "wide headband",
+    "paisley headband",
+    "korean headband",
+    "cloth hairband",
+    "sports headband",
+    "washing headband",
+    "ons",
+    "made in korea"
+  ],
+  "sourcing_note": "ONS 온스 반다나 BIG 헤어밴드 페이즐리 스카프 두건 · 2,900원 · 리뷰 4,697 · ★4.83 (2026-12-31)",
+  "notes": "ONS(온스) 국내생산 표기 · 면 반다나 패턴 BIG 헤어밴드 · 1pc · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch91_k_acc_pouch_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 2,900원 with 4,697 reviews and 국내생산 in the option title; no Shopee Mall official store for ONS in the six markets.",
+  "bestseller_rank": "ONS 온스 반다나 BIG 헤어밴드 페이즐리 스카프 두건 · 2,900원 · 리뷰 4,697 · ★4.83 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "PAISLEY COTTON · 4,697 REVIEWS",
+  "index": 1,
+  "folder": "01_ons_bandana_big_headband",
+  "slug": "ons_bandana_big_headband",
+  "mode": "living",
+  "description": "BANDANA BIG HEADBAND — PAISLEY COTTON, WIDE TWIST FRONT, 4,697 KOREAN REVIEWS, MADE IN KOREA.\nWASH & SKINCARE · WORKOUT & RUNNING · DAILY HAIR STYLING · BAD HAIR DAY — ONE BANDANA HEADBAND, MANY WAYS TO USE IT.\nONS Bandana BIG Headband is a Korean-made wide hairband in cotton with an all-over paisley bandana print. The twisted front gives the look of a folded scarf, while the wide band keeps hair off the face during washing, workouts or a busy morning. One size, unisex. 4,697 Korean reviews at ★4.83.\n\nWHY YOU'LL LOVE IT\n· Korean cotton band — Made in Korea from soft cotton with a wide band that holds hair back.\n· Paisley bandana print — An all-over paisley pattern in a classic bandana style.\n· Twist front — The folded twist at the front sits like a scarf across the hairline.\n· One size, unisex — Stretch fit for women and men.\n· 4,697 Korean reviews — ★4.83 from 4,697 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Wash & skincare\n· Workout & running\n· Daily hair styling\n· Bad hair day\n· Travel & beach\n· Gift\n\nONS Bandana BIG Headband · 1 pc · cotton · made in Korea.\n\nWHAT YOU GET\n1 × ONS Bandana BIG Headband (1 pc).\n\nHOW TO USE\n1. Place at the hairline — Slide the band onto the head with the twist at the front.\n2. Pull back — Push the band back to cover the hairline and the top of the ears.\n3. Adjust — Tuck loose strands and set the width to your liking.\n\nWHEN IT'S BEST\n· Face wash · skincare routine · workouts · hair styling · travel.\n· Hairline, forehead and behind the ears — at home, the gym or on the beach.\n\nSIZE & SPECS\n1 × ONS Bandana BIG Headband · cotton · paisley print · made in Korea\n\nCARE & CAUTIONS\nHand wash once before first wear. Fold and keep in a drawer away from direct sunlight.\n\nKeywords: bandana headband, hairband, wide headband, paisley headband, korean headband, cloth hairband, sports headband, washing headband, ons, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8258g-mxcsnivzbmyr75",
+    "sg-11134201-82583-mxcsnj2orp5f82",
+    "sg-11134201-8258z-mxcsniw0vtoibe",
+    "sg-11134201-82582-mxcsnix5kw0n9c",
+    "sg-11134201-8259q-mxcsniworh9562",
+    "sg-11134201-825b9-mxcsnjxg40m64d",
+    "sg-11134201-825ab-mxcsnjxlqbywdb",
+    "sg-11134201-8259c-mxcsnjxmv2fr04",
+    "sg-11134201-825ax-mxcsnjz1i9zn00"
+  ]
+}

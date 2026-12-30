@@ -1,0 +1,226 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "LUTO",
+  "title": "LUTO Mini Wallet LT124 | Korean Zip Card & Coin Travel Pouch with Detachable Holder | 12×9×2.5cm | Made in Korea",
+  "desc_parts": {
+    "hook": "MINI WALLET LT124 — ZIP CARD & COIN POCKET, INNER DIVIDER, DETACHABLE HOLDER, 92 KOREAN REVIEWS, MADE IN KOREA.",
+    "range": "TRANSIT CARD · CARDS & COINS · EARBUDS POUCH · KEYS & LIP BALM — ONE MINI WALLET, MANY WAYS TO USE IT.",
+    "lead": "LUTO Mini Wallet LT124 is a Korean-made zip wallet in nylon, 12×9×2.5 cm. Cards, folded notes and coins all fit in the zip pocket, an inner divider keeps them apart, and the included holder clips the wallet to a bag strap or key ring. Small enough for a pocket or travel pouch. 92 Korean reviews at ★4.82.",
+    "benefits": [
+      [
+        "Zip card & coin pocket",
+        "A zip closure keeps cards, coins and small items inside."
+      ],
+      [
+        "Inner divider",
+        "An inner pocket keeps cards and coins apart."
+      ],
+      [
+        "Detachable holder",
+        "A holder clips the wallet to a bag strap or key ring."
+      ],
+      [
+        "Palm-sized 12×9×2.5 cm",
+        "Small enough for a pocket or a pouch."
+      ],
+      [
+        "92 Korean reviews",
+        "★4.82 from 92 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Transit card",
+      "Cards & coins",
+      "Earbuds pouch",
+      "Keys & lip balm",
+      "Daily pocket wallet",
+      "Gift"
+    ],
+    "also_uses": "LUTO Mini Wallet LT124 · nylon · 12 × 9 × 2.5 cm · made in Korea.",
+    "getting": "1 × LUTO Mini Wallet LT124 with detachable holder.",
+    "how_to_use": [
+      [
+        "Fill",
+        "Put cards in the card slot and coins in the zip pocket."
+      ],
+      [
+        "Divide",
+        "Use the inner pocket to keep cards and coins apart."
+      ],
+      [
+        "Clip on",
+        "Attach the holder to a bag strap or key ring, or carry it loose."
+      ]
+    ],
+    "when": [
+      "Daily carry · travel · transit card · gym and errands.",
+      "Pocket, tote, backpack strap or key ring."
+    ],
+    "specs": "1 × LUTO Mini Wallet LT124 · nylon · 12 × 9 × 2.5 cm · detachable holder · made in Korea",
+    "care": "Attach the holder if you plan to clip the wallet on a bag. Zip it shut and store in a drawer between uses.",
+    "keywords": [
+      "mini wallet",
+      "zip wallet",
+      "coin pouch",
+      "card wallet",
+      "travel wallet",
+      "small wallet",
+      "earbuds pouch",
+      "korean wallet",
+      "luto",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.05,
+  "dims_cm": {
+    "w": 13,
+    "l": 10,
+    "h": 3
+  },
+  "package_size_cm": {
+    "length": 10,
+    "width": 13,
+    "height": 3,
+    "note": "ESTIMATE for one mini wallet in a small mailer — measure before shipping."
+  },
+  "target_sgd": 26.9,
+  "target_myr": 83.9,
+  "target_vnd": 567000,
+  "target_php": 1309,
+  "krw_price": 28326,
+  "krw_price_formula": "SG S$26.9 × 1053 = 28326원 (reference; list price per market below)",
+  "prices": {
+    "SG": 26.9,
+    "PH": 1309,
+    "MY": 83.9,
+    "VN": 567000,
+    "BR": 108.9,
+    "MX": 429
+  },
+  "net_krw": {
+    "SG": 5351,
+    "PH": 4752,
+    "MY": 5018,
+    "VN": 4631,
+    "BR": 4837,
+    "MX": 5896
+  },
+  "net_krw_std": {
+    "SG": 5351,
+    "PH": 4752,
+    "MY": 5018,
+    "VN": 4631,
+    "BR": 4837,
+    "MX": 5896
+  },
+  "margin_pct": {
+    "SG": 18.9,
+    "PH": 17.5,
+    "MY": 17.5,
+    "VN": 15.7,
+    "BR": 17.1,
+    "MX": 18.0
+  },
+  "margin_pct_std": {
+    "SG": 18.9,
+    "PH": 17.5,
+    "MY": 17.5,
+    "VN": 15.7,
+    "BR": 17.1,
+    "MX": 18.0
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 24.9,
+    "PH": 1239,
+    "MY": 78.9,
+    "VN": 538000,
+    "BR": 102.9,
+    "MX": 399
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 3673,
+    "PH": 3585,
+    "MY": 3695,
+    "VN": 3500,
+    "BR": 3549,
+    "MX": 4006
+  },
+  "cogs_krw": 15900,
+  "billed_g": 70,
+  "vol_g": 65,
+  "category": "Women Bags > Wallets > Phone & Key Wallets",
+  "category_id": "100340",
+  "parent_sku": "EBT-B91-06-KR-LTO-LT124",
+  "specs": {
+    "product": "LUTO Mini Wallet LT124",
+    "size": "12 × 9 × 2.5 cm",
+    "material": "Nylon",
+    "closure": "Zip",
+    "inside": "Card slot · inner pocket · coin space",
+    "holder": "Detachable clip holder",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "mini wallet",
+    "zip wallet",
+    "coin pouch",
+    "card wallet",
+    "travel wallet",
+    "small wallet",
+    "earbuds pouch",
+    "korean wallet",
+    "luto",
+    "made in korea"
+  ],
+  "sourcing_note": "루토 미니 월렛 여행용 카드 동전 지갑 여행 지퍼 파우치 LT124 · 15,900원 · 리뷰 92 · ★4.82 (2026-12-31)",
+  "notes": "루토 미니 월렛 LT124 · 제조국 대한민국 · 나일론 · 12×9×2.5cm · 카드/동전 지퍼 · 결합 홀더 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch91_k_acc_pouch_6mkt_2026-12-31",
+  "local_price_evidence": "Naver listing 15,900원, 92 reviews, ★4.82; G마켓/LUTO official 18,900원, 제조국 대한민국, 12×9×2.5 cm, nylon.",
+  "bestseller_rank": "루토 미니 월렛 여행용 카드 동전 지갑 여행 지퍼 파우치 LT124 · 15,900원 · 리뷰 92 · ★4.82 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "ZIP CARD & COIN · HOLDER",
+  "index": 6,
+  "folder": "06_luto_mini_wallet_lt124",
+  "slug": "luto_mini_wallet_lt124",
+  "mode": "bag",
+  "description": "MINI WALLET LT124 — ZIP CARD & COIN POCKET, INNER DIVIDER, DETACHABLE HOLDER, 92 KOREAN REVIEWS, MADE IN KOREA.\nTRANSIT CARD · CARDS & COINS · EARBUDS POUCH · KEYS & LIP BALM — ONE MINI WALLET, MANY WAYS TO USE IT.\nLUTO Mini Wallet LT124 is a Korean-made zip wallet in nylon, 12×9×2.5 cm. Cards, folded notes and coins all fit in the zip pocket, an inner divider keeps them apart, and the included holder clips the wallet to a bag strap or key ring. Small enough for a pocket or travel pouch. 92 Korean reviews at ★4.82.\n\nWHY YOU'LL LOVE IT\n· Zip card & coin pocket — A zip closure keeps cards, coins and small items inside.\n· Inner divider — An inner pocket keeps cards and coins apart.\n· Detachable holder — A holder clips the wallet to a bag strap or key ring.\n· Palm-sized 12×9×2.5 cm — Small enough for a pocket or a pouch.\n· 92 Korean reviews — ★4.82 from 92 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Transit card\n· Cards & coins\n· Earbuds pouch\n· Keys & lip balm\n· Daily pocket wallet\n· Gift\n\nLUTO Mini Wallet LT124 · nylon · 12 × 9 × 2.5 cm · made in Korea.\n\nWHAT YOU GET\n1 × LUTO Mini Wallet LT124 with detachable holder.\n\nHOW TO USE\n1. Fill — Put cards in the card slot and coins in the zip pocket.\n2. Divide — Use the inner pocket to keep cards and coins apart.\n3. Clip on — Attach the holder to a bag strap or key ring, or carry it loose.\n\nWHEN IT'S BEST\n· Daily carry · travel · transit card · gym and errands.\n· Pocket, tote, backpack strap or key ring.\n\nSIZE & SPECS\n1 × LUTO Mini Wallet LT124 · nylon · 12 × 9 × 2.5 cm · detachable holder · made in Korea\n\nCARE & CAUTIONS\nAttach the holder if you plan to clip the wallet on a bag. Zip it shut and store in a drawer between uses.\n\nKeywords: mini wallet, zip wallet, coin pouch, card wallet, travel wallet, small wallet, earbuds pouch, korean wallet, luto, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + pockets & details, real product",
+    "05": "Real product & details — 3 photos, stats, where it goes",
+    "06": "How to use & carry — 3 steps, care tips, where it goes (3 photos)",
+    "07": "Size & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to carry it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825b3-mxcsntwic5cp44",
+    "sg-11134201-825bc-mxcsnu0rafitae",
+    "sg-11134201-825bd-mxcsnu1dam8kc2",
+    "sg-11134201-825bc-mxcsnu0quxp258",
+    "sg-11134201-82581-mxcsnu2w1czkec",
+    "sg-11134201-825bb-mxcsnuydsq3bdf",
+    "sg-11134201-8258c-mxcsnuwpfpjr91",
+    "sg-11134201-8258n-mxcsnv8w1jb4d6",
+    "sg-11134201-825bb-mxcsnv4d0um934"
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "LIKEDADA",
+  "title": "Korean TPU Hair Ties 5+1 Packs | Soft No-Metal Elastic Hair Bands for Fine & Baby Hair | Made in Korea",
+  "desc_parts": {
+    "hook": "TPU HAIR TIES — NO METAL CLASP, SOFT TPU ELASTIC, GENTLE ON FINE HAIR, 5 + 1 PACKS, 579 KOREAN REVIEWS.",
+    "range": "DAILY PONYTAIL · BABY & FINE HAIR · SCHOOL & DAYCARE · BRAIDS & BUNS — ONE TPU HAIR TIES, MANY WAYS TO USE IT.",
+    "lead": "LIKEDADA TPU Hair Ties are Korean-made soft elastic hair bands. There is no metal clasp and no glued joint to catch hair, and the TPU stretches gently for fine hair and children. The set comes as 5 + 1 packs for daily use. 579 Korean reviews at ★4.91.",
+    "benefits": [
+      [
+        "Soft TPU elastic",
+        "TPU bands stretch smoothly and return to shape."
+      ],
+      [
+        "No metal clasp",
+        "No metal clasp and no glued joint to catch or pull hair."
+      ],
+      [
+        "Gentle on fine hair",
+        "A light hold made for fine hair, baby hair and children."
+      ],
+      [
+        "5 + 1 packs",
+        "Five packs plus one extra pack for daily use."
+      ],
+      [
+        "579 Korean reviews",
+        "★4.91 from 579 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Daily ponytail",
+      "Baby & fine hair",
+      "School & daycare",
+      "Braids & buns",
+      "Workout",
+      "Travel"
+    ],
+    "also_uses": "LIKEDADA TPU Hair Ties · 5 + 1 packs · TPU · no metal clasp · made in Korea.",
+    "getting": "LIKEDADA TPU Hair Ties — 5 + 1 packs.",
+    "how_to_use": [
+      [
+        "Gather",
+        "Gather hair where you want the tie."
+      ],
+      [
+        "Wrap",
+        "Wind the TPU band two or three times."
+      ],
+      [
+        "Remove gently",
+        "Stretch the band out slowly — no metal clasp, no snag."
+      ]
+    ],
+    "when": [
+      "Everyday tying · daycare · sports · travel.",
+      "Ponytails, braids, buns and braided ends — home, school and gym."
+    ],
+    "specs": "LIKEDADA TPU Hair Ties · 5 + 1 packs · TPU elastic · no metal clasp · made in Korea",
+    "care": "Take one tie out and stretch it gently before the first use. Keep in a small pouch or jar, away from heat and direct sunlight.",
+    "keywords": [
+      "hair ties",
+      "tpu hair ties",
+      "no metal hair tie",
+      "soft hair bands",
+      "baby hair ties",
+      "fine hair ties",
+      "korean hair ties",
+      "elastic hair bands",
+      "likedada",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.06,
+  "dims_cm": {
+    "w": 10,
+    "l": 14,
+    "h": 3
+  },
+  "package_size_cm": {
+    "length": 14,
+    "width": 10,
+    "height": 3,
+    "note": "ESTIMATE for six small packs of TPU hair ties in a padded mailer — measure before shipping."
+  },
+  "target_sgd": 8.9,
+  "target_myr": 27.9,
+  "target_vnd": 192000,
+  "target_php": 429,
+  "krw_price": 9372,
+  "krw_price_formula": "SG S$8.9 × 1053 = 9372원 (reference; list price per market below)",
+  "prices": {
+    "SG": 8.9,
+    "PH": 429,
+    "MY": 27.9,
+    "VN": 192000,
+    "BR": 39.9,
+    "MX": 179
+  },
+  "net_krw": {
+    "SG": 1449,
+    "PH": 845,
+    "MY": 1387,
+    "VN": 1010,
+    "BR": 390,
+    "MX": 683
+  },
+  "net_krw_std": {
+    "SG": 3754,
+    "PH": 3579,
+    "MY": 3692,
+    "VN": 3506,
+    "BR": 3527,
+    "MX": 3651
+  },
+  "margin_pct": {
+    "SG": 28.1,
+    "PH": 18.6,
+    "MY": 27.3,
+    "VN": 20.2,
+    "BR": 7.2,
+    "MX": 8.2
+  },
+  "margin_pct_std": {
+    "SG": 40.1,
+    "PH": 40.1,
+    "MY": 38.8,
+    "VN": 35.1,
+    "BR": 34.0,
+    "MX": 26.8
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 4.9,
+    "PH": 219,
+    "MY": 14.9,
+    "VN": 96000,
+    "BR": 20.9,
+    "MX": 109
+  },
+  "bait_discount_pct": {
+    "SG": 44.9,
+    "PH": 49.0,
+    "MY": 46.6,
+    "VN": 50.0,
+    "BR": 47.6,
+    "MX": 39.1
+  },
+  "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번(50%상한)",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 2400,
+  "billed_g": 70,
+  "vol_g": 70,
+  "category": "Fashion Accessories > Hair Accessories > Hair Ties, Ribbons & Scrunchies",
+  "category_id": "100146",
+  "parent_sku": "EBT-B91-03-KR-LKD-TPUT",
+  "specs": {
+    "product": "LIKEDADA TPU Hair Ties 5+1",
+    "material": "TPU elastic",
+    "clasp": "None — no metal",
+    "set": "5 + 1 packs",
+    "use": "Fine hair · kids · daily ties",
+    "care": "Hand wash · air dry",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "hair ties",
+    "tpu hair ties",
+    "no metal hair tie",
+    "soft hair bands",
+    "baby hair ties",
+    "fine hair ties",
+    "korean hair ties",
+    "elastic hair bands",
+    "likedada",
+    "made in korea"
+  ],
+  "sourcing_note": "라이크다다 아기머리끈 안아픈 대용량 TPU 머리끈 5+1 국산 · 2,400원 · 리뷰 579 · ★4.91 (2026-12-31)",
+  "notes": "라이크다다 · 국산 표기 · TPU 무매듭 머리끈 5+1 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch91_k_acc_pouch_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 2,400원, 579 reviews, ★4.91, 국산 in title. No Shopee Mall official store for the brand in the six markets.",
+  "bestseller_rank": "라이크다다 아기머리끈 안아픈 대용량 TPU 머리끈 5+1 국산 · 2,400원 · 리뷰 579 · ★4.91 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "TPU · NO METAL · 5 + 1",
+  "index": 3,
+  "folder": "03_likedada_tpu_hair_ties_5plus1",
+  "slug": "likedada_tpu_hair_ties_5plus1",
+  "mode": "living",
+  "description": "TPU HAIR TIES — NO METAL CLASP, SOFT TPU ELASTIC, GENTLE ON FINE HAIR, 5 + 1 PACKS, 579 KOREAN REVIEWS.\nDAILY PONYTAIL · BABY & FINE HAIR · SCHOOL & DAYCARE · BRAIDS & BUNS — ONE TPU HAIR TIES, MANY WAYS TO USE IT.\nLIKEDADA TPU Hair Ties are Korean-made soft elastic hair bands. There is no metal clasp and no glued joint to catch hair, and the TPU stretches gently for fine hair and children. The set comes as 5 + 1 packs for daily use. 579 Korean reviews at ★4.91.\n\nWHY YOU'LL LOVE IT\n· Soft TPU elastic — TPU bands stretch smoothly and return to shape.\n· No metal clasp — No metal clasp and no glued joint to catch or pull hair.\n· Gentle on fine hair — A light hold made for fine hair, baby hair and children.\n· 5 + 1 packs — Five packs plus one extra pack for daily use.\n· 579 Korean reviews — ★4.91 from 579 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Daily ponytail\n· Baby & fine hair\n· School & daycare\n· Braids & buns\n· Workout\n· Travel\n\nLIKEDADA TPU Hair Ties · 5 + 1 packs · TPU · no metal clasp · made in Korea.\n\nWHAT YOU GET\nLIKEDADA TPU Hair Ties — 5 + 1 packs.\n\nHOW TO USE\n1. Gather — Gather hair where you want the tie.\n2. Wrap — Wind the TPU band two or three times.\n3. Remove gently — Stretch the band out slowly — no metal clasp, no snag.\n\nWHEN IT'S BEST\n· Everyday tying · daycare · sports · travel.\n· Ponytails, braids, buns and braided ends — home, school and gym.\n\nSIZE & SPECS\nLIKEDADA TPU Hair Ties · 5 + 1 packs · TPU elastic · no metal clasp · made in Korea\n\nCARE & CAUTIONS\nTake one tie out and stretch it gently before the first use. Keep in a small pouch or jar, away from heat and direct sunlight.\n\nKeywords: hair ties, tpu hair ties, no metal hair tie, soft hair bands, baby hair ties, fine hair ties, korean hair ties, elastic hair bands, likedada, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259p-mxcsnnicni8266",
+    "sg-11134201-825bc-mxcsnnck50yba4",
+    "sg-11134201-82581-mxcsnncgs84g15",
+    "sg-11134201-8259u-mxcsnnd0srvd2c",
+    "sg-11134201-82592-mxcsnnik3spk0f",
+    "sg-11134201-825a6-mxcsnoeybsps54",
+    "sg-11134201-8257s-mxcsnoepz76b9b",
+    "sg-11134201-82588-mxcsnog9w2z947",
+    "sg-11134201-825bd-mxcsnojz28szda"
+  ]
+}

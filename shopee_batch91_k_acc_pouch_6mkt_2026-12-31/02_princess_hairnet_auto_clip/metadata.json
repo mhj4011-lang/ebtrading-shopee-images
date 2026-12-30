@@ -1,0 +1,233 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "PRINCESS",
+  "title": "Korean Handmade Hair Net Auto Clip 1pc | Ribbon Hairnet Pin for Buns & Updo, 24 Designs | Made in Korea",
+  "desc_parts": {
+    "hook": "HAIR NET AUTO CLIP — HANDMADE MESH NET, RIBBON BOW, STRONG AUTO CLIP, 24 DESIGNS, 2,324 KOREAN REVIEWS.",
+    "range": "OVERNIGHT BUN · WORK & SCHOOL UPDO · SPECIAL OCCASION · HAIR STYLING — ONE HAIR NET AUTO CLIP, MANY WAYS TO USE IT.",
+    "lead": "PRINCESS Handmade Hair Net Auto Clip is a Korean-made hairnet pin for buns and updos. A fine mesh net catches loose strands, a ribbon bow finishes the look, and the strong automatic clip opens and closes with one press. Pick from 24 designs. 2,324 Korean reviews at ★4.86.",
+    "benefits": [
+      [
+        "Handmade hair net",
+        "A fine mesh net hand-finished with a ribbon bow for a neat bun."
+      ],
+      [
+        "Strong auto clip",
+        "One press opens the clip, and it snaps shut to hold the bun."
+      ],
+      [
+        "24 designs",
+        "Choose from 24 colours and ribbon designs."
+      ],
+      [
+        "Neat updo hold",
+        "Keeps loose hair inside the net for a tidy bun or updo."
+      ],
+      [
+        "2,324 Korean reviews",
+        "★4.86 from 2,324 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Overnight bun",
+      "Work & school updo",
+      "Special occasion",
+      "Hair styling",
+      "Travel",
+      "Gift"
+    ],
+    "also_uses": "PRINCESS Handmade Hair Net Auto Clip · 1 pc · 24 designs · made in Korea.",
+    "getting": "1 × PRINCESS Handmade Hair Net Auto Clip (1 pc).",
+    "how_to_use": [
+      [
+        "Bun",
+        "Twist hair into a bun at the back of the head."
+      ],
+      [
+        "Cover",
+        "Stretch the net over the bun so all hair sits inside."
+      ],
+      [
+        "Clip",
+        "Press the auto clip open and close it at the base of the bun."
+      ]
+    ],
+    "when": [
+      "Work · school · interviews · special occasions · travel.",
+      "Back of the head for buns, updos and half-up styles."
+    ],
+    "specs": "1 × PRINCESS Handmade Hair Net Auto Clip · 1 pc · mesh + ribbon bow · made in Korea",
+    "care": "Brush hair back neatly and make a bun before clipping. Keep flat and dry, away from heat and direct sunlight.",
+    "keywords": [
+      "hair net",
+      "hairnet clip",
+      "bun clip",
+      "hair net auto clip",
+      "ribbon hair pin",
+      "korean hairpin",
+      "updo clip",
+      "hair bun net",
+      "princess",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.04,
+  "dims_cm": {
+    "w": 12,
+    "l": 12,
+    "h": 4
+  },
+  "package_size_cm": {
+    "length": 12,
+    "width": 12,
+    "height": 4,
+    "note": "ESTIMATE for one handmade hairnet clip in a small box — measure before shipping."
+  },
+  "target_sgd": 9.9,
+  "target_myr": 29.9,
+  "target_vnd": 210000,
+  "target_php": 469,
+  "krw_price": 10425,
+  "krw_price_formula": "SG S$9.9 × 1053 = 10425원 (reference; list price per market below)",
+  "prices": {
+    "SG": 9.9,
+    "PH": 469,
+    "MY": 29.9,
+    "VN": 210000,
+    "BR": 45.9,
+    "MX": 209
+  },
+  "net_krw": {
+    "SG": 1749,
+    "PH": 561,
+    "MY": 1007,
+    "VN": 807,
+    "BR": 150,
+    "MX": 564
+  },
+  "net_krw_std": {
+    "SG": 3840,
+    "PH": 3559,
+    "MY": 3501,
+    "VN": 3537,
+    "BR": 3536,
+    "MX": 3897
+  },
+  "margin_pct": {
+    "SG": 28.2,
+    "PH": 11.3,
+    "MY": 18.6,
+    "VN": 14.8,
+    "BR": 2.3,
+    "MX": 5.7
+  },
+  "margin_pct_std": {
+    "SG": 36.8,
+    "PH": 36.5,
+    "MY": 34.3,
+    "VN": 32.4,
+    "BR": 29.7,
+    "MX": 24.5
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 5.9,
+    "PH": 239,
+    "MY": 15.9,
+    "VN": 105000,
+    "BR": 24.9,
+    "MX": 129
+  },
+  "bait_discount_pct": {
+    "SG": 40.4,
+    "PH": 49.0,
+    "MY": 46.8,
+    "VN": 50.0,
+    "BR": 45.8,
+    "MX": 38.3
+  },
+  "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 2900,
+  "billed_g": 100,
+  "vol_g": 96,
+  "category": "Fashion Accessories > Hair Accessories > Hair Clips & Hair Pins",
+  "category_id": "100147",
+  "parent_sku": "EBT-B91-02-KR-PRN-HNAC",
+  "specs": {
+    "product": "PRINCESS Handmade Hair Net Auto Clip",
+    "style": "Ribbon hairnet auto clip",
+    "designs": "24 designs",
+    "net": "Fine handmade mesh",
+    "clip": "Automatic clip",
+    "care": "Keep dry · store flat",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "hair net",
+    "hairnet clip",
+    "bun clip",
+    "hair net auto clip",
+    "ribbon hair pin",
+    "korean hairpin",
+    "updo clip",
+    "hair bun net",
+    "princess",
+    "made in korea"
+  ],
+  "sourcing_note": "공주세상 국산 24종 승무원 튼튼한 핸드메이드 머리망 자동핀 · 2,900원 · 리뷰 2,324 · ★4.86 (2026-12-31)",
+  "notes": "공주세상 · 국산 표기 · 핸드메이드 머리망 자동핀 24종 · 1pc · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch91_k_acc_pouch_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 2,900원, 2,324 reviews, ★4.86; 국산 stated in the title. No Shopee Mall official store for the brand in the six markets.",
+  "bestseller_rank": "공주세상 국산 24종 승무원 튼튼한 핸드메이드 머리망 자동핀 · 2,900원 · 리뷰 2,324 · ★4.86 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "HANDMADE HAIR NET · AUTO CLIP",
+  "index": 2,
+  "folder": "02_princess_hairnet_auto_clip",
+  "slug": "princess_hairnet_auto_clip",
+  "mode": "living",
+  "description": "HAIR NET AUTO CLIP — HANDMADE MESH NET, RIBBON BOW, STRONG AUTO CLIP, 24 DESIGNS, 2,324 KOREAN REVIEWS.\nOVERNIGHT BUN · WORK & SCHOOL UPDO · SPECIAL OCCASION · HAIR STYLING — ONE HAIR NET AUTO CLIP, MANY WAYS TO USE IT.\nPRINCESS Handmade Hair Net Auto Clip is a Korean-made hairnet pin for buns and updos. A fine mesh net catches loose strands, a ribbon bow finishes the look, and the strong automatic clip opens and closes with one press. Pick from 24 designs. 2,324 Korean reviews at ★4.86.\n\nWHY YOU'LL LOVE IT\n· Handmade hair net — A fine mesh net hand-finished with a ribbon bow for a neat bun.\n· Strong auto clip — One press opens the clip, and it snaps shut to hold the bun.\n· 24 designs — Choose from 24 colours and ribbon designs.\n· Neat updo hold — Keeps loose hair inside the net for a tidy bun or updo.\n· 2,324 Korean reviews — ★4.86 from 2,324 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Overnight bun\n· Work & school updo\n· Special occasion\n· Hair styling\n· Travel\n· Gift\n\nPRINCESS Handmade Hair Net Auto Clip · 1 pc · 24 designs · made in Korea.\n\nWHAT YOU GET\n1 × PRINCESS Handmade Hair Net Auto Clip (1 pc).\n\nHOW TO USE\n1. Bun — Twist hair into a bun at the back of the head.\n2. Cover — Stretch the net over the bun so all hair sits inside.\n3. Clip — Press the auto clip open and close it at the base of the bun.\n\nWHEN IT'S BEST\n· Work · school · interviews · special occasions · travel.\n· Back of the head for buns, updos and half-up styles.\n\nSIZE & SPECS\n1 × PRINCESS Handmade Hair Net Auto Clip · 1 pc · mesh + ribbon bow · made in Korea\n\nCARE & CAUTIONS\nBrush hair back neatly and make a bun before clipping. Keep flat and dry, away from heat and direct sunlight.\n\nKeywords: hair net, hairnet clip, bun clip, hair net auto clip, ribbon hair pin, korean hairpin, updo clip, hair bun net, princess, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8258u-mxcsnl2vwj6g37",
+    "sg-11134201-8258n-mxcsnl40y8lf93",
+    "sg-11134201-82582-mxcsnl2gq49j76",
+    "sg-11134201-825ai-mxcsnl2aeluab1",
+    "sg-11134201-825ao-mxcsnl2m6rr738",
+    "sg-11134201-8259e-mxcsnm3fvms507",
+    "sg-11134201-82582-mxcsnm4b7me77e",
+    "sg-11134201-825ae-mxcsnm9j319b66",
+    "sg-11134201-825a7-mxcsnm7y1gk3ed"
+  ]
+}

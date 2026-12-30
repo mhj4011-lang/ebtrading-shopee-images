@@ -1,0 +1,226 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "MAI PASSPORT",
+  "title": "MAI PASSPORT Mesh Pouch 3-Set | Korean Baby Ripstop Nylon Travel Organizer S/M/L with YKK Zip | Made in Korea",
+  "desc_parts": {
+    "hook": "MESH POUCH 3-SET — BABY RIPSTOP NYLON, YKK ZIP, WATER-RESISTANT MESH, SIDE STRAP, S/M/L, 23 KOREAN REVIEWS.",
+    "range": "PACKING CUBES · TOILETRY POUCH · CHARGERS & CABLES · CARD & COINS — ONE MESH POUCH 3-SET, MANY WAYS TO USE IT.",
+    "lead": "MAI PASSPORT Mesh Pouch 3-Set is a Korean-made set of three light packing pouches in S, M and L. Baby ripstop nylon and YKK zippers make it sturdy for daily use, the mesh panel shows what is inside, and a side strap lets you hang it inside a bag. Water-resistant for everyday spills. 23 Korean reviews at ★4.91.",
+    "benefits": [
+      [
+        "Baby ripstop nylon",
+        "Lightweight ripstop nylon made for daily packing."
+      ],
+      [
+        "YKK zip",
+        "A YKK zipper for a smooth, secure close."
+      ],
+      [
+        "See-through mesh",
+        "The mesh panel shows the contents at a glance."
+      ],
+      [
+        "Side strap",
+        "A side strap clips or hangs the pouch inside a bag."
+      ],
+      [
+        "Water-resistant",
+        "Water-resistant fabric for everyday spills and light rain."
+      ]
+    ],
+    "multi_use": [
+      "Packing cubes",
+      "Toiletry pouch",
+      "Chargers & cables",
+      "Card & coins",
+      "Gym & swim",
+      "Drawer storage"
+    ],
+    "also_uses": "MAI PASSPORT Mesh Pouch 3-Set · S, M, L · baby ripstop nylon · made in Korea.",
+    "getting": "3 × MAI PASSPORT Mesh Pouch — 1 S, 1 M, 1 L.",
+    "how_to_use": [
+      [
+        "Pick a size",
+        "Choose S for small items, M for toiletries, L for clothes."
+      ],
+      [
+        "Pack",
+        "Fill the pouch and close the YKK zip."
+      ],
+      [
+        "Hang",
+        "Use the side strap to clip or hang the pouch inside your bag."
+      ]
+    ],
+    "when": [
+      "Travel packing · gym & swim · bathroom organizing · daily bag.",
+      "Suitcase, carry-on, gym bag and drawer."
+    ],
+    "specs": "3 × MAI PASSPORT Mesh Pouch (S · M · L) · baby ripstop nylon · YKK zip · made in Korea",
+    "care": "Check the size of the items you plan to pack. Fold flat and keep dry between trips.",
+    "keywords": [
+      "mesh pouch",
+      "travel pouch set",
+      "packing organizer",
+      "ykk zipper pouch",
+      "toiletry pouch",
+      "toiletry bag",
+      "gym pouch",
+      "korean pouch",
+      "mai passport",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.15,
+  "dims_cm": {
+    "w": 25,
+    "l": 18,
+    "h": 3
+  },
+  "package_size_cm": {
+    "length": 18,
+    "width": 25,
+    "height": 3,
+    "note": "ESTIMATE for three flat mesh pouches in a box — measure before shipping."
+  },
+  "target_sgd": 35.9,
+  "target_myr": 109.9,
+  "target_vnd": 743000,
+  "target_php": 1729,
+  "krw_price": 37803,
+  "krw_price_formula": "SG S$35.9 × 1053 = 37803원 (reference; list price per market below)",
+  "prices": {
+    "SG": 35.9,
+    "PH": 1729,
+    "MY": 109.9,
+    "VN": 743000,
+    "BR": 163.9,
+    "MX": 599
+  },
+  "net_krw": {
+    "SG": 5961,
+    "PH": 5166,
+    "MY": 5133,
+    "VN": 4990,
+    "BR": 5547,
+    "MX": 5907
+  },
+  "net_krw_std": {
+    "SG": 5961,
+    "PH": 5166,
+    "MY": 5133,
+    "VN": 4990,
+    "BR": 5547,
+    "MX": 5907
+  },
+  "margin_pct": {
+    "SG": 15.8,
+    "PH": 14.4,
+    "MY": 13.7,
+    "VN": 12.9,
+    "BR": 13.0,
+    "MX": 12.9
+  },
+  "margin_pct_std": {
+    "SG": 15.8,
+    "PH": 14.4,
+    "MY": 13.7,
+    "VN": 12.9,
+    "BR": 13.0,
+    "MX": 12.9
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 33.9,
+    "PH": 1639,
+    "MY": 103.9,
+    "VN": 705000,
+    "BR": 154.9,
+    "MX": 569
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 4284,
+    "PH": 3666,
+    "MY": 3545,
+    "VN": 3508,
+    "BR": 3615,
+    "MX": 4017
+  },
+  "cogs_krw": 21490,
+  "billed_g": 230,
+  "vol_g": 225,
+  "category": "Travel & Luggage > Travel Accessories > Travel Organizers",
+  "category_id": "100325",
+  "parent_sku": "EBT-B91-07-KR-MAI-MP3S",
+  "specs": {
+    "product": "MAI PASSPORT Mesh Pouch 3-Set",
+    "set": "3 pcs — S, M, L",
+    "material": "Nylon 100% baby ripstop · mesh",
+    "zipper": "YKK",
+    "feature": "Water-resistant · side strap",
+    "care": "Hand wash · air dry",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "mesh pouch",
+    "travel pouch set",
+    "packing organizer",
+    "ykk zipper pouch",
+    "toiletry pouch",
+    "toiletry bag",
+    "gym pouch",
+    "korean pouch",
+    "mai passport",
+    "made in korea"
+  ],
+  "sourcing_note": "마이패스포트 메쉬 파우치 3종 세트 베이지 · 21,490원 · 리뷰 23 · ★4.91 (2026-12-31)",
+  "notes": "마이패스포트 메쉬 파우치 3종 세트 · 제조국 대한민국 · 나일론 100% 베이비 립스탑 · YKK 지퍼 · 국내 생산 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch91_k_acc_pouch_6mkt_2026-12-31",
+  "local_price_evidence": "Naver listing 21,490원 (list 25,400원), 23 reviews, ★4.91; official maipassport.com 21,500원, 국내 생산 베이비 립스탑 + YKK 지퍼, MADE IN KOREA; 오늘의집/W컨셉 제조국 대한민국.",
+  "bestseller_rank": "마이패스포트 메쉬 파우치 3종 세트 베이지 · 21,490원 · 리뷰 23 · ★4.91 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "BABY RIPSTOP · YKK ZIP",
+  "index": 7,
+  "folder": "07_maipassport_mesh_pouch_3set",
+  "slug": "maipassport_mesh_pouch_3set",
+  "mode": "bag",
+  "description": "MESH POUCH 3-SET — BABY RIPSTOP NYLON, YKK ZIP, WATER-RESISTANT MESH, SIDE STRAP, S/M/L, 23 KOREAN REVIEWS.\nPACKING CUBES · TOILETRY POUCH · CHARGERS & CABLES · CARD & COINS — ONE MESH POUCH 3-SET, MANY WAYS TO USE IT.\nMAI PASSPORT Mesh Pouch 3-Set is a Korean-made set of three light packing pouches in S, M and L. Baby ripstop nylon and YKK zippers make it sturdy for daily use, the mesh panel shows what is inside, and a side strap lets you hang it inside a bag. Water-resistant for everyday spills. 23 Korean reviews at ★4.91.\n\nWHY YOU'LL LOVE IT\n· Baby ripstop nylon — Lightweight ripstop nylon made for daily packing.\n· YKK zip — A YKK zipper for a smooth, secure close.\n· See-through mesh — The mesh panel shows the contents at a glance.\n· Side strap — A side strap clips or hangs the pouch inside a bag.\n· Water-resistant — Water-resistant fabric for everyday spills and light rain.\n\nMANY WAYS TO USE IT\n· Packing cubes\n· Toiletry pouch\n· Chargers & cables\n· Card & coins\n· Gym & swim\n· Drawer storage\n\nMAI PASSPORT Mesh Pouch 3-Set · S, M, L · baby ripstop nylon · made in Korea.\n\nWHAT YOU GET\n3 × MAI PASSPORT Mesh Pouch — 1 S, 1 M, 1 L.\n\nHOW TO USE\n1. Pick a size — Choose S for small items, M for toiletries, L for clothes.\n2. Pack — Fill the pouch and close the YKK zip.\n3. Hang — Use the side strap to clip or hang the pouch inside your bag.\n\nWHEN IT'S BEST\n· Travel packing · gym & swim · bathroom organizing · daily bag.\n· Suitcase, carry-on, gym bag and drawer.\n\nSIZE & SPECS\n3 × MAI PASSPORT Mesh Pouch (S · M · L) · baby ripstop nylon · YKK zip · made in Korea\n\nCARE & CAUTIONS\nCheck the size of the items you plan to pack. Fold flat and keep dry between trips.\n\nKeywords: mesh pouch, travel pouch set, packing organizer, ykk zipper pouch, toiletry pouch, toiletry bag, gym pouch, korean pouch, mai passport, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + pockets & details, real product",
+    "05": "Real product & details — 3 photos, stats, where it goes",
+    "06": "How to use & carry — 3 steps, care tips, where it goes (3 photos)",
+    "07": "Size & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to carry it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825at-mxcsnwbjfuojef",
+    "sg-11134201-8259y-mxcsnwaisvfb3c",
+    "sg-11134201-8259g-mxcsnwha1i5536",
+    "sg-11134201-82584-mxcsnw6eszdiac",
+    "sg-11134201-825ad-mxcsnwbba9zoc5",
+    "sg-11134201-8258h-mxcsnx8znzsy28",
+    "sg-11134201-8259w-mxcsnxd7943m9a",
+    "sg-11134201-825b1-mxcsnxhxhnv63a",
+    "sg-11134201-825b8-mxcsnxft651gdc"
+  ]
+}

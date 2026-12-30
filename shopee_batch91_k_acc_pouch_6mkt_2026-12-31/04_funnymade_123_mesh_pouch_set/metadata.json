@@ -1,0 +1,233 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "FUNNYMADE",
+  "title": "FUNNYMADE 123 Mesh Pouch Set 3pcs | S/M/L See-Through Travel & Cosmetic Organizer | Made in Korea",
+  "desc_parts": {
+    "hook": "123 MESH POUCH SET — 3 SIZES S/M/L, SEE-THROUGH MESH, ZIP TOP, 85 KOREAN REVIEWS, MADE IN KOREA.",
+    "range": "LUGGAGE ORGANIZING · COSMETIC POUCH · TOILETRY BAG · GYM & SWIM — ONE MESH POUCH SET, MANY WAYS TO USE IT.",
+    "lead": "FUNNYMADE 123 Mesh Pouch Set is a Korean-made set of three zip-top mesh pouches. The small, medium and large sizes sort chargers, toiletries and clothes in one go, and the see-through mesh lets you spot what is inside without opening. Flat and light for luggage, gym bags and totes. 85 Korean reviews at ★4.8.",
+    "benefits": [
+      [
+        "Three sizes in one set",
+        "S 11×7.5 cm, M 18×12.5 cm and L 22×15.5 cm."
+      ],
+      [
+        "See-through mesh",
+        "Spot what is inside without unzipping the pouch."
+      ],
+      [
+        "Zip top",
+        "A zip closes each pouch so small items stay in."
+      ],
+      [
+        "Flat and light",
+        "Slips into a suitcase, gym bag or tote with little space."
+      ],
+      [
+        "85 Korean reviews",
+        "★4.8 from 85 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Luggage organizing",
+      "Cosmetic pouch",
+      "Toiletry bag",
+      "Gym & swim",
+      "Home storage",
+      "Cable & charger bag"
+    ],
+    "also_uses": "FUNNYMADE 123 Mesh Pouch Set · S, M, L · mesh · made in Korea.",
+    "getting": "3 × FUNNYMADE 123 Mesh Pouch — 1 S, 1 M, 1 L.",
+    "how_to_use": [
+      [
+        "Sort",
+        "Divide your items into S, M and L groups."
+      ],
+      [
+        "Fill",
+        "Drop each group into its pouch and zip the top."
+      ],
+      [
+        "Pack",
+        "Stand the pouches in your suitcase, gym bag or tote."
+      ]
+    ],
+    "when": [
+      "Travel packing · gym & swim · bathroom storage · daily bag.",
+      "Suitcase, gym bag, tote, bathroom shelf and desk drawer."
+    ],
+    "specs": "3 × FUNNYMADE 123 Mesh Pouch (S · M · L) · mesh · zip top · made in Korea",
+    "care": "Check the size list against what you plan to pack. Fold flat and keep in a drawer when not in use.",
+    "keywords": [
+      "mesh pouch",
+      "travel pouch",
+      "packing organizer",
+      "cosmetic pouch",
+      "toiletry bag",
+      "mesh bag",
+      "luggage organizer",
+      "korean pouch",
+      "funnymade",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.1,
+  "dims_cm": {
+    "w": 23,
+    "l": 16,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 16,
+    "width": 23,
+    "height": 2,
+    "note": "ESTIMATE for three flat mesh pouches in a mailer — measure before shipping."
+  },
+  "target_sgd": 18.9,
+  "target_myr": 56.9,
+  "target_vnd": 391000,
+  "target_php": 899,
+  "krw_price": 19902,
+  "krw_price_formula": "SG S$18.9 × 1053 = 19902원 (reference; list price per market below)",
+  "prices": {
+    "SG": 18.9,
+    "PH": 899,
+    "MY": 56.9,
+    "VN": 391000,
+    "BR": 83.9,
+    "MX": 329
+  },
+  "net_krw": {
+    "SG": 914,
+    "PH": 132,
+    "MY": 24,
+    "VN": 27,
+    "BR": 210,
+    "MX": 370
+  },
+  "net_krw_std": {
+    "SG": 4235,
+    "PH": 3641,
+    "MY": 3528,
+    "VN": 3524,
+    "BR": 3701,
+    "MX": 3640
+  },
+  "margin_pct": {
+    "SG": 7.3,
+    "PH": 1.1,
+    "MY": 0.2,
+    "VN": 0.2,
+    "BR": 1.4,
+    "MX": 2.1
+  },
+  "margin_pct_std": {
+    "SG": 21.3,
+    "PH": 19.5,
+    "MY": 18.2,
+    "VN": 17.3,
+    "BR": 17.0,
+    "MX": 14.5
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 11.9,
+    "PH": 569,
+    "MY": 33.9,
+    "VN": 226000,
+    "BR": 55.9,
+    "MX": 229
+  },
+  "bait_discount_pct": {
+    "SG": 37.0,
+    "PH": 36.7,
+    "MY": 40.4,
+    "VN": 42.2,
+    "BR": 33.4,
+    "MX": 30.4
+  },
+  "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 9800,
+  "billed_g": 130,
+  "vol_g": 123,
+  "category": "Travel & Luggage > Travel Accessories > Travel Organizers",
+  "category_id": "100325",
+  "parent_sku": "EBT-B91-04-KR-FNM-123M",
+  "specs": {
+    "product": "FUNNYMADE 123 Mesh Pouch Set",
+    "set": "3 pcs — S, M, L",
+    "sizes": "11×7.5 / 18×12.5 / 22×15.5 cm",
+    "material": "Mesh",
+    "closure": "Zip top",
+    "care": "Hand wash · air dry",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "mesh pouch",
+    "travel pouch",
+    "packing organizer",
+    "cosmetic pouch",
+    "toiletry bag",
+    "mesh bag",
+    "luggage organizer",
+    "korean pouch",
+    "funnymade",
+    "made in korea"
+  ],
+  "sourcing_note": "퍼니메이드 123 메쉬 파우치 3종세트 · 9,800원 · 리뷰 85 · ★4.8 (2026-12-31)",
+  "notes": "퍼니메이드 · 제조국 대한민국 · 메쉬 123 파우치 3종세트 S/M/L (11×7.5·18×12.5·22×15.5cm) · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch91_k_acc_pouch_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 9,800원, 85 reviews, ★4.8; G마켓 위드09/29CM spec 제조국 대한민국, sizes 11×7.5 / 18×12.5 / 22×15.5 cm; Musinsa 19 reviews.",
+  "bestseller_rank": "퍼니메이드 123 메쉬 파우치 3종세트 · 9,800원 · 리뷰 85 · ★4.8 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "3 SIZES · MESH ZIP",
+  "index": 4,
+  "folder": "04_funnymade_123_mesh_pouch_set",
+  "slug": "funnymade_123_mesh_pouch_set",
+  "mode": "bag",
+  "description": "123 MESH POUCH SET — 3 SIZES S/M/L, SEE-THROUGH MESH, ZIP TOP, 85 KOREAN REVIEWS, MADE IN KOREA.\nLUGGAGE ORGANIZING · COSMETIC POUCH · TOILETRY BAG · GYM & SWIM — ONE MESH POUCH SET, MANY WAYS TO USE IT.\nFUNNYMADE 123 Mesh Pouch Set is a Korean-made set of three zip-top mesh pouches. The small, medium and large sizes sort chargers, toiletries and clothes in one go, and the see-through mesh lets you spot what is inside without opening. Flat and light for luggage, gym bags and totes. 85 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· Three sizes in one set — S 11×7.5 cm, M 18×12.5 cm and L 22×15.5 cm.\n· See-through mesh — Spot what is inside without unzipping the pouch.\n· Zip top — A zip closes each pouch so small items stay in.\n· Flat and light — Slips into a suitcase, gym bag or tote with little space.\n· 85 Korean reviews — ★4.8 from 85 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Luggage organizing\n· Cosmetic pouch\n· Toiletry bag\n· Gym & swim\n· Home storage\n· Cable & charger bag\n\nFUNNYMADE 123 Mesh Pouch Set · S, M, L · mesh · made in Korea.\n\nWHAT YOU GET\n3 × FUNNYMADE 123 Mesh Pouch — 1 S, 1 M, 1 L.\n\nHOW TO USE\n1. Sort — Divide your items into S, M and L groups.\n2. Fill — Drop each group into its pouch and zip the top.\n3. Pack — Stand the pouches in your suitcase, gym bag or tote.\n\nWHEN IT'S BEST\n· Travel packing · gym & swim · bathroom storage · daily bag.\n· Suitcase, gym bag, tote, bathroom shelf and desk drawer.\n\nSIZE & SPECS\n3 × FUNNYMADE 123 Mesh Pouch (S · M · L) · mesh · zip top · made in Korea\n\nCARE & CAUTIONS\nCheck the size list against what you plan to pack. Fold flat and keep in a drawer when not in use.\n\nKeywords: mesh pouch, travel pouch, packing organizer, cosmetic pouch, toiletry bag, mesh bag, luggage organizer, korean pouch, funnymade, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + pockets & details, real product",
+    "05": "Real product & details — 3 photos, stats, where it goes",
+    "06": "How to use & carry — 3 steps, care tips, where it goes (3 photos)",
+    "07": "Size & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to carry it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825a3-mxcsnpn0l1qa40",
+    "sg-11134201-8259a-mxcsnprulukh9f",
+    "sg-11134201-8259p-mxcsnpn0th5h9d",
+    "sg-11134201-82597-mxcsnpg4ckqoce",
+    "sg-11134201-825ba-mxcsnpmcz6lcf9",
+    "sg-11134201-825a0-mxcsnqm0voyc4c",
+    "sg-11134201-825b1-mxcsnqowjvvcb6",
+    "sg-11134201-8259p-mxcsnqqx8rvh15",
+    "sg-11134201-8257s-mxcsnqp4ifpf25"
+  ]
+}

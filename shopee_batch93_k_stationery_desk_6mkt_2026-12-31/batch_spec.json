@@ -1,0 +1,4973 @@
+{
+ "batch": {
+  "id": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+  "out_root": "/workspace/downloads/shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+  "fx_krw_per_sgd": 1053,
+  "fx_krw_per_myr": 341,
+  "fx_krw_per_vnd": 0.052,
+  "fx_krw_per_php": 20.8,
+  "default_host": "ebtrading.sg",
+  "right_brand": "EB TRADING  ·  SEOUL SELECT",
+  "logo": "/workspace/downloads/eb_trading_logo_1000x1000_large.png",
+  "compare_sample": "/workspace/downloads/sample_v3_refined_c.jpg",
+  "default_target_markets": [
+   "SG",
+   "PH",
+   "MY",
+   "VN",
+   "BR",
+   "MX"
+  ],
+  "category_ids": {}
+ },
+ "products": [
+  {
+   "folder": "01_pantano_a4_photocard_refill_9pocket",
+   "slug": "pantano_a4_photocard_refill_9pocket",
+   "brand": "PANTANO",
+   "mode": "living",
+   "palette": [
+    [
+     238,
+     242,
+     248
+    ],
+    [
+     24,
+     54,
+     104
+    ],
+    [
+     252,
+     253,
+     255
+    ],
+    [
+     206,
+     218,
+     236
+    ]
+   ],
+   "assets_dir": "/workspace/work/b93_build/assets_pantano_a4_photocard_refill_9pocket",
+   "footer": "MADE IN KOREA  ·  PHOTOCARD REFILL  ·  A4 9-POCKET",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "A4 9-POCKET REFILL · 10 SHEETS",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "9-POCKET · 10 SHEETS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "A4 · 9-POCKET · 10 SHEETS · KOREAN PHOTOCARD REFILL…",
+     "headline": "A pack of 10 crystal-clear 9-pocket refill sheets for your photocard binder.",
+     "sub": "PANTANO A4 High-Clarity Photocard Refill Sheets are Korean-made binder pages with nine pockets in a 3×3 grid. Each sheet holds nine standard photocards (up to about 56×87 mm), so one pack of 10 sheets adds 90 pockets to an A4 ring binder. Clear film keeps both sides of every card visible. Made in Korea. 15,487 Korean reviews at ★4.91.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · CRYSTAL-CLEAR 9-POCKET REFILL SHE…",
+     "headline": "What makes this photocard refill sheets different.",
+     "sub": "Made in Korea · crystal-clear 9-pocket refill sheets · fits A4 3-ring binders · 10 sheets · 15,487 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN PHOTOCARD REFILL SHEETS · A4 · 9-POCKET · 10…",
+     "headline": "See the real photocard refill sheets.",
+     "sub": "Real product photos of the photocard refill sheets — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "PHOTOCARD · K-POP · TRADING · A4 · 9-POCKET · 10 SH…",
+     "headline": "Three easy steps with the photocard refill sheets.",
+     "sub": "Photocard collecting · trading cards · K-pop merch storage · gifting.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "A4 · 9-POCKET · 10 SHEETS · MADE IN KOREA",
+     "headline": "Photocard Refill Sheets — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · A4 · 9-POCKET · 10 SHEETS",
+     "headline": "One photocard refill sheets, many ways to use it.",
+     "sub": "PHOTOCARD COLLECTION · K-POP FAN BOOK · TRADING CARDS · IDOL MERCH · GIFT FOR COLLECTORS · TRAVEL KEEPSAKE",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "PANTANO A4 HIGH-CLARITY PHOTOCARD BINDER REFILL SHE…",
+    "headline": "A pack of 10 crystal-clear 9-pocket refill sheets for your photocard binder.",
+    "sub": "PANTANO A4 High-Clarity Photocard Refill Sheets are Korean-made binder pages with nine pockets in a 3×3 grid. Each sheet holds nine standard photocards (up to about 56×87 mm), so one pack of 10 sheets adds 90 pockets to an A4 ring binder. Clear film keeps both sides of every card visible. Made in Korea. 15,487 Korean reviews at ★4.91.",
+    "chips": [
+     "MADE IN KOREA",
+     "A4 · 9-pocket ·…",
+     "9 POCKETS · 3×3",
+     "CRYSTAL CLEAR FILM",
+     "15,487 REVIEWS"
+    ],
+    "uses": [
+     "PHOTOCARD COLLECTION",
+     "K-POP FAN BOOK",
+     "TRADING CARDS",
+     "IDOL MERCH",
+     "GIFT FOR COLLECTORS",
+     "TRAVEL KEEPSAKE"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  PANTANO A4 HIGH-CLARITY PHOTOCARD BINDER REFILL SHEETS  ·  A4 · 9-POCKET · 10 SHEETS",
+    "big": "A4 9-pocket refill",
+    "big_sub": "10 sheets · 9 pockets each · crystal clear · made in Korea",
+    "rows": [
+     [
+      "9 pockets per sheet",
+      "A 3 × 3 grid holds nine standard photocards on each page."
+     ],
+     [
+      "Crystal-clear film",
+      "High-clarity film lets you see both sides of every card."
+     ],
+     [
+      "Fits A4 ring binders",
+      "A4 size with punched holes for standard A4 3-ring binders."
+     ],
+     [
+      "10 sheets per pack",
+      "One pack adds 90 pockets — room for 90 single cards."
+     ],
+     [
+      "15,487 Korean reviews",
+      "★4.91 from 15,487 buyers on the Korean listing."
+     ]
+    ],
+    "what": "PANTANO A4 High-Clarity Photocard Refill Sheets are Korean-made binder pages with nine pockets in a 3×3 grid. Each sheet holds nine standard photocards (up to about 56×87 mm), so one pack of 10 sheets adds 90 pockets to an A4 ring binder. Clear film keeps both sides of every card visible. Made in Korea. 15,487 Korean reviews at ★4.91. A 3 × 3 grid holds nine standard photocards on each page.",
+    "what_line2": "1 pack × PANTANO A4 High-Clarity Photocard Refill Sheets · 9 pockets · 10 sheets · made in Korea",
+    "quote": "“PANTANO A4 High-Clarity Photocard Refill Sheets — nine pockets per sheet, ten sheets per pack, made in Korea.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Slide the sheet onto the binder rings from the top and fill the pockets from the bottom row up so the cards sit evenly."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  PANTANO A4 HIGH-CLARITY PHOTOCARD BINDER REFILL SHEETS",
+    "numbers": [
+     [
+      "10",
+      "sheets per pack"
+     ],
+     [
+      "9",
+      "pockets per sheet"
+     ],
+     [
+      "15,487",
+      "Korean reviews"
+     ],
+     [
+      "4.91★",
+      "average rating"
+     ]
+    ],
+    "numbers_note": "Pocket count and pack size from the Korean listing (2026-12-31); review count and rating from the same listing.",
+    "reasons": [
+     [
+      "01",
+      "9 pockets per sheet",
+      "A 3 × 3 grid holds nine standard photocards on each page."
+     ],
+     [
+      "02",
+      "Crystal-clear film",
+      "High-clarity film lets you see both sides of every card."
+     ],
+     [
+      "03",
+      "Fits A4 ring binders",
+      "A4 size with punched holes for standard A4 3-ring binders."
+     ],
+     [
+      "04",
+      "10 sheets per pack",
+      "One pack adds 90 pockets — room for 90 single cards."
+     ],
+     [
+      "05",
+      "15,487 Korean reviews",
+      "★4.91 from 15,487 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "PANTANO A4 High-Clarity Photocard Refill Sheets"
+     ],
+     [
+      "Size",
+      "A4"
+     ],
+     [
+      "Material",
+      "Clear plastic film"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  PANTANO A4 HIGH-CLARITY PHOTOCARD BINDER REFILL SHEETS  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "NINE POCKETS",
+      "3 × 3 grid"
+     ],
+     [
+      "02",
+      "02",
+      "CLEAR FILM",
+      "crystal clear"
+     ],
+     [
+      "03",
+      "03",
+      "A4 PUNCHED",
+      "ring binder fit"
+     ],
+     [
+      "04",
+      "04",
+      "MADE IN KOREA",
+      "Korean made"
+     ]
+    ],
+    "also": "PANTANO A4 High-Clarity Photocard Refill Sheets · 9 pockets · 10 sheets · made in Korea.",
+    "note": "10 sheets per pack — binder not included. Fits standard photocards and sleeves up to about 56 × 87 mm."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  PANTANO A4 HIGH-CLARITY PHOTOCARD BINDER REFILL SHEETS  ·  CLOSE-UP",
+    "stats": [
+     [
+      "10",
+      "sheets per pack"
+     ],
+     [
+      "9",
+      "pockets per sheet"
+     ],
+     [
+      "15,487",
+      "Korean reviews"
+     ]
+    ],
+    "stats_note": "Pocket count and pack size from the Korean listing (2026-12-31); review count and rating from the same listing.",
+    "where": "In an A4 ring binder on your desk or shelf.",
+    "where_line2": "Flat and light — a 10-sheet pack stores inside the binder."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  PANTANO A4 HIGH-CLARITY PHOTOCARD BINDER REFILL SHEETS  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Open the rings",
+      "Open your A4 ring binder and align the punched holes."
+     ],
+     [
+      "STEP 2",
+      "Clip in the sheet",
+      "Press the sheet onto the rings from the top."
+     ],
+     [
+      "STEP 3",
+      "Fill the pockets",
+      "Slide each photocard into a pocket, working from the bottom row up."
+     ]
+    ],
+    "tips": [
+     "Wipe the film with a dry soft cloth; avoid sharp bends.",
+     "Keep away from heat and direct sunlight to prevent warping.",
+     "Use card sleeves too if you want extra protection."
+    ],
+    "when": "Photocard collecting · trading cards · K-pop merch storage · gifting.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  PANTANO A4 HIGH-CLARITY PHOTOCARD BINDER REFILL SHEETS  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "PANTANO A4 High-Clarity Photocard Refill Sheets"
+     ],
+     [
+      "Size",
+      "A4"
+     ],
+     [
+      "Material",
+      "Clear plastic film"
+     ],
+     [
+      "Pockets",
+      "9 pockets (3 × 3) per sheet"
+     ],
+     [
+      "Pack",
+      "10 sheets"
+     ],
+     [
+      "Compat",
+      "A4 3-ring binders · cards up to about 56 × 87 mm"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Check your binder is an A4 3-ring binder before inserting the sheets.",
+    "storage": "Keep flat in the binder or a drawer, away from heat and sunlight.",
+    "get": "1 pack × 10 refill sheets (9 pockets per sheet).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "PHOTOCARD COLLECTION",
+     "K-POP FAN BOOK",
+     "TRADING CARDS",
+     "IDOL MERCH",
+     "GIFT FOR COLLECTORS",
+     "TRAVEL KEEPSAKE"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · PHOTOCARD COLLECTION",
+      "title": "On your shelf",
+      "body": "Keep your favorite cards visible in one binder.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · K-POP FAN BOOK",
+      "title": "At a fansign",
+      "body": "Flip pages to trade duplicates with other collectors.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · TRADING CARDS",
+      "title": "As a gift",
+      "body": "Start a new binder for a friend who collects.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · PHOTOCARD REFILL SHEETS — UP CLOSE",
+    "details": [
+     {
+      "head": "3 × 3 POCKET GRID",
+      "body": "Nine pockets per page — 90 pockets in a 10-sheet pack."
+     },
+     {
+      "head": "HIGH-CLARITY FILM",
+      "body": "Clear film shows your cards on both sides."
+     },
+     {
+      "head": "A4 RING FIT",
+      "body": "Punched for standard A4 3-ring binders."
+     }
+    ],
+    "note": "10 sheets per pack — binder not included. Fits standard photocards and sleeves up to about 56 × 87 mm."
+   },
+   "p09": {
+    "faq": [
+     [
+      "How many sheets are in a pack?",
+      "10 sheets."
+     ],
+     [
+      "How many cards fit?",
+      "Each sheet holds 9 cards, so a pack adds 90 pockets."
+     ],
+     [
+      "Does it fit an A4 binder?",
+      "Yes — it is A4 size for A4 3-ring binders."
+     ],
+     [
+      "What card size fits?",
+      "Standard photocards up to about 56 × 87 mm."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · PANTANO A4 HIGH-CLARITY PHOTOCARD BINDER REFILL SHEETS",
+    "why_now": [
+     "9 pockets per sheet · 90 pockets per pack",
+     "Crystal-clear film",
+     "Fits A4 3-ring binders",
+     "15,487 Korean reviews · ★4.91"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "PANTANO",
+    "title": "PANTANO Korean A4 Photocard Binder Refill 10 Sheets | 9-Pocket 3x3 Clear Pages for A4 Ring Binder | Made in Korea",
+    "desc_parts": {
+     "hook": "A4 9-POCKET PHOTOCARD REFILL — CRYSTAL CLEAR FILM, 10 SHEETS, FITS A4 RING BINDERS, 15,487 KOREAN REVIEWS, MADE IN KOREA.",
+     "range": "PHOTOCARD COLLECTION · K-POP FAN BOOK · TRADING CARDS · IDOL MERCH — ONE PHOTOCARD REFILL SHEETS, MANY WAYS TO USE IT.",
+     "lead": "PANTANO A4 High-Clarity Photocard Refill Sheets are Korean-made binder pages with nine pockets in a 3×3 grid. One pack of 10 sheets adds 90 pockets to an A4 ring binder, and the clear film keeps both sides of every card visible. Fits standard photocards and sleeves up to about 56×87 mm. 15,487 Korean reviews at ★4.91.",
+     "benefits": [
+      [
+       "9 pockets per sheet",
+       "A 3 × 3 grid holds nine standard photocards on each page."
+      ],
+      [
+       "Crystal-clear film",
+       "High-clarity film lets you see both sides of every card."
+      ],
+      [
+       "Fits A4 ring binders",
+       "A4 size with punched holes for standard A4 3-ring binders."
+      ],
+      [
+       "10 sheets per pack",
+       "One pack adds 90 pockets — room for 90 single cards."
+      ],
+      [
+       "15,487 Korean reviews",
+       "★4.91 from 15,487 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Photocard collection",
+      "K-pop fan book",
+      "Trading cards",
+      "Idol merch",
+      "Gift for collectors",
+      "Travel keepsake"
+     ],
+     "also_uses": "PANTANO A4 High-Clarity Photocard Refill Sheets · 9 pockets · 10 sheets · made in Korea.",
+     "getting": "1 pack × 10 refill sheets (9 pockets per sheet).",
+     "how_to_use": [
+      [
+       "Open the rings",
+       "Open your A4 ring binder and align the punched holes."
+      ],
+      [
+       "Clip in the sheet",
+       "Press the sheet onto the rings from the top."
+      ],
+      [
+       "Fill the pockets",
+       "Slide each photocard into a pocket, working from the bottom row up."
+      ]
+     ],
+     "when": [
+      "Photocard collecting · trading cards · K-pop merch storage · gifting.",
+      "In an A4 ring binder on your desk or shelf."
+     ],
+     "specs": "1 pack × PANTANO A4 High-Clarity Photocard Refill Sheets · 9 pockets · 10 sheets · made in Korea",
+     "care": "Check your binder is an A4 3-ring binder before inserting the sheets. Keep flat in the binder or a drawer, away from heat and sunlight.",
+     "keywords": [
+      "photocard binder",
+      "photocard refill",
+      "9 pocket sleeve",
+      "a4 binder pages",
+      "card sleeve",
+      "kpop photocard",
+      "trading card pages",
+      "photocard album",
+      "pantano",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.09,
+    "dims_cm": {
+     "w": 31,
+     "l": 23,
+     "h": 1.5
+    },
+    "package_size_cm": {
+     "length": 23,
+     "width": 31,
+     "height": 1.5,
+     "note": "ESTIMATE for 10 A4 refill sheets in a flat mailer — measure before shipping."
+    },
+    "target_sgd": 10.9,
+    "target_myr": 31.9,
+    "target_vnd": 214000,
+    "target_php": 479,
+    "krw_price": 11478,
+    "krw_price_formula": "SG S$10.9 × 1053 = 11478원 (reference; list price per market below)",
+    "prices": {
+     "SG": 10.9,
+     "PH": 479,
+     "MY": 31.9,
+     "VN": 214000,
+     "BR": 57.9,
+     "MX": 239
+    },
+    "net_krw": {
+     "SG": 1375,
+     "PH": 564,
+     "MY": 1058,
+     "VN": 753,
+     "BR": 138,
+     "MX": 712
+    },
+    "net_krw_std": {
+     "SG": 4304,
+     "PH": 3527,
+     "MY": 3741,
+     "VN": 3535,
+     "BR": 3503,
+     "MX": 3648
+    },
+    "margin_pct": {
+     "SG": 22.1,
+     "PH": 10.9,
+     "MY": 18.4,
+     "VN": 13.5,
+     "BR": 1.5,
+     "MX": 5.9
+    },
+    "margin_pct_std": {
+     "SG": 37.5,
+     "PH": 35.4,
+     "MY": 34.4,
+     "VN": 31.8,
+     "BR": 23.3,
+     "MX": 20.0
+    },
+    "tier": "bait",
+    "bait_discount": {
+     "SG": 5.9,
+     "PH": 249,
+     "MY": 16.9,
+     "VN": 107000,
+     "BR": 34.9,
+     "MX": 159
+    },
+    "bait_discount_pct": {
+     "SG": 45.9,
+     "PH": 48.0,
+     "MY": 47.0,
+     "VN": 50.0,
+     "BR": 39.7,
+     "MX": 33.5
+    },
+    "bait_scheme": {
+     "SG": "1번(50%상한)",
+     "PH": "1번(50%상한)",
+     "MY": "1번(50%상한)",
+     "VN": "1번(50%상한)",
+     "BR": "1번",
+     "MX": "1번"
+    },
+    "addon_sub_price": {},
+    "net_krw_std_after_addon5": {},
+    "cogs_krw": 2600,
+    "billed_g": 180,
+    "vol_g": 178,
+    "category": "Hobbies & Collections > Photo Albums",
+    "category_id": 100743,
+    "parent_sku": "EBT-B93-01-KR-PTN-A4R9",
+    "specs": {
+     "product": "PANTANO A4 High-Clarity Photocard Refill Sheets",
+     "size": "A4",
+     "material": "Clear plastic film",
+     "pockets": "9 pockets (3 × 3) per sheet",
+     "pack": "10 sheets",
+     "compat": "A4 3-ring binders · cards up to about 56 × 87 mm",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "photocard binder",
+     "photocard refill",
+     "9 pocket sleeve",
+     "a4 binder pages",
+     "card sleeve",
+     "kpop photocard",
+     "trading card pages",
+     "photocard album",
+     "pantano",
+     "made in korea"
+    ],
+    "sourcing_note": "국산 A4 고투명 포토카드 앨범 포카바인더 9포켓 10매입 · 2,600원 · 리뷰 15,487 · ★4.91 (2026-12-31)",
+    "notes": "판타노 · 국산 표기 · A4 9포켓(3×3) 고투명 속지 10매 · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 2,600원, 15,487 reviews, ★4.91, '국산' in the title; same brand's 국산 고투명 refill listings across A4/B5.",
+    "bestseller_rank": "국산 A4 고투명 포토카드 앨범 포카바인더 9포켓 10매입 · 2,600원 · 리뷰 15,487 · ★4.91 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "9-POCKET · 10 SHEETS"
+   }
+  },
+  {
+   "folder": "02_gogogallae_magnetic_mini_whiteboard",
+   "slug": "gogogallae_magnetic_mini_whiteboard",
+   "brand": "GOGOGALLAE",
+   "mode": "living",
+   "palette": [
+    [
+     240,
+     244,
+     240
+    ],
+    [
+     32,
+     84,
+     76
+    ],
+    [
+     252,
+     255,
+     252
+    ],
+    [
+     208,
+     226,
+     220
+    ]
+   ],
+   "assets_dir": "/workspace/work/b93_build/assets_gogogallae_magnetic_mini_whiteboard",
+   "footer": "MADE IN KOREA  ·  MINI WHITEBOARD  ·  WITH STAND",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "MAGNETIC MINI WHITEBOARD · 17×24 CM",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "MAGNETIC · STAND · 17×24 CM",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "17 × 24 CM · 1 PC · KOREAN MAGNETIC MINI WHITEBOARD…",
+     "headline": "A 17 × 24 cm magnetic whiteboard that stands on your desk.",
+     "sub": "GOGOGALLAE Korean Magnetic Mini Whiteboard is a small dry-erase board made in Korea. A magnet on the back and a fold-out stand let it stand on a desk or stick to a fridge, locker or metal door. The 17 × 24 cm surface is big enough for a daily to-do list, study plan or habit tracker. Round corners and a plastic frame. 753 Korean reviews at ★4.77.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · MAGNETIC WHITEBOARD · FOLD-OUT DE…",
+     "headline": "What makes this mini whiteboard different.",
+     "sub": "Made in Korea · magnetic whiteboard · fold-out desk stand · 17 × 24 cm · round-corner frame · 753 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN MAGNETIC MINI WHITEBOARD · 17 × 24 CM · 1 PC…",
+     "headline": "See the real mini whiteboard.",
+     "sub": "Real product photos of the mini whiteboard — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "DAILY · STUDY · HABIT · 17 × 24 CM · 1 PC",
+     "headline": "Three easy steps with the mini whiteboard.",
+     "sub": "Daily planning · study · habit tracking · kitchen notes.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "17 × 24 CM · 1 PC · MADE IN KOREA",
+     "headline": "Mini Whiteboard — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 17 × 24 CM · 1 PC",
+     "headline": "One mini whiteboard, many ways to use it.",
+     "sub": "DAILY TO-DO LIST · STUDY PLAN · HABIT TRACKER · DESK MEMO · FRIDGE NOTE · KIDS' PRACTICE",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "GOGOGALLAE KOREAN MAGNETIC MINI WHITEBOARD · 17 × 2…",
+    "headline": "A 17 × 24 cm magnetic whiteboard that stands on your desk.",
+    "sub": "GOGOGALLAE Korean Magnetic Mini Whiteboard is a small dry-erase board made in Korea. A magnet on the back and a fold-out stand let it stand on a desk or stick to a fridge, locker or metal door. The 17 × 24 cm surface is big enough for a daily to-do list, study plan or habit tracker. Round corners and a plastic frame. 753 Korean reviews at ★4.77.",
+    "chips": [
+     "MADE IN KOREA",
+     "17 × 24 cm · 1…",
+     "MAGNETIC BACK",
+     "STAND INCLUDED",
+     "17 × 24 CM"
+    ],
+    "uses": [
+     "DAILY TO-DO LIST",
+     "STUDY PLAN",
+     "HABIT TRACKER",
+     "DESK MEMO",
+     "FRIDGE NOTE",
+     "KIDS' PRACTICE"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  GOGOGALLAE KOREAN MAGNETIC MINI WHITEBOARD  ·  17 × 24 CM · 1 PC",
+    "big": "Magnetic mini whiteboard",
+    "big_sub": "17 × 24 cm · stand + magnet back · made in Korea",
+    "rows": [
+     [
+      "Magnetic back",
+      "Sticks to a fridge, locker or metal desk drawer."
+     ],
+     [
+      "Fold-out stand",
+      "Opens out to stand on a desk like a mini easel."
+     ],
+     [
+      "17 × 24 cm surface",
+      "Room for a to-do list, study plan or weekly memo."
+     ],
+     [
+      "Round-corner frame",
+      "Smooth plastic edges and a light board for any desk."
+     ],
+     [
+      "753 Korean reviews",
+      "★4.77 from 753 buyers on the Korean listing."
+     ]
+    ],
+    "what": "GOGOGALLAE Korean Magnetic Mini Whiteboard is a small dry-erase board made in Korea. A magnet on the back and a fold-out stand let it stand on a desk or stick to a fridge, locker or metal door. The 17 × 24 cm surface is big enough for a daily to-do list, study plan or habit tracker. Round corners and a plastic frame. 753 Korean reviews at ★4.77. Sticks to a fridge, locker or metal desk drawer.",
+    "what_line2": "1 × GOGOGALLAE Magnetic Mini Whiteboard · 17 × 24 cm · plastic frame · made in Korea",
+    "quote": "“GOGOGALLAE Magnetic Mini Whiteboard — a 17 × 24 cm Korean dry-erase board with a stand and a magnetic back.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Use a dry-erase whiteboard marker and wipe with a soft cloth while the ink is fresh; for old marks use a little water."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  GOGOGALLAE KOREAN MAGNETIC MINI WHITEBOARD",
+    "numbers": [
+     [
+      "17×24 cm",
+      "board size"
+     ],
+     [
+      "753",
+      "Korean reviews"
+     ],
+     [
+      "4.77★",
+      "average rating"
+     ],
+     [
+      "1 pc",
+      "per order"
+     ]
+    ],
+    "numbers_note": "Size and features from the Korean listing (2026-12-31); review count and rating from the same listing.",
+    "reasons": [
+     [
+      "01",
+      "Magnetic back",
+      "Sticks to a fridge, locker or metal desk drawer."
+     ],
+     [
+      "02",
+      "Fold-out stand",
+      "Opens out to stand on a desk like a mini easel."
+     ],
+     [
+      "03",
+      "17 × 24 cm surface",
+      "Room for a to-do list, study plan or weekly memo."
+     ],
+     [
+      "04",
+      "Round-corner frame",
+      "Smooth plastic edges and a light board for any desk."
+     ],
+     [
+      "05",
+      "753 Korean reviews",
+      "★4.77 from 753 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "GOGOGALLAE Magnetic Mini Whiteboard"
+     ],
+     [
+      "Size",
+      "17 × 24 cm"
+     ],
+     [
+      "Material",
+      "Plastic frame · magnetic back"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  GOGOGALLAE KOREAN MAGNETIC MINI WHITEBOARD  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "MAGNETIC BACK",
+      "sticks to metal"
+     ],
+     [
+      "02",
+      "02",
+      "FOLD-OUT STAND",
+      "desk easel"
+     ],
+     [
+      "03",
+      "03",
+      "17 × 24 CM",
+      "dry-erase surface"
+     ],
+     [
+      "04",
+      "04",
+      "ROUND-CORNER FRAME",
+      "plastic frame"
+     ]
+    ],
+    "also": "GOGOGALLAE Magnetic Mini Whiteboard · 17 × 24 cm · made in Korea.",
+    "note": "One board per order. Dry-erase marker not included. Colour may vary by stock."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  GOGOGALLAE KOREAN MAGNETIC MINI WHITEBOARD  ·  CLOSE-UP",
+    "stats": [
+     [
+      "17×24 cm",
+      "board size"
+     ],
+     [
+      "753",
+      "Korean reviews"
+     ],
+     [
+      "4.77★",
+      "average rating"
+     ]
+    ],
+    "stats_note": "Size and features from the Korean listing (2026-12-31); review count and rating from the same listing.",
+    "where": "On a desk, shelf, fridge or metal cabinet.",
+    "where_line2": "17 × 24 cm and light — fits between a monitor and your keyboard."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  GOGOGALLAE KOREAN MAGNETIC MINI WHITEBOARD  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Write your list",
+      "Use a dry-erase marker to write your tasks or plan."
+     ],
+     [
+      "STEP 2",
+      "Stand or stick it",
+      "Open the stand on a desk, or stick the magnet back to metal."
+     ],
+     [
+      "STEP 3",
+      "Wipe and rewrite",
+      "Erase with a soft cloth and start the next day fresh."
+     ]
+    ],
+    "tips": [
+     "Use a dry-erase whiteboard marker only — permanent ink is hard to remove.",
+     "Wipe with a soft dry cloth; a little water helps stubborn marks.",
+     "Do not press hard with sharp objects on the surface."
+    ],
+    "when": "Daily planning · study · habit tracking · kitchen notes.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  GOGOGALLAE KOREAN MAGNETIC MINI WHITEBOARD  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "GOGOGALLAE Magnetic Mini Whiteboard"
+     ],
+     [
+      "Size",
+      "17 × 24 cm"
+     ],
+     [
+      "Material",
+      "Plastic frame · magnetic back"
+     ],
+     [
+      "Features",
+      "Fold-out stand · round corners"
+     ],
+     [
+      "Use",
+      "Dry-erase whiteboard marker"
+     ],
+     [
+      "Colour",
+      "May vary by stock"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Test your marker on a corner before writing your list.",
+    "storage": "Wipe clean and store flat or on the stand.",
+    "get": "1 × GOGOGALLAE Magnetic Mini Whiteboard (17 × 24 cm).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "DAILY TO-DO LIST",
+     "STUDY PLAN",
+     "HABIT TRACKER",
+     "DESK MEMO",
+     "FRIDGE NOTE",
+     "KIDS' PRACTICE"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · DAILY TO-DO LIST",
+      "title": "At your desk",
+      "body": "Write today's top tasks and tick them off.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · STUDY PLAN",
+      "title": "On the fridge",
+      "body": "Stick the week's menu or shopping list on the door.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · HABIT TRACKER",
+      "title": "Study corner",
+      "body": "Track your study plan or habit streak.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · MINI WHITEBOARD — UP CLOSE",
+    "details": [
+     {
+      "head": "DESK STAND",
+      "body": "A fold-out stand holds the board upright on a desk or shelf."
+     },
+     {
+      "head": "MAGNETIC BACK",
+      "body": "Sticks to metal surfaces — fridge, locker or filing cabinet."
+     },
+     {
+      "head": "DRY-ERASE SURFACE",
+      "body": "Write, erase and rewrite with any dry-erase marker."
+     }
+    ],
+    "note": "One board per order. Dry-erase marker not included. Colour may vary by stock."
+   },
+   "p09": {
+    "faq": [
+     [
+      "How many boards come?",
+      "One board per order."
+     ],
+     [
+      "Does a marker come with it?",
+      "No — use any dry-erase (whiteboard) marker."
+     ],
+     [
+      "How does it stand?",
+      "A fold-out stand on the back opens to hold it on a desk."
+     ],
+     [
+      "What size is it?",
+      "17 × 24 cm."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · GOGOGALLAE KOREAN MAGNETIC MINI WHITEBOARD",
+    "why_now": [
+     "Magnetic back + fold-out stand",
+     "17 × 24 cm dry-erase surface",
+     "Round-corner plastic frame",
+     "753 Korean reviews · ★4.77"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "GOGOGALLAE",
+    "title": "Korean Magnetic Mini Whiteboard 17x24cm | Dry-Erase Desk Memo Board with Stand & Magnet Back | Made in Korea",
+    "desc_parts": {
+     "hook": "MAGNETIC MINI WHITEBOARD — 17 × 24 CM, STANDS ON A DESK, STICKS TO METAL, MADE IN KOREA, 753 KOREAN REVIEWS.",
+     "range": "DAILY TO-DO LIST · STUDY PLAN · HABIT TRACKER · DESK MEMO — ONE MINI WHITEBOARD, MANY WAYS TO USE IT.",
+     "lead": "GOGOGALLAE Magnetic Mini Whiteboard is a Korean-made dry-erase board for desks and fridges. A fold-out stand holds it upright on a desk, and the magnetic back sticks it to a fridge, locker or cabinet. The 17 × 24 cm surface fits a to-do list, study plan or weekly memo. Round-corner plastic frame. 753 Korean reviews at ★4.77.",
+     "benefits": [
+      [
+       "Magnetic back",
+       "Sticks to a fridge, locker or metal desk drawer."
+      ],
+      [
+       "Fold-out stand",
+       "Opens out to stand on a desk like a mini easel."
+      ],
+      [
+       "17 × 24 cm surface",
+       "Room for a to-do list, study plan or weekly memo."
+      ],
+      [
+       "Round-corner frame",
+       "Smooth plastic edges and a light board for any desk."
+      ],
+      [
+       "753 Korean reviews",
+       "★4.77 from 753 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Daily to-do list",
+      "Study plan",
+      "Habit tracker",
+      "Desk memo",
+      "Fridge note",
+      "Kids' practice"
+     ],
+     "also_uses": "GOGOGALLAE Magnetic Mini Whiteboard · 17 × 24 cm · made in Korea.",
+     "getting": "1 × GOGOGALLAE Magnetic Mini Whiteboard (17 × 24 cm).",
+     "how_to_use": [
+      [
+       "Write your list",
+       "Use a dry-erase marker to write your tasks or plan."
+      ],
+      [
+       "Stand or stick it",
+       "Open the stand on a desk, or stick the magnet back to metal."
+      ],
+      [
+       "Wipe and rewrite",
+       "Erase with a soft cloth and start the next day fresh."
+      ]
+     ],
+     "when": [
+      "Daily planning · study · habit tracking · kitchen notes.",
+      "On a desk, shelf, fridge or metal cabinet."
+     ],
+     "specs": "1 × GOGOGALLAE Magnetic Mini Whiteboard · 17 × 24 cm · plastic frame · made in Korea",
+     "care": "Test your marker on a corner before writing your list. Wipe clean and store flat or on the stand.",
+     "keywords": [
+      "mini whiteboard",
+      "magnetic whiteboard",
+      "desk memo board",
+      "dry erase board",
+      "to do list board",
+      "study planner board",
+      "small whiteboard",
+      "korean whiteboard",
+      "gogogallae",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.18,
+    "dims_cm": {
+     "w": 25,
+     "l": 18,
+     "h": 2
+    },
+    "package_size_cm": {
+     "length": 18,
+     "width": 25,
+     "height": 2,
+     "note": "ESTIMATE for one mini whiteboard in a padded mailer — measure before shipping."
+    },
+    "target_sgd": 15.9,
+    "target_myr": 47.9,
+    "target_vnd": 324000,
+    "target_php": 739,
+    "krw_price": 16743,
+    "krw_price_formula": "SG S$15.9 × 1053 = 16743원 (reference; list price per market below)",
+    "prices": {
+     "SG": 15.9,
+     "PH": 739,
+     "MY": 47.9,
+     "VN": 324000,
+     "BR": 78.9,
+     "MX": 309
+    },
+    "net_krw": {
+     "SG": 234,
+     "PH": 97,
+     "MY": 168,
+     "VN": 41,
+     "BR": 253,
+     "MX": 222
+    },
+    "net_krw_std": {
+     "SG": 4198,
+     "PH": 3562,
+     "MY": 3677,
+     "VN": 3525,
+     "BR": 3710,
+     "MX": 3757
+    },
+    "margin_pct": {
+     "SG": 2.5,
+     "PH": 1.1,
+     "MY": 1.8,
+     "VN": 0.4,
+     "BR": 1.9,
+     "MX": 1.4
+    },
+    "margin_pct_std": {
+     "SG": 25.1,
+     "PH": 23.2,
+     "MY": 22.5,
+     "VN": 20.9,
+     "BR": 18.1,
+     "MX": 16.0
+    },
+    "tier": "bait",
+    "bait_discount": {
+     "SG": 8.9,
+     "PH": 439,
+     "MY": 26.9,
+     "VN": 176000,
+     "BR": 51.9,
+     "MX": 209
+    },
+    "bait_discount_pct": {
+     "SG": 44.0,
+     "PH": 40.6,
+     "MY": 43.8,
+     "VN": 45.7,
+     "BR": 34.2,
+     "MX": 32.4
+    },
+    "bait_scheme": {
+     "SG": "1번",
+     "PH": "1번",
+     "MY": "1번",
+     "VN": "1번",
+     "BR": "1번",
+     "MX": "1번"
+    },
+    "addon_sub_price": {},
+    "net_krw_std_after_addon5": {},
+    "cogs_krw": 6900,
+    "billed_g": 180,
+    "vol_g": 150,
+    "category": "Stationery > School & Office Equipment > Writing Boards & Board Stands",
+    "category_id": 101343,
+    "parent_sku": "EBT-B93-02-KR-GGG-MWB1724",
+    "specs": {
+     "product": "GOGOGALLAE Magnetic Mini Whiteboard",
+     "size": "17 × 24 cm",
+     "material": "Plastic frame · magnetic back",
+     "features": "Fold-out stand · round corners",
+     "use": "Dry-erase whiteboard marker",
+     "colour": "May vary by stock",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "mini whiteboard",
+     "magnetic whiteboard",
+     "desk memo board",
+     "dry erase board",
+     "to do list board",
+     "study planner board",
+     "small whiteboard",
+     "korean whiteboard",
+     "gogogallae",
+     "made in korea"
+    ],
+    "sourcing_note": "국산 자석 미니 화이트보드판 하루할일 책상 탁상용 보드 소형 메모 칠판 · 6,900원 · 리뷰 753 · ★4.77 (2026-12-31)",
+    "notes": "고고갈래 · 국산 표기 · 17×24cm 미니 자석 화이트보드 · 스탠드 포함 · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 6,900원, 753 reviews, ★4.77, '국산' in the title; size 17 × 24 cm, stand/magnet/round-corner features from the listing.",
+    "bestseller_rank": "국산 자석 미니 화이트보드판 하루할일 책상 탁상용 보드 소형 메모 칠판 · 6,900원 · 리뷰 753 · ★4.77 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "MAGNETIC · STAND · 17×24 CM"
+   }
+  },
+  {
+   "folder": "03_munhwa_a4_clipboard_f612",
+   "slug": "munhwa_a4_clipboard_f612",
+   "brand": "MUNHWA",
+   "mode": "tool",
+   "palette": [
+    [
+     240,
+     240,
+     242
+    ],
+    [
+     28,
+     30,
+     36
+    ],
+    [
+     250,
+     250,
+     252
+    ],
+    [
+     206,
+     208,
+     214
+    ]
+   ],
+   "assets_dir": "/workspace/work/b93_build/assets_munhwa_a4_clipboard_f612",
+   "footer": "MADE IN KOREA  ·  A4 CLIPBOARD  ·  PVC HARDBOARD",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "A4 CLIPBOARD · WIRE CLIP · 120 SHEETS",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "A4 · 120 SHEETS · PEN HOLDER",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "A4 · 120 SHEETS · 1 PC · KOREAN A4 CLIPBOARD · MADE…",
+     "headline": "An A4 Korean clipboard with a wire clip and a pen holder built into the clip.",
+     "sub": "MUNHWA A4 High-Frequency Clipboard F612-7 is a Korean-made clipboard with a hard board, a PVC cover and a metal wire clip at the top. A pen holder sits in the centre of the clip, and the board holds up to 120 A4 sheets. It works as a writing board for forms, site notes or study sheets. 209 Korean reviews at ★4.87.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · A4 CLIPBOARD · PVC HARDBOARD · WI…",
+     "headline": "What makes this A4 clipboard different.",
+     "sub": "Made in Korea · A4 clipboard · PVC hardboard · wire clip with pen holder · holds 120 sheets · 209 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN A4 CLIPBOARD · A4 · 120 SHEETS · 1 PC · REAL…",
+     "headline": "See the real A4 clipboard.",
+     "sub": "Real product photos of the A4 clipboard — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "OFFICE · SITE · STUDY · A4 · 120 SHEETS · 1 PC",
+     "headline": "Three easy steps with the A4 clipboard.",
+     "sub": "Office forms · site notes · study sheets · menus · checklists.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "A4 · 120 SHEETS · 1 PC · MADE IN KOREA",
+     "headline": "A4 Clipboard — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · A4 · 120 SHEETS · 1 PC",
+     "headline": "One A4 clipboard, many ways to use it.",
+     "sub": "OFFICE FORMS · SITE & DELIVERY NOTES · STUDY SHEETS · MENU & SIGN-UP BOARD · FACTORY CHECKLIST · INTERVIEW NOTES",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "MUNHWA KOREAN A4 HIGH-FREQUENCY CLIPBOARD F612-7 ·…",
+    "headline": "An A4 Korean clipboard with a wire clip and a pen holder built into the clip.",
+    "sub": "MUNHWA A4 High-Frequency Clipboard F612-7 is a Korean-made clipboard with a hard board, a PVC cover and a metal wire clip at the top. A pen holder sits in the centre of the clip, and the board holds up to 120 A4 sheets. It works as a writing board for forms, site notes or study sheets. 209 Korean reviews at ★4.87.",
+    "chips": [
+     "MADE IN KOREA",
+     "A4 · 120 sheets…",
+     "A4 · 120 SHEETS",
+     "WIRE CLIP + PEN HOLDER",
+     "209 REVIEWS"
+    ],
+    "uses": [
+     "OFFICE FORMS",
+     "SITE & DELIVERY NOTES",
+     "STUDY SHEETS",
+     "MENU & SIGN-UP BOARD",
+     "FACTORY CHECKLIST",
+     "INTERVIEW NOTES"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  MUNHWA KOREAN A4 HIGH-FREQUENCY CLIPBOARD F612-7  ·  A4 · 120 SHEETS · 1 PC",
+    "big": "A4 clipboard",
+    "big_sub": "PVC hardboard · wire clip + pen holder · made in Korea",
+    "rows": [
+     [
+      "A4 size",
+      "Holds A4 forms, checklists and study sheets."
+     ],
+     [
+      "Hard PVC board",
+      "A stiff board gives you a firm surface to write on anywhere."
+     ],
+     [
+      "Wire clip with pen holder",
+      "A metal wire clip at the top and a pen holder in the clip."
+     ],
+     [
+      "Holds 120 sheets",
+      "Clip up to 120 A4 sheets under the wire clip."
+     ],
+     [
+      "209 Korean reviews",
+      "★4.87 from 209 buyers on the Korean listing."
+     ]
+    ],
+    "what": "MUNHWA A4 High-Frequency Clipboard F612-7 is a Korean-made clipboard with a hard board, a PVC cover and a metal wire clip at the top. A pen holder sits in the centre of the clip, and the board holds up to 120 A4 sheets. It works as a writing board for forms, site notes or study sheets. 209 Korean reviews at ★4.87. Holds A4 forms, checklists and study sheets.",
+    "what_line2": "1 × MUNHWA A4 High-Frequency Clipboard F612-7 · PVC hardboard · wire clip · made in Korea",
+    "quote": "“MUNHWA A4 High-Frequency Clipboard F612-7 — a Korean-made A4 clipboard with a wire clip and pen holder.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Slide sheets under the clip from the side and press the clip down; the pen holder in the clip keeps your pen from rolling away."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  MUNHWA KOREAN A4 HIGH-FREQUENCY CLIPBOARD F612-7",
+    "numbers": [
+     [
+      "A4",
+      "paper size"
+     ],
+     [
+      "120",
+      "sheets"
+     ],
+     [
+      "209",
+      "Korean reviews"
+     ],
+     [
+      "4.87★",
+      "average rating"
+     ]
+    ],
+    "numbers_note": "Size, material and capacity from the maker's product info; review count and rating from the Korean listing (2026-12-31).",
+    "reasons": [
+     [
+      "01",
+      "A4 size",
+      "Holds A4 forms, checklists and study sheets."
+     ],
+     [
+      "02",
+      "Hard PVC board",
+      "A stiff board gives you a firm surface to write on anywhere."
+     ],
+     [
+      "03",
+      "Wire clip with pen holder",
+      "A metal wire clip at the top and a pen holder in the clip."
+     ],
+     [
+      "04",
+      "Holds 120 sheets",
+      "Clip up to 120 A4 sheets under the wire clip."
+     ],
+     [
+      "05",
+      "209 Korean reviews",
+      "★4.87 from 209 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "MUNHWA A4 High-Frequency Clipboard F612-7"
+     ],
+     [
+      "Size",
+      "A4"
+     ],
+     [
+      "Material",
+      "PVC hardboard · metal wire clip"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  MUNHWA KOREAN A4 HIGH-FREQUENCY CLIPBOARD F612-7  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "WIRE CLIP",
+      "with pen holder"
+     ],
+     [
+      "02",
+      "02",
+      "PVC HARDBOARD",
+      "stiff board"
+     ],
+     [
+      "03",
+      "03",
+      "A4 SIZE",
+      "120 sheets"
+     ],
+     [
+      "04",
+      "04",
+      "MADE IN KOREA",
+      "Korean made"
+     ]
+    ],
+    "also": "MUNHWA A4 High-Frequency Clipboard F612-7 · PVC hardboard · wire clip · made in Korea.",
+    "note": "One clipboard per order. Holds up to 120 A4 sheets. Keep away from fire and hot surfaces."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  MUNHWA KOREAN A4 HIGH-FREQUENCY CLIPBOARD F612-7  ·  CLOSE-UP",
+    "stats": [
+     [
+      "A4",
+      "paper size"
+     ],
+     [
+      "120",
+      "sheets"
+     ],
+     [
+      "209",
+      "Korean reviews"
+     ]
+    ],
+    "stats_note": "Size, material and capacity from the maker's product info; review count and rating from the Korean listing (2026-12-31).",
+    "where": "On a desk, at a site, on a delivery round or in a classroom.",
+    "where_line2": "Flat A4 size — slides into a document bag or briefcase."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  MUNHWA KOREAN A4 HIGH-FREQUENCY CLIPBOARD F612-7  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Clip your sheets",
+      "Lift the wire clip and slide up to 120 A4 sheets under it."
+     ],
+     [
+      "STEP 2",
+      "Put your pen",
+      "Clip your pen into the pen holder in the middle of the clip."
+     ],
+     [
+      "STEP 3",
+      "Write anywhere",
+      "Hold the board on your arm and write standing or sitting."
+     ]
+    ],
+    "tips": [
+     "Wipe the PVC cover with a damp cloth.",
+     "Do not bend the board or the wire clip sharply.",
+     "Keep away from fire and hot surfaces."
+    ],
+    "when": "Office forms · site notes · study sheets · menus · checklists.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  MUNHWA KOREAN A4 HIGH-FREQUENCY CLIPBOARD F612-7  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "MUNHWA A4 High-Frequency Clipboard F612-7"
+     ],
+     [
+      "Size",
+      "A4"
+     ],
+     [
+      "Material",
+      "PVC hardboard · metal wire clip"
+     ],
+     [
+      "Capacity",
+      "Up to 120 sheets"
+     ],
+     [
+      "Colour",
+      "Black"
+     ],
+     [
+      "Feature",
+      "Wire clip with pen holder"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Check that the A4 paper you use fits — the clip takes A4 paper.",
+    "storage": "Keep flat in a drawer or bag so the board does not warp.",
+    "get": "1 × MUNHWA A4 High-Frequency Clipboard F612-7 (black).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "OFFICE FORMS",
+     "SITE & DELIVERY NOTES",
+     "STUDY SHEETS",
+     "MENU & SIGN-UP BOARD",
+     "FACTORY CHECKLIST",
+     "INTERVIEW NOTES"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · OFFICE FORMS",
+      "title": "At the office",
+      "body": "Clip a form stack and write on the move.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · SITE & DELIVERY NOTES",
+      "title": "At a site",
+      "body": "Hold plans and a checklist without a table.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · STUDY SHEETS",
+      "title": "Study",
+      "body": "Clip your study sheets and revise anywhere.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · A4 CLIPBOARD — UP CLOSE",
+    "details": [
+     {
+      "head": "WIRE CLIP + PEN HOLDER",
+      "body": "A metal wire clip at the top, with a pen holder built into the clip."
+     },
+     {
+      "head": "PVC HARDBOARD",
+      "body": "A stiff board under a PVC cover — write anywhere without a desk."
+     },
+     {
+      "head": "A4 · 120 SHEETS",
+      "body": "Holds up to 120 A4 sheets under the clip."
+     }
+    ],
+    "note": "One clipboard per order. Holds up to 120 A4 sheets. Keep away from fire and hot surfaces."
+   },
+   "p09": {
+    "faq": [
+     [
+      "What size paper does it hold?",
+      "A4."
+     ],
+     [
+      "How many sheets?",
+      "Up to 120 A4 sheets."
+     ],
+     [
+      "Is there a pen holder?",
+      "Yes — a pen holder is built into the centre of the clip."
+     ],
+     [
+      "What colour is it?",
+      "Black."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · MUNHWA KOREAN A4 HIGH-FREQUENCY CLIPBOARD F612-7",
+    "why_now": [
+     "A4 · holds 120 sheets",
+     "PVC hardboard",
+     "Wire clip with pen holder",
+     "209 Korean reviews · ★4.87"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "MUNHWA",
+    "title": "Korean A4 Clipboard F612-7 | Black PVC Hardboard with Wire Clip & Pen Holder | Holds 120 Sheets | Made in Korea",
+    "desc_parts": {
+     "hook": "A4 HIGH-FREQUENCY CLIPBOARD — PVC HARDBOARD, WIRE CLIP WITH PEN HOLDER, HOLDS 120 SHEETS, MADE IN KOREA.",
+     "range": "OFFICE FORMS · SITE & DELIVERY NOTES · STUDY SHEETS · MENU & SIGN-UP BOARD — ONE A4 CLIPBOARD, MANY WAYS TO USE IT.",
+     "lead": "MUNHWA A4 High-Frequency Clipboard F612-7 is a Korean-made A4 clipboard. A hard board with a PVC cover sits under a metal wire clip, and a pen holder is built into the centre of the clip. It holds up to 120 A4 sheets for forms, checklists or study notes. 209 Korean reviews at ★4.87.",
+     "benefits": [
+      [
+       "A4 size",
+       "Holds A4 forms, checklists and study sheets."
+      ],
+      [
+       "Hard PVC board",
+       "A stiff board gives you a firm surface to write on anywhere."
+      ],
+      [
+       "Wire clip with pen holder",
+       "A metal wire clip at the top and a pen holder in the clip."
+      ],
+      [
+       "Holds 120 sheets",
+       "Clip up to 120 A4 sheets under the wire clip."
+      ],
+      [
+       "209 Korean reviews",
+       "★4.87 from 209 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Office forms",
+      "Site & delivery notes",
+      "Study sheets",
+      "Menu & sign-up board",
+      "Factory checklist",
+      "Interview notes"
+     ],
+     "also_uses": "MUNHWA A4 High-Frequency Clipboard F612-7 · PVC hardboard · wire clip · made in Korea.",
+     "getting": "1 × MUNHWA A4 High-Frequency Clipboard F612-7 (black).",
+     "how_to_use": [
+      [
+       "Clip your sheets",
+       "Lift the wire clip and slide up to 120 A4 sheets under it."
+      ],
+      [
+       "Put your pen",
+       "Clip your pen into the pen holder in the middle of the clip."
+      ],
+      [
+       "Write anywhere",
+       "Hold the board on your arm and write standing or sitting."
+      ]
+     ],
+     "when": [
+      "Office forms · site notes · study sheets · menus · checklists.",
+      "On a desk, at a site, on a delivery round or in a classroom."
+     ],
+     "specs": "1 × MUNHWA A4 High-Frequency Clipboard F612-7 · PVC hardboard · wire clip · made in Korea",
+     "care": "Check that the A4 paper you use fits — the clip takes A4 paper. Keep flat in a drawer or bag so the board does not warp.",
+     "keywords": [
+      "clipboard",
+      "a4 clipboard",
+      "writing board",
+      "copy board",
+      "office clipboard",
+      "clip file",
+      "pen holder clipboard",
+      "korean stationery",
+      "munhwa",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.16,
+    "dims_cm": {
+     "w": 32,
+     "l": 23,
+     "h": 1.5
+    },
+    "package_size_cm": {
+     "length": 23,
+     "width": 32,
+     "height": 1.5,
+     "note": "ESTIMATE for one A4 clipboard in a flat mailer — measure before shipping."
+    },
+    "target_sgd": 9.9,
+    "target_myr": 27.9,
+    "target_vnd": 191000,
+    "target_php": 429,
+    "krw_price": 10425,
+    "krw_price_formula": "SG S$9.9 × 1053 = 10425원 (reference; list price per market below)",
+    "prices": {
+     "SG": 9.9,
+     "PH": 429,
+     "MY": 27.9,
+     "VN": 191000,
+     "BR": 55.9,
+     "MX": 229
+    },
+    "net_krw": {
+     "SG": 3111,
+     "PH": 1716,
+     "MY": 2123,
+     "VN": 1944,
+     "BR": 37,
+     "MX": 703
+    },
+    "net_krw_std": {
+     "SG": 5202,
+     "PH": 4450,
+     "MY": 4428,
+     "VN": 4401,
+     "BR": 4530,
+     "MX": 4534
+    },
+    "margin_pct": {
+     "SG": 50.1,
+     "PH": 37.7,
+     "MY": 41.8,
+     "VN": 38.9,
+     "BR": 0.5,
+     "MX": 6.6
+    },
+    "margin_pct_std": {
+     "SG": 49.9,
+     "PH": 49.9,
+     "MY": 46.5,
+     "VN": 44.3,
+     "BR": 31.2,
+     "MX": 26.0
+    },
+    "tier": "bait",
+    "bait_discount": {
+     "SG": 5.9,
+     "PH": 219,
+     "MY": 14.9,
+     "VN": 96000,
+     "BR": 28.9,
+     "MX": 139
+    },
+    "bait_discount_pct": {
+     "SG": 40.4,
+     "PH": 49.0,
+     "MY": 46.6,
+     "VN": 49.7,
+     "BR": 48.3,
+     "MX": 39.3
+    },
+    "bait_scheme": {
+     "SG": "1번(50%상한)",
+     "PH": "1번(50%상한)",
+     "MY": "1번(50%상한)",
+     "VN": "1번(50%상한)",
+     "BR": "1번",
+     "MX": "1번"
+    },
+    "addon_sub_price": {},
+    "net_krw_std_after_addon5": {},
+    "cogs_krw": 780,
+    "billed_g": 190,
+    "vol_g": 184,
+    "category": "Stationery > School & Office Equipment > Writing Boards & Board Stands",
+    "category_id": 101343,
+    "parent_sku": "EBT-B93-03-KR-MHW-F6127",
+    "specs": {
+     "product": "MUNHWA A4 High-Frequency Clipboard F612-7",
+     "size": "A4",
+     "material": "PVC hardboard · metal wire clip",
+     "capacity": "Up to 120 sheets",
+     "colour": "Black",
+     "feature": "Wire clip with pen holder",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "clipboard",
+     "a4 clipboard",
+     "writing board",
+     "copy board",
+     "office clipboard",
+     "clip file",
+     "pen holder clipboard",
+     "korean stationery",
+     "munhwa",
+     "made in korea"
+    ],
+    "sourcing_note": "문화산업 문화 A4 고주파 클립보드 상철 F612-7 1개 · 780원 · 리뷰 209 · ★4.87 (2026-12-31)",
+    "notes": "문화산업 · 대한민국 제조 · A4 고주파 클립보드 F612-7 · PVC · 펜꽂이 실용신안 · 120매 · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 780원, 209 reviews, ★4.87; Office Depot / Ownerclan: 제조사 문화산업, 원산지 대한민국, A4, 120매, 펜꽂이(실용신안).",
+    "bestseller_rank": "문화산업 문화 A4 고주파 클립보드 상철 F612-7 1개 · 780원 · 리뷰 209 · ★4.87 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "A4 · 120 SHEETS · PEN HOLDER"
+   }
+  },
+  {
+   "folder": "04_flaito_silicone_finger_bookmark",
+   "slug": "flaito_silicone_finger_bookmark",
+   "brand": "FLAITO",
+   "mode": "living",
+   "palette": [
+    [
+     248,
+     244,
+     238
+    ],
+    [
+     40,
+     62,
+     108
+    ],
+    [
+     255,
+     253,
+     250
+    ],
+    [
+     232,
+     220,
+     204
+    ]
+   ],
+   "assets_dir": "/workspace/work/b93_build/assets_flaito_silicone_finger_bookmark",
+   "footer": "MADE IN KOREA  ·  SILICONE BOOKMARK  ·  5 COLOURS",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "SILICONE FINGER BOOKMARK · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "SOFT SILICONE · 5 COLOURS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "1 PC · SOFT SILICONE · KOREAN SILICONE BOOKMARK · M…",
+     "headline": "A soft silicone bookmark shaped like a little hand — it holds your page open.",
+     "sub": "FLAITO Silicone Finger Bookmark is a Korean-made page marker in soft silicone. The hand-shaped tip rests on the page, and the soft flat tail slips in between the pages so the marker stays put. Open the book at the hand to pick up where you stopped. Five colours, light and flexible. 231 Korean reviews at ★4.84.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · SOFT SILICONE · HAND-SHAPED PAGE…",
+     "headline": "What makes this silicone finger bookmark different.",
+     "sub": "Made in Korea · soft silicone · hand-shaped page marker · 5 colours · light and flexible · 231 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN SILICONE BOOKMARK · 1 PC · SOFT SILICONE · R…",
+     "headline": "See the real silicone finger bookmark.",
+     "sub": "Real product photos of the silicone finger bookmark — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "READING · STUDY · BOOK · 1 PC · SOFT SILICONE",
+     "headline": "Three easy steps with the silicone finger bookmark.",
+     "sub": "Reading · studying · book clubs · gifting.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "1 PC · SOFT SILICONE · MADE IN KOREA",
+     "headline": "Silicone Finger Bookmark — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 1 PC · SOFT SILICONE",
+     "headline": "One silicone finger bookmark, many ways to use it.",
+     "sub": "READING · STUDY & TEXTBOOKS · BOOK CLUB · PLANNER & DIARY · GIFT · COOKBOOKS",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "FLAITO KOREAN SILICONE FINGER BOOKMARK · 1 PC · SOF…",
+    "headline": "A soft silicone bookmark shaped like a little hand — it holds your page open.",
+    "sub": "FLAITO Silicone Finger Bookmark is a Korean-made page marker in soft silicone. The hand-shaped tip rests on the page, and the soft flat tail slips in between the pages so the marker stays put. Open the book at the hand to pick up where you stopped. Five colours, light and flexible. 231 Korean reviews at ★4.84.",
+    "chips": [
+     "MADE IN KOREA",
+     "1 pc · soft sil…",
+     "SOFT SILICONE",
+     "5 COLOURS",
+     "231 REVIEWS"
+    ],
+    "uses": [
+     "READING",
+     "STUDY & TEXTBOOKS",
+     "BOOK CLUB",
+     "PLANNER & DIARY",
+     "GIFT",
+     "COOKBOOKS"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  FLAITO KOREAN SILICONE FINGER BOOKMARK  ·  1 PC · SOFT SILICONE",
+    "big": "Silicone finger bookmark",
+    "big_sub": "Soft silicone · page marker · 5 colours · made in Korea",
+    "rows": [
+     [
+      "Soft silicone",
+      "Flexible, skin-soft silicone that will not crease or tear."
+     ],
+     [
+      "Hand-shaped marker",
+      "The little hand sits at the top of the page so you find your spot at a gl…"
+     ],
+     [
+      "Holds the page",
+      "The soft tail slips between the pages and keeps the marker in place."
+     ],
+     [
+      "5 colours",
+      "Blue, yellow, purple, green and orange."
+     ],
+     [
+      "231 Korean reviews",
+      "★4.84 from 231 buyers on the Korean listing."
+     ]
+    ],
+    "what": "FLAITO Silicone Finger Bookmark is a Korean-made page marker in soft silicone. The hand-shaped tip rests on the page, and the soft flat tail slips in between the pages so the marker stays put. Open the book at the hand to pick up where you stopped. Five colours, light and flexible. 231 Korean reviews at ★4.84. Flexible, skin-soft silicone that will not crease or tear.",
+    "what_line2": "1 × FLAITO Silicone Finger Bookmark · soft silicone · made in Korea",
+    "quote": "“FLAITO Silicone Finger Bookmark — a Korean-made soft silicone page marker that holds your place.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Place the hand at the top of the page you are on and tuck the soft tail between the pages; open the book at the hand to find your spot."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  FLAITO KOREAN SILICONE FINGER BOOKMARK",
+    "numbers": [
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "231",
+      "Korean reviews"
+     ],
+     [
+      "4.84★",
+      "average rating"
+     ],
+     [
+      "5",
+      "colours"
+     ]
+    ],
+    "numbers_note": "Colour count from the Korean listing; review count and rating from the same listing (2026-12-31).",
+    "reasons": [
+     [
+      "01",
+      "Soft silicone",
+      "Flexible, skin-soft silicone that will not crease or tear."
+     ],
+     [
+      "02",
+      "Hand-shaped marker",
+      "The little hand sits at the top of the page so you find your spot at a glance."
+     ],
+     [
+      "03",
+      "Holds the page",
+      "The soft tail slips between the pages and keeps the marker in place."
+     ],
+     [
+      "04",
+      "5 colours",
+      "Blue, yellow, purple, green and orange."
+     ],
+     [
+      "05",
+      "231 Korean reviews",
+      "★4.84 from 231 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "FLAITO Silicone Finger Bookmark"
+     ],
+     [
+      "Material",
+      "Silicone"
+     ],
+     [
+      "Quantity",
+      "1 pc"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  FLAITO KOREAN SILICONE FINGER BOOKMARK  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "SOFT SILICONE",
+      "flexible"
+     ],
+     [
+      "02",
+      "02",
+      "HAND SHAPE",
+      "page marker"
+     ],
+     [
+      "03",
+      "03",
+      "HOLDS THE PAGE",
+      "slips between pages"
+     ],
+     [
+      "04",
+      "04",
+      "5 COLOURS",
+      "blue · yellow · purple · green · orange"
+     ]
+    ],
+    "also": "FLAITO Silicone Finger Bookmark · soft silicone · made in Korea.",
+    "note": "One bookmark per order. Colour may vary by stock. Soft silicone — keep away from heat and sharp objects."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  FLAITO KOREAN SILICONE FINGER BOOKMARK  ·  CLOSE-UP",
+    "stats": [
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "231",
+      "Korean reviews"
+     ],
+     [
+      "4.84★",
+      "average rating"
+     ]
+    ],
+    "stats_note": "Colour count from the Korean listing; review count and rating from the same listing (2026-12-31).",
+    "where": "Inside a book, diary, planner or cookbook.",
+    "where_line2": "Small and light — keep one in every bag or pencil case."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  FLAITO KOREAN SILICONE FINGER BOOKMARK  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Find your page",
+      "Finish reading and keep your place on the last page."
+     ],
+     [
+      "STEP 2",
+      "Place the hand",
+      "Set the hand at the top of the page you are on."
+     ],
+     [
+      "STEP 3",
+      "Tuck the tail",
+      "Slip the soft tail between the pages — open the book at the hand next time."
+     ]
+    ],
+    "tips": [
+     "Wash with water and mild soap; air dry.",
+     "Keep away from heat and sharp objects.",
+     "Silicone may pick up a little dust — rinse before use."
+    ],
+    "when": "Reading · studying · book clubs · gifting.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  FLAITO KOREAN SILICONE FINGER BOOKMARK  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "FLAITO Silicone Finger Bookmark"
+     ],
+     [
+      "Material",
+      "Silicone"
+     ],
+     [
+      "Quantity",
+      "1 pc"
+     ],
+     [
+      "Colours",
+      "Blue · yellow · purple · green · orange"
+     ],
+     [
+      "Size",
+      "Fits standard book pages"
+     ],
+     [
+      "Care",
+      "Wash with water · air dry"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Rinse with water before first use.",
+    "storage": "Keep flat in a book or pencil case, away from heat.",
+    "get": "1 × FLAITO Silicone Finger Bookmark.",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "READING",
+     "STUDY & TEXTBOOKS",
+     "BOOK CLUB",
+     "PLANNER & DIARY",
+     "GIFT",
+     "COOKBOOKS"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · READING",
+      "title": "At home",
+      "body": "Mark your place in the novel you read at night.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · STUDY & TEXTBOOKS",
+      "title": "In class",
+      "body": "Keep your spot in a textbook or workbook.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · BOOK CLUB",
+      "title": "As a gift",
+      "body": "A small present for a friend who reads.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · SILICONE FINGER BOOKMARK — UP CLOSE",
+    "details": [
+     {
+      "head": "SOFT SILICONE",
+      "body": "Flexible silicone feels soft and will not crease like paper."
+     },
+     {
+      "head": "HAND-SHAPED TIP",
+      "body": "The little hand marks the page so you see your spot at a glance."
+     },
+     {
+      "head": "SLIPS BETWEEN PAGES",
+      "body": "The flat tail sits inside the book and keeps the marker in place."
+     }
+    ],
+    "note": "One bookmark per order. Colour may vary by stock. Soft silicone — keep away from heat and sharp objects."
+   },
+   "p09": {
+    "faq": [
+     [
+      "How many bookmarks come?",
+      "One bookmark per order."
+     ],
+     [
+      "What is it made of?",
+      "Soft silicone."
+     ],
+     [
+      "Which colours are there?",
+      "Blue, yellow, purple, green and orange — colour may vary by stock."
+     ],
+     [
+      "Where is it made?",
+      "Made in Korea."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · FLAITO KOREAN SILICONE FINGER BOOKMARK",
+    "why_now": [
+     "Soft flexible silicone",
+     "Hand-shaped page marker",
+     "5 colours",
+     "231 Korean reviews · ★4.84"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "FLAITO",
+    "title": "Korean Silicone Finger Bookmark 1pc | Soft Hand-Shaped Page Marker for Books & Study, 5 Colours | Made in Korea",
+    "desc_parts": {
+     "hook": "SILICONE FINGER BOOKMARK — A SOFT PAGE MARKER THAT HOLDS YOUR PLACE, 5 COLOURS, MADE IN KOREA, 231 KOREAN REVIEWS.",
+     "range": "READING · STUDY & TEXTBOOKS · BOOK CLUB · PLANNER & DIARY — ONE SILICONE FINGER BOOKMARK, MANY WAYS TO USE IT.",
+     "lead": "FLAITO Silicone Finger Bookmark is a Korean-made page marker in soft, flexible silicone. The little hand marks the page and the soft tail slips between the pages so it stays in place. Light enough to carry in any bag, and flexible enough to fit most books. Five colours. 231 Korean reviews at ★4.84.",
+     "benefits": [
+      [
+       "Soft silicone",
+       "Flexible, skin-soft silicone that will not crease or tear."
+      ],
+      [
+       "Hand-shaped marker",
+       "The little hand sits at the top of the page so you find your spot at a glance."
+      ],
+      [
+       "Holds the page",
+       "The soft tail slips between the pages and keeps the marker in place."
+      ],
+      [
+       "5 colours",
+       "Blue, yellow, purple, green and orange."
+      ],
+      [
+       "231 Korean reviews",
+       "★4.84 from 231 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Reading",
+      "Study & textbooks",
+      "Book club",
+      "Planner & diary",
+      "Gift",
+      "Cookbooks"
+     ],
+     "also_uses": "FLAITO Silicone Finger Bookmark · soft silicone · made in Korea.",
+     "getting": "1 × FLAITO Silicone Finger Bookmark.",
+     "how_to_use": [
+      [
+       "Find your page",
+       "Finish reading and keep your place on the last page."
+      ],
+      [
+       "Place the hand",
+       "Set the hand at the top of the page you are on."
+      ],
+      [
+       "Tuck the tail",
+       "Slip the soft tail between the pages — open the book at the hand next time."
+      ]
+     ],
+     "when": [
+      "Reading · studying · book clubs · gifting.",
+      "Inside a book, diary, planner or cookbook."
+     ],
+     "specs": "1 × FLAITO Silicone Finger Bookmark · soft silicone · made in Korea",
+     "care": "Rinse with water before first use. Keep flat in a book or pencil case, away from heat.",
+     "keywords": [
+      "bookmark",
+      "silicone bookmark",
+      "page marker",
+      "book marker",
+      "reading accessory",
+      "cute bookmark",
+      "study bookmark",
+      "korean bookmark",
+      "flaito",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.02,
+    "dims_cm": {
+     "w": 15,
+     "l": 4,
+     "h": 1
+    },
+    "package_size_cm": {
+     "length": 4,
+     "width": 15,
+     "height": 1,
+     "note": "ESTIMATE for one silicone bookmark in a small mailer — measure before shipping."
+    },
+    "target_sgd": 7.9,
+    "target_myr": 22.9,
+    "target_vnd": 169000,
+    "target_php": 369,
+    "krw_price": 8319,
+    "krw_price_formula": "SG S$7.9 × 1053 = 8319원 (reference; list price per market below)",
+    "prices": {
+     "SG": 7.9,
+     "PH": 369,
+     "MY": 22.9,
+     "VN": 169000,
+     "BR": 31.9,
+     "MX": 159
+    },
+    "net_krw": {
+     "SG": 2417,
+     "PH": 1164,
+     "MY": 1532,
+     "VN": 1353,
+     "BR": 1190,
+     "MX": 721
+    },
+    "net_krw_std": {
+     "SG": 3883,
+     "PH": 3504,
+     "MY": 3537,
+     "VN": 3524,
+     "BR": 3649,
+     "MX": 3953
+    },
+    "margin_pct": {
+     "SG": 46.8,
+     "PH": 29.6,
+     "MY": 37.8,
+     "VN": 30.6,
+     "BR": 27.1,
+     "MX": 10.6
+    },
+    "margin_pct_std": {
+     "SG": 46.7,
+     "PH": 45.6,
+     "MY": 45.3,
+     "VN": 40.1,
+     "BR": 44.0,
+     "MX": 32.6
+    },
+    "tier": "bait",
+    "bait_discount": {
+     "SG": 4.9,
+     "PH": 189,
+     "MY": 11.9,
+     "VN": 85000,
+     "BR": 16.9,
+     "MX": 89
+    },
+    "bait_discount_pct": {
+     "SG": 38.0,
+     "PH": 48.8,
+     "MY": 48.0,
+     "VN": 49.7,
+     "BR": 47.0,
+     "MX": 44.0
+    },
+    "bait_scheme": {
+     "SG": "1번(50%상한)",
+     "PH": "1번(50%상한)",
+     "MY": "1번(50%상한)",
+     "VN": "1번(50%상한)",
+     "BR": "1번(50%상한)",
+     "MX": "1번"
+    },
+    "addon_sub_price": {},
+    "net_krw_std_after_addon5": {},
+    "cogs_krw": 1600,
+    "billed_g": 20,
+    "vol_g": 10,
+    "category": "Stationery > Notebooks & Papers > Bookmarks",
+    "category_id": 101371,
+    "parent_sku": "EBT-B93-04-KR-FLT-SFBM",
+    "specs": {
+     "product": "FLAITO Silicone Finger Bookmark",
+     "material": "Silicone",
+     "quantity": "1 pc",
+     "colours": "Blue · yellow · purple · green · orange",
+     "size": "Fits standard book pages",
+     "care": "Wash with water · air dry",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "bookmark",
+     "silicone bookmark",
+     "page marker",
+     "book marker",
+     "reading accessory",
+     "cute bookmark",
+     "study bookmark",
+     "korean bookmark",
+     "flaito",
+     "made in korea"
+    ],
+    "sourcing_note": "플라이토 실리콘 책갈피 북마크 제작 만들기 · 1,600원 · 리뷰 231 · ★4.84 (2026-12-31)",
+    "notes": "플라이토(지성아이엔씨) · 대한민국 제조 · 실리콘 손가락 북마크 5색 · 1pc · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 1,600원, 231 reviews, ★4.84; W컨셉 / 29CM / LFmall: 제조사 지성아이엔씨, 제조국 대한민국, 소재 실리콘.",
+    "bestseller_rank": "플라이토 실리콘 책갈피 북마크 제작 만들기 · 1,600원 · 리뷰 231 · ★4.84 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "SOFT SILICONE · 5 COLOURS"
+   }
+  },
+  {
+   "folder": "05_tobimemory_pocket_album_264_3x5",
+   "slug": "tobimemory_pocket_album_264_3x5",
+   "brand": "TOBIMEMORY",
+   "mode": "living",
+   "palette": [
+    [
+     244,
+     242,
+     236
+    ],
+    [
+     56,
+     66,
+     52
+    ],
+    [
+     255,
+     255,
+     252
+    ],
+    [
+     222,
+     218,
+     206
+    ]
+   ],
+   "assets_dir": "/workspace/work/b93_build/assets_tobimemory_pocket_album_264_3x5",
+   "footer": "MADE IN KOREA  ·  POCKET PHOTO ALBUM  ·  264 PHOTOS",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "POCKET ALBUM 3×5 · 264 PHOTOS",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "264 PHOTOS · 3×5 INCH",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "31.4 × 29.8 CM · 264 PHOTOS · KOREAN POCKET PHOTO A…",
+     "headline": "A Korean 3x5 pocket album that holds 264 photos in one slim book.",
+     "sub": "TOBIMEMORY Korean Pocket Photo Album is a 3x5-inch pocket album made in Korea. The 31.4 × 29.8 cm album has 24 sheets and 132 pockets with a 264-photo capacity, and slip-resistant pockets keep prints in place. The plain white cover looks like a simple book on a shelf. 5,066 Korean reviews at ★4.79.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · 264-PHOTO CAPACITY · 3X5 INCH POC…",
+     "headline": "What makes this pocket photo album different.",
+     "sub": "Made in Korea · 264-photo capacity · 3x5 inch pockets · 24 sheets · slip-resistant pockets · 5,066 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN POCKET PHOTO ALBUM · 31.4 × 29.8 CM · 264 PH…",
+     "headline": "See the real pocket photo album.",
+     "sub": "Real product photos of the pocket photo album — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "FAMILY · INSTAX · TRAVEL · 31.4 × 29.8 CM · 264 PHO…",
+     "headline": "Three easy steps with the pocket photo album.",
+     "sub": "Family photos · travel prints · instax · baby photos · gifting.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "31.4 × 29.8 CM · 264 PHOTOS · MADE IN KOREA",
+     "headline": "Pocket Photo Album — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 31.4 × 29.8 CM · 264 PHOTOS",
+     "headline": "One pocket photo album, many ways to use it.",
+     "sub": "FAMILY PHOTOS · INSTAX & 3x5 PRINTS · TRAVEL PHOTOS · BABY ALBUM · IDOL PHOTOCARDS · GIFT",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "TOBIMEMORY KOREAN POCKET PHOTO ALBUM 3X5 · 31.4 × 2…",
+    "headline": "A Korean 3x5 pocket album that holds 264 photos in one slim book.",
+    "sub": "TOBIMEMORY Korean Pocket Photo Album is a 3x5-inch pocket album made in Korea. The 31.4 × 29.8 cm album has 24 sheets and 132 pockets with a 264-photo capacity, and slip-resistant pockets keep prints in place. The plain white cover looks like a simple book on a shelf. 5,066 Korean reviews at ★4.79.",
+    "chips": [
+     "MADE IN KOREA",
+     "31.4 × 29.8 cm…",
+     "264 PHOTOS",
+     "3×5 INCH POCKETS",
+     "5,066 REVIEWS"
+    ],
+    "uses": [
+     "FAMILY PHOTOS",
+     "INSTAX & 3x5 PRINTS",
+     "TRAVEL PHOTOS",
+     "BABY ALBUM",
+     "IDOL PHOTOCARDS",
+     "GIFT"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  TOBIMEMORY KOREAN POCKET PHOTO ALBUM 3X5  ·  31.4 × 29.8 CM · 264 PHOTOS",
+    "big": "Pocket photo album 3x5",
+    "big_sub": "264 photos · 24 sheets · 31.4 × 29.8 cm · made in Korea",
+    "rows": [
+     [
+      "264-photo capacity",
+      "One album holds 264 prints in 3x5-inch pockets."
+     ],
+     [
+      "3x5 inch pockets",
+      "Fits 3x5-inch prints (about 89 × 127 mm)."
+     ],
+     [
+      "24 sheets · 132 pockets",
+      "A slim 24-sheet album with 132 pockets."
+     ],
+     [
+      "Slip-resistant pockets",
+      "The pocket film holds prints so they do not slide out."
+     ],
+     [
+      "5,066 Korean reviews",
+      "★4.79 from 5,066 buyers on the Korean listing."
+     ]
+    ],
+    "what": "TOBIMEMORY Korean Pocket Photo Album is a 3x5-inch pocket album made in Korea. The 31.4 × 29.8 cm album has 24 sheets and 132 pockets with a 264-photo capacity, and slip-resistant pockets keep prints in place. The plain white cover looks like a simple book on a shelf. 5,066 Korean reviews at ★4.79. One album holds 264 prints in 3x5-inch pockets.",
+    "what_line2": "1 × TOBIMEMORY Pocket Photo Album 3x5 · 264 photos · white cover · made in Korea",
+    "quote": "“TOBIMEMORY Pocket Photo Album 3x5 — a Korean-made album that holds 264 photos in 24 sheets.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Fill the album from the first sheet to the last so the pages settle evenly; keep it flat on a shelf to avoid warping."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  TOBIMEMORY KOREAN POCKET PHOTO ALBUM 3X5",
+    "numbers": [
+     [
+      "264",
+      "photo capacity"
+     ],
+     [
+      "3×5 in",
+      "photo size"
+     ],
+     [
+      "5,066",
+      "Korean reviews"
+     ],
+     [
+      "4.79★",
+      "average rating"
+     ]
+    ],
+    "numbers_note": "Capacity, sheet count and size from the maker's product info; review count and rating from the Korean listing (2026-12-31).",
+    "reasons": [
+     [
+      "01",
+      "264-photo capacity",
+      "One album holds 264 prints in 3x5-inch pockets."
+     ],
+     [
+      "02",
+      "3x5 inch pockets",
+      "Fits 3x5-inch prints (about 89 × 127 mm)."
+     ],
+     [
+      "03",
+      "24 sheets · 132 pockets",
+      "A slim 24-sheet album with 132 pockets."
+     ],
+     [
+      "04",
+      "Slip-resistant pockets",
+      "The pocket film holds prints so they do not slide out."
+     ],
+     [
+      "05",
+      "5,066 Korean reviews",
+      "★4.79 from 5,066 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "TOBIMEMORY Pocket Photo Album 3x5"
+     ],
+     [
+      "Size",
+      "31.4 × 29.8 cm"
+     ],
+     [
+      "Sheets",
+      "24 sheets · 132 pockets"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  TOBIMEMORY KOREAN POCKET PHOTO ALBUM 3X5  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "264 PHOTOS",
+      "3x5 inch"
+     ],
+     [
+      "02",
+      "02",
+      "24 SHEETS",
+      "132 pockets"
+     ],
+     [
+      "03",
+      "03",
+      "SLIP-RESISTANT",
+      "pocket film"
+     ],
+     [
+      "04",
+      "04",
+      "WHITE COVER",
+      "plain book look"
+     ]
+    ],
+    "also": "TOBIMEMORY Pocket Photo Album 3x5 · 264 photos · 24 sheets · made in Korea.",
+    "note": "One album per order. Holds 264 photos in 3x5-inch pockets. Photos are not included."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  TOBIMEMORY KOREAN POCKET PHOTO ALBUM 3X5  ·  CLOSE-UP",
+    "stats": [
+     [
+      "264",
+      "photo capacity"
+     ],
+     [
+      "3×5 in",
+      "photo size"
+     ],
+     [
+      "5,066",
+      "Korean reviews"
+     ]
+    ],
+    "stats_note": "Capacity, sheet count and size from the maker's product info; review count and rating from the Korean listing (2026-12-31).",
+    "where": "On a bookshelf, in a drawer or on a coffee table.",
+    "where_line2": "31.4 × 29.8 cm and 2 cm thick — shelves like a large book."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  TOBIMEMORY KOREAN POCKET PHOTO ALBUM 3X5  ·  HOW TO FILL",
+    "steps": [
+     [
+      "STEP 1",
+      "Open the album",
+      "Lay the album flat on a table."
+     ],
+     [
+      "STEP 2",
+      "Slide in a photo",
+      "Push each 3x5-inch print into a pocket from the open edge."
+     ],
+     [
+      "STEP 3",
+      "Fill and close",
+      "Fill sheet by sheet, then close the album and press it flat."
+     ]
+    ],
+    "tips": [
+     "Keep the album flat and away from direct sunlight.",
+     "Wipe the cover with a dry cloth — do not use water.",
+     "Photos up to 3x5 inch (about 89 × 127 mm) fit the pockets."
+    ],
+    "when": "Family photos · travel prints · instax · baby photos · gifting.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  TOBIMEMORY KOREAN POCKET PHOTO ALBUM 3X5  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "TOBIMEMORY Pocket Photo Album 3x5"
+     ],
+     [
+      "Size",
+      "31.4 × 29.8 cm"
+     ],
+     [
+      "Sheets",
+      "24 sheets · 132 pockets"
+     ],
+     [
+      "Capacity",
+      "264 photos (3x5 inch)"
+     ],
+     [
+      "Photo size",
+      "About 89 × 127 mm"
+     ],
+     [
+      "Cover",
+      "Plain white · polypropylene"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Check your prints are 3x5 inch (about 89 × 127 mm) before filling.",
+    "storage": "Keep flat on a shelf, away from direct sunlight and damp.",
+    "get": "1 × TOBIMEMORY Pocket Photo Album 3x5 (264 photos · white cover).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "FAMILY PHOTOS",
+     "INSTAX & 3X5 PRINTS",
+     "TRAVEL PHOTOS",
+     "BABY ALBUM",
+     "IDOL PHOTOCARDS",
+     "GIFT"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · FAMILY PHOTOS",
+      "title": "Family shelf",
+      "body": "Keep a year of family prints in one album.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · INSTAX & 3x5 PRINTS",
+      "title": "After a trip",
+      "body": "Sort travel snapshots into pockets at home.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · TRAVEL PHOTOS",
+      "title": "As a gift",
+      "body": "Give a new album with a few prints inside.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · POCKET PHOTO ALBUM — UP CLOSE",
+    "details": [
+     {
+      "head": "264-PHOTO CAPACITY",
+      "body": "A high-capacity album in a slim 31.4 × 29.8 cm book."
+     },
+     {
+      "head": "3×5 INCH POCKETS",
+      "body": "Fits 3x5-inch prints — about 89 × 127 mm."
+     },
+     {
+      "head": "SLIP-RESISTANT FILM",
+      "body": "Pocket film holds prints in place so they do not slide out."
+     }
+    ],
+    "note": "One album per order. Holds 264 photos in 3x5-inch pockets. Photos are not included."
+   },
+   "p09": {
+    "faq": [
+     [
+      "How many photos does it hold?",
+      "264 photos."
+     ],
+     [
+      "What photo size fits?",
+      "3x5 inch — about 89 × 127 mm."
+     ],
+     [
+      "How many sheets?",
+      "24 sheets (132 pockets)."
+     ],
+     [
+      "Where is it made?",
+      "Made in Korea."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · TOBIMEMORY KOREAN POCKET PHOTO ALBUM 3X5",
+    "why_now": [
+     "264-photo capacity",
+     "3x5 inch pockets · 24 sheets",
+     "Slip-resistant pockets",
+     "5,066 Korean reviews · ★4.79"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "TOBIMEMORY",
+    "title": "TOBIMEMORY Korean Pocket Photo Album 3x5 | 264 Photos, 24 Sheets, White Cover, Slip-Resistant Pockets | Made in Korea",
+    "desc_parts": {
+     "hook": "POCKET PHOTO ALBUM 3×5 — 264 PHOTOS IN 24 SHEETS, SLIP-RESISTANT POCKETS, WHITE COVER, MADE IN KOREA, 5,066 KOREAN REVIEWS.",
+     "range": "FAMILY PHOTOS · INSTAX & 3x5 PRINTS · TRAVEL PHOTOS · BABY ALBUM — ONE POCKET PHOTO ALBUM, MANY WAYS TO USE IT.",
+     "lead": "TOBIMEMORY Korean Pocket Photo Album is a 3x5-inch pocket album made in Korea. The 31.4 × 29.8 cm album has 24 sheets and 132 pockets with a 264-photo capacity, and slip-resistant pockets keep prints in place. The plain white cover looks like a simple book on a shelf. 5,066 Korean reviews at ★4.79.",
+     "benefits": [
+      [
+       "264-photo capacity",
+       "One album holds 264 prints in 3x5-inch pockets."
+      ],
+      [
+       "3x5 inch pockets",
+       "Fits 3x5-inch prints (about 89 × 127 mm)."
+      ],
+      [
+       "24 sheets · 132 pockets",
+       "A slim 24-sheet album with 132 pockets."
+      ],
+      [
+       "Slip-resistant pockets",
+       "The pocket film holds prints so they do not slide out."
+      ],
+      [
+       "5,066 Korean reviews",
+       "★4.79 from 5,066 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Family photos",
+      "Instax & 3x5 prints",
+      "Travel photos",
+      "Baby album",
+      "Idol photocards",
+      "Gift"
+     ],
+     "also_uses": "TOBIMEMORY Pocket Photo Album 3x5 · 264 photos · 24 sheets · made in Korea.",
+     "getting": "1 × TOBIMEMORY Pocket Photo Album 3x5 (264 photos · white cover).",
+     "how_to_use": [
+      [
+       "Open the album",
+       "Lay the album flat on a table."
+      ],
+      [
+       "Slide in a photo",
+       "Push each 3x5-inch print into a pocket from the open edge."
+      ],
+      [
+       "Fill and close",
+       "Fill sheet by sheet, then close the album and press it flat."
+      ]
+     ],
+     "when": [
+      "Family photos · travel prints · instax · baby photos · gifting.",
+      "On a bookshelf, in a drawer or on a coffee table."
+     ],
+     "specs": "1 × TOBIMEMORY Pocket Photo Album 3x5 · 264 photos · white cover · made in Korea",
+     "care": "Check your prints are 3x5 inch (about 89 × 127 mm) before filling. Keep flat on a shelf, away from direct sunlight and damp.",
+     "keywords": [
+      "photo album",
+      "pocket album",
+      "3x5 album",
+      "instax album",
+      "photocard album",
+      "photo book",
+      "family album",
+      "korean album",
+      "tobimemory",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.35,
+    "dims_cm": {
+     "w": 31.4,
+     "l": 29.8,
+     "h": 2
+    },
+    "package_size_cm": {
+     "length": 29.8,
+     "width": 31.4,
+     "height": 2,
+     "note": "ESTIMATE for one 264-pocket album in a padded mailer — measure before shipping."
+    },
+    "target_sgd": 23.9,
+    "target_myr": 69.9,
+    "target_vnd": 465000,
+    "target_php": 1079,
+    "krw_price": 25167,
+    "krw_price_formula": "SG S$23.9 × 1053 = 25167원 (reference; list price per market below)",
+    "prices": {
+     "SG": 23.9,
+     "PH": 1079,
+     "MY": 69.9,
+     "VN": 465000,
+     "BR": 130.9,
+     "MX": 469
+    },
+    "net_krw": {
+     "SG": 5876,
+     "PH": 4570,
+     "MY": 4649,
+     "VN": 4452,
+     "BR": 5091,
+     "MX": 5433
+    },
+    "net_krw_std": {
+     "SG": 5876,
+     "PH": 4570,
+     "MY": 4649,
+     "VN": 4452,
+     "BR": 5091,
+     "MX": 5433
+    },
+    "margin_pct": {
+     "SG": 23.3,
+     "PH": 20.4,
+     "MY": 19.5,
+     "VN": 18.4,
+     "BR": 15.0,
+     "MX": 15.2
+    },
+    "margin_pct_std": {
+     "SG": 23.3,
+     "PH": 20.4,
+     "MY": 19.5,
+     "VN": 18.4,
+     "BR": 15.0,
+     "MX": 15.2
+    },
+    "tier": "main",
+    "bait_discount": {},
+    "bait_discount_pct": {},
+    "bait_scheme": {},
+    "addon_sub_price": {
+     "SG": 21.9,
+     "PH": 1019,
+     "MY": 65.9,
+     "VN": 441000,
+     "BR": 123.9,
+     "MX": 439
+    },
+    "net_krw_std_after_addon5": {
+     "SG": 4198,
+     "PH": 3569,
+     "MY": 3590,
+     "VN": 3516,
+     "BR": 3588,
+     "MX": 3543
+    },
+    "cogs_krw": 10500,
+    "billed_g": 350,
+    "vol_g": 312,
+    "category": "Hobbies & Collections > Photo Albums",
+    "category_id": 100743,
+    "parent_sku": "EBT-B93-05-KR-TBM-PA264",
+    "specs": {
+     "product": "TOBIMEMORY Pocket Photo Album 3x5",
+     "size": "31.4 × 29.8 cm",
+     "sheets": "24 sheets · 132 pockets",
+     "capacity": "264 photos (3x5 inch)",
+     "photo_size": "About 89 × 127 mm",
+     "cover": "Plain white · polypropylene",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "photo album",
+     "pocket album",
+     "3x5 album",
+     "instax album",
+     "photocard album",
+     "photo book",
+     "family album",
+     "korean album",
+     "tobimemory",
+     "made in korea"
+    ],
+    "sourcing_note": "국산 포켓앨범 사진 앨범 264매용 무지 3x5 무인양품 호환 포토인생 네컷 포카바인더 · 10,500원 · 리뷰 5,066 · ★4.79 (2026-12-31)",
+    "notes": "토비메모리 · 제조국 국산(서울 노원구) · 3x5 264매 무지 포켓앨범 · 31.4×29.8cm · 24매 132포켓 · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 10,500원, 5,066 reviews, ★4.79; G마켓 고시 제조국 국산, 원산지 서울 노원구, 제조자 토비메모리; Enuri 31.4×29.8 cm, 24매, 264칸, 3×5.",
+    "bestseller_rank": "국산 포켓앨범 사진 앨범 264매용 무지 3x5 무인양품 호환 포토인생 네컷 포카바인더 · 10,500원 · 리뷰 5,066 · ★4.79 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "264 PHOTOS · 3×5 INCH"
+   }
+  },
+  {
+   "folder": "06_sysmax_wood_reading_stand_small",
+   "slug": "sysmax_wood_reading_stand_small",
+   "brand": "SYSMAX",
+   "mode": "tool",
+   "palette": [
+    [
+     242,
+     238,
+     230
+    ],
+    [
+     72,
+     52,
+     36
+    ],
+    [
+     255,
+     253,
+     248
+    ],
+    [
+     224,
+     210,
+     190
+    ]
+   ],
+   "assets_dir": "/workspace/work/b93_build/assets_sysmax_wood_reading_stand_small",
+   "footer": "MADE IN KOREA  ·  WOOD READING STAND  ·  FOLDABLE",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "WOOD READING STAND · SMALL · 30.2×21.3 CM",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "MDF WOOD · FOLDABLE · 2 CLIPS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "30.2 × 21.3 × 4.2 CM · KOREAN WOOD READING STAND ·…",
+     "headline": "A foldable Korean wood reading stand that lifts your book to eye level.",
+     "sub": "SYSMAX Wood Reading Stand Small (280190) is a Korean-made folding book stand in wood-grain MDF. A plastic base clicks through several angles, and two page clips hold the pages open while you read or type. Folded, it measures 30.2 × 21.3 × 4.2 cm, so it slips into a bag or a drawer. 954 Korean reviews at ★4.82.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · WOOD-GRAIN MDF BOARD · FOLDABLE ·…",
+     "headline": "What makes this wood reading stand different.",
+     "sub": "Made in Korea · wood-grain MDF board · foldable · angle-adjustable base · 2 page clips · 954 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN WOOD READING STAND · 30.2 × 21.3 × 4.2 CM ·…",
+     "headline": "See the real wood reading stand.",
+     "sub": "Real product photos of the wood reading stand — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "READING · STUDY · COOKBOOKS · 30.2 × 21.3 × 4.2 CM",
+     "headline": "Three easy steps with the wood reading stand.",
+     "sub": "Reading · studying · recipes · working from a book.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "30.2 × 21.3 × 4.2 CM · MADE IN KOREA",
+     "headline": "Wood Reading Stand — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 30.2 × 21.3 × 4.2 CM",
+     "headline": "One wood reading stand, many ways to use it.",
+     "sub": "READING · STUDY & TEXTBOOKS · COOKBOOKS · TABLET & PHONE STAND · OFFICE DESK · KIDS' STUDY",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "SYSMAX KOREAN WOOD READING STAND SMALL 280190 · 30.…",
+    "headline": "A foldable Korean wood reading stand that lifts your book to eye level.",
+    "sub": "SYSMAX Wood Reading Stand Small (280190) is a Korean-made folding book stand in wood-grain MDF. A plastic base clicks through several angles, and two page clips hold the pages open while you read or type. Folded, it measures 30.2 × 21.3 × 4.2 cm, so it slips into a bag or a drawer. 954 Korean reviews at ★4.82.",
+    "chips": [
+     "MADE IN KOREA",
+     "30.2 × 21.3 × 4…",
+     "MDF WOOD BOARD",
+     "ANGLE ADJUSTABLE",
+     "954 REVIEWS"
+    ],
+    "uses": [
+     "READING",
+     "STUDY & TEXTBOOKS",
+     "COOKBOOKS",
+     "TABLET & PHONE STAND",
+     "OFFICE DESK",
+     "KIDS' STUDY"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  SYSMAX KOREAN WOOD READING STAND SMALL 280190  ·  30.2 × 21.3 × 4.2 CM",
+    "big": "Wood reading stand",
+    "big_sub": "Wood-grain MDF · foldable · angle-adjustable · made in Korea",
+    "rows": [
+     [
+      "Wood-grain MDF board",
+      "A rigid MDF board with a warm wood-grain finish."
+     ],
+     [
+      "Angle-adjustable base",
+      "The plastic base clicks through several viewing angles."
+     ],
+     [
+      "2 page clips",
+      "Two clips hold the open pages flat while you read or type."
+     ],
+     [
+      "Folds flat to 4.2 cm",
+      "Folds down to 30.2 × 21.3 × 4.2 cm for a bag or drawer."
+     ],
+     [
+      "954 Korean reviews",
+      "★4.82 from 954 buyers on the Korean listing."
+     ]
+    ],
+    "what": "SYSMAX Wood Reading Stand Small (280190) is a Korean-made folding book stand in wood-grain MDF. A plastic base clicks through several angles, and two page clips hold the pages open while you read or type. Folded, it measures 30.2 × 21.3 × 4.2 cm, so it slips into a bag or a drawer. 954 Korean reviews at ★4.82. A rigid MDF board with a warm wood-grain finish.",
+    "what_line2": "1 × SYSMAX Wood Reading Stand Small (280190) · MDF wood board · foldable · made in Korea",
+    "quote": "“SYSMAX Wood Reading Stand Small (280190) — a Korean-made folding book stand with an adjustable base and page clips.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Open the stand on a flat desk, click the base to the angle that suits your seat, then slide the two page clips onto the open pages."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  SYSMAX KOREAN WOOD READING STAND SMALL 280190",
+    "numbers": [
+     [
+      "30.2×21.3 cm",
+      "board size"
+     ],
+     [
+      "4.2 cm",
+      "folded height"
+     ],
+     [
+      "954",
+      "Korean reviews"
+     ],
+     [
+      "4.82★",
+      "average rating"
+     ]
+    ],
+    "numbers_note": "Size and material from the maker's product info; review count and rating from the Korean listing (2026-12-31).",
+    "reasons": [
+     [
+      "01",
+      "Wood-grain MDF board",
+      "A rigid MDF board with a warm wood-grain finish."
+     ],
+     [
+      "02",
+      "Angle-adjustable base",
+      "The plastic base clicks through several viewing angles."
+     ],
+     [
+      "03",
+      "2 page clips",
+      "Two clips hold the open pages flat while you read or type."
+     ],
+     [
+      "04",
+      "Folds flat to 4.2 cm",
+      "Folds down to 30.2 × 21.3 × 4.2 cm for a bag or drawer."
+     ],
+     [
+      "05",
+      "954 Korean reviews",
+      "★4.82 from 954 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "SYSMAX Wood Reading Stand Small (280190)"
+     ],
+     [
+      "Size",
+      "30.2 × 21.3 × 4.2 cm"
+     ],
+     [
+      "Material",
+      "MDF wood board · plastic base"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  SYSMAX KOREAN WOOD READING STAND SMALL 280190  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "MDF WOOD BOARD",
+      "wood grain"
+     ],
+     [
+      "02",
+      "02",
+      "ADJUSTABLE BASE",
+      "clicks to angles"
+     ],
+     [
+      "03",
+      "03",
+      "2 PAGE CLIPS",
+      "holds pages flat"
+     ],
+     [
+      "04",
+      "04",
+      "FOLDS FLAT",
+      "4.2 cm thick"
+     ]
+    ],
+    "also": "SYSMAX Wood Reading Stand Small (280190) · MDF · foldable · made in Korea.",
+    "note": "One reading stand per order. Book not included. Wipe with a dry cloth; keep away from water and heat."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  SYSMAX KOREAN WOOD READING STAND SMALL 280190  ·  CLOSE-UP",
+    "stats": [
+     [
+      "30.2×21.3 cm",
+      "board size"
+     ],
+     [
+      "4.2 cm",
+      "folded height"
+     ],
+     [
+      "954",
+      "Korean reviews"
+     ]
+    ],
+    "stats_note": "Size and material from the maker's product info; review count and rating from the Korean listing (2026-12-31).",
+    "where": "On a desk, study table or kitchen counter.",
+    "where_line2": "Folded size 30.2 × 21.3 × 4.2 cm — stores in a drawer or bag."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  SYSMAX KOREAN WOOD READING STAND SMALL 280190  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Open the stand",
+      "Unfold the board and set it on a flat desk."
+     ],
+     [
+      "STEP 2",
+      "Set the angle",
+      "Raise the board and click the base to the angle you like."
+     ],
+     [
+      "STEP 3",
+      "Clip the pages",
+      "Slide the two page clips onto the open pages to keep them flat."
+     ]
+    ],
+    "tips": [
+     "Wipe with a dry cloth; keep away from water and heat.",
+     "Do not drop the wooden board — the corners can chip.",
+     "Check the board size fits your book before buying."
+    ],
+    "when": "Reading · studying · recipes · working from a book.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  SYSMAX KOREAN WOOD READING STAND SMALL 280190  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "SYSMAX Wood Reading Stand Small (280190)"
+     ],
+     [
+      "Size",
+      "30.2 × 21.3 × 4.2 cm"
+     ],
+     [
+      "Material",
+      "MDF wood board · plastic base"
+     ],
+     [
+      "Feature",
+      "Foldable · angle adjustable · 2 page clips"
+     ],
+     [
+      "Colour",
+      "White wood grain"
+     ],
+     [
+      "Use",
+      "Books, paperbacks, tablets"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Set it on a flat surface and check the angle before placing your book.",
+    "storage": "Fold flat and keep in a dry place, away from heat and water.",
+    "get": "1 × SYSMAX Wood Reading Stand Small (280190).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "READING",
+     "STUDY & TEXTBOOKS",
+     "COOKBOOKS",
+     "TABLET & PHONE STAND",
+     "OFFICE DESK",
+     "KIDS' STUDY"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · READING",
+      "title": "At your desk",
+      "body": "Raise a textbook to eye level while you study.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · STUDY & TEXTBOOKS",
+      "title": "In the kitchen",
+      "body": "Prop up a recipe book while cooking.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · COOKBOOKS",
+      "title": "On the sofa",
+      "body": "Hold a paperback steady while you read.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · WOOD READING STAND — UP CLOSE",
+    "details": [
+     {
+      "head": "WOOD-GRAIN MDF",
+      "body": "A rigid MDF board with a warm wood-grain finish."
+     },
+     {
+      "head": "CLICK-TO-ANGLE BASE",
+      "body": "The base clicks through several angles for your seat and desk."
+     },
+     {
+      "head": "TWO PAGE CLIPS",
+      "body": "Two clips hold the pages open while you read or type."
+     }
+    ],
+    "note": "One reading stand per order. Book not included. Wipe with a dry cloth; keep away from water and heat."
+   },
+   "p09": {
+    "faq": [
+     [
+      "What size book fits?",
+      "Paperbacks and small books — the board is 30.2 × 21.3 cm."
+     ],
+     [
+      "Does it fold?",
+      "Yes — it folds to 30.2 × 21.3 × 4.2 cm."
+     ],
+     [
+      "Can I adjust the angle?",
+      "Yes — the base clicks through several angles."
+     ],
+     [
+      "Where is it made?",
+      "Made in Korea."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · SYSMAX KOREAN WOOD READING STAND SMALL 280190",
+    "why_now": [
+     "Wood-grain MDF board",
+     "Angle-adjustable base + 2 page clips",
+     "Folds flat to 4.2 cm",
+     "954 Korean reviews · ★4.82"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "SYSMAX",
+    "title": "SYSMAX Korean Wood Reading Stand Small 280190 | Foldable Angle-Adjustable Book Stand with Page Clips | Made in Korea",
+    "desc_parts": {
+     "hook": "WOOD READING STAND — FOLDABLE, ANGLE-ADJUSTABLE, 2 PAGE CLIPS, 30.2 × 21.3 CM, MADE IN KOREA, 954 KOREAN REVIEWS.",
+     "range": "READING · STUDY & TEXTBOOKS · COOKBOOKS · TABLET & PHONE STAND — ONE WOOD READING STAND, MANY WAYS TO USE IT.",
+     "lead": "SYSMAX Wood Reading Stand Small (280190) is a Korean-made folding book stand in wood-grain MDF. A plastic base clicks through several angles, and two page clips hold the pages open while you read or type. Folded, it measures 30.2 × 21.3 × 4.2 cm and slides into a bag. 954 Korean reviews at ★4.82.",
+     "benefits": [
+      [
+       "Wood-grain MDF board",
+       "A rigid MDF board with a warm wood-grain finish."
+      ],
+      [
+       "Angle-adjustable base",
+       "The plastic base clicks through several viewing angles."
+      ],
+      [
+       "2 page clips",
+       "Two clips hold the open pages flat while you read or type."
+      ],
+      [
+       "Folds flat to 4.2 cm",
+       "Folds down to 30.2 × 21.3 × 4.2 cm for a bag or drawer."
+      ],
+      [
+       "954 Korean reviews",
+       "★4.82 from 954 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Reading",
+      "Study & textbooks",
+      "Cookbooks",
+      "Tablet & phone stand",
+      "Office desk",
+      "Kids' study"
+     ],
+     "also_uses": "SYSMAX Wood Reading Stand Small (280190) · MDF · foldable · made in Korea.",
+     "getting": "1 × SYSMAX Wood Reading Stand Small (280190).",
+     "how_to_use": [
+      [
+       "Open the stand",
+       "Unfold the board and set it on a flat desk."
+      ],
+      [
+       "Set the angle",
+       "Raise the board and click the base to the angle you like."
+      ],
+      [
+       "Clip the pages",
+       "Slide the two page clips onto the open pages to keep them flat."
+      ]
+     ],
+     "when": [
+      "Reading · studying · recipes · working from a book.",
+      "On a desk, study table or kitchen counter."
+     ],
+     "specs": "1 × SYSMAX Wood Reading Stand Small (280190) · MDF wood board · foldable · made in Korea",
+     "care": "Set it on a flat surface and check the angle before placing your book. Fold flat and keep in a dry place, away from heat and water.",
+     "keywords": [
+      "reading stand",
+      "book stand",
+      "book holder",
+      "desk book stand",
+      "foldable reading stand",
+      "study book stand",
+      "cookbook stand",
+      "korean book stand",
+      "sysmax",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.4,
+    "dims_cm": {
+     "w": 30.2,
+     "l": 21.3,
+     "h": 4.2
+    },
+    "package_size_cm": {
+     "length": 21.3,
+     "width": 30.2,
+     "height": 4.2,
+     "note": "ESTIMATE for one folded wood reading stand in a padded box — measure before shipping."
+    },
+    "target_sgd": 30.9,
+    "target_myr": 93.9,
+    "target_vnd": 623000,
+    "target_php": 1449,
+    "krw_price": 32538,
+    "krw_price_formula": "SG S$30.9 × 1053 = 32538원 (reference; list price per market below)",
+    "prices": {
+     "SG": 30.9,
+     "PH": 1449,
+     "MY": 93.9,
+     "VN": 623000,
+     "BR": 175.9,
+     "MX": 599
+    },
+    "net_krw": {
+     "SG": 5620,
+     "PH": 4852,
+     "MY": 4993,
+     "VN": 4784,
+     "BR": 5550,
+     "MX": 5905
+    },
+    "net_krw_std": {
+     "SG": 5620,
+     "PH": 4852,
+     "MY": 4993,
+     "VN": 4784,
+     "BR": 5550,
+     "MX": 5905
+    },
+    "margin_pct": {
+     "SG": 17.3,
+     "PH": 16.1,
+     "MY": 15.6,
+     "VN": 14.8,
+     "BR": 12.1,
+     "MX": 12.9
+    },
+    "margin_pct_std": {
+     "SG": 17.3,
+     "PH": 16.1,
+     "MY": 15.6,
+     "VN": 14.8,
+     "BR": 12.1,
+     "MX": 12.9
+    },
+    "tier": "main",
+    "bait_discount": {},
+    "bait_discount_pct": {},
+    "bait_scheme": {},
+    "addon_sub_price": {
+     "SG": 28.9,
+     "PH": 1369,
+     "MY": 88.9,
+     "VN": 591000,
+     "BR": 166.9,
+     "MX": 569
+    },
+    "net_krw_std_after_addon5": {
+     "SG": 3943,
+     "PH": 3519,
+     "MY": 3670,
+     "VN": 3536,
+     "BR": 3618,
+     "MX": 4016
+    },
+    "cogs_krw": 15700,
+    "billed_g": 460,
+    "vol_g": 450,
+    "category": "Home & Living > Home Organizers > Desk Organizers",
+    "category_id": 101258,
+    "parent_sku": "EBT-B93-06-KR-SMX-280190",
+    "specs": {
+     "product": "SYSMAX Wood Reading Stand Small (280190)",
+     "size": "30.2 × 21.3 × 4.2 cm",
+     "material": "MDF wood board · plastic base",
+     "feature": "Foldable · angle adjustable · 2 page clips",
+     "colour": "White wood grain",
+     "use": "Books, paperbacks, tablets",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "reading stand",
+     "book stand",
+     "book holder",
+     "desk book stand",
+     "foldable reading stand",
+     "study book stand",
+     "cookbook stand",
+     "korean book stand",
+     "sysmax",
+     "made in korea"
+    ],
+    "sourcing_note": "시스맥스 국산 나무독서대 소형 각도조절 휴대용 · 15,700원 · 리뷰 954 · ★4.82 (2026-12-31)",
+    "notes": "시스맥스(리템) · 국산(경기 양주) · 나무독서대 소 280190 · 302×213×42mm · MDF 외 · 무게 추정.",
+    "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 15,700원, 954 reviews, ★4.82; Office Depot 원산지 대한민국; Ownerclan 원산지 국내 경기 양주시; Enuri 30.2×21.3×4.2 cm, 목재(MDF 외).",
+    "bestseller_rank": "시스맥스 국산 나무독서대 소형 각도조절 휴대용 · 15,700원 · 리뷰 954 · ★4.82 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "MDF WOOD · FOLDABLE · 2 CLIPS"
+   }
+  },
+  {
+   "folder": "07_lucalab_2027_mmm_mini_desk_calendar",
+   "slug": "lucalab_2027_mmm_mini_desk_calendar",
+   "brand": "LUCALAB",
+   "mode": "living",
+   "palette": [
+    [
+     242,
+     244,
+     248
+    ],
+    [
+     32,
+     44,
+     92
+    ],
+    [
+     252,
+     253,
+     255
+    ],
+    [
+     214,
+     220,
+     236
+    ]
+   ],
+   "assets_dir": "/workspace/work/b93_build/assets_lucalab_2027_mmm_mini_desk_calendar",
+   "footer": "MADE IN KOREA  ·  2027 DESK CALENDAR  ·  MINI",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "2027 MMM MINI DESK CALENDAR · 100×155 MM",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "2027 · 100×155 MM · 30 PAGES",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "100 × 155 MM · 30 PAGES · KOREAN 2027 DESK CALENDAR…",
+     "headline": "A 2027 mini desk calendar in clean Korean design — it stands on your desk.",
+     "sub": "LUCALAB 2027 MMM Mini Desk Calendar is a Korean-made spiral desk calendar for January to December 2027. Each monthly page pairs a bold date grid with a memo section, so you can circle deadlines and jot notes beside the month. At 100 × 155 mm and 30 pages, it fits beside a monitor or on a study desk. 60 Korean reviews at ★4.9.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · 2027 JANUARY–DECEMBER · 100 × 155…",
+     "headline": "What makes this 2027 mini desk calendar different.",
+     "sub": "Made in Korea · 2027 January–December · 100 × 155 mm · 30 pages · spiral standing desk calendar · 60 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN 2027 DESK CALENDAR · 100 × 155 MM · 30 PAGES…",
+     "headline": "See the real 2027 mini desk calendar.",
+     "sub": "Real product photos of the 2027 mini desk calendar — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "DESK · STUDY · OFFICE · 100 × 155 MM · 30 PAGES",
+     "headline": "Three easy steps with the 2027 mini desk calendar.",
+     "sub": "Daily planning · study schedule · office deadlines · gifting.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "100 × 155 MM · 30 PAGES · MADE IN KOREA",
+     "headline": "2027 Mini Desk Calendar — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 100 × 155 MM · 30 PAGES",
+     "headline": "One 2027 mini desk calendar, many ways to use it.",
+     "sub": "DESK PLANNING · STUDY SCHEDULE · OFFICE DEADLINES · HABIT TRACKING · DESK DISPLAY · GIFT",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "LUCALAB 2027 MMM MINI DESK CALENDAR · 100 × 155 MM…",
+    "headline": "A 2027 mini desk calendar in clean Korean design — it stands on your desk.",
+    "sub": "LUCALAB 2027 MMM Mini Desk Calendar is a Korean-made spiral desk calendar for January to December 2027. Each monthly page pairs a bold date grid with a memo section, so you can circle deadlines and jot notes beside the month. At 100 × 155 mm and 30 pages, it fits beside a monitor or on a study desk. 60 Korean reviews at ★4.9.",
+    "chips": [
+     "MADE IN KOREA",
+     "100 × 155 mm ·…",
+     "YEAR 2027",
+     "100 × 155 MM",
+     "60 REVIEWS"
+    ],
+    "uses": [
+     "DESK PLANNING",
+     "STUDY SCHEDULE",
+     "OFFICE DEADLINES",
+     "HABIT TRACKING",
+     "DESK DISPLAY",
+     "GIFT"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  LUCALAB 2027 MMM MINI DESK CALENDAR  ·  100 × 155 MM · 30 PAGES",
+    "big": "2027 MMM mini calendar",
+    "big_sub": "Jan–Dec 2027 · 100 × 155 mm · 30 pages · made in Korea",
+    "rows": [
+     [
+      "2027 January–December",
+      "All twelve months of 2027 in one slim desk calendar."
+     ],
+     [
+      "Monthly grid + memo space",
+      "A bold date grid with a note area beside each month."
+     ],
+     [
+      "100 × 155 mm mini size",
+      "Small enough to sit beside a monitor or keyboard."
+     ],
+     [
+      "Spiral standing binding",
+      "The spiral binding lets the calendar stand upright on a desk."
+     ],
+     [
+      "60 Korean reviews",
+      "★4.9 from 60 buyers on the Korean listing."
+     ]
+    ],
+    "what": "LUCALAB 2027 MMM Mini Desk Calendar is a Korean-made spiral desk calendar for January to December 2027. Each monthly page pairs a bold date grid with a memo section, so you can circle deadlines and jot notes beside the month. At 100 × 155 mm and 30 pages, it fits beside a monitor or on a study desk. 60 Korean reviews at ★4.9. All twelve months of 2027 in one slim desk calendar.",
+    "what_line2": "1 × LUCALAB 2027 MMM Mini Desk Calendar · Jan–Dec 2027 · 100 × 155 mm · made in Korea",
+    "quote": "“LUCALAB 2027 MMM Mini Desk Calendar — a Korean-made 2027 desk calendar with monthly grids and memo space.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Fold the back page out so the calendar stands on your desk, then circle deadlines and write notes in the memo space each month."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  LUCALAB 2027 MMM MINI DESK CALENDAR",
+    "numbers": [
+     [
+      "2027",
+      "Jan–Dec"
+     ],
+     [
+      "100×155 mm",
+      "page size"
+     ],
+     [
+      "30",
+      "pages"
+     ],
+     [
+      "4.9★",
+      "60 reviews"
+     ]
+    ],
+    "numbers_note": "Year, size and page count from the maker's product info; review count and rating from the Korean listing (2026-12-31).",
+    "reasons": [
+     [
+      "01",
+      "2027 January–December",
+      "All twelve months of 2027 in one slim desk calendar."
+     ],
+     [
+      "02",
+      "Monthly grid + memo space",
+      "A bold date grid with a note area beside each month."
+     ],
+     [
+      "03",
+      "100 × 155 mm mini size",
+      "Small enough to sit beside a monitor or keyboard."
+     ],
+     [
+      "04",
+      "Spiral standing binding",
+      "The spiral binding lets the calendar stand upright on a desk."
+     ],
+     [
+      "05",
+      "60 Korean reviews",
+      "★4.9 from 60 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "LUCALAB 2027 MMM Mini Desk Calendar"
+     ],
+     [
+      "Year",
+      "2027 (January–December)"
+     ],
+     [
+      "Size",
+      "100 × 155 mm"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  LUCALAB 2027 MMM MINI DESK CALENDAR  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "YEAR 2027",
+      "Jan–Dec"
+     ],
+     [
+      "02",
+      "02",
+      "MONTHLY GRID",
+      "bold dates"
+     ],
+     [
+      "03",
+      "03",
+      "MEMO SPACE",
+      "notes & to-dos"
+     ],
+     [
+      "04",
+      "04",
+      "SPIRAL STAND",
+      "100 × 155 mm"
+     ]
+    ],
+    "also": "LUCALAB 2027 MMM Mini Desk Calendar · 100 × 155 mm · 30 pages · made in Korea.",
+    "note": "One calendar per order. 2027 (January–December). Keep away from water and direct sunlight."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  LUCALAB 2027 MMM MINI DESK CALENDAR  ·  CLOSE-UP",
+    "stats": [
+     [
+      "2027",
+      "Jan–Dec"
+     ],
+     [
+      "100×155 mm",
+      "page size"
+     ],
+     [
+      "30",
+      "pages"
+     ]
+    ],
+    "stats_note": "Year, size and page count from the maker's product info; review count and rating from the Korean listing (2026-12-31).",
+    "where": "On a desk, study table, bedside table or shop counter.",
+    "where_line2": "100 × 155 mm — fits beside a monitor, keyboard or lamp."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  LUCALAB 2027 MMM MINI DESK CALENDAR  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Open the stand",
+      "Fold the back page out so the calendar stands on your desk."
+     ],
+     [
+      "STEP 2",
+      "Mark the month",
+      "Circle deadlines and write notes in the memo space."
+     ],
+     [
+      "STEP 3",
+      "Flip the page",
+      "Turn to the next month on the spiral binding."
+     ]
+    ],
+    "tips": [
+     "Keep away from water and direct sunlight.",
+     "Write with a pencil or ballpoint pen to avoid ink bleed.",
+     "Recycle the paper pages after the year ends."
+    ],
+    "when": "Daily planning · study schedule · office deadlines · gifting.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  LUCALAB 2027 MMM MINI DESK CALENDAR  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "LUCALAB 2027 MMM Mini Desk Calendar"
+     ],
+     [
+      "Year",
+      "2027 (January–December)"
+     ],
+     [
+      "Size",
+      "100 × 155 mm"
+     ],
+     [
+      "Pages",
+      "30 pages"
+     ],
+     [
+      "Material",
+      "Paper · spiral binding"
+     ],
+     [
+      "Style",
+      "Mini desk calendar with memo space"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Open the stand and check the month pages are in order for 2027.",
+    "storage": "Keep flat in a drawer after the year ends, or recycle the pages.",
+    "get": "1 × LUCALAB 2027 MMM Mini Desk Calendar (100 × 155 mm · 30 pages).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "DESK PLANNING",
+     "STUDY SCHEDULE",
+     "OFFICE DEADLINES",
+     "HABIT TRACKING",
+     "DESK DISPLAY",
+     "GIFT"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · DESK PLANNING",
+      "title": "At your desk",
+      "body": "Circle deadlines on the monthly grid and write notes beside it.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · STUDY SCHEDULE",
+      "title": "In the study corner",
+      "body": "Plan exam dates and study blocks month by month.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · OFFICE DEADLINES",
+      "title": "At the shop counter",
+      "body": "Show opening days and events to customers.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · 2027 MINI DESK CALENDAR — UP CLOSE",
+    "details": [
+     {
+      "head": "MONTHLY GRID + MEMO",
+      "body": "A bold date grid with a memo section beside each month."
+     },
+     {
+      "head": "SPIRAL STAND",
+      "body": "The spiral binding lets the calendar stand on a desk."
+     },
+     {
+      "head": "MINI 100 × 155 MM",
+      "body": "Compact size that fits beside a monitor or keyboard."
+     }
+    ],
+    "note": "One calendar per order. 2027 (January–December). Keep away from water and direct sunlight."
+   },
+   "p09": {
+    "faq": [
+     [
+      "Which year is it?",
+      "2027 — January to December."
+     ],
+     [
+      "What size is it?",
+      "100 × 155 mm, 30 pages."
+     ],
+     [
+      "Does it stand on a desk?",
+      "Yes — the spiral binding lets it stand upright."
+     ],
+     [
+      "Where is it made?",
+      "Made in Korea."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · LUCALAB 2027 MMM MINI DESK CALENDAR",
+    "why_now": [
+     "2027 January–December",
+     "Monthly grid + memo space",
+     "100 × 155 mm spiral stand",
+     "60 Korean reviews · ★4.9"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "LUCALAB",
+    "title": "LUCALAB 2027 MMM Mini Desk Calendar | Korean Spiral Standing Monthly Calendar 100x155mm, 30 Pages | Made in Korea",
+    "desc_parts": {
+     "hook": "2027 MMM MINI DESK CALENDAR — JAN–DEC 2027, 100 × 155 MM, SPIRAL STAND, MEMO SPACE, MADE IN KOREA, 60 KOREAN REVIEWS.",
+     "range": "DESK PLANNING · STUDY SCHEDULE · OFFICE DEADLINES · HABIT TRACKING — ONE 2027 MINI DESK CALENDAR, MANY WAYS TO USE IT.",
+     "lead": "LUCALAB 2027 MMM Mini Desk Calendar is a Korean-made spiral desk calendar for January to December 2027. Each monthly page pairs a bold date grid with a memo section, so you can circle deadlines and jot notes beside the month. At 100 × 155 mm and 30 pages, it fits beside a monitor or on a study desk. 60 Korean reviews at ★4.9.",
+     "benefits": [
+      [
+       "2027 January–December",
+       "All twelve months of 2027 in one slim desk calendar."
+      ],
+      [
+       "Monthly grid + memo space",
+       "A bold date grid with a note area beside each month."
+      ],
+      [
+       "100 × 155 mm mini size",
+       "Small enough to sit beside a monitor or keyboard."
+      ],
+      [
+       "Spiral standing binding",
+       "The spiral binding lets the calendar stand upright on a desk."
+      ],
+      [
+       "60 Korean reviews",
+       "★4.9 from 60 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Desk planning",
+      "Study schedule",
+      "Office deadlines",
+      "Habit tracking",
+      "Desk display",
+      "Gift"
+     ],
+     "also_uses": "LUCALAB 2027 MMM Mini Desk Calendar · 100 × 155 mm · 30 pages · made in Korea.",
+     "getting": "1 × LUCALAB 2027 MMM Mini Desk Calendar (100 × 155 mm · 30 pages).",
+     "how_to_use": [
+      [
+       "Open the stand",
+       "Fold the back page out so the calendar stands on your desk."
+      ],
+      [
+       "Mark the month",
+       "Circle deadlines and write notes in the memo space."
+      ],
+      [
+       "Flip the page",
+       "Turn to the next month on the spiral binding."
+      ]
+     ],
+     "when": [
+      "Daily planning · study schedule · office deadlines · gifting.",
+      "On a desk, study table, bedside table or shop counter."
+     ],
+     "specs": "1 × LUCALAB 2027 MMM Mini Desk Calendar · Jan–Dec 2027 · 100 × 155 mm · made in Korea",
+     "care": "Open the stand and check the month pages are in order for 2027. Keep flat in a drawer after the year ends, or recycle the pages.",
+     "keywords": [
+      "2027 calendar",
+      "desk calendar",
+      "mini calendar",
+      "standing calendar",
+      "monthly calendar",
+      "study calendar",
+      "office calendar",
+      "korean calendar",
+      "lucalab",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.12,
+    "dims_cm": {
+     "w": 16,
+     "l": 10,
+     "h": 2
+    },
+    "package_size_cm": {
+     "length": 10,
+     "width": 16,
+     "height": 2,
+     "note": "ESTIMATE for one mini desk calendar in a padded mailer — measure before shipping."
+    },
+    "target_sgd": 13.9,
+    "target_myr": 43.9,
+    "target_vnd": 295000,
+    "target_php": 679,
+    "krw_price": 14637,
+    "krw_price_formula": "SG S$13.9 × 1053 = 14637원 (reference; list price per market below)",
+    "prices": {
+     "SG": 13.9,
+     "PH": 679,
+     "MY": 43.9,
+     "VN": 295000,
+     "BR": 65.9,
+     "MX": 279
+    },
+    "net_krw": {
+     "SG": 4406,
+     "PH": 4316,
+     "MY": 4440,
+     "VN": 4117,
+     "BR": 4481,
+     "MX": 5076
+    },
+    "net_krw_std": {
+     "SG": 4406,
+     "PH": 4316,
+     "MY": 4440,
+     "VN": 4117,
+     "BR": 4481,
+     "MX": 5076
+    },
+    "margin_pct": {
+     "SG": 30.1,
+     "PH": 30.6,
+     "MY": 29.7,
+     "VN": 26.8,
+     "BR": 26.2,
+     "MX": 23.9
+    },
+    "margin_pct_std": {
+     "SG": 30.1,
+     "PH": 30.6,
+     "MY": 29.7,
+     "VN": 26.8,
+     "BR": 26.2,
+     "MX": 23.9
+    },
+    "tier": "main",
+    "bait_discount": {},
+    "bait_discount_pct": {},
+    "bait_scheme": {},
+    "addon_sub_price": {
+     "SG": 12.9,
+     "PH": 639,
+     "MY": 40.9,
+     "VN": 280000,
+     "BR": 61.9,
+     "MX": 259
+    },
+    "net_krw_std_after_addon5": {
+     "SG": 3567,
+     "PH": 3649,
+     "MY": 3646,
+     "VN": 3532,
+     "BR": 3623,
+     "MX": 3817
+    },
+    "cogs_krw": 5520,
+    "billed_g": 120,
+    "vol_g": 53,
+    "category": "Stationery > School & Office Equipment > Calendars",
+    "category_id": 101355,
+    "parent_sku": "EBT-B93-07-KR-LCL-2027MMM",
+    "specs": {
+     "product": "LUCALAB 2027 MMM Mini Desk Calendar",
+     "year": "2027 (January–December)",
+     "size": "100 × 155 mm",
+     "pages": "30 pages",
+     "material": "Paper · spiral binding",
+     "style": "Mini desk calendar with memo space",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "2027 calendar",
+     "desk calendar",
+     "mini calendar",
+     "standing calendar",
+     "monthly calendar",
+     "study calendar",
+     "office calendar",
+     "korean calendar",
+     "lucalab",
+     "made in korea"
+    ],
+    "sourcing_note": "루카랩 2027년 MMM 미니 캘린더 탁상달력 · 5,520원 · 리뷰 60 · ★4.9 (2026-12-31)",
+    "notes": "루카랩 · 제조국 한국 · 2027 MMM 미니 탁상 캘린더 100×155mm 30p · 종이 · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 5,520원, 60 reviews, ★4.9; 10x10 (텐바이텐) 필수정보: 제조국 한국, 제조자 루카랩, 종이, 100×155 mm; 29CM/Lifebook 100×135 mm 30p.",
+    "bestseller_rank": "루카랩 2027년 MMM 미니 캘린더 탁상달력 · 5,520원 · 리뷰 60 · ★4.9 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "2027 · 100×155 MM · 30 PAGES"
+   }
+  },
+  {
+   "folder": "08_frommyfriends_frame_fabric_book_cover",
+   "slug": "frommyfriends_frame_fabric_book_cover",
+   "brand": "FROM MY FRIENDS",
+   "mode": "living",
+   "palette": [
+    [
+     246,
+     242,
+     236
+    ],
+    [
+     96,
+     70,
+     54
+    ],
+    [
+     255,
+     253,
+     250
+    ],
+    [
+     206,
+     220,
+     232
+    ]
+   ],
+   "assets_dir": "/workspace/work/b93_build/assets_frommyfriends_frame_fabric_book_cover",
+   "footer": "MADE IN KOREA  ·  FABRIC BOOK COVER  ·  FRAME BORDER",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "FRAME FABRIC BOOK COVER · STANDARD",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "FABRIC · FRAME BORDER · 1 PC",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "STANDARD BOOK · 1 PC · KOREAN FABRIC BOOK COVER · M…",
+     "headline": "A cloth book cover with a framed border — protect it and hide what you read.",
+     "sub": "FROM MY FRIENDS Frame Fabric Book Cover is a Korean-made cloth jacket for books. A contrast border frames the front like a picture frame, and the soft fabric protects the cover from scuffs, fingerprints and dust. It is reusable — slide a new book in when you finish. Standard size fits common trade paperbacks and A5/B6 books. 312 Korean reviews at ★4.88.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · FABRIC BOOK COVER · CONTRAST FRAM…",
+     "headline": "What makes this fabric book cover different.",
+     "sub": "Made in Korea · fabric book cover · contrast frame border · reusable cloth jacket · hides the cover · 312 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN FABRIC BOOK COVER · STANDARD BOOK · 1 PC · R…",
+     "headline": "See the real fabric book cover.",
+     "sub": "Real product photos of the fabric book cover — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "DAILY · SUBWAY · BOOK · STANDARD BOOK · 1 PC",
+     "headline": "Three easy steps with the fabric book cover.",
+     "sub": "Commuting · reading at a cafe · gifting · protecting a favorite book.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "STANDARD BOOK · 1 PC · MADE IN KOREA",
+     "headline": "Fabric Book Cover — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · STANDARD BOOK · 1 PC",
+     "headline": "One fabric book cover, many ways to use it.",
+     "sub": "DAILY READING · SUBWAY & COMMUTE · BOOK GIFT · DIARY & NOTEBOOK · PROTECT COVER · BOOK CLUB",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "FROM MY FRIENDS KOREAN FRAME FABRIC BOOK COVER · ST…",
+    "headline": "A cloth book cover with a framed border — protect it and hide what you read.",
+    "sub": "FROM MY FRIENDS Frame Fabric Book Cover is a Korean-made cloth jacket for books. A contrast border frames the front like a picture frame, and the soft fabric protects the cover from scuffs, fingerprints and dust. It is reusable — slide a new book in when you finish. Standard size fits common trade paperbacks and A5/B6 books. 312 Korean reviews at ★4.88.",
+    "chips": [
+     "MADE IN KOREA",
+     "Standard book ·…",
+     "FABRIC COVER",
+     "FRAME BORDER",
+     "312 REVIEWS"
+    ],
+    "uses": [
+     "DAILY READING",
+     "SUBWAY & COMMUTE",
+     "BOOK GIFT",
+     "DIARY & NOTEBOOK",
+     "PROTECT COVER",
+     "BOOK CLUB"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  FROM MY FRIENDS KOREAN FRAME FABRIC BOOK COVER  ·  STANDARD BOOK · 1 PC",
+    "big": "Frame fabric book cover",
+    "big_sub": "Contrast frame border · reusable cloth jacket · made in Korea",
+    "rows": [
+     [
+      "Cloth book cover",
+      "A soft fabric jacket that protects the cover from scuffs and dust."
+     ],
+     [
+      "Contrast frame border",
+      "A colour-block border frames the front like a picture frame."
+     ],
+     [
+      "Hides the cover",
+      "Read in public without showing the book cover."
+     ],
+     [
+      "Reusable",
+      "Slide it off and cover your next book."
+     ],
+     [
+      "312 Korean reviews",
+      "★4.88 from 312 buyers on the Korean listing."
+     ]
+    ],
+    "what": "FROM MY FRIENDS Frame Fabric Book Cover is a Korean-made cloth jacket for books. A contrast border frames the front like a picture frame, and the soft fabric protects the cover from scuffs, fingerprints and dust. It is reusable — slide a new book in when you finish. Standard size fits common trade paperbacks and A5/B6 books. 312 Korean reviews at ★4.88. A soft fabric jacket that protects the cover from scuffs and dust.",
+    "what_line2": "1 × FROM MY FRIENDS Frame Fabric Book Cover · fabric · standard size · made in Korea",
+    "quote": "“FROM MY FRIENDS Frame Fabric Book Cover — a Korean-made cloth book jacket with a contrast frame border.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Slide the front cover of the book into the left flap first, then the back cover into the right flap, and fold the flaps shut."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  FROM MY FRIENDS KOREAN FRAME FABRIC BOOK COVER",
+    "numbers": [
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "312",
+      "Korean reviews"
+     ],
+     [
+      "4.88★",
+      "average rating"
+     ],
+     [
+      "A5/B6",
+      "book fit"
+     ]
+    ],
+    "numbers_note": "Size class and material from the maker's product info; review count and rating from the Korean listing (2026-12-31).",
+    "reasons": [
+     [
+      "01",
+      "Cloth book cover",
+      "A soft fabric jacket that protects the cover from scuffs and dust."
+     ],
+     [
+      "02",
+      "Contrast frame border",
+      "A colour-block border frames the front like a picture frame."
+     ],
+     [
+      "03",
+      "Hides the cover",
+      "Read in public without showing the book cover."
+     ],
+     [
+      "04",
+      "Reusable",
+      "Slide it off and cover your next book."
+     ],
+     [
+      "05",
+      "312 Korean reviews",
+      "★4.88 from 312 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "FROM MY FRIENDS Frame Fabric Book Cover"
+     ],
+     [
+      "Material",
+      "Fabric (cloth)"
+     ],
+     [
+      "Size",
+      "Standard — trade paperbacks / A5–B6"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  FROM MY FRIENDS KOREAN FRAME FABRIC BOOK COVER  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "FABRIC COVER",
+      "soft cloth"
+     ],
+     [
+      "02",
+      "02",
+      "FRAME BORDER",
+      "contrast colour"
+     ],
+     [
+      "03",
+      "03",
+      "REUSABLE",
+      "next book too"
+     ],
+     [
+      "04",
+      "04",
+      "HIDES THE COVER",
+      "read anywhere"
+     ]
+    ],
+    "also": "FROM MY FRIENDS Frame Fabric Book Cover · fabric · standard size · made in Korea.",
+    "note": "One book cover per order — book not included. Standard size for trade paperbacks and A5/B6 books. Colour may vary slightly by screen."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  FROM MY FRIENDS KOREAN FRAME FABRIC BOOK COVER  ·  CLOSE-UP",
+    "stats": [
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "312",
+      "Korean reviews"
+     ],
+     [
+      "4.88★",
+      "average rating"
+     ]
+    ],
+    "stats_note": "Size class and material from the maker's product info; review count and rating from the Korean listing (2026-12-31).",
+    "where": "On a book, diary or notebook you carry every day.",
+    "where_line2": "Flat and light — fits in a bag or a jacket pocket with the book."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  FROM MY FRIENDS KOREAN FRAME FABRIC BOOK COVER  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Open the cover",
+      "Lay the book cover flat with the inside facing up."
+     ],
+     [
+      "STEP 2",
+      "Slide the book in",
+      "Insert the front cover into the left flap, then the back cover into the right flap."
+     ],
+     [
+      "STEP 3",
+      "Close the flaps",
+      "Fold the flaps shut and start reading."
+     ]
+    ],
+    "tips": [
+     "Hand wash cold and air dry flat; do not tumble dry.",
+     "Check your book's height and width before ordering.",
+     "Colour may vary slightly by screen and fabric lot."
+    ],
+    "when": "Commuting · reading at a cafe · gifting · protecting a favorite book.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  FROM MY FRIENDS KOREAN FRAME FABRIC BOOK COVER  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "FROM MY FRIENDS Frame Fabric Book Cover"
+     ],
+     [
+      "Material",
+      "Fabric (cloth)"
+     ],
+     [
+      "Size",
+      "Standard — trade paperbacks / A5–B6"
+     ],
+     [
+      "Quantity",
+      "1 pc"
+     ],
+     [
+      "Care",
+      "Hand wash · air dry"
+     ],
+     [
+      "Style",
+      "Contrast frame border"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Check your book's size against the standard size (A5/B6) before ordering.",
+    "storage": "Keep flat on the book; hand wash and air dry when soiled.",
+    "get": "1 × FROM MY FRIENDS Frame Fabric Book Cover (standard size).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "DAILY READING",
+     "SUBWAY & COMMUTE",
+     "BOOK GIFT",
+     "DIARY & NOTEBOOK",
+     "PROTECT COVER",
+     "BOOK CLUB"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · DAILY READING",
+      "title": "On the subway",
+      "body": "Read your book without showing the cover to everyone.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · SUBWAY & COMMUTE",
+      "title": "At a cafe",
+      "body": "Keep the cover clean from coffee and fingerprints.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · BOOK GIFT",
+      "title": "As a gift",
+      "body": "Give a book with a cloth cover that looks like a present.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · FABRIC BOOK COVER — UP CLOSE",
+    "details": [
+     {
+      "head": "CONTRAST FRAME BORDER",
+      "body": "A colour-block border frames the front like a picture frame."
+     },
+     {
+      "head": "PROTECTS THE COVER",
+      "body": "Soft fabric guards against scuffs, fingerprints and dust."
+     },
+     {
+      "head": "REUSABLE JACKET",
+      "body": "Move it to your next book when you finish this one."
+     }
+    ],
+    "note": "One book cover per order — book not included. Standard size for trade paperbacks and A5/B6 books. Colour may vary slightly by screen."
+   },
+   "p09": {
+    "faq": [
+     [
+      "What size book fits?",
+      "Standard size — common trade paperbacks and A5/B6 books (about 13–15 × 19–22 cm)."
+     ],
+     [
+      "Is it reusable?",
+      "Yes — slide it off and cover your next book."
+     ],
+     [
+      "What is it made of?",
+      "Fabric (cloth) with a contrast border."
+     ],
+     [
+      "Where is it made?",
+      "Made in Korea."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · FROM MY FRIENDS KOREAN FRAME FABRIC BOOK COVER",
+    "why_now": [
+     "Cloth book cover",
+     "Contrast frame border",
+     "Reusable · hides the cover",
+     "312 Korean reviews · ★4.88"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "FROM MY FRIENDS",
+    "title": "FROM MY FRIENDS Korean Frame Fabric Book Cover 1pc | Contrast-Border Cloth Book Jacket for A5/B6 Books | Made in Korea",
+    "desc_parts": {
+     "hook": "FRAME FABRIC BOOK COVER — CONTRAST BORDER, REUSABLE CLOTH JACKET, PROTECTS & HIDES THE COVER, MADE IN KOREA, 312 KOREAN REVIEWS.",
+     "range": "DAILY READING · SUBWAY & COMMUTE · BOOK GIFT · DIARY & NOTEBOOK — ONE FABRIC BOOK COVER, MANY WAYS TO USE IT.",
+     "lead": "FROM MY FRIENDS Frame Fabric Book Cover is a Korean-made cloth jacket for books. A contrast border frames the front like a picture frame, and the soft fabric protects the cover from scuffs, fingerprints and dust. It is reusable — slide a new book in when you finish. Standard size fits common trade paperbacks and A5/B6 books. 312 Korean reviews at ★4.88.",
+     "benefits": [
+      [
+       "Cloth book cover",
+       "A soft fabric jacket that protects the cover from scuffs and dust."
+      ],
+      [
+       "Contrast frame border",
+       "A colour-block border frames the front like a picture frame."
+      ],
+      [
+       "Hides the cover",
+       "Read in public without showing the book cover."
+      ],
+      [
+       "Reusable",
+       "Slide it off and cover your next book."
+      ],
+      [
+       "312 Korean reviews",
+       "★4.88 from 312 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Daily reading",
+      "Subway & commute",
+      "Book gift",
+      "Diary & notebook",
+      "Protect cover",
+      "Book club"
+     ],
+     "also_uses": "FROM MY FRIENDS Frame Fabric Book Cover · fabric · standard size · made in Korea.",
+     "getting": "1 × FROM MY FRIENDS Frame Fabric Book Cover (standard size).",
+     "how_to_use": [
+      [
+       "Open the cover",
+       "Lay the book cover flat with the inside facing up."
+      ],
+      [
+       "Slide the book in",
+       "Insert the front cover into the left flap, then the back cover into the right flap."
+      ],
+      [
+       "Close the flaps",
+       "Fold the flaps shut and start reading."
+      ]
+     ],
+     "when": [
+      "Commuting · reading at a cafe · gifting · protecting a favorite book.",
+      "On a book, diary or notebook you carry every day."
+     ],
+     "specs": "1 × FROM MY FRIENDS Frame Fabric Book Cover · fabric · standard size · made in Korea",
+     "care": "Check your book's size against the standard size (A5/B6) before ordering. Keep flat on the book; hand wash and air dry when soiled.",
+     "keywords": [
+      "book cover",
+      "fabric book cover",
+      "cloth book jacket",
+      "book sleeve",
+      "book protector",
+      "reusable book cover",
+      "reading accessory",
+      "korean book cover",
+      "from my friends",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.12,
+    "dims_cm": {
+     "w": 22,
+     "l": 16,
+     "h": 2
+    },
+    "package_size_cm": {
+     "length": 16,
+     "width": 22,
+     "height": 2,
+     "note": "ESTIMATE for one fabric book cover in a flat mailer — measure before shipping."
+    },
+    "target_sgd": 30.9,
+    "target_myr": 96.9,
+    "target_vnd": 658000,
+    "target_php": 1519,
+    "krw_price": 32538,
+    "krw_price_formula": "SG S$30.9 × 1053 = 32538원 (reference; list price per market below)",
+    "prices": {
+     "SG": 30.9,
+     "PH": 1519,
+     "MY": 96.9,
+     "VN": 658000,
+     "BR": 131.9,
+     "MX": 499
+    },
+    "net_krw": {
+     "SG": 5184,
+     "PH": 4841,
+     "MY": 4992,
+     "VN": 4794,
+     "BR": 5168,
+     "MX": 5452
+    },
+    "net_krw_std": {
+     "SG": 5184,
+     "PH": 4841,
+     "MY": 4992,
+     "VN": 4794,
+     "BR": 5168,
+     "MX": 5452
+    },
+    "margin_pct": {
+     "SG": 15.9,
+     "PH": 15.3,
+     "MY": 15.1,
+     "VN": 14.0,
+     "BR": 15.1,
+     "MX": 14.3
+    },
+    "margin_pct_std": {
+     "SG": 15.9,
+     "PH": 15.3,
+     "MY": 15.1,
+     "VN": 14.0,
+     "BR": 15.1,
+     "MX": 14.3
+    },
+    "tier": "main",
+    "bait_discount": {},
+    "bait_discount_pct": {},
+    "bait_scheme": {},
+    "addon_sub_price": {
+     "SG": 28.9,
+     "PH": 1439,
+     "MY": 91.9,
+     "VN": 625000,
+     "BR": 124.9,
+     "MX": 469
+    },
+    "net_krw_std_after_addon5": {
+     "SG": 3507,
+     "PH": 3507,
+     "MY": 3668,
+     "VN": 3507,
+     "BR": 3665,
+     "MX": 3562
+    },
+    "cogs_krw": 19000,
+    "billed_g": 120,
+    "vol_g": 117,
+    "category": "Stationery > Notebooks & Papers > Book Covers",
+    "category_id": 101372,
+    "parent_sku": "EBT-B93-08-KR-FMF-FBBK",
+    "specs": {
+     "product": "FROM MY FRIENDS Frame Fabric Book Cover",
+     "material": "Fabric (cloth)",
+     "size": "Standard — trade paperbacks / A5–B6",
+     "quantity": "1 pc",
+     "care": "Hand wash · air dry",
+     "style": "Contrast frame border",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "book cover",
+     "fabric book cover",
+     "cloth book jacket",
+     "book sleeve",
+     "book protector",
+     "reusable book cover",
+     "reading accessory",
+     "korean book cover",
+     "from my friends",
+     "made in korea"
+    ],
+    "sourcing_note": "프롬마이프렌즈 프레임 패브릭 북커버 · 19,000원 · 리뷰 312 · ★4.88 (2026-12-31)",
+    "notes": "프롬마이프렌즈(슬로우스티치) · 제조국 대한민국(29CM) · 프레임 패브릭 북커버 A5/B6 일반도서 · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 19,000원, 312 reviews, ★4.88; 29CM 제조국 대한민국, 제조자 프롬마이프렌즈; 핫트랙스 19,000원; 자사몰 프레임 북커버 19,000원.",
+    "bestseller_rank": "프롬마이프렌즈 프레임 패브릭 북커버 · 19,000원 · 리뷰 312 · ★4.88 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "FABRIC · FRAME BORDER · 1 PC"
+   }
+  }
+ ]
+}

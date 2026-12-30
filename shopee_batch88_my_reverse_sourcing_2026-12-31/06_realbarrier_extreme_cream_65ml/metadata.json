@@ -1,0 +1,186 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "MY"
+  ],
+  "brand": "Real Barrier",
+  "title": "Real Barrier Extreme Cream Original 65ml | Large Jar | MLE + Ceramide NP + Panthenol + Madecassoside | Made in Korea",
+  "desc_parts": {
+    "hook": "EXTREME CREAM ORIGINAL 65 ML — THE BIGGER JAR, MLE + CERAMIDE NP, 5,253 KOREAN REVIEWS.",
+    "range": "AFTER SERUM · DRY & FLAKY FEEL · NIGHT CARE · FACE & NECK — ONE EXTREME CREAM 65 ML, MANY WAYS TO USE IT.",
+    "lead": "Real Barrier Extreme Cream Original 65 ml is the larger jar of the Korean barrier cream. MLE technology mirrors the skin's lipid layers, while ceramide NP, panthenol, madecassoside, allantoin and sodium hyaluronate calm and hold in moisture on dry, flaky, sensitive-feeling skin. Rich yet fast-absorbing. 5,253 Korean reviews at ★4.89 on the 65 ml double listing.",
+    "benefits": [
+      [
+        "MLE technology",
+        "A Multi-Lamellar Emulsion that mirrors the skin's own lipid layers."
+      ],
+      [
+        "Ceramide NP + panthenol",
+        "Barrier-supporting ceramide with vitamin B5 to calm and protect."
+      ],
+      [
+        "Madecassoside + allantoin",
+        "Soothing ingredients for skin that feels irritated."
+      ],
+      [
+        "65 ml jar",
+        "A larger size for daily face and neck care."
+      ],
+      [
+        "5,253 Korean reviews",
+        "★4.89 on the 65 ml Korean double listing."
+      ]
+    ],
+    "multi_use": [
+      "After serum",
+      "Dry & flaky feel",
+      "Night care",
+      "Face & neck",
+      "Long-lasting jar",
+      "65 ml"
+    ],
+    "also_uses": "Real Barrier Extreme Cream Original · 65 ml · made in Korea.",
+    "getting": "1 × Real Barrier Extreme Cream Original (65 ml).",
+    "how_to_use": [
+      [
+        "After serum",
+        "Apply after serum or ampoule."
+      ],
+      [
+        "Small amount",
+        "Warm a small amount between your fingertips."
+      ],
+      [
+        "Press in",
+        "Press gently over the face and neck until absorbed."
+      ]
+    ],
+    "when": [
+      "After serum · dry or flaky-feeling skin · night care · neck care.",
+      "Face and neck — cheeks, around the mouth and the jawline."
+    ],
+    "specs": "1 × Real Barrier Extreme Cream Original · 65 ml · made in Korea",
+    "care": "Warm the cream in your fingertips before pressing it on. Close the lid and keep away from direct sunlight.",
+    "keywords": [
+      "extreme cream 65ml",
+      "real barrier",
+      "barrier cream",
+      "ceramide cream",
+      "mle cream",
+      "dry skin cream",
+      "korean moisturiser",
+      "made in korea",
+      "large jar cream",
+      "sensitive skin cream"
+    ]
+  },
+  "weight_kg": 0.12,
+  "dims_cm": {
+    "w": 6,
+    "l": 6,
+    "h": 9
+  },
+  "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 9,
+    "note": "ESTIMATE for one 65 ml jar in a small box — measure before shipping."
+  },
+  "target_myr": 94.9,
+  "target_sgd": null,
+  "target_vnd": null,
+  "target_php": null,
+  "krw_price": 32361,
+  "krw_price_formula": "MY RM94.9 × 341 = 32361원 (reference; list price per market below)",
+  "prices": {
+    "MY": 94.9
+  },
+  "net_krw": {
+    "MY": 4962
+  },
+  "net_krw_std": {
+    "MY": 4962
+  },
+  "margin_pct": {
+    "MY": 15.3
+  },
+  "margin_pct_std": {
+    "MY": 15.3
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "MY": 89.9
+  },
+  "net_krw_std_after_addon5": {
+    "MY": 3639
+  },
+  "cogs_krw": 18500,
+  "billed_g": 120,
+  "vol_g": 54,
+  "category": "Beauty > Skin Care > Face Moisturiser",
+  "category_id": "100893",
+  "parent_sku": "EBT-B88-06-KR-RB-EC65",
+  "specs": {
+    "product": "Real Barrier Extreme Cream Original",
+    "volume": "65 ml / 2.20 fl oz",
+    "key_ingredients": "MLE · ceramide NP · panthenol · madecassoside · allantoin · sodium hyaluronate",
+    "form": "Rich cream",
+    "use": "After serum, morning and evening",
+    "origin": "Made in Korea",
+    "pack": "1 jar"
+  },
+  "keywords": [
+    "extreme cream 65ml",
+    "real barrier",
+    "barrier cream",
+    "ceramide cream",
+    "mle cream",
+    "dry skin cream",
+    "korean moisturiser",
+    "made in korea",
+    "large jar cream",
+    "sensitive skin cream"
+  ],
+  "sourcing_note": "리얼베리어 익스트림 크림 오리지널 65ml · 2개 37,000원(개당 18,500원) · 리뷰 5,253 · ★4.89 (2026-12-31).",
+  "notes": "65ml Original · Made in Korea · 무게·치수 추정 · 원가=2개 기획 개당가.",
+  "sourcing_batch": "shopee_batch88_my_reverse_sourcing_2026-12-31",
+  "local_price_evidence": "BigGo MY 2026-12-31: 50 ml original listings RM124.44–147.72; 80 ml RM144.68–210.73; 65 ml sits between. Lazada Gmarket 80 ml available. No Shopee MY official store confirmed; resellers only.",
+  "bestseller_rank": "리얼베리어 익스트림 크림 오리지널 65ml · 2개 37,000원(개당 18,500원) · 리뷰 5,253 · ★4.89 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "MADE IN KOREA · 65 ML",
+  "index": 6,
+  "folder": "06_realbarrier_extreme_cream_65ml",
+  "slug": "realbarrier_extreme_cream_65ml",
+  "mode": "beauty",
+  "description": "EXTREME CREAM ORIGINAL 65 ML — THE BIGGER JAR, MLE + CERAMIDE NP, 5,253 KOREAN REVIEWS.\nAFTER SERUM · DRY & FLAKY FEEL · NIGHT CARE · FACE & NECK — ONE EXTREME CREAM 65 ML, MANY WAYS TO USE IT.\nReal Barrier Extreme Cream Original 65 ml is the larger jar of the Korean barrier cream. MLE technology mirrors the skin's lipid layers, while ceramide NP, panthenol, madecassoside, allantoin and sodium hyaluronate calm and hold in moisture on dry, flaky, sensitive-feeling skin. Rich yet fast-absorbing. 5,253 Korean reviews at ★4.89 on the 65 ml double listing.\n\nWHY YOU'LL LOVE IT\n· MLE technology — A Multi-Lamellar Emulsion that mirrors the skin's own lipid layers.\n· Ceramide NP + panthenol — Barrier-supporting ceramide with vitamin B5 to calm and protect.\n· Madecassoside + allantoin — Soothing ingredients for skin that feels irritated.\n· 65 ml jar — A larger size for daily face and neck care.\n· 5,253 Korean reviews — ★4.89 on the 65 ml Korean double listing.\n\nMANY WAYS TO USE IT\n· After serum\n· Dry & flaky feel\n· Night care\n· Face & neck\n· Long-lasting jar\n· 65 ml\n\nReal Barrier Extreme Cream Original · 65 ml · made in Korea.\n\nWHAT YOU GET\n1 × Real Barrier Extreme Cream Original (65 ml).\n\nHOW TO USE\n1. After serum — Apply after serum or ampoule.\n2. Small amount — Warm a small amount between your fingertips.\n3. Press in — Press gently over the face and neck until absorbed.\n\nWHEN IT'S BEST\n· After serum · dry or flaky-feeling skin · night care · neck care.\n· Face and neck — cheeks, around the mouth and the jawline.\n\nSIZE & SPECS\n1 × Real Barrier Extreme Cream Original · 65 ml · made in Korea\n\nCARE & CAUTIONS\nWarm the cream in your fingertips before pressing it on. Close the lid and keep away from direct sunlight.\n\nKeywords: extreme cream 65ml, real barrier, barrier cream, ceramide cream, mle cream, dry skin cream, korean moisturiser, made in korea, large jar cream, sensitive skin cream",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259u-mxcrotssos1u84",
+    "sg-11134201-8258t-mxcrotsp97od3d",
+    "sg-11134201-82595-mxcrotsxrfh17c",
+    "sg-11134201-825b7-mxcrotnnwahs28",
+    "sg-11134201-8259n-mxcrotswpi50b8",
+    "sg-11134201-8258q-mxcroujwgm4k66",
+    "sg-11134201-8258j-mxcroutqv6dc71",
+    "sg-11134201-825a9-mxcrouv578ke1a",
+    "sg-11134201-825b3-mxcrouwjrmza4a"
+  ]
+}

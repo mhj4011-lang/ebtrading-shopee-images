@@ -1,0 +1,186 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "MY"
+  ],
+  "brand": "Real Barrier",
+  "title": "Real Barrier Extreme Cream Light 65ml | Lighter Barrier Cream | MLE + Ceramide Care | Made in Korea",
+  "desc_parts": {
+    "hook": "EXTREME CREAM LIGHT 65 ML — BARRIER CARE WITHOUT THE HEAVY LAYER, 1,713 KOREAN REVIEWS.",
+    "range": "AFTER SERUM · HUMID WEATHER · COMBINATION TO OILY · DAY CARE — ONE EXTREME CREAM LIGHT 65 ML, MANY WAYS TO USE IT.",
+    "lead": "Real Barrier Extreme Cream Light 65 ml is the lighter version of the Korean barrier cream. MLE technology and barrier-care ingredients in a fast-absorbing texture for combination-to-oily and sensitive-feeling skin — barrier care that stays comfortable in hot, humid weather. 1,713 Korean reviews at ★4.87 on the 65 ml double listing, 1,718 at ★4.88 on the single.",
+    "benefits": [
+      [
+        "Lighter texture",
+        "The Extreme Cream barrier care in a lighter, fast-absorbing cream."
+      ],
+      [
+        "MLE technology",
+        "A Multi-Lamellar Emulsion that mirrors the skin's own lipid layers."
+      ],
+      [
+        "Ceramide care",
+        "Barrier-supporting ingredients for skin that feels sensitive."
+      ],
+      [
+        "For humid weather",
+        "A comfortable layer for combination, oily or sensitive-feeling skin."
+      ],
+      [
+        "1,713 Korean reviews",
+        "★4.87 on the 65 ml double listing; ★4.88 with 1,718 reviews on the single."
+      ]
+    ],
+    "multi_use": [
+      "After serum",
+      "Humid weather",
+      "Combination to oily",
+      "Day care",
+      "Under makeup",
+      "65 ml"
+    ],
+    "also_uses": "Real Barrier Extreme Cream Light · 65 ml · made in Korea.",
+    "getting": "1 × Real Barrier Extreme Cream Light (65 ml).",
+    "how_to_use": [
+      [
+        "After serum",
+        "Apply after a light toner or serum."
+      ],
+      [
+        "One thin layer",
+        "Take a small amount and spread evenly."
+      ],
+      [
+        "Pat in",
+        "Pat gently until absorbed — morning and night."
+      ]
+    ],
+    "when": [
+      "Humid weather · combination-to-oily skin · day care · under makeup.",
+      "Face and neck — cheeks, forehead and jawline."
+    ],
+    "specs": "1 × Real Barrier Extreme Cream Light · 65 ml · made in Korea",
+    "care": "Use a thin layer first — add more only on dry patches. Close the lid and keep away from direct sunlight.",
+    "keywords": [
+      "extreme cream light",
+      "real barrier",
+      "light cream",
+      "barrier cream",
+      "ceramide cream",
+      "mle cream",
+      "oily skin moisturiser",
+      "made in korea",
+      "65ml cream",
+      "humid weather cream"
+    ]
+  },
+  "weight_kg": 0.12,
+  "dims_cm": {
+    "w": 6,
+    "l": 6,
+    "h": 9
+  },
+  "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 9,
+    "note": "ESTIMATE for one 65 ml jar in a small box — measure before shipping."
+  },
+  "target_myr": 48.9,
+  "target_sgd": null,
+  "target_vnd": null,
+  "target_php": null,
+  "krw_price": 16675,
+  "krw_price_formula": "MY RM48.9 × 341 = 16675원 (reference; list price per market below)",
+  "prices": {
+    "MY": 48.9
+  },
+  "net_krw": {
+    "MY": 4534
+  },
+  "net_krw_std": {
+    "MY": 4534
+  },
+  "margin_pct": {
+    "MY": 27.2
+  },
+  "margin_pct_std": {
+    "MY": 27.2
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "MY": 45.9
+  },
+  "net_krw_std_after_addon5": {
+    "MY": 3739
+  },
+  "cogs_krw": 6750,
+  "billed_g": 120,
+  "vol_g": 54,
+  "category": "Beauty > Skin Care > Face Moisturiser",
+  "category_id": "100893",
+  "parent_sku": "EBT-B88-07-KR-RB-ECL65",
+  "specs": {
+    "product": "Real Barrier Extreme Cream Light",
+    "volume": "65 ml / 2.20 fl oz",
+    "key_ingredients": "MLE · ceramide barrier-care blend",
+    "form": "Lightweight cream",
+    "use": "After serum or light toner, morning and evening",
+    "origin": "Made in Korea",
+    "pack": "1 jar"
+  },
+  "keywords": [
+    "extreme cream light",
+    "real barrier",
+    "light cream",
+    "barrier cream",
+    "ceramide cream",
+    "mle cream",
+    "oily skin moisturiser",
+    "made in korea",
+    "65ml cream",
+    "humid weather cream"
+  ],
+  "sourcing_note": "리얼베리어 익스트림 크림 라이트 65ml · 2개 13,500원(개당 6,750원) · 리뷰 1,713 · ★4.87 / 1개 24,200원 · 1,718 · ★4.88 (2026-12-31).",
+  "notes": "65ml Light · Made in Korea · 무게·치수 추정 · 원가=2개 기획 개당가.",
+  "sourcing_batch": "shopee_batch88_my_reverse_sourcing_2026-12-31",
+  "local_price_evidence": "BigGo MY 2026-12-31: Light 50 ml listing RM124.44 (Mixx it K-beauty); Light 200 ml toner RM68.06 Lazada Gmarket; 65 ml cream higher than 50 ml. No Shopee MY official store confirmed; resellers only.",
+  "bestseller_rank": "리얼베리어 익스트림 크림 라이트 65ml · 2개 13,500원(개당 6,750원) · 리뷰 1,713 · ★4.87 / 1개 24,200원 · 1,718 · ★4.88 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "MADE IN KOREA · 65 ML · LIGHT",
+  "index": 7,
+  "folder": "07_realbarrier_extreme_cream_light_65ml",
+  "slug": "realbarrier_extreme_cream_light_65ml",
+  "mode": "beauty",
+  "description": "EXTREME CREAM LIGHT 65 ML — BARRIER CARE WITHOUT THE HEAVY LAYER, 1,713 KOREAN REVIEWS.\nAFTER SERUM · HUMID WEATHER · COMBINATION TO OILY · DAY CARE — ONE EXTREME CREAM LIGHT 65 ML, MANY WAYS TO USE IT.\nReal Barrier Extreme Cream Light 65 ml is the lighter version of the Korean barrier cream. MLE technology and barrier-care ingredients in a fast-absorbing texture for combination-to-oily and sensitive-feeling skin — barrier care that stays comfortable in hot, humid weather. 1,713 Korean reviews at ★4.87 on the 65 ml double listing, 1,718 at ★4.88 on the single.\n\nWHY YOU'LL LOVE IT\n· Lighter texture — The Extreme Cream barrier care in a lighter, fast-absorbing cream.\n· MLE technology — A Multi-Lamellar Emulsion that mirrors the skin's own lipid layers.\n· Ceramide care — Barrier-supporting ingredients for skin that feels sensitive.\n· For humid weather — A comfortable layer for combination, oily or sensitive-feeling skin.\n· 1,713 Korean reviews — ★4.87 on the 65 ml double listing; ★4.88 with 1,718 reviews on the single.\n\nMANY WAYS TO USE IT\n· After serum\n· Humid weather\n· Combination to oily\n· Day care\n· Under makeup\n· 65 ml\n\nReal Barrier Extreme Cream Light · 65 ml · made in Korea.\n\nWHAT YOU GET\n1 × Real Barrier Extreme Cream Light (65 ml).\n\nHOW TO USE\n1. After serum — Apply after a light toner or serum.\n2. One thin layer — Take a small amount and spread evenly.\n3. Pat in — Pat gently until absorbed — morning and night.\n\nWHEN IT'S BEST\n· Humid weather · combination-to-oily skin · day care · under makeup.\n· Face and neck — cheeks, forehead and jawline.\n\nSIZE & SPECS\n1 × Real Barrier Extreme Cream Light · 65 ml · made in Korea\n\nCARE & CAUTIONS\nUse a thin layer first — add more only on dry patches. Close the lid and keep away from direct sunlight.\n\nKeywords: extreme cream light, real barrier, light cream, barrier cream, ceramide cream, mle cream, oily skin moisturiser, made in korea, 65ml cream, humid weather cream",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-82588-mxcrovygh5w684",
+    "sg-11134201-8258m-mxcrovyobi1g89",
+    "sg-11134201-8259x-mxcrow025atvf2",
+    "sg-11134201-8259c-mxcrovyfnnyq89",
+    "sg-11134201-825a5-mxcrow101wr773",
+    "sg-11134201-8258w-mxcrox0celg6a6",
+    "sg-11134201-8257x-mxcrox09hafq9b",
+    "sg-11134201-8259f-mxcrox1b4sgpf9",
+    "sg-11134201-825ak-mxcrox1y5ji892"
+  ]
+}

@@ -1,0 +1,690 @@
+{
+  "generated_at": "2026-12-31T00:55:01+09:00",
+  "spec": "/workspace/work/b88_build/batch_spec.json",
+  "out_root": "/workspace/downloads/shopee_batch88_my_reverse_sourcing_2026-12-31",
+  "strict": true,
+  "guard_source": "imported from /workspace/work/shopee_mass_upload/build_mass_upload.py",
+  "products": [
+    {
+      "folder": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml",
+      "mode": "beauty",
+      "seconds": 1.69,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml:02",
+          "where": "p02.headline",
+          "msg": "34->31.0pt width 859/888 :: 'A pore-care ampoule built on green tomato extract and NMN.'"
+        },
+        {
+          "page": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml:02",
+          "where": "p02.sub",
+          "msg": "14.5->14.1pt lines=3 end=242/252 :: 'SUNGBOON EDITOR Green Tomato NMN Pore Lifting Ampoule is a K'"
+        },
+        {
+          "page": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml:02",
+          "where": "p02.big",
+          "msg": "36->24.0pt width 319/322 :: 'Green Tomato NMN ampoule'"
+        },
+        {
+          "page": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->9.9pt width 310/322 :: 'Pore elasticity care · niacinamide + peptide · 40 ml · made '"
+        },
+        {
+          "page": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 314/322 :: 'The signature ingredient of the line — a fresh botanical ext'"
+        },
+        {
+          "page": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 297/322 :: 'NMN (nicotinamide mononucleotide) with peptides in one light'"
+        },
+        {
+          "page": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 321/322 :: 'Aimed at skin that feels slack or coarse around the pores, f'"
+        },
+        {
+          "page": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 317/322 :: 'A fast-absorbing fluid that layers well under moisturiser an'"
+        },
+        {
+          "page": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 318/322 :: '★4.83 on the official Korean listing; ★4.75 with 295 reviews'"
+        },
+        {
+          "page": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml:02",
+          "where": "p02.what",
+          "msg": "12.2->10.6pt lines=5 end=822/834 :: 'SUNGBOON EDITOR Green Tomato NMN Pore Lifting Ampoule is a K'"
+        },
+        {
+          "page": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'SUNGBOON EDITOR Green Tomato NMN Pore Lifting Ampoule is a K'"
+        },
+        {
+          "page": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml:03",
+          "where": "p03.glance.k",
+          "msg": "9.6->7.6pt width 70/74 :: 'Key ingredients'"
+        },
+        {
+          "page": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & TEXTURE · PORE LIFTING AMPOULE · 40 ML · 1.35 FL OZ · REAL PH…"
+        },
+        {
+          "page": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml:08",
+          "where": "p08.uses",
+          "msg": "12.5->10.0pt width 883/888 :: 'AFTER TONER   ·   CHEEK & NOSE PORES   ·   DAY & NIGHT ROUTI'"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 119,
+        "desc_len": 2120,
+        "krw_price": 19062,
+        "category_id": "100896",
+        "dims_cm": {
+          "w": 4,
+          "l": 4,
+          "h": 12
+        },
+        "weight_kg": 0.07,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "MY"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 300
+    },
+    {
+      "folder": "02_sungboon_silk_peptide_lifting_ampoule_60ml",
+      "mode": "beauty",
+      "seconds": 0.82,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "02_sungboon_silk_peptide_lifting_ampoule_60ml:02",
+          "where": "p02.headline",
+          "msg": "34->27.0pt width 867/888 :: 'A firming ampoule with silk amino acids and a multi-peptide '"
+        },
+        {
+          "page": "02_sungboon_silk_peptide_lifting_ampoule_60ml:02",
+          "where": "p02.big",
+          "msg": "36->25.0pt width 317/322 :: 'Silk peptide lifting ampoule'"
+        },
+        {
+          "page": "02_sungboon_silk_peptide_lifting_ampoule_60ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 312/322 :: 'Silk-derived proteins chosen to improve skin smoothness and '"
+        },
+        {
+          "page": "02_sungboon_silk_peptide_lifting_ampoule_60ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 319/322 :: 'A peptide blend that supports collagen and a firmer-looking '"
+        },
+        {
+          "page": "02_sungboon_silk_peptide_lifting_ampoule_60ml:02",
+          "where": "p02.what",
+          "msg": "12.2->11.0pt lines=5 end=824/834 :: 'SUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule is a '"
+        },
+        {
+          "page": "02_sungboon_silk_peptide_lifting_ampoule_60ml:03",
+          "where": "p03.headline",
+          "msg": "30->27.0pt width 867/888 :: 'A firming ampoule with silk amino acids and a multi-peptide '"
+        },
+        {
+          "page": "02_sungboon_silk_peptide_lifting_ampoule_60ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'SUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule is a '"
+        },
+        {
+          "page": "02_sungboon_silk_peptide_lifting_ampoule_60ml:03",
+          "where": "p03.glance.k",
+          "msg": "9.6->7.6pt width 70/74 :: 'Key ingredients'"
+        },
+        {
+          "page": "02_sungboon_silk_peptide_lifting_ampoule_60ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & TEXTURE · FIRMING LIFTING AMPOULE · 60 ML · 2.03 FL OZ · REAL…"
+        },
+        {
+          "page": "02_sungboon_silk_peptide_lifting_ampoule_60ml:08",
+          "where": "p08.uses",
+          "msg": "12.5->12.0pt width 874/888 :: 'AFTER TONER   ·   FACE & NECK   ·   FIRMING ROUTINE   ·   DA'"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 108,
+        "desc_len": 2002,
+        "krw_price": 23836,
+        "category_id": "100896",
+        "dims_cm": {
+          "w": 5,
+          "l": 5,
+          "h": 15
+        },
+        "weight_kg": 0.1,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "MY"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 292
+    },
+    {
+      "folder": "03_sungboon_deep_collagen_cream_in_serum_40ml",
+      "mode": "beauty",
+      "seconds": 0.83,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "03_sungboon_deep_collagen_cream_in_serum_40ml:02",
+          "where": "p02.headline",
+          "msg": "34->33.5pt width 888/888 :: 'A cream-in-serum with hydrolyzed collagen and peptides.'"
+        },
+        {
+          "page": "03_sungboon_deep_collagen_cream_in_serum_40ml:02",
+          "where": "p02.sub",
+          "msg": "14.5->13.7pt lines=3 end=241/252 :: 'SUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum '"
+        },
+        {
+          "page": "03_sungboon_deep_collagen_cream_in_serum_40ml:02",
+          "where": "p02.big",
+          "msg": "36->22.5pt width 319/322 :: 'Deep collagen cream in serum'"
+        },
+        {
+          "page": "03_sungboon_deep_collagen_cream_in_serum_40ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 316/322 :: 'Collagen broken into small pieces — for a smoother, more ela'"
+        },
+        {
+          "page": "03_sungboon_deep_collagen_cream_in_serum_40ml:02",
+          "where": "p02.what",
+          "msg": "12.2->10.6pt lines=5 end=822/834 :: 'SUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum '"
+        },
+        {
+          "page": "03_sungboon_deep_collagen_cream_in_serum_40ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'SUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum '"
+        },
+        {
+          "page": "03_sungboon_deep_collagen_cream_in_serum_40ml:03",
+          "where": "p03.glance.k",
+          "msg": "9.6->7.6pt width 70/74 :: 'Key ingredients'"
+        },
+        {
+          "page": "03_sungboon_deep_collagen_cream_in_serum_40ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · CREAM-IN-SERUM MOISTURISER · 40 ML · 1.35 FL OZ · R…"
+        },
+        {
+          "page": "03_sungboon_deep_collagen_cream_in_serum_40ml:08",
+          "where": "p08.uses",
+          "msg": "12.5->11.5pt width 880/888 :: 'AFTER TONER   ·   DAY & NIGHT   ·   CREAM-IN-SERUM STEP   · '"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 111,
+        "desc_len": 2018,
+        "krw_price": 32020,
+        "category_id": "100893",
+        "dims_cm": {
+          "w": 4,
+          "l": 4,
+          "h": 12
+        },
+        "weight_kg": 0.07,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "MY"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 293
+    },
+    {
+      "folder": "04_realbarrier_extreme_essence_toner_200ml",
+      "mode": "beauty",
+      "seconds": 0.92,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "04_realbarrier_extreme_essence_toner_200ml:02",
+          "where": "p02.sub",
+          "msg": "14.5->12.1pt lines=3 end=234/252 :: 'Real Barrier Extreme Essence Toner Original is a Korean-made'"
+        },
+        {
+          "page": "04_realbarrier_extreme_essence_toner_200ml:02",
+          "where": "p02.big",
+          "msg": "36->29.5pt width 315/322 :: 'Extreme Essence Toner'"
+        },
+        {
+          "page": "04_realbarrier_extreme_essence_toner_200ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 318/322 :: \"Real Barrier's Multi-Lamellar Emulsion mirrors the skin's li\""
+        },
+        {
+          "page": "04_realbarrier_extreme_essence_toner_200ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 316/322 :: '★4.86 on the official Korean listing; ★4.88 with 2,769 revie'"
+        },
+        {
+          "page": "04_realbarrier_extreme_essence_toner_200ml:02",
+          "where": "p02.what",
+          "msg": "12.2->10.6pt lines=5 end=822/834 :: 'Real Barrier Extreme Essence Toner Original is a Korean-made'"
+        },
+        {
+          "page": "04_realbarrier_extreme_essence_toner_200ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'Real Barrier Extreme Essence Toner Original is a Korean-made'"
+        },
+        {
+          "page": "04_realbarrier_extreme_essence_toner_200ml:03",
+          "where": "p03.glance.k",
+          "msg": "9.6->7.6pt width 70/74 :: 'Key ingredients'"
+        },
+        {
+          "page": "04_realbarrier_extreme_essence_toner_200ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & TEXTURE · BARRIER ESSENCE TONER · 200 ML · 6.76 FL OZ · REAL…"
+        },
+        {
+          "page": "04_realbarrier_extreme_essence_toner_200ml:08",
+          "where": "p08.uses",
+          "msg": "12.5->12.0pt width 862/888 :: 'AFTER CLEANSING   ·   SKIN PREP   ·   DRY & SENSITIVE FEEL  '"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 113,
+        "desc_len": 2046,
+        "krw_price": 22813,
+        "category_id": "100892",
+        "dims_cm": {
+          "w": 5,
+          "l": 5,
+          "h": 18
+        },
+        "weight_kg": 0.25,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "MY"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 294
+    },
+    {
+      "folder": "05_realbarrier_extreme_cream_50ml",
+      "mode": "beauty",
+      "seconds": 0.9,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "05_realbarrier_extreme_cream_50ml:02",
+          "where": "p02.headline",
+          "msg": "34->29.5pt width 888/888 :: 'The barrier cream built on MLE, ceramide NP and madecassosid'"
+        },
+        {
+          "page": "05_realbarrier_extreme_cream_50ml:02",
+          "where": "p02.sub",
+          "msg": "14.5->13.7pt lines=3 end=241/252 :: \"Real Barrier Extreme Cream Original is the brand's most repu\""
+        },
+        {
+          "page": "05_realbarrier_extreme_cream_50ml:02",
+          "where": "p02.big",
+          "msg": "36->28.0pt width 320/322 :: 'Extreme Cream Original'"
+        },
+        {
+          "page": "05_realbarrier_extreme_cream_50ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 317/322 :: '★4.84 on the 50 ml listing; ★4.89 with 5,253 reviews on the '"
+        },
+        {
+          "page": "05_realbarrier_extreme_cream_50ml:02",
+          "where": "p02.what",
+          "msg": "12.2->10.6pt lines=5 end=822/834 :: \"Real Barrier Extreme Cream Original is the brand's most repu\""
+        },
+        {
+          "page": "05_realbarrier_extreme_cream_50ml:03",
+          "where": "p03.headline",
+          "msg": "30->29.5pt width 888/888 :: 'The barrier cream built on MLE, ceramide NP and madecassosid'"
+        },
+        {
+          "page": "05_realbarrier_extreme_cream_50ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: \"Real Barrier Extreme Cream Original is the brand's most repu\""
+        },
+        {
+          "page": "05_realbarrier_extreme_cream_50ml:03",
+          "where": "p03.glance.k",
+          "msg": "9.6->7.6pt width 70/74 :: 'Key ingredients'"
+        },
+        {
+          "page": "05_realbarrier_extreme_cream_50ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & TEXTURE · BARRIER REPAIR CREAM · 50 ML · 1.69 FL OZ · REAL PH…"
+        },
+        {
+          "page": "05_realbarrier_extreme_cream_50ml:08",
+          "where": "p08.uses",
+          "msg": "12.5->11.5pt width 863/888 :: 'AFTER SERUM   ·   DRY & FLAKY FEEL   ·   NIGHT CARE   ·   BA'"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 104,
+        "desc_len": 2015,
+        "krw_price": 27246,
+        "category_id": "100893",
+        "dims_cm": {
+          "w": 5,
+          "l": 5,
+          "h": 8
+        },
+        "weight_kg": 0.09,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "MY"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 293
+    },
+    {
+      "folder": "06_realbarrier_extreme_cream_65ml",
+      "mode": "beauty",
+      "seconds": 0.83,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "06_realbarrier_extreme_cream_65ml:02",
+          "where": "p02.big",
+          "msg": "36->22.5pt width 321/322 :: 'Extreme Cream Original 65 ml'"
+        },
+        {
+          "page": "06_realbarrier_extreme_cream_65ml:02",
+          "where": "p02.what",
+          "msg": "12.2->11.0pt lines=5 end=824/834 :: 'Real Barrier Extreme Cream Original 65 ml is the bigger jar '"
+        },
+        {
+          "page": "06_realbarrier_extreme_cream_65ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'Real Barrier Extreme Cream Original 65 ml is the bigger jar '"
+        },
+        {
+          "page": "06_realbarrier_extreme_cream_65ml:03",
+          "where": "p03.glance.k",
+          "msg": "9.6->7.6pt width 70/74 :: 'Key ingredients'"
+        },
+        {
+          "page": "06_realbarrier_extreme_cream_65ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & TEXTURE · BARRIER REPAIR CREAM · 65 ML · 2.20 FL OZ · REAL PH…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 116,
+        "desc_len": 1907,
+        "krw_price": 32361,
+        "category_id": "100893",
+        "dims_cm": {
+          "w": 6,
+          "l": 6,
+          "h": 9
+        },
+        "weight_kg": 0.12,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "MY"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 291
+    },
+    {
+      "folder": "07_realbarrier_extreme_cream_light_65ml",
+      "mode": "beauty",
+      "seconds": 0.84,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "07_realbarrier_extreme_cream_light_65ml:02",
+          "where": "p02.headline",
+          "msg": "34->30.0pt width 882/888 :: 'The Extreme Cream formula in a lighter texture for humid day'"
+        },
+        {
+          "page": "07_realbarrier_extreme_cream_light_65ml:02",
+          "where": "p02.big",
+          "msg": "36->25.5pt width 318/322 :: 'Extreme Cream Light 65 ml'"
+        },
+        {
+          "page": "07_realbarrier_extreme_cream_light_65ml:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->10.9pt width 321/322 :: 'Lighter texture · MLE · ceramide care · 65 ml · made in Kore'"
+        },
+        {
+          "page": "07_realbarrier_extreme_cream_light_65ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 312/322 :: '★4.87 on the 65 ml double listing; ★4.88 with 1,718 reviews '"
+        },
+        {
+          "page": "07_realbarrier_extreme_cream_light_65ml:02",
+          "where": "p02.what",
+          "msg": "12.2->11.4pt lines=5 end=828/834 :: \"Real Barrier Extreme Cream Light 65 ml keeps the brand's MLE\""
+        },
+        {
+          "page": "07_realbarrier_extreme_cream_light_65ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: \"Real Barrier Extreme Cream Light 65 ml keeps the brand's MLE\""
+        },
+        {
+          "page": "07_realbarrier_extreme_cream_light_65ml:03",
+          "where": "p03.glance.k",
+          "msg": "9.6->7.6pt width 70/74 :: 'Key ingredients'"
+        },
+        {
+          "page": "07_realbarrier_extreme_cream_light_65ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & TEXTURE · LIGHTWEIGHT BARRIER CREAM · 65 ML · 2.20 FL OZ · RE…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 99,
+        "desc_len": 1942,
+        "krw_price": 16675,
+        "category_id": "100893",
+        "dims_cm": {
+          "w": 6,
+          "l": 6,
+          "h": 9
+        },
+        "weight_kg": 0.12,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "MY"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 289
+    },
+    {
+      "folder": "08_skinlab_barrierderm_intensive_cream_100ml",
+      "mode": "beauty",
+      "seconds": 0.89,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "08_skinlab_barrierderm_intensive_cream_100ml:02",
+          "where": "p02.sub",
+          "msg": "14.5->14.1pt lines=3 end=242/252 :: 'SKIN&LAB Barrierderm Intensive Cream is a Korean-made barrie'"
+        },
+        {
+          "page": "08_skinlab_barrierderm_intensive_cream_100ml:02",
+          "where": "p02.big",
+          "msg": "36->23.0pt width 322/322 :: 'Barrierderm Intensive Cream'"
+        },
+        {
+          "page": "08_skinlab_barrierderm_intensive_cream_100ml:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->10.9pt width 320/322 :: 'Ceramide NP · panthenol · squalane · 100 ml · made in Korea'"
+        },
+        {
+          "page": "08_skinlab_barrierderm_intensive_cream_100ml:02",
+          "where": "p02.what",
+          "msg": "12.2->11.4pt lines=5 end=828/834 :: 'SKIN&LAB Barrierderm Intensive Cream is a Korean-made barrie'"
+        },
+        {
+          "page": "08_skinlab_barrierderm_intensive_cream_100ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'SKIN&LAB Barrierderm Intensive Cream is a Korean-made barrie'"
+        },
+        {
+          "page": "08_skinlab_barrierderm_intensive_cream_100ml:03",
+          "where": "p03.glance.k",
+          "msg": "9.6->7.6pt width 70/74 :: 'Key ingredients'"
+        },
+        {
+          "page": "08_skinlab_barrierderm_intensive_cream_100ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & TEXTURE · BARRIER MOISTURISING CREAM · 100 ML · 3.38 FL OZ ·…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 95,
+        "desc_len": 1880,
+        "krw_price": 26564,
+        "category_id": "100893",
+        "dims_cm": {
+          "w": 6,
+          "l": 6,
+          "h": 12
+        },
+        "weight_kg": 0.16,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "MY"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 288
+    }
+  ],
+  "warnings": [],
+  "summary": {
+    "products": 8,
+    "elapsed_seconds": 7.86,
+    "overflows": 0,
+    "auto_shrinks": 72,
+    "guard_findings": 0,
+    "comparison_sheet": "/workspace/downloads/shopee_batch88_my_reverse_sourcing_2026-12-31/00_comparison_thumbs_vs_sample.jpg"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "MY"
+  ],
+  "brand": "SUNGBOON EDITOR",
+  "title": "SUNGBOON EDITOR Deep Collagen Cream in Serum 40ml | Hydrolyzed Collagen + Peptide + Niacinamide | Made in Korea",
+  "desc_parts": {
+    "hook": "DEEP COLLAGEN CREAM IN SERUM — COLLAGEN + PEPTIDES + NIACINAMIDE, 40 ML, 331 KOREAN REVIEWS.",
+    "range": "AFTER TONER · DAY & NIGHT · CREAM-IN-SERUM STEP · UNDER MAKEUP — ONE DEEP COLLAGEN CREAM IN SERUM, MANY WAYS TO USE IT.",
+    "lead": "SUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum is a Korean-made 40 ml hybrid formula that combines the absorption of a serum with the rich feel of a cream. Hydrolyzed collagen, a peptide complex, niacinamide and sodium hyaluronate work together for a smoother, firmer, more resilient-looking complexion. Use it morning and evening after toner. 331 Korean reviews at ★4.80.",
+    "benefits": [
+      [
+        "Hydrolyzed collagen",
+        "Collagen broken into small pieces — for a smoother, more elastic feel."
+      ],
+      [
+        "Peptide complex",
+        "Supports a firmer-looking structure and bounce."
+      ],
+      [
+        "Niacinamide",
+        "Enhances brightness and refines the look of skin tone."
+      ],
+      [
+        "Sodium hyaluronate",
+        "Holds water for a plumped, hydrated finish."
+      ],
+      [
+        "331 Korean reviews",
+        "★4.80 on the official Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "After toner",
+      "Day & night",
+      "Cream-in-serum step",
+      "Under makeup",
+      "Dry / dehydrated feel",
+      "40 ml"
+    ],
+    "also_uses": "SUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum · 40 ml · made in Korea.",
+    "getting": "1 × SUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum (40 ml).",
+    "how_to_use": [
+      [
+        "After toner",
+        "Apply after toner on clean skin."
+      ],
+      [
+        "One pump",
+        "Dispense an appropriate amount — about one pump."
+      ],
+      [
+        "Massage in",
+        "Spread over the face and massage gently until absorbed. Use morning and evening."
+      ]
+    ],
+    "when": [
+      "After toner · morning and evening · dry-feeling skin · under makeup.",
+      "Face — cheeks, forehead and jawline."
+    ],
+    "specs": "1 × SUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum · 40 ml · made in Korea",
+    "care": "For an extra boost, apply a thin second layer on dry areas. Keep the pump cap closed, away from direct sunlight.",
+    "keywords": [
+      "deep collagen",
+      "cream in serum",
+      "sungboon editor",
+      "collagen serum",
+      "peptide cream",
+      "niacinamide",
+      "korean skincare",
+      "made in korea",
+      "40ml cream",
+      "firming moisturiser"
+    ]
+  },
+  "weight_kg": 0.07,
+  "dims_cm": {
+    "w": 4,
+    "l": 4,
+    "h": 12
+  },
+  "package_size_cm": {
+    "length": 4,
+    "width": 4,
+    "height": 12,
+    "note": "ESTIMATE for one 40 ml pump bottle in a small box — measure before shipping."
+  },
+  "target_myr": 93.9,
+  "target_sgd": null,
+  "target_vnd": null,
+  "target_php": null,
+  "krw_price": 32020,
+  "krw_price_formula": "MY RM93.9 × 341 = 32020원 (reference; list price per market below)",
+  "prices": {
+    "MY": 93.9
+  },
+  "net_krw": {
+    "MY": 255
+  },
+  "net_krw_std": {
+    "MY": 3666
+  },
+  "margin_pct": {
+    "MY": 1.2
+  },
+  "margin_pct_std": {
+    "MY": 11.4
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "MY": 62.9
+  },
+  "bait_discount_pct": {
+    "MY": 33.0
+  },
+  "bait_scheme": {
+    "MY": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 19900,
+  "billed_g": 70,
+  "vol_g": 32,
+  "category": "Beauty > Skin Care > Face Moisturiser",
+  "category_id": "100893",
+  "parent_sku": "EBT-B88-03-KR-SBE-DCCS",
+  "specs": {
+    "product": "SUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum",
+    "volume": "40 ml / 1.35 fl oz",
+    "key_ingredients": "Hydrolyzed collagen · peptide complex · niacinamide · sodium hyaluronate",
+    "form": "Cream-in-serum",
+    "use": "After toner, morning and evening",
+    "origin": "Made in Korea",
+    "pack": "1 pump bottle"
+  },
+  "keywords": [
+    "deep collagen",
+    "cream in serum",
+    "sungboon editor",
+    "collagen serum",
+    "peptide cream",
+    "niacinamide",
+    "korean skincare",
+    "made in korea",
+    "40ml cream",
+    "firming moisturiser"
+  ],
+  "sourcing_note": "성분에디터 딥 콜라겐 파워 부스팅 크림 인 세럼 · 19,900원 · 리뷰 331 · ★4.80 (2026-12-31).",
+  "notes": "40ml · Made in Korea · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch88_my_reverse_sourcing_2026-12-31",
+  "local_price_evidence": "BigGo MY 2026-12-31: Watsons MY RM135.00 RRP (30% off RM94.50); Lazada Watsons RM114.75; Shopee MY 40 ml RM94.50–135; 30 ml resellers RM59.62–108. No Shopee MY official store found for SUNGBOON EDITOR.",
+  "bestseller_rank": "성분에디터 딥 콜라겐 파워 부스팅 크림 인 세럼 · 19,900원 · 리뷰 331 · ★4.80 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "MADE IN KOREA · 40 ML",
+  "index": 3,
+  "folder": "03_sungboon_deep_collagen_cream_in_serum_40ml",
+  "slug": "sungboon_deep_collagen_cream_in_serum_40ml",
+  "mode": "beauty",
+  "description": "DEEP COLLAGEN CREAM IN SERUM — COLLAGEN + PEPTIDES + NIACINAMIDE, 40 ML, 331 KOREAN REVIEWS.\nAFTER TONER · DAY & NIGHT · CREAM-IN-SERUM STEP · UNDER MAKEUP — ONE DEEP COLLAGEN CREAM IN SERUM, MANY WAYS TO USE IT.\nSUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum is a Korean-made 40 ml hybrid formula that combines the absorption of a serum with the rich feel of a cream. Hydrolyzed collagen, a peptide complex, niacinamide and sodium hyaluronate work together for a smoother, firmer, more resilient-looking complexion. Use it morning and evening after toner. 331 Korean reviews at ★4.80.\n\nWHY YOU'LL LOVE IT\n· Hydrolyzed collagen — Collagen broken into small pieces — for a smoother, more elastic feel.\n· Peptide complex — Supports a firmer-looking structure and bounce.\n· Niacinamide — Enhances brightness and refines the look of skin tone.\n· Sodium hyaluronate — Holds water for a plumped, hydrated finish.\n· 331 Korean reviews — ★4.80 on the official Korean listing.\n\nMANY WAYS TO USE IT\n· After toner\n· Day & night\n· Cream-in-serum step\n· Under makeup\n· Dry / dehydrated feel\n· 40 ml\n\nSUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum · 40 ml · made in Korea.\n\nWHAT YOU GET\n1 × SUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum (40 ml).\n\nHOW TO USE\n1. After toner — Apply after toner on clean skin.\n2. One pump — Dispense an appropriate amount — about one pump.\n3. Massage in — Spread over the face and massage gently until absorbed. Use morning and evening.\n\nWHEN IT'S BEST\n· After toner · morning and evening · dry-feeling skin · under makeup.\n· Face — cheeks, forehead and jawline.\n\nSIZE & SPECS\n1 × SUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum · 40 ml · made in Korea\n\nCARE & CAUTIONS\nFor an extra boost, apply a thin second layer on dry areas. Keep the pump cap closed, away from direct sunlight.\n\nKeywords: deep collagen, cream in serum, sungboon editor, collagen serum, peptide cream, niacinamide, korean skincare, made in korea, 40ml cream, firming moisturiser",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825bd-mxcron92ltsmb5",
+    "sg-11134201-8258b-mxcrond2tic378",
+    "sg-11134201-8257v-mxcron9pmmfo24",
+    "sg-11134201-8259h-mxcrona7hwxu86",
+    "sg-11134201-82596-mxcron7rqvbs69",
+    "sg-11134201-825as-mxcrooc343yb09",
+    "sg-11134201-8259v-mxcroocoavx1c9",
+    "sg-11134201-825at-mxcroobkcie675",
+    "sg-11134201-825ap-mxcrooc1fpjob6"
+  ]
+}

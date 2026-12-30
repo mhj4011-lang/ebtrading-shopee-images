@@ -1,0 +1,188 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "MY"
+  ],
+  "brand": "SUNGBOON EDITOR",
+  "title": "SUNGBOON EDITOR Silk Peptide Lifting Ampoule 60ml | Silk Amino Acids + Peptide + Niacinamide | Made in Korea",
+  "desc_parts": {
+    "hook": "SILK PEPTIDE LIFTING AMPOULE — SILK AMINO ACIDS + PEPTIDE COMPLEX, 60 ML, 5,343 KOREAN REVIEWS.",
+    "range": "AFTER TONER · FACE & NECK · FIRMING ROUTINE · DAY & NIGHT — ONE SILK PEPTIDE LIFTING AMPOULE, MANY WAYS TO USE IT.",
+    "lead": "SUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule is a Korean-made firming ampoule for skin that feels less elastic. Silk amino acids and a multi-peptide complex sit alongside niacinamide and sodium hyaluronate in a light, fast-absorbing fluid. Use 1–2 drops after toner on the face and neck, then follow with moisturiser. 5,343 Korean reviews at ★4.73.",
+    "benefits": [
+      [
+        "Silk amino acids",
+        "Silk-derived proteins chosen to improve skin smoothness and elasticity."
+      ],
+      [
+        "Multi-peptide complex",
+        "A peptide blend that supports collagen and a firmer-looking structure."
+      ],
+      [
+        "Niacinamide",
+        "Refines skin tone and supports the barrier."
+      ],
+      [
+        "Sodium hyaluronate",
+        "Draws in water for a plump, hydrated finish."
+      ],
+      [
+        "5,343 Korean reviews",
+        "★4.73 on the 60 ml Korean listing; ★4.76 on the official listing."
+      ]
+    ],
+    "multi_use": [
+      "After toner",
+      "Face & neck",
+      "Firming routine",
+      "Day & night",
+      "Under moisturiser",
+      "60 ml value"
+    ],
+    "also_uses": "SUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule · 60 ml · made in Korea.",
+    "getting": "1 × SUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule (60 ml).",
+    "how_to_use": [
+      [
+        "After toner",
+        "Apply after toner on clean skin."
+      ],
+      [
+        "1–2 drops",
+        "Dispense 1–2 drops into your palm."
+      ],
+      [
+        "Spread and pat",
+        "Spread evenly across face and neck, pat gently, then follow with moisturiser."
+      ]
+    ],
+    "when": [
+      "After toner · firming routine · face and neck · under moisturiser.",
+      "Face and neck — cheeks, jawline and fine-line areas."
+    ],
+    "specs": "1 × SUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule · 60 ml · made in Korea",
+    "care": "Apply on toned skin for best spread. Close the cap and keep away from direct sunlight.",
+    "keywords": [
+      "silk peptide ampoule",
+      "lifting ampoule",
+      "sungboon editor",
+      "firming serum",
+      "peptide serum",
+      "korean ampoule",
+      "made in korea",
+      "60ml serum",
+      "niacinamide serum",
+      "elasticity care"
+    ]
+  },
+  "weight_kg": 0.1,
+  "dims_cm": {
+    "w": 5,
+    "l": 5,
+    "h": 15
+  },
+  "package_size_cm": {
+    "length": 5,
+    "width": 5,
+    "height": 15,
+    "note": "ESTIMATE for one 60 ml glass bottle in a small box — measure before shipping."
+  },
+  "target_myr": 69.9,
+  "target_sgd": null,
+  "target_vnd": null,
+  "target_php": null,
+  "krw_price": 23836,
+  "krw_price_formula": "MY RM69.9 × 341 = 23836원 (reference; list price per market below)",
+  "prices": {
+    "MY": 69.9
+  },
+  "net_krw": {
+    "MY": 155
+  },
+  "net_krw_std": {
+    "MY": 3691
+  },
+  "margin_pct": {
+    "MY": 1.0
+  },
+  "margin_pct_std": {
+    "MY": 15.5
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "MY": 43.9
+  },
+  "bait_discount_pct": {
+    "MY": 37.2
+  },
+  "bait_scheme": {
+    "MY": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 13300,
+  "billed_g": 100,
+  "vol_g": 62,
+  "category": "Beauty > Skin Care > Facial Serum & Essence",
+  "category_id": "100896",
+  "parent_sku": "EBT-B88-02-KR-SBE-SP60",
+  "specs": {
+    "product": "SUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule",
+    "volume": "60 ml / 2.03 fl oz",
+    "key_ingredients": "Silk amino acids · peptide complex · niacinamide · sodium hyaluronate",
+    "form": "Light ampoule fluid",
+    "use": "After toner, face and neck",
+    "origin": "Made in Korea",
+    "pack": "1 bottle"
+  },
+  "keywords": [
+    "silk peptide ampoule",
+    "lifting ampoule",
+    "sungboon editor",
+    "firming serum",
+    "peptide serum",
+    "korean ampoule",
+    "made in korea",
+    "60ml serum",
+    "niacinamide serum",
+    "elasticity care"
+  ],
+  "sourcing_note": "성분에디터 실크 펩타이드 인텐시브 리프팅 앰플 60ml · 13,300원 · 리뷰 5,343 · ★4.73 (공식 4,680 · ★4.76) (2026-12-31).",
+  "notes": "60ml · Made in Korea · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch88_my_reverse_sourcing_2026-12-31",
+  "local_price_evidence": "BigGo MY 2026-12-31: Lazada Gmarket Korea RM91.63; Watsons MY RM139.00 RRP (30% off RM97.30); Shopee MY 60 ml resellers RM105.49–172.70. 35 ml listings RM49.87–79.20. No Shopee MY official store found for SUNGBOON EDITOR.",
+  "bestseller_rank": "성분에디터 실크 펩타이드 인텐시브 리프팅 앰플 60ml · 13,300원 · 리뷰 5,343 · ★4.73 / 공식 4,680 · ★4.76 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "MADE IN KOREA · 60 ML",
+  "index": 2,
+  "folder": "02_sungboon_silk_peptide_lifting_ampoule_60ml",
+  "slug": "sungboon_silk_peptide_lifting_ampoule_60ml",
+  "mode": "beauty",
+  "description": "SILK PEPTIDE LIFTING AMPOULE — SILK AMINO ACIDS + PEPTIDE COMPLEX, 60 ML, 5,343 KOREAN REVIEWS.\nAFTER TONER · FACE & NECK · FIRMING ROUTINE · DAY & NIGHT — ONE SILK PEPTIDE LIFTING AMPOULE, MANY WAYS TO USE IT.\nSUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule is a Korean-made firming ampoule for skin that feels less elastic. Silk amino acids and a multi-peptide complex sit alongside niacinamide and sodium hyaluronate in a light, fast-absorbing fluid. Use 1–2 drops after toner on the face and neck, then follow with moisturiser. 5,343 Korean reviews at ★4.73.\n\nWHY YOU'LL LOVE IT\n· Silk amino acids — Silk-derived proteins chosen to improve skin smoothness and elasticity.\n· Multi-peptide complex — A peptide blend that supports collagen and a firmer-looking structure.\n· Niacinamide — Refines skin tone and supports the barrier.\n· Sodium hyaluronate — Draws in water for a plump, hydrated finish.\n· 5,343 Korean reviews — ★4.73 on the 60 ml Korean listing; ★4.76 on the official listing.\n\nMANY WAYS TO USE IT\n· After toner\n· Face & neck\n· Firming routine\n· Day & night\n· Under moisturiser\n· 60 ml value\n\nSUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule · 60 ml · made in Korea.\n\nWHAT YOU GET\n1 × SUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule (60 ml).\n\nHOW TO USE\n1. After toner — Apply after toner on clean skin.\n2. 1–2 drops — Dispense 1–2 drops into your palm.\n3. Spread and pat — Spread evenly across face and neck, pat gently, then follow with moisturiser.\n\nWHEN IT'S BEST\n· After toner · firming routine · face and neck · under moisturiser.\n· Face and neck — cheeks, jawline and fine-line areas.\n\nSIZE & SPECS\n1 × SUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule · 60 ml · made in Korea\n\nCARE & CAUTIONS\nApply on toned skin for best spread. Close the cap and keep away from direct sunlight.\n\nKeywords: silk peptide ampoule, lifting ampoule, sungboon editor, firming serum, peptide serum, korean ampoule, made in korea, 60ml serum, niacinamide serum, elasticity care",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825aq-mxcrol4tdxjs3c",
+    "sg-11134201-8259p-mxcrol8h19n617",
+    "sg-11134201-8259j-mxcrol2s9jpeda",
+    "sg-11134201-8257v-mxcrol30njtgec",
+    "sg-11134201-8258t-mxcrol1pwrgzf8",
+    "sg-11134201-8259a-mxcrom1uh0r778",
+    "sg-11134201-825an-mxcrom4if4t911",
+    "sg-11134201-8259d-mxcrom4li23hbd",
+    "sg-11134201-825ao-mxcrom6ghwrd34"
+  ]
+}

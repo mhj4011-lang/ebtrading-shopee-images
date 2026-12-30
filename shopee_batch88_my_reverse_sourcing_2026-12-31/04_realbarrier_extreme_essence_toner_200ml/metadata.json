@@ -1,0 +1,188 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "MY"
+  ],
+  "brand": "Real Barrier",
+  "title": "Real Barrier Extreme Essence Toner Original 200ml | MLE + Omega-Ceramide + 4-Type Hyaluronic Acid | Made in Korea",
+  "desc_parts": {
+    "hook": "BARRIER ESSENCE TONER — MLE + OMEGA-CERAMIDE, 4-TYPE HYALURONIC ACID, 200 ML, 5,366 KOREAN REVIEWS.",
+    "range": "AFTER CLEANSING · SKIN PREP · DRY & SENSITIVE FEEL · LAYERED PATTING — ONE EXTREME ESSENCE TONER, MANY WAYS TO USE IT.",
+    "lead": "Real Barrier Extreme Essence Toner Original is a Korean-made barrier toner for skin that feels tight and dry. MLE technology and omega-ceramide join ceramide, cholesterol and fatty acid, with four types of hyaluronic acid for deep moisture. It balances oil and moisture and leaves a comfortable, dewy finish. 2,769 Korean reviews at ★4.88 (2-bottle listing) and 5,366 at ★4.86 (official).",
+    "benefits": [
+      [
+        "MLE technology",
+        "Real Barrier's Multi-Lamellar Emulsion mirrors the skin's lipid layers."
+      ],
+      [
+        "Omega-ceramide",
+        "Works with ceramide, cholesterol and fatty acid for barrier care."
+      ],
+      [
+        "4-type hyaluronic acid",
+        "Deep, layered moisture for a plump finish."
+      ],
+      [
+        "Oil–moisture balance",
+        "A toner-and-essence hybrid for dry, sensitive-feeling skin."
+      ],
+      [
+        "5,366 Korean reviews",
+        "★4.86 on the official Korean listing; ★4.88 with 2,769 reviews on the 2-bottle listing."
+      ]
+    ],
+    "multi_use": [
+      "After cleansing",
+      "Skin prep",
+      "Dry & sensitive feel",
+      "Layered patting",
+      "Cotton pad",
+      "200 ml"
+    ],
+    "also_uses": "Real Barrier Extreme Essence Toner Original · 200 ml · made in Korea.",
+    "getting": "1 × Real Barrier Extreme Essence Toner Original (200 ml).",
+    "how_to_use": [
+      [
+        "After cleansing",
+        "Start on clean skin after washing."
+      ],
+      [
+        "Palm or pad",
+        "Pour a few drops into the palm, or soak a cotton pad."
+      ],
+      [
+        "Press in",
+        "Press gently along skin texture until absorbed."
+      ]
+    ],
+    "when": [
+      "After cleansing · when skin feels tight · layered toner routine · travel decant.",
+      "Face and neck, after cleansing."
+    ],
+    "specs": "1 × Real Barrier Extreme Essence Toner Original · 200 ml · made in Korea",
+    "care": "For tight skin, pat in a second layer after the first absorbs. Close the cap and keep away from direct sunlight.",
+    "keywords": [
+      "essence toner",
+      "real barrier",
+      "extreme toner",
+      "barrier toner",
+      "ceramide toner",
+      "hyaluronic toner",
+      "korean toner",
+      "made in korea",
+      "200ml toner",
+      "sensitive skin toner"
+    ]
+  },
+  "weight_kg": 0.25,
+  "dims_cm": {
+    "w": 5,
+    "l": 5,
+    "h": 18
+  },
+  "package_size_cm": {
+    "length": 5,
+    "width": 5,
+    "height": 18,
+    "note": "ESTIMATE for one 200 ml bottle in a small box — measure before shipping."
+  },
+  "target_myr": 66.9,
+  "target_sgd": null,
+  "target_vnd": null,
+  "target_php": null,
+  "krw_price": 22813,
+  "krw_price_formula": "MY RM66.9 × 341 = 22813원 (reference; list price per market below)",
+  "prices": {
+    "MY": 66.9
+  },
+  "net_krw": {
+    "MY": 173
+  },
+  "net_krw_std": {
+    "MY": 3597
+  },
+  "margin_pct": {
+    "MY": 1.2
+  },
+  "margin_pct_std": {
+    "MY": 15.8
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "MY": 41.9
+  },
+  "bait_discount_pct": {
+    "MY": 37.4
+  },
+  "bait_scheme": {
+    "MY": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 11495,
+  "billed_g": 250,
+  "vol_g": 75,
+  "category": "Beauty > Skin Care > Toner",
+  "category_id": "100892",
+  "parent_sku": "EBT-B88-04-KR-RB-EET200",
+  "specs": {
+    "product": "Real Barrier Extreme Essence Toner Original",
+    "volume": "200 ml / 6.76 fl oz",
+    "key_ingredients": "MLE · omega-ceramide · ceramide · cholesterol · fatty acid · 4-type hyaluronic acid",
+    "form": "Essence toner (liquid)",
+    "use": "After cleansing, morning and evening",
+    "origin": "Made in Korea",
+    "pack": "1 bottle"
+  },
+  "keywords": [
+    "essence toner",
+    "real barrier",
+    "extreme toner",
+    "barrier toner",
+    "ceramide toner",
+    "hyaluronic toner",
+    "korean toner",
+    "made in korea",
+    "200ml toner",
+    "sensitive skin toner"
+  ],
+  "sourcing_note": "리얼베리어 익스트림 에센스 토너 오리지널 200ml · 2개 22,990원(개당 11,495원) · 리뷰 2,769 · ★4.88 / 공식 1개 18,000원 · 5,366 · ★4.86 (2026-12-31).",
+  "notes": "200ml Original · Made in Korea · 무게·치수 추정 · 원가=2개 기획 개당가.",
+  "sourcing_batch": "shopee_batch88_my_reverse_sourcing_2026-12-31",
+  "local_price_evidence": "BigGo MY 2026-12-31: Lazada Gmarket Korea Original RM76.12 / Light RM68.06; Shopee MY Original RM83.60–126.24 (MH.Beauty Korea RM91.30, bo_boo_sangli RM80.96–89.05). No Shopee MY official store confirmed; sold via resellers (realbarrierbk.my third-party store also lists).",
+  "bestseller_rank": "리얼베리어 익스트림 에센스 토너 오리지널 200ml · 2개 22,990원(개당 11,495원) · 리뷰 2,769 · ★4.88 / 공식 5,366 · ★4.86 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "MADE IN KOREA · 200 ML",
+  "index": 4,
+  "folder": "04_realbarrier_extreme_essence_toner_200ml",
+  "slug": "realbarrier_extreme_essence_toner_200ml",
+  "mode": "beauty",
+  "description": "BARRIER ESSENCE TONER — MLE + OMEGA-CERAMIDE, 4-TYPE HYALURONIC ACID, 200 ML, 5,366 KOREAN REVIEWS.\nAFTER CLEANSING · SKIN PREP · DRY & SENSITIVE FEEL · LAYERED PATTING — ONE EXTREME ESSENCE TONER, MANY WAYS TO USE IT.\nReal Barrier Extreme Essence Toner Original is a Korean-made barrier toner for skin that feels tight and dry. MLE technology and omega-ceramide join ceramide, cholesterol and fatty acid, with four types of hyaluronic acid for deep moisture. It balances oil and moisture and leaves a comfortable, dewy finish. 2,769 Korean reviews at ★4.88 (2-bottle listing) and 5,366 at ★4.86 (official).\n\nWHY YOU'LL LOVE IT\n· MLE technology — Real Barrier's Multi-Lamellar Emulsion mirrors the skin's lipid layers.\n· Omega-ceramide — Works with ceramide, cholesterol and fatty acid for barrier care.\n· 4-type hyaluronic acid — Deep, layered moisture for a plump finish.\n· Oil–moisture balance — A toner-and-essence hybrid for dry, sensitive-feeling skin.\n· 5,366 Korean reviews — ★4.86 on the official Korean listing; ★4.88 with 2,769 reviews on the 2-bottle listing.\n\nMANY WAYS TO USE IT\n· After cleansing\n· Skin prep\n· Dry & sensitive feel\n· Layered patting\n· Cotton pad\n· 200 ml\n\nReal Barrier Extreme Essence Toner Original · 200 ml · made in Korea.\n\nWHAT YOU GET\n1 × Real Barrier Extreme Essence Toner Original (200 ml).\n\nHOW TO USE\n1. After cleansing — Start on clean skin after washing.\n2. Palm or pad — Pour a few drops into the palm, or soak a cotton pad.\n3. Press in — Press gently along skin texture until absorbed.\n\nWHEN IT'S BEST\n· After cleansing · when skin feels tight · layered toner routine · travel decant.\n· Face and neck, after cleansing.\n\nSIZE & SPECS\n1 × Real Barrier Extreme Essence Toner Original · 200 ml · made in Korea\n\nCARE & CAUTIONS\nFor tight skin, pat in a second layer after the first absorbs. Close the cap and keep away from direct sunlight.\n\nKeywords: essence toner, real barrier, extreme toner, barrier toner, ceramide toner, hyaluronic toner, korean toner, made in korea, 200ml toner, sensitive skin toner",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825ap-mxcropgw8k661a",
+    "sg-11134201-825a8-mxcropg7kro41d",
+    "sg-11134201-825aq-mxcropforriq26",
+    "sg-11134201-825ah-mxcropfh31n932",
+    "sg-11134201-8257y-mxcropg9svmec1",
+    "sg-11134201-82585-mxcroqhu0wshfa",
+    "sg-11134201-8258w-mxcroqhral1z7a",
+    "sg-11134201-82592-mxcroqie8iypcf",
+    "sg-11134201-825b5-mxcroqiqom521c"
+  ]
+}

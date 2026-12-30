@@ -1,0 +1,1749 @@
+{
+ "spec_version": "publish_spec.v1",
+ "batch": {
+  "id": "shopee_batch88_my_reverse_sourcing_2026-12-31",
+  "out_root": "/workspace/downloads/shopee_batch88_my_reverse_sourcing_2026-12-31",
+  "name_short": "B88 MY K-Beauty",
+  "default_markets": [
+   "MY"
+  ],
+  "global_image_market": "MY",
+  "brand_name": "NoBrand",
+  "prohibited_allow": [],
+  "upload_workers": 6,
+  "poll_timeout_sec": 300
+ },
+ "products": [
+  {
+   "no": "01",
+   "folder": "01_sungboon_green_tomato_nmn_pore_ampoule_40ml",
+   "slug": "sungboon_green_tomato_nmn_pore_ampoule_40ml",
+   "tier": "bait",
+   "brand": "SUNGBOON EDITOR",
+   "title": "SUNGBOON EDITOR Green Tomato NMN Pore Lifting Ampoule 40ml | Green Tomato + NMN + Niacinamide + Peptide | Made in Korea",
+   "description": "GREEN TOMATO NMN PORE AMPOULE — PORES THAT FEEL SLACK? 40 ML, NIACINAMIDE + PEPTIDE, 1,263 KOREAN REVIEWS.\nAFTER TONER · CHEEK & NOSE PORES · DAY & NIGHT ROUTINE · UNDER MAKEUP — ONE GREEN TOMATO PORE AMPOULE, MANY WAYS TO USE IT.\nSUNGBOON EDITOR Green Tomato NMN Pore Lifting Ampoule is a Korean-made pore-care fluid that combines green tomato extract with NMN, niacinamide and a peptide complex. The light texture spreads easily and absorbs without stickiness — a simple step after toner for the cheeks, nose and forehead. 1,263 Korean reviews at ★4.83 on the official Korean listing.\n\nWHY YOU'LL LOVE IT\n· Green tomato extract — The signature ingredient of the line — a fresh botanical extract paired with niacinamide.\n· NMN + peptide complex — NMN (nicotinamide mononucleotide) with peptides in one light ampoule step.\n· Pore elasticity care — Aimed at skin that feels slack or coarse around the pores, for daily use.\n· Light, non-sticky finish — A fast-absorbing fluid that layers well under moisturiser and makeup.\n· 1,263 Korean reviews — ★4.83 on the official Korean listing; ★4.75 with 295 reviews on the 40 ml listing.\n\nMANY WAYS TO USE IT\n· After toner\n· Cheek & nose pores\n· Day & night routine\n· Under makeup\n· Humid climate\n· Travel 40 ml\n\nSUNGBOON EDITOR Green Tomato NMN Pore Lifting Ampoule · 40 ml · made in Korea.\n\nWHAT YOU GET\n1 × SUNGBOON EDITOR Green Tomato NMN Pore Lifting Ampoule (40 ml).\n\nHOW TO USE\n1. After toner — Start on clean skin after toner.\n2. 2–3 drops — Dispense 2–3 drops onto the palm or directly on the pore area.\n3. Pat and press — Spread over cheeks, nose and forehead, then pat gently to absorb.\n\nWHEN IT'S BEST\n· After toner · humid-day routine · under makeup · travel.\n· Cheeks, nose and forehead — the visible pore area.\n\nSIZE & SPECS\n1 × SUNGBOON EDITOR Green Tomato NMN Pore Lifting Ampoule · 40 ml · made in Korea\n\nCARE & CAUTIONS\nStart with clean, toned skin. Keep the cap closed, away from direct sunlight.\n\nKeywords: green tomato ampoule, pore ampoule, nmn serum, sungboon editor, pore lifting, niacinamide ampoule, korean serum, made in korea, 40ml ampoule, pore care",
+   "parent_sku": "EBT-B88-01-KR-SBE-GTNP",
+   "category_path": "Beauty > Skin Care > Facial Serum & Essence",
+   "global_category_id": 100896,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 708,
+       "original_value_name": "Liquid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 774,
+       "original_value_name": "Clogged Pores"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 815,
+       "original_value_name": "Enlarged Pores"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12119,
+       "original_value_name": "Glowing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12111,
+       "original_value_name": "Moisturizing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 805,
+       "original_value_name": "Peptides"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 722,
+       "original_value_name": "Hyaluronic Acid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 677,
+       "original_value_name": "Anti-oxidants"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 794,
+       "original_value_name": "Paraben-free"
+      }
+     ]
+    }
+   ],
+   "krw_price": 19062,
+   "prices": {
+    "MY": 55.9
+   },
+   "markets": [
+    "MY"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.07,
+   "package_size_cm": {
+    "length": 4,
+    "width": 4,
+    "height": 12
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825b8-mxcroiwqqrk377",
+    "sg-11134201-82586-mxcroivm5wxv6b",
+    "sg-11134201-8258a-mxcroivu328ve8",
+    "sg-11134201-8258u-mxcroivrbac5b6",
+    "sg-11134201-8259h-mxcroivcix3rc8",
+    "sg-11134201-8257t-mxcrojz7gu8nb3",
+    "sg-11134201-825a9-mxcrojyaavi934",
+    "sg-11134201-825ad-mxcrojzbztok26",
+    "sg-11134201-82596-mxcrok04h89g80"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "green tomato ampoule",
+    "pore ampoule",
+    "nmn serum",
+    "sungboon editor",
+    "pore lifting",
+    "niacinamide ampoule",
+    "korean serum",
+    "made in korea",
+    "40ml ampoule",
+    "pore care"
+   ],
+   "specs": {
+    "product": "SUNGBOON EDITOR Green Tomato NMN Pore Lifting Ampoule",
+    "volume": "40 ml / 1.35 fl oz",
+    "key_ingredients": "Green tomato extract · NMN · niacinamide · peptide complex",
+    "form": "Light ampoule fluid",
+    "use": "After toner, morning and evening",
+    "origin": "Made in Korea",
+    "pack": "1 bottle"
+   },
+   "thumb": {
+    "spec_line": "GREEN TOMATO NMN AMPOULE · 40 ML · PORE LIFTING",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "MADE IN KOREA · 40 ML",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "MY": 33.9
+   },
+   "bait_discount_pct": {
+    "MY": 39.4
+   },
+   "bait_scheme": {
+    "MY": "1번"
+   }
+  },
+  {
+   "no": "02",
+   "folder": "02_sungboon_silk_peptide_lifting_ampoule_60ml",
+   "slug": "sungboon_silk_peptide_lifting_ampoule_60ml",
+   "tier": "bait",
+   "brand": "SUNGBOON EDITOR",
+   "title": "SUNGBOON EDITOR Silk Peptide Lifting Ampoule 60ml | Silk Amino Acids + Peptide + Niacinamide | Made in Korea",
+   "description": "SILK PEPTIDE LIFTING AMPOULE — SILK AMINO ACIDS + PEPTIDE COMPLEX, 60 ML, 5,343 KOREAN REVIEWS.\nAFTER TONER · FACE & NECK · FIRMING ROUTINE · DAY & NIGHT — ONE SILK PEPTIDE LIFTING AMPOULE, MANY WAYS TO USE IT.\nSUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule is a Korean-made firming ampoule for skin that feels less elastic. Silk amino acids and a multi-peptide complex sit alongside niacinamide and sodium hyaluronate in a light, fast-absorbing fluid. Use 1–2 drops after toner on the face and neck, then follow with moisturiser. 5,343 Korean reviews at ★4.73.\n\nWHY YOU'LL LOVE IT\n· Silk amino acids — Silk-derived proteins chosen to improve skin smoothness and elasticity.\n· Multi-peptide complex — A peptide blend that supports collagen and a firmer-looking structure.\n· Niacinamide — Refines skin tone and supports the barrier.\n· Sodium hyaluronate — Draws in water for a plump, hydrated finish.\n· 5,343 Korean reviews — ★4.73 on the 60 ml Korean listing; ★4.76 on the official listing.\n\nMANY WAYS TO USE IT\n· After toner\n· Face & neck\n· Firming routine\n· Day & night\n· Under moisturiser\n· 60 ml value\n\nSUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule · 60 ml · made in Korea.\n\nWHAT YOU GET\n1 × SUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule (60 ml).\n\nHOW TO USE\n1. After toner — Apply after toner on clean skin.\n2. 1–2 drops — Dispense 1–2 drops into your palm.\n3. Spread and pat — Spread evenly across face and neck, pat gently, then follow with moisturiser.\n\nWHEN IT'S BEST\n· After toner · firming routine · face and neck · under moisturiser.\n· Face and neck — cheeks, jawline and fine-line areas.\n\nSIZE & SPECS\n1 × SUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule · 60 ml · made in Korea\n\nCARE & CAUTIONS\nApply on toned skin for best spread. Close the cap and keep away from direct sunlight.\n\nKeywords: silk peptide ampoule, lifting ampoule, sungboon editor, firming serum, peptide serum, korean ampoule, made in korea, 60ml serum, niacinamide serum, elasticity care",
+   "parent_sku": "EBT-B88-02-KR-SBE-SP60",
+   "category_path": "Beauty > Skin Care > Facial Serum & Essence",
+   "global_category_id": 100896,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 708,
+       "original_value_name": "Liquid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 749,
+       "original_value_name": "Anti Aging"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 819,
+       "original_value_name": "Fineline/ Wrinkles"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12119,
+       "original_value_name": "Glowing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12111,
+       "original_value_name": "Moisturizing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 805,
+       "original_value_name": "Peptides"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 722,
+       "original_value_name": "Hyaluronic Acid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 677,
+       "original_value_name": "Anti-oxidants"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 794,
+       "original_value_name": "Paraben-free"
+      }
+     ]
+    }
+   ],
+   "krw_price": 23836,
+   "prices": {
+    "MY": 69.9
+   },
+   "markets": [
+    "MY"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.1,
+   "package_size_cm": {
+    "length": 5,
+    "width": 5,
+    "height": 15
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825aq-mxcrol4tdxjs3c",
+    "sg-11134201-8259p-mxcrol8h19n617",
+    "sg-11134201-8259j-mxcrol2s9jpeda",
+    "sg-11134201-8257v-mxcrol30njtgec",
+    "sg-11134201-8258t-mxcrol1pwrgzf8",
+    "sg-11134201-8259a-mxcrom1uh0r778",
+    "sg-11134201-825an-mxcrom4if4t911",
+    "sg-11134201-8259d-mxcrom4li23hbd",
+    "sg-11134201-825ao-mxcrom6ghwrd34"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "silk peptide ampoule",
+    "lifting ampoule",
+    "sungboon editor",
+    "firming serum",
+    "peptide serum",
+    "korean ampoule",
+    "made in korea",
+    "60ml serum",
+    "niacinamide serum",
+    "elasticity care"
+   ],
+   "specs": {
+    "product": "SUNGBOON EDITOR Silk Peptide Intensive Lifting Ampoule",
+    "volume": "60 ml / 2.03 fl oz",
+    "key_ingredients": "Silk amino acids · peptide complex · niacinamide · sodium hyaluronate",
+    "form": "Light ampoule fluid",
+    "use": "After toner, face and neck",
+    "origin": "Made in Korea",
+    "pack": "1 bottle"
+   },
+   "thumb": {
+    "spec_line": "SILK PEPTIDE LIFTING AMPOULE · 60 ML · PEPTIDE",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "MADE IN KOREA · 60 ML",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "MY": 43.9
+   },
+   "bait_discount_pct": {
+    "MY": 37.2
+   },
+   "bait_scheme": {
+    "MY": "1번"
+   }
+  },
+  {
+   "no": "03",
+   "folder": "03_sungboon_deep_collagen_cream_in_serum_40ml",
+   "slug": "sungboon_deep_collagen_cream_in_serum_40ml",
+   "tier": "bait",
+   "brand": "SUNGBOON EDITOR",
+   "title": "SUNGBOON EDITOR Deep Collagen Cream in Serum 40ml | Hydrolyzed Collagen + Peptide + Niacinamide | Made in Korea",
+   "description": "DEEP COLLAGEN CREAM IN SERUM — COLLAGEN + PEPTIDES + NIACINAMIDE, 40 ML, 331 KOREAN REVIEWS.\nAFTER TONER · DAY & NIGHT · CREAM-IN-SERUM STEP · UNDER MAKEUP — ONE DEEP COLLAGEN CREAM IN SERUM, MANY WAYS TO USE IT.\nSUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum is a Korean-made 40 ml hybrid formula that combines the absorption of a serum with the rich feel of a cream. Hydrolyzed collagen, a peptide complex, niacinamide and sodium hyaluronate work together for a smoother, firmer, more resilient-looking complexion. Use it morning and evening after toner. 331 Korean reviews at ★4.80.\n\nWHY YOU'LL LOVE IT\n· Hydrolyzed collagen — Collagen broken into small pieces — for a smoother, more elastic feel.\n· Peptide complex — Supports a firmer-looking structure and bounce.\n· Niacinamide — Enhances brightness and refines the look of skin tone.\n· Sodium hyaluronate — Holds water for a plumped, hydrated finish.\n· 331 Korean reviews — ★4.80 on the official Korean listing.\n\nMANY WAYS TO USE IT\n· After toner\n· Day & night\n· Cream-in-serum step\n· Under makeup\n· Dry / dehydrated feel\n· 40 ml\n\nSUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum · 40 ml · made in Korea.\n\nWHAT YOU GET\n1 × SUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum (40 ml).\n\nHOW TO USE\n1. After toner — Apply after toner on clean skin.\n2. One pump — Dispense an appropriate amount — about one pump.\n3. Massage in — Spread over the face and massage gently until absorbed. Use morning and evening.\n\nWHEN IT'S BEST\n· After toner · morning and evening · dry-feeling skin · under makeup.\n· Face — cheeks, forehead and jawline.\n\nSIZE & SPECS\n1 × SUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum · 40 ml · made in Korea\n\nCARE & CAUTIONS\nFor an extra boost, apply a thin second layer on dry areas. Keep the pump cap closed, away from direct sunlight.\n\nKeywords: deep collagen, cream in serum, sungboon editor, collagen serum, peptide cream, niacinamide, korean skincare, made in korea, 40ml cream, firming moisturiser",
+   "parent_sku": "EBT-B88-03-KR-SBE-DCCS",
+   "category_path": "Beauty > Skin Care > Face Moisturiser",
+   "global_category_id": 100893,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 678,
+       "original_value_name": "Cream"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 749,
+       "original_value_name": "Anti Aging"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 819,
+       "original_value_name": "Fineline/ Wrinkles"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12119,
+       "original_value_name": "Glowing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12111,
+       "original_value_name": "Moisturizing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 805,
+       "original_value_name": "Peptides"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 722,
+       "original_value_name": "Hyaluronic Acid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 677,
+       "original_value_name": "Anti-oxidants"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 794,
+       "original_value_name": "Paraben-free"
+      }
+     ]
+    }
+   ],
+   "krw_price": 32020,
+   "prices": {
+    "MY": 93.9
+   },
+   "markets": [
+    "MY"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.07,
+   "package_size_cm": {
+    "length": 4,
+    "width": 4,
+    "height": 12
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825bd-mxcron92ltsmb5",
+    "sg-11134201-8258b-mxcrond2tic378",
+    "sg-11134201-8257v-mxcron9pmmfo24",
+    "sg-11134201-8259h-mxcrona7hwxu86",
+    "sg-11134201-82596-mxcron7rqvbs69",
+    "sg-11134201-825as-mxcrooc343yb09",
+    "sg-11134201-8259v-mxcroocoavx1c9",
+    "sg-11134201-825at-mxcroobkcie675",
+    "sg-11134201-825ap-mxcrooc1fpjob6"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "deep collagen",
+    "cream in serum",
+    "sungboon editor",
+    "collagen serum",
+    "peptide cream",
+    "niacinamide",
+    "korean skincare",
+    "made in korea",
+    "40ml cream",
+    "firming moisturiser"
+   ],
+   "specs": {
+    "product": "SUNGBOON EDITOR Deep Collagen Power Boosting Cream in Serum",
+    "volume": "40 ml / 1.35 fl oz",
+    "key_ingredients": "Hydrolyzed collagen · peptide complex · niacinamide · sodium hyaluronate",
+    "form": "Cream-in-serum",
+    "use": "After toner, morning and evening",
+    "origin": "Made in Korea",
+    "pack": "1 pump bottle"
+   },
+   "thumb": {
+    "spec_line": "DEEP COLLAGEN CREAM IN SERUM · 40 ML · PEPTIDE",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "MADE IN KOREA · 40 ML",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "MY": 62.9
+   },
+   "bait_discount_pct": {
+    "MY": 33.0
+   },
+   "bait_scheme": {
+    "MY": "1번"
+   }
+  },
+  {
+   "no": "04",
+   "folder": "04_realbarrier_extreme_essence_toner_200ml",
+   "slug": "realbarrier_extreme_essence_toner_200ml",
+   "tier": "bait",
+   "brand": "Real Barrier",
+   "title": "Real Barrier Extreme Essence Toner Original 200ml | MLE + Omega-Ceramide + 4-Type Hyaluronic Acid | Made in Korea",
+   "description": "BARRIER ESSENCE TONER — MLE + OMEGA-CERAMIDE, 4-TYPE HYALURONIC ACID, 200 ML, 5,366 KOREAN REVIEWS.\nAFTER CLEANSING · SKIN PREP · DRY & SENSITIVE FEEL · LAYERED PATTING — ONE EXTREME ESSENCE TONER, MANY WAYS TO USE IT.\nReal Barrier Extreme Essence Toner Original is a Korean-made barrier toner for skin that feels tight and dry. MLE technology and omega-ceramide join ceramide, cholesterol and fatty acid, with four types of hyaluronic acid for deep moisture. It balances oil and moisture and leaves a comfortable, dewy finish. 2,769 Korean reviews at ★4.88 (2-bottle listing) and 5,366 at ★4.86 (official).\n\nWHY YOU'LL LOVE IT\n· MLE technology — Real Barrier's Multi-Lamellar Emulsion mirrors the skin's lipid layers.\n· Omega-ceramide — Works with ceramide, cholesterol and fatty acid for barrier care.\n· 4-type hyaluronic acid — Deep, layered moisture for a plump finish.\n· Oil–moisture balance — A toner-and-essence hybrid for dry, sensitive-feeling skin.\n· 5,366 Korean reviews — ★4.86 on the official Korean listing; ★4.88 with 2,769 reviews on the 2-bottle listing.\n\nMANY WAYS TO USE IT\n· After cleansing\n· Skin prep\n· Dry & sensitive feel\n· Layered patting\n· Cotton pad\n· 200 ml\n\nReal Barrier Extreme Essence Toner Original · 200 ml · made in Korea.\n\nWHAT YOU GET\n1 × Real Barrier Extreme Essence Toner Original (200 ml).\n\nHOW TO USE\n1. After cleansing — Start on clean skin after washing.\n2. Palm or pad — Pour a few drops into the palm, or soak a cotton pad.\n3. Press in — Press gently along skin texture until absorbed.\n\nWHEN IT'S BEST\n· After cleansing · when skin feels tight · layered toner routine · travel decant.\n· Face and neck, after cleansing.\n\nSIZE & SPECS\n1 × Real Barrier Extreme Essence Toner Original · 200 ml · made in Korea\n\nCARE & CAUTIONS\nFor tight skin, pat in a second layer after the first absorbs. Close the cap and keep away from direct sunlight.\n\nKeywords: essence toner, real barrier, extreme toner, barrier toner, ceramide toner, hyaluronic toner, korean toner, made in korea, 200ml toner, sensitive skin toner",
+   "parent_sku": "EBT-B88-04-KR-RB-EET200",
+   "category_path": "Beauty > Skin Care > Toner",
+   "global_category_id": 100892,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 708,
+       "original_value_name": "Liquid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 870,
+       "original_value_name": "Sensitive"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12111,
+       "original_value_name": "Moisturizing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 868,
+       "original_value_name": "Redness"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 806,
+       "original_value_name": "Dryness"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 695,
+       "original_value_name": "Ceramides"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 722,
+       "original_value_name": "Hyaluronic Acid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100248,
+     "attribute_value_list": [
+      {
+       "value_id": 544,
+       "original_value_name": "200ml"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 794,
+       "original_value_name": "Paraben-free"
+      }
+     ]
+    }
+   ],
+   "krw_price": 22813,
+   "prices": {
+    "MY": 66.9
+   },
+   "markets": [
+    "MY"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.25,
+   "package_size_cm": {
+    "length": 5,
+    "width": 5,
+    "height": 18
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825ap-mxcropgw8k661a",
+    "sg-11134201-825a8-mxcropg7kro41d",
+    "sg-11134201-825aq-mxcropforriq26",
+    "sg-11134201-825ah-mxcropfh31n932",
+    "sg-11134201-8257y-mxcropg9svmec1",
+    "sg-11134201-82585-mxcroqhu0wshfa",
+    "sg-11134201-8258w-mxcroqhral1z7a",
+    "sg-11134201-82592-mxcroqie8iypcf",
+    "sg-11134201-825b5-mxcroqiqom521c"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "essence toner",
+    "real barrier",
+    "extreme toner",
+    "barrier toner",
+    "ceramide toner",
+    "hyaluronic toner",
+    "korean toner",
+    "made in korea",
+    "200ml toner",
+    "sensitive skin toner"
+   ],
+   "specs": {
+    "product": "Real Barrier Extreme Essence Toner Original",
+    "volume": "200 ml / 6.76 fl oz",
+    "key_ingredients": "MLE · omega-ceramide · ceramide · cholesterol · fatty acid · 4-type hyaluronic acid",
+    "form": "Essence toner (liquid)",
+    "use": "After cleansing, morning and evening",
+    "origin": "Made in Korea",
+    "pack": "1 bottle"
+   },
+   "thumb": {
+    "spec_line": "EXTREME ESSENCE TONER · 200 ML · CERAMIDE",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "MADE IN KOREA · 200 ML",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "MY": 41.9
+   },
+   "bait_discount_pct": {
+    "MY": 37.4
+   },
+   "bait_scheme": {
+    "MY": "1번"
+   }
+  },
+  {
+   "no": "05",
+   "folder": "05_realbarrier_extreme_cream_50ml",
+   "slug": "realbarrier_extreme_cream_50ml",
+   "tier": "main",
+   "brand": "Real Barrier",
+   "title": "Real Barrier Extreme Cream Original 50ml | MLE + Ceramide NP + Panthenol + Madecassoside | Made in Korea",
+   "description": "EXTREME CREAM ORIGINAL — MLE + CERAMIDE NP, PANTHENOL + MADECASSOSIDE, 50 ML, 1,280 KOREAN REVIEWS.\nAFTER SERUM · DRY & FLAKY FEEL · NIGHT CARE · BARRIER ROUTINE — ONE EXTREME CREAM 50 ML, MANY WAYS TO USE IT.\nReal Barrier Extreme Cream Original is a Korean-made barrier cream for dry, flaky, sensitive-feeling skin. MLE technology mirrors the skin's lipid layers, while ceramide NP, panthenol, madecassoside, allantoin and sodium hyaluronate calm and hold in moisture. Rich yet fast-absorbing — warm a small amount and press it in after serum. 1,280 Korean reviews at ★4.84.\n\nWHY YOU'LL LOVE IT\n· MLE technology — A Multi-Lamellar Emulsion that mirrors the skin's own lipid layers.\n· Ceramide NP + panthenol — Barrier-supporting ceramide with vitamin B5 to calm and protect.\n· Madecassoside + allantoin — Soothing ingredients for skin that feels irritated.\n· Sodium hyaluronate — Holds water close to the skin for a comfortable finish.\n· 1,280 Korean reviews — ★4.84 on the 50 ml listing; ★4.89 with 5,253 reviews on the 65 ml double listing.\n\nMANY WAYS TO USE IT\n· After serum\n· Dry & flaky feel\n· Night care\n· Barrier routine\n· Humid-air conditioning\n· 50 ml\n\nReal Barrier Extreme Cream Original · 50 ml · made in Korea.\n\nWHAT YOU GET\n1 × Real Barrier Extreme Cream Original (50 ml).\n\nHOW TO USE\n1. After serum — Apply after serum or ampoule.\n2. Small amount — Warm a small amount between your fingertips.\n3. Press in — Press gently over the face — cheeks, mouth area and jawline — until absorbed.\n\nWHEN IT'S BEST\n· After serum · dry or flaky-feeling skin · night care · air-conditioned rooms.\n· Face — cheeks, around the mouth and the jawline.\n\nSIZE & SPECS\n1 × Real Barrier Extreme Cream Original · 50 ml · made in Korea\n\nCARE & CAUTIONS\nWarm the cream in your fingertips before pressing it on. Close the lid and keep away from direct sunlight.\n\nKeywords: extreme cream, real barrier, barrier cream, ceramide cream, mle cream, dry skin cream, korean moisturiser, made in korea, 50ml cream, sensitive skin cream",
+   "parent_sku": "EBT-B88-05-KR-RB-EC50",
+   "category_path": "Beauty > Skin Care > Face Moisturiser",
+   "global_category_id": 100893,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 678,
+       "original_value_name": "Cream"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 870,
+       "original_value_name": "Sensitive"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12111,
+       "original_value_name": "Moisturizing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 806,
+       "original_value_name": "Dryness"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 868,
+       "original_value_name": "Redness"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 749,
+       "original_value_name": "Anti Aging"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 695,
+       "original_value_name": "Ceramides"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 722,
+       "original_value_name": "Hyaluronic Acid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100248,
+     "attribute_value_list": [
+      {
+       "value_id": 530,
+       "original_value_name": "50ml"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 794,
+       "original_value_name": "Paraben-free"
+      }
+     ]
+    }
+   ],
+   "krw_price": 27246,
+   "prices": {
+    "MY": 79.9
+   },
+   "markets": [
+    "MY"
+   ],
+   "addon_sub_price": {
+    "MY": 75.9
+   },
+   "net_krw_std_after_addon5": {
+    "MY": 3663
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.09,
+   "package_size_cm": {
+    "length": 5,
+    "width": 5,
+    "height": 8
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825an-mxcrorn239cp57",
+    "sg-11134201-82580-mxcrortk5u6w75",
+    "sg-11134201-825ad-mxcrorn5wyki6b",
+    "sg-11134201-8257t-mxcrorle8jro17",
+    "sg-11134201-825au-mxcrormvqcci1b",
+    "sg-11134201-8259l-mxcrosnc70ua36",
+    "sg-11134201-82582-mxcrosnv71ucdd",
+    "sg-11134201-825bc-mxcrosqx5e6t97",
+    "sg-11134201-8259j-mxcrospnjdwdca"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "extreme cream",
+    "real barrier",
+    "barrier cream",
+    "ceramide cream",
+    "mle cream",
+    "dry skin cream",
+    "korean moisturiser",
+    "made in korea",
+    "50ml cream",
+    "sensitive skin cream"
+   ],
+   "specs": {
+    "product": "Real Barrier Extreme Cream Original",
+    "volume": "50 ml / 1.69 fl oz",
+    "key_ingredients": "MLE · ceramide NP · panthenol · madecassoside · allantoin · sodium hyaluronate",
+    "form": "Rich cream",
+    "use": "After serum, morning and evening",
+    "origin": "Made in Korea",
+    "pack": "1 jar"
+   },
+   "thumb": {
+    "spec_line": "EXTREME CREAM ORIGINAL · 50 ML · CERAMIDE",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "MADE IN KOREA · 50 ML",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "06",
+   "folder": "06_realbarrier_extreme_cream_65ml",
+   "slug": "realbarrier_extreme_cream_65ml",
+   "tier": "main",
+   "brand": "Real Barrier",
+   "title": "Real Barrier Extreme Cream Original 65ml | Large Jar | MLE + Ceramide NP + Panthenol + Madecassoside | Made in Korea",
+   "description": "EXTREME CREAM ORIGINAL 65 ML — THE BIGGER JAR, MLE + CERAMIDE NP, 5,253 KOREAN REVIEWS.\nAFTER SERUM · DRY & FLAKY FEEL · NIGHT CARE · FACE & NECK — ONE EXTREME CREAM 65 ML, MANY WAYS TO USE IT.\nReal Barrier Extreme Cream Original 65 ml is the larger jar of the Korean barrier cream. MLE technology mirrors the skin's lipid layers, while ceramide NP, panthenol, madecassoside, allantoin and sodium hyaluronate calm and hold in moisture on dry, flaky, sensitive-feeling skin. Rich yet fast-absorbing. 5,253 Korean reviews at ★4.89 on the 65 ml double listing.\n\nWHY YOU'LL LOVE IT\n· MLE technology — A Multi-Lamellar Emulsion that mirrors the skin's own lipid layers.\n· Ceramide NP + panthenol — Barrier-supporting ceramide with vitamin B5 to calm and protect.\n· Madecassoside + allantoin — Soothing ingredients for skin that feels irritated.\n· 65 ml jar — A larger size for daily face and neck care.\n· 5,253 Korean reviews — ★4.89 on the 65 ml Korean double listing.\n\nMANY WAYS TO USE IT\n· After serum\n· Dry & flaky feel\n· Night care\n· Face & neck\n· Long-lasting jar\n· 65 ml\n\nReal Barrier Extreme Cream Original · 65 ml · made in Korea.\n\nWHAT YOU GET\n1 × Real Barrier Extreme Cream Original (65 ml).\n\nHOW TO USE\n1. After serum — Apply after serum or ampoule.\n2. Small amount — Warm a small amount between your fingertips.\n3. Press in — Press gently over the face and neck until absorbed.\n\nWHEN IT'S BEST\n· After serum · dry or flaky-feeling skin · night care · neck care.\n· Face and neck — cheeks, around the mouth and the jawline.\n\nSIZE & SPECS\n1 × Real Barrier Extreme Cream Original · 65 ml · made in Korea\n\nCARE & CAUTIONS\nWarm the cream in your fingertips before pressing it on. Close the lid and keep away from direct sunlight.\n\nKeywords: extreme cream 65ml, real barrier, barrier cream, ceramide cream, mle cream, dry skin cream, korean moisturiser, made in korea, large jar cream, sensitive skin cream",
+   "parent_sku": "EBT-B88-06-KR-RB-EC65",
+   "category_path": "Beauty > Skin Care > Face Moisturiser",
+   "global_category_id": 100893,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 678,
+       "original_value_name": "Cream"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 870,
+       "original_value_name": "Sensitive"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12111,
+       "original_value_name": "Moisturizing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 806,
+       "original_value_name": "Dryness"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 868,
+       "original_value_name": "Redness"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 749,
+       "original_value_name": "Anti Aging"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 695,
+       "original_value_name": "Ceramides"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 722,
+       "original_value_name": "Hyaluronic Acid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 794,
+       "original_value_name": "Paraben-free"
+      }
+     ]
+    }
+   ],
+   "krw_price": 32361,
+   "prices": {
+    "MY": 94.9
+   },
+   "markets": [
+    "MY"
+   ],
+   "addon_sub_price": {
+    "MY": 89.9
+   },
+   "net_krw_std_after_addon5": {
+    "MY": 3639
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.12,
+   "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 9
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8259u-mxcrotssos1u84",
+    "sg-11134201-8258t-mxcrotsp97od3d",
+    "sg-11134201-82595-mxcrotsxrfh17c",
+    "sg-11134201-825b7-mxcrotnnwahs28",
+    "sg-11134201-8259n-mxcrotswpi50b8",
+    "sg-11134201-8258q-mxcroujwgm4k66",
+    "sg-11134201-8258j-mxcroutqv6dc71",
+    "sg-11134201-825a9-mxcrouv578ke1a",
+    "sg-11134201-825b3-mxcrouwjrmza4a"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "extreme cream 65ml",
+    "real barrier",
+    "barrier cream",
+    "ceramide cream",
+    "mle cream",
+    "dry skin cream",
+    "korean moisturiser",
+    "made in korea",
+    "large jar cream",
+    "sensitive skin cream"
+   ],
+   "specs": {
+    "product": "Real Barrier Extreme Cream Original",
+    "volume": "65 ml / 2.20 fl oz",
+    "key_ingredients": "MLE · ceramide NP · panthenol · madecassoside · allantoin · sodium hyaluronate",
+    "form": "Rich cream",
+    "use": "After serum, morning and evening",
+    "origin": "Made in Korea",
+    "pack": "1 jar"
+   },
+   "thumb": {
+    "spec_line": "EXTREME CREAM ORIGINAL · 65 ML · LARGE JAR",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "MADE IN KOREA · 65 ML",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "07",
+   "folder": "07_realbarrier_extreme_cream_light_65ml",
+   "slug": "realbarrier_extreme_cream_light_65ml",
+   "tier": "main",
+   "brand": "Real Barrier",
+   "title": "Real Barrier Extreme Cream Light 65ml | Lighter Barrier Cream | MLE + Ceramide Care | Made in Korea",
+   "description": "EXTREME CREAM LIGHT 65 ML — BARRIER CARE WITHOUT THE HEAVY LAYER, 1,713 KOREAN REVIEWS.\nAFTER SERUM · HUMID WEATHER · COMBINATION TO OILY · DAY CARE — ONE EXTREME CREAM LIGHT 65 ML, MANY WAYS TO USE IT.\nReal Barrier Extreme Cream Light 65 ml is the lighter version of the Korean barrier cream. MLE technology and barrier-care ingredients in a fast-absorbing texture for combination-to-oily and sensitive-feeling skin — barrier care that stays comfortable in hot, humid weather. 1,713 Korean reviews at ★4.87 on the 65 ml double listing, 1,718 at ★4.88 on the single.\n\nWHY YOU'LL LOVE IT\n· Lighter texture — The Extreme Cream barrier care in a lighter, fast-absorbing cream.\n· MLE technology — A Multi-Lamellar Emulsion that mirrors the skin's own lipid layers.\n· Ceramide care — Barrier-supporting ingredients for skin that feels sensitive.\n· For humid weather — A comfortable layer for combination, oily or sensitive-feeling skin.\n· 1,713 Korean reviews — ★4.87 on the 65 ml double listing; ★4.88 with 1,718 reviews on the single.\n\nMANY WAYS TO USE IT\n· After serum\n· Humid weather\n· Combination to oily\n· Day care\n· Under makeup\n· 65 ml\n\nReal Barrier Extreme Cream Light · 65 ml · made in Korea.\n\nWHAT YOU GET\n1 × Real Barrier Extreme Cream Light (65 ml).\n\nHOW TO USE\n1. After serum — Apply after a light toner or serum.\n2. One thin layer — Take a small amount and spread evenly.\n3. Pat in — Pat gently until absorbed — morning and night.\n\nWHEN IT'S BEST\n· Humid weather · combination-to-oily skin · day care · under makeup.\n· Face and neck — cheeks, forehead and jawline.\n\nSIZE & SPECS\n1 × Real Barrier Extreme Cream Light · 65 ml · made in Korea\n\nCARE & CAUTIONS\nUse a thin layer first — add more only on dry patches. Close the lid and keep away from direct sunlight.\n\nKeywords: extreme cream light, real barrier, light cream, barrier cream, ceramide cream, mle cream, oily skin moisturiser, made in korea, 65ml cream, humid weather cream",
+   "parent_sku": "EBT-B88-07-KR-RB-ECL65",
+   "category_path": "Beauty > Skin Care > Face Moisturiser",
+   "global_category_id": 100893,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 678,
+       "original_value_name": "Cream"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 793,
+       "original_value_name": "Combination Skin"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 856,
+       "original_value_name": "Oily Skin"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 870,
+       "original_value_name": "Sensitive"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12111,
+       "original_value_name": "Moisturizing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 806,
+       "original_value_name": "Dryness"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 868,
+       "original_value_name": "Redness"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 749,
+       "original_value_name": "Anti Aging"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 695,
+       "original_value_name": "Ceramides"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 722,
+       "original_value_name": "Hyaluronic Acid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 794,
+       "original_value_name": "Paraben-free"
+      }
+     ]
+    }
+   ],
+   "krw_price": 16675,
+   "prices": {
+    "MY": 48.9
+   },
+   "markets": [
+    "MY"
+   ],
+   "addon_sub_price": {
+    "MY": 45.9
+   },
+   "net_krw_std_after_addon5": {
+    "MY": 3739
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.12,
+   "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 9
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-82588-mxcrovygh5w684",
+    "sg-11134201-8258m-mxcrovyobi1g89",
+    "sg-11134201-8259x-mxcrow025atvf2",
+    "sg-11134201-8259c-mxcrovyfnnyq89",
+    "sg-11134201-825a5-mxcrow101wr773",
+    "sg-11134201-8258w-mxcrox0celg6a6",
+    "sg-11134201-8257x-mxcrox09hafq9b",
+    "sg-11134201-8259f-mxcrox1b4sgpf9",
+    "sg-11134201-825ak-mxcrox1y5ji892"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "extreme cream light",
+    "real barrier",
+    "light cream",
+    "barrier cream",
+    "ceramide cream",
+    "mle cream",
+    "oily skin moisturiser",
+    "made in korea",
+    "65ml cream",
+    "humid weather cream"
+   ],
+   "specs": {
+    "product": "Real Barrier Extreme Cream Light",
+    "volume": "65 ml / 2.20 fl oz",
+    "key_ingredients": "MLE · ceramide barrier-care blend",
+    "form": "Lightweight cream",
+    "use": "After serum or light toner, morning and evening",
+    "origin": "Made in Korea",
+    "pack": "1 jar"
+   },
+   "thumb": {
+    "spec_line": "EXTREME CREAM LIGHT · 65 ML · LIGHTER TEXTURE",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "texture",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "MADE IN KOREA · 65 ML · LIGHT",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "08",
+   "folder": "08_skinlab_barrierderm_intensive_cream_100ml",
+   "slug": "skinlab_barrierderm_intensive_cream_100ml",
+   "tier": "main",
+   "brand": "SKIN&LAB",
+   "title": "SKIN&LAB Barrierderm Intensive Cream 100ml | Ceramide NP + Panthenol + Squalane | Made in Korea",
+   "description": "BARRIERDERM INTENSIVE CREAM — CERAMIDE NP + PANTHENOL + SQUALANE, 100 ML, 751 KOREAN REVIEWS.\nLAST STEP OF ROUTINE · DRY & TIGHT FEEL · FACE & NECK · NIGHT CARE — ONE BARRIERDERM INTENSIVE CREAM, MANY WAYS TO USE IT.\nSKIN&LAB Barrierderm Intensive Cream is a Korean-made barrier moisturiser for skin that feels dry and tight. Ceramide NP, panthenol and squalane in a smooth, spreadable cream that absorbs without a heavy feel. The generous 100 ml tube covers face and neck, morning and evening. 751 Korean reviews at ★4.91 on the 100 ml listing.\n\nWHY YOU'LL LOVE IT\n· Ceramide NP — A barrier lipid that helps keep moisture in.\n· Panthenol — Vitamin B5 to calm and comfort dry-feeling skin.\n· Squalane — A light emollient for a soft, smooth finish.\n· 100 ml tube — A generous size for face and neck, morning and evening.\n· 751 Korean reviews — ★4.91 on the 100 ml listing; 1,685 at ★4.85 on the 50 ml.\n\nMANY WAYS TO USE IT\n· Last step of routine\n· Dry & tight feel\n· Face & neck\n· Night care\n· Day care\n· 100 ml\n\nSKIN&LAB Barrierderm Intensive Cream · 100 ml · made in Korea.\n\nWHAT YOU GET\n1 × SKIN&LAB Barrierderm Intensive Cream (100 ml).\n\nHOW TO USE\n1. After serum — Apply as the last step after toner and serum.\n2. Pea-sized amount — Squeeze a pea-sized amount onto the palm.\n3. Smooth and pat — Spread over face and neck, then pat gently to absorb.\n\nWHEN IT'S BEST\n· Last step of routine · dry or tight-feeling skin · night care · air-conditioned rooms.\n· Face and neck — cheeks, around the mouth and the jawline.\n\nSIZE & SPECS\n1 × SKIN&LAB Barrierderm Intensive Cream · 100 ml · made in Korea\n\nCARE & CAUTIONS\nApply on damp skin after toner for a smoother spread. Close the cap and keep away from direct sunlight.\n\nKeywords: barrierderm, skin&lab, intensive cream, ceramide cream, barrier cream, panthenol cream, squalane cream, korean moisturiser, made in korea, 100ml cream",
+   "parent_sku": "EBT-B88-08-KR-SLAB-BD100",
+   "category_path": "Beauty > Skin Care > Face Moisturiser",
+   "global_category_id": 100893,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 678,
+       "original_value_name": "Cream"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 870,
+       "original_value_name": "Sensitive"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12111,
+       "original_value_name": "Moisturizing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 806,
+       "original_value_name": "Dryness"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 868,
+       "original_value_name": "Redness"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 695,
+       "original_value_name": "Ceramides"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 722,
+       "original_value_name": "Hyaluronic Acid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100248,
+     "attribute_value_list": [
+      {
+       "value_id": 533,
+       "original_value_name": "100ml"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100047,
+     "attribute_value_list": [
+      {
+       "value_id": 794,
+       "original_value_name": "Paraben-free"
+      }
+     ]
+    }
+   ],
+   "krw_price": 26564,
+   "prices": {
+    "MY": 77.9
+   },
+   "markets": [
+    "MY"
+   ],
+   "addon_sub_price": {
+    "MY": 73.9
+   },
+   "net_krw_std_after_addon5": {
+    "MY": 3708
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.16,
+   "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 12
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825a8-mxcroy4vw1s39b",
+    "sg-11134201-8258q-mxcroy5b6pzna5",
+    "sg-11134201-82580-mxcroy5xb5zm71",
+    "sg-11134201-8258j-mxcroxz8pyqb77",
+    "sg-11134201-825ar-mxcroy6u7aqo37",
+    "sg-11134201-8259b-mxcroz2lk4ci55",
+    "sg-11134201-8259b-mxcroz7d1nvd6c",
+    "sg-11134201-82584-mxcroz878vfba9",
+    "sg-11134201-8259l-mxcroz97hrfi0d"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "barrierderm",
+    "skin&lab",
+    "intensive cream",
+    "ceramide cream",
+    "barrier cream",
+    "panthenol cream",
+    "squalane cream",
+    "korean moisturiser",
+    "made in korea",
+    "100ml cream"
+   ],
+   "specs": {
+    "product": "SKIN&LAB Barrierderm Intensive Cream",
+    "volume": "100 ml / 3.38 fl oz",
+    "key_ingredients": "Ceramide NP · panthenol · squalane",
+    "form": "Cream",
+    "use": "Last step after toner and serum, morning and evening",
+    "origin": "Made in Korea",
+    "pack": "1 tube"
+   },
+   "thumb": {
+    "spec_line": "BARRIERDERM INTENSIVE CREAM · 100 ML · CERAMIDE",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "MADE IN KOREA · 100 ML",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  }
+ ],
+ "addon_deal": {
+  "name": "EB Addon B88 MY 5%",
+  "end_time": 1806332400,
+  "promotion_purchase_limit": 5,
+  "sub_item_limit": 1000000,
+  "main": {
+   "MY": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ]
+  },
+  "sub": {
+   "MY": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ]
+  }
+ },
+ "bait_discount_plan": {
+  "rule": "1번 방식: 정직한 정상가(정상 수수료 순익 +3,500원 선) 등록 + Discount Promotion BEP 할인 + purchase_limit=1 + promotion_stock=15",
+  "name": "EB Bait B88 MY",
+  "purchase_limit": 1,
+  "item_promotion_stock": 15,
+  "end_time": 1806332400,
+  "note": "batch88: MY 단독 · 미끼 4종 모두 1번 방식(BEP 할인율 33.0~39.4%, 50% 상한 이하) — 50% 상한 조정 0건 · 2번 방식 전환 0건. 할인 90일 순익 전건 양수(+155 ~ +296원). MY 수수료 22.36% + fixed 0.54 MYR, SLS (1.00+(g//10-1)*0.20)*1.08 MYR, FX 341원/MYR."
+ },
+ "shop_categories": {
+  "MY": [
+   {
+    "name": "Beauty & Personal Care",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08"
+    ]
+   }
+  ]
+ },
+ "browser_check": {
+  "representative_markets": [
+   "MY"
+  ],
+  "max_representative": 1
+ }
+}

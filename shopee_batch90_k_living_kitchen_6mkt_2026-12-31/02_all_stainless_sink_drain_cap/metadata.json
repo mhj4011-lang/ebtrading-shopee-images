@@ -1,0 +1,235 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "KOREA MANSE",
+  "title": "Korean All-Stainless Sink Drain Cap | Brushed Steel Drain Cover for Kitchen Sink | 1 pc | Made in Korea",
+  "desc_parts": {
+    "hook": "ALL-STAINLESS SINK DRAIN CAP — BRUSHED STEEL COVER THAT RINSES CLEAN, 1,499 KOREAN REVIEWS.",
+    "range": "KITCHEN SINK DRAIN · DRAIN COVER · CUTLERY GUARD · EASY RINSE — ONE ALL-STAINLESS DRAIN CAP, MANY WAYS TO USE IT.",
+    "lead": "This all-stainless sink drain cap covers the kitchen drain with a brushed steel dome. Water passes around the rim while spoons and chopsticks stay out, and the steel surface rinses clean under the tap. One cap per order, made in Korea. 1,499 Korean reviews at ★4.89.",
+    "benefits": [
+      [
+        "All-stainless build",
+        "Made fully from stainless steel with a brushed finish that resists rust and stains."
+      ],
+      [
+        "Covers the drain",
+        "A low dome hides what is below the drain and keeps cutlery from falling in."
+      ],
+      [
+        "Water keeps draining",
+        "Openings around the rim let water flow through while the cap stays in place."
+      ],
+      [
+        "Wipes clean",
+        "No plastic parts to stain — rinse under the tap or use a sponge."
+      ],
+      [
+        "1,499 Korean reviews",
+        "★4.89 from 1,499 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Kitchen sink drain",
+      "Drain cover",
+      "Cutlery guard",
+      "Easy rinse",
+      "Odour hygiene",
+      "Daily clean"
+    ],
+    "also_uses": "All-stainless sink drain cap · 1 pc · brushed stainless steel · made in Korea.",
+    "getting": "1 × all-stainless sink drain cap.",
+    "how_to_use": [
+      [
+        "Measure",
+        "Check the diameter of your sink drain opening before ordering."
+      ],
+      [
+        "Rinse the drain",
+        "Clean the sink drain and remove any old cover."
+      ],
+      [
+        "Place the cap",
+        "Set the cap over the drain so the rim openings stay clear."
+      ]
+    ],
+    "when": [
+      "Every dishwash · weekly drain cleaning · when a plastic cover turns yellow or smelly.",
+      "Kitchen sink drain — also fits round drains of the same size."
+    ],
+    "specs": "1 × all-stainless sink drain cap · brushed stainless steel · made in Korea",
+    "care": "Measure the drain opening and clean away any old cover first. Lift and rinse the rim weekly so water keeps flowing around the cap.",
+    "keywords": [
+      "sink drain cover",
+      "drain cap",
+      "stainless drain cover",
+      "kitchen sink cap",
+      "korean sink drain",
+      "drain strainer cover",
+      "sink accessory",
+      "kitchen sink accessory",
+      "made in korea",
+      "304 stainless"
+    ]
+  },
+  "weight_kg": 0.15,
+  "dims_cm": {
+    "w": 15,
+    "l": 15,
+    "h": 4
+  },
+  "package_size_cm": {
+    "length": 15,
+    "width": 15,
+    "height": 4,
+    "note": "ESTIMATE for one stainless drain cap in a small box — measure before shipping."
+  },
+  "target_sgd": 18.9,
+  "target_myr": 57.9,
+  "target_vnd": 396000,
+  "target_php": 909,
+  "target_brl": 86.9,
+  "target_mxn": 339,
+  "krw_price": 19902,
+  "krw_price_formula": "SG S$18.9 × 1053 = 19902원 (reference; list price per market below)",
+  "prices": {
+    "SG": 18.9,
+    "PH": 909,
+    "MY": 57.9,
+    "VN": 396000,
+    "BR": 86.9,
+    "MX": 339
+  },
+  "net_krw": {
+    "SG": 646,
+    "PH": 109,
+    "MY": 117,
+    "VN": 21,
+    "BR": 162,
+    "MX": 422
+  },
+  "net_krw_std": {
+    "SG": 3967,
+    "PH": 3583,
+    "MY": 3546,
+    "VN": 3505,
+    "BR": 3518,
+    "MX": 3560
+  },
+  "margin_pct": {
+    "SG": 5.2,
+    "PH": 0.9,
+    "MY": 1.0,
+    "VN": 0.2,
+    "BR": 1.1,
+    "MX": 2.3
+  },
+  "margin_pct_std": {
+    "SG": 19.9,
+    "PH": 19.0,
+    "MY": 18.0,
+    "VN": 17.0,
+    "BR": 15.6,
+    "MX": 13.8
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 11.9,
+    "PH": 579,
+    "MY": 34.9,
+    "VN": 230000,
+    "BR": 58.9,
+    "MX": 239
+  },
+  "bait_discount_pct": {
+    "SG": 37.0,
+    "PH": 36.3,
+    "MY": 39.7,
+    "VN": 41.9,
+    "BR": 32.2,
+    "MX": 29.5
+  },
+  "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 9900,
+  "billed_g": 150,
+  "vol_g": 150,
+  "category": "Home & Living > Kitchenware > Others",
+  "category_id": "101237",
+  "parent_sku": "EBT-B90-02-KR-KMS-DRAINCAP",
+  "specs": {
+    "product": "Korean All-Stainless Sink Drain Cap",
+    "material": "Stainless steel",
+    "finish": "Brushed",
+    "use": "Kitchen sink drain cover",
+    "shape": "Low dome",
+    "care": "Rinse or dishwasher",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "sink drain cover",
+    "drain cap",
+    "stainless drain cover",
+    "kitchen sink cap",
+    "korean sink drain",
+    "drain strainer cover",
+    "sink accessory",
+    "kitchen sink accessory",
+    "made in korea",
+    "304 stainless"
+  ],
+  "sourcing_note": "대한민국만세 국산 싱크대 올 스텐 배수구캡 · 9,900원 · 리뷰 1,499 · ★4.89 (2026-12-31)",
+  "notes": "대한민국만세 국산 싱크대 올 스텐 배수구캡 1pc · 스테인리스 · 제조국 대한민국(상품명 국산) · 무게·치수 추정. 비전기·비화장품 주방용품.",
+  "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+  "local_price_evidence": "Naver listing 9,900원 1,499 reviews ★4.89. Comparable Korean all-stainless drain covers (한샘, 리벨룸, 리빙스케치) sell at 11,600–17,000원, all made in Korea. Local SEA/BR/MX: generic plastic/stainless drain covers exist at low prices — this is a stainless 'made in Korea' upgrade at a bait price.",
+  "bestseller_rank": "대한민국만세 국산 싱크대 올 스텐 배수구캡 · 9,900원 · 리뷰 1,499 · ★4.89 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "ALL-STAINLESS · 1,499 REVIEWS",
+  "index": 2,
+  "folder": "02_all_stainless_sink_drain_cap",
+  "slug": "all_stainless_sink_drain_cap",
+  "mode": "kitchen",
+  "description": "ALL-STAINLESS SINK DRAIN CAP — BRUSHED STEEL COVER THAT RINSES CLEAN, 1,499 KOREAN REVIEWS.\nKITCHEN SINK DRAIN · DRAIN COVER · CUTLERY GUARD · EASY RINSE — ONE ALL-STAINLESS DRAIN CAP, MANY WAYS TO USE IT.\nThis all-stainless sink drain cap covers the kitchen drain with a brushed steel dome. Water passes around the rim while spoons and chopsticks stay out, and the steel surface rinses clean under the tap. One cap per order, made in Korea. 1,499 Korean reviews at ★4.89.\n\nWHY YOU'LL LOVE IT\n· All-stainless build — Made fully from stainless steel with a brushed finish that resists rust and stains.\n· Covers the drain — A low dome hides what is below the drain and keeps cutlery from falling in.\n· Water keeps draining — Openings around the rim let water flow through while the cap stays in place.\n· Wipes clean — No plastic parts to stain — rinse under the tap or use a sponge.\n· 1,499 Korean reviews — ★4.89 from 1,499 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Kitchen sink drain\n· Drain cover\n· Cutlery guard\n· Easy rinse\n· Odour hygiene\n· Daily clean\n\nAll-stainless sink drain cap · 1 pc · brushed stainless steel · made in Korea.\n\nWHAT YOU GET\n1 × all-stainless sink drain cap.\n\nHOW TO USE\n1. Measure — Check the diameter of your sink drain opening before ordering.\n2. Rinse the drain — Clean the sink drain and remove any old cover.\n3. Place the cap — Set the cap over the drain so the rim openings stay clear.\n\nWHEN IT'S BEST\n· Every dishwash · weekly drain cleaning · when a plastic cover turns yellow or smelly.\n· Kitchen sink drain — also fits round drains of the same size.\n\nSIZE & SPECS\n1 × all-stainless sink drain cap · brushed stainless steel · made in Korea\n\nCARE & CAUTIONS\nMeasure the drain opening and clean away any old cover first. Lift and rinse the rim weekly so water keeps flowing around the cap.\n\nKeywords: sink drain cover, drain cap, stainless drain cover, kitchen sink cap, korean sink drain, drain strainer cover, sink accessory, kitchen sink accessory, made in korea, 304 stainless",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use — 3 steps, care tips, when you'll use it (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-82591-mxctcyzisa3d73",
+    "sg-11134201-825a0-mxctcyzm6j2v5d",
+    "sg-11134201-8258c-mxctcyznnv2b76",
+    "sg-11134201-8259p-mxctcyvorzfk38",
+    "sg-11134201-825b2-mxctcyzzixac81",
+    "sg-11134201-825af-mxctczwf5g5va9",
+    "sg-11134201-8259w-mxctd00q20ap84",
+    "sg-11134201-8258j-mxctd006uvbx81",
+    "sg-11134201-825al-mxctd01c6gb8bf"
+  ]
+}

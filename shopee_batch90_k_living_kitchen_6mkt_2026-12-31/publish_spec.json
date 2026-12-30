@@ -1,0 +1,1875 @@
+{
+ "spec_version": "publish_spec.v1",
+ "batch": {
+  "id": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+  "out_root": "/workspace/downloads/shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+  "name_short": "B90 K Living Kitchen",
+  "default_markets": [
+   "SG",
+   "PH",
+   "MY",
+   "VN",
+   "BR",
+   "MX"
+  ],
+  "logistics": {
+   "BR": [
+    98002
+   ],
+   "MX": [
+    108005
+   ]
+  },
+  "global_image_market": "SG",
+  "brand_name": "NoBrand",
+  "prohibited_allow": [],
+  "upload_workers": 6,
+  "poll_timeout_sec": 300
+ },
+ "products": [
+  {
+   "no": "01",
+   "folder": "01_edif_silicone_rice_paddle",
+   "slug": "edif_silicone_rice_paddle",
+   "tier": "bait",
+   "brand": "EDIF",
+   "title": "EDIF Korean Silicone Rice Paddle 22cm | Non-Scratch Rice Spoon | Platinum Silicone | Made in Korea",
+   "description": "SILICONE RICE PADDLE — PLATINUM SILICONE, 22 CM, NON-SCRATCH, 1,791 KOREAN REVIEWS.\nRICE MIXING · SERVING RICE · PORRIDGE · SAUCE & STIR — ONE SILICONE RICE PADDLE, MANY WAYS TO USE IT.\nEDIF Korean Silicone Rice Paddle is a 22 cm rice spoon made from platinum silicone. It folds and scoops hot rice without breaking the grains, and its soft edge protects coated pots and ceramic bowls. One paddle per order, made in Korea. 1,791 Korean reviews at ★4.83.\n\nWHY YOU'LL LOVE IT\n· Platinum silicone — Soft, food-grade platinum silicone head and handle — flexible yet firm.\n· Non-scratch head — The rounded edge moves rice without scratching coated pots or bowls.\n· 22 cm slim handle — Long enough to stay cool above a hot rice cooker, thin enough to grip easily.\n· Does not crush rice — The wide, flat face folds rice grain by grain for fluffier bowls.\n· 1,791 Korean reviews — ★4.83 from 1,791 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Rice mixing\n· Serving rice\n· Porridge\n· Sauce & stir\n· Baking batter\n· Baby food\n\nEDIF Korean Silicone Rice Paddle · 22 cm · 1 pc · platinum silicone · made in Korea.\n\nWHAT YOU GET\n1 × EDIF Korean Silicone Rice Paddle (22 cm).\n\nHOW TO USE\n1. Scoop — Slide the flat head under the rice and lift it gently from the bottom.\n2. Fold — Turn the rice over in the pot instead of pressing it down.\n3. Serve & rinse — Serve, then rinse with warm water — sticky rice wipes off easily.\n\nWHEN IT'S BEST\n· Every rice meal · meal prep · making porridge or baby food · baking batter.\n· Rice cooker, mixing bowl, porridge pot and baking bowl.\n\nSIZE & SPECS\n1 × EDIF silicone rice paddle · 22 cm · platinum silicone · made in Korea\n\nCARE & CAUTIONS\nRinse with warm water before first use. Hang it by the handle hole or stand it upright to dry.\n\nKeywords: rice paddle, silicone rice spoon, korean rice paddle, edif, non stick rice paddle, rice cooker spoon, kitchen utensil, korean kitchen, made in korea, platinum silicone",
+   "parent_sku": "EBT-B90-01-KR-EDF-RPAD",
+   "category_path": "Home & Living > Kitchenware > Spatulas & Cooking Tweezers",
+   "global_category_id": 101226,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 106664,
+     "attribute_value_list": [
+      {
+       "value_id": 20997,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1194,
+       "original_value_name": "Silicone"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 12209,
+       "original_value_name": "Heat Resistant"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 1134,
+       "original_value_name": "BPA Free"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 11607,
+       "original_value_name": "Durable"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101557,
+     "attribute_value_list": [
+      {
+       "value_id": 13724,
+       "original_value_name": "Spatula"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101306,
+     "attribute_value_list": [
+      {
+       "value_id": 11855,
+       "original_value_name": "1"
+      }
+     ]
+    }
+   ],
+   "krw_price": 14637,
+   "prices": {
+    "SG": 13.9,
+    "PH": 669,
+    "MY": 42.9,
+    "VN": 293000,
+    "BR": 57.9,
+    "MX": 239
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.06,
+   "package_size_cm": {
+    "length": 6,
+    "width": 23,
+    "height": 2
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825aw-mxctcwpzb75tb3",
+    "sg-11134201-825ba-mxctcwpw427465",
+    "sg-11134201-8258o-mxctcwpznvvj1a",
+    "sg-11134201-825b7-mxctcwlmkphc57",
+    "sg-11134201-8257w-mxctcwpc7mz654",
+    "sg-11134201-825b7-mxctcxmpfnz35b",
+    "sg-11134201-82596-mxctcxrfa61ldb",
+    "sg-11134201-8258t-mxctcxulreo0f4",
+    "sg-11134201-8259e-mxctcxrxqj2v18"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Thìa cơm silicon EDIF Hàn Quốc 22 cm | Thìa xới cơm không trầy nồi | Silicon platinum | 1 cái",
+     "description": "Thìa xới cơm silicon EDIF — dụng cụ xới cơm dài 22 cm làm từ silicon platinum, sản xuất tại Hàn Quốc. Đầu thìa mềm, bo tròn, xới và trộn cơm mà không làm nát hạt cơm và không làm trầy nồi cơm điện hay bát sứ. Mỗi đơn 1 chiếc, màu pastel Hàn Quốc. 1.791 đánh giá Hàn Quốc, điểm 4.83.\n\nVÌ SAO ĐÁNG DÙNG\n- Silicon platinum: đầu và cán làm từ silicon platinum an toàn thực phẩm.\n- Không trầy nồi: cạnh mềm tránh làm trầy lớp chống dính của nồi và bát.\n- Cán dài 22 cm: đủ dài để tay không bị nóng, đủ mảnh để cầm chắc.\n- Không làm nát cơm: mặt thìa rộng, phẳng giúp cơm tơi hơn.\n- Lỗ treo ở cuối cán: treo móc hoặc đóng đinh nhỏ.\n\nCÁCH DÙNG\n1. Luồn mặt thìa xuống đáy nồi và xúc cơm nhẹ nhàng.\n2. Trộn đảo cơm thay vì ấn mạnh.\n3. Dùng xong rửa bằng nước ấm, cơm dính trôi đi rất nhanh.\n\nLƯU Ý\n- Không cắt hoặc cạo chảo khô bằng cạnh thìa.\n- Rửa bằng nước ấm và nước rửa chén nhẹ; phơi khô.\n- Tránh lửa trực tiếp.\n\nTHÔNG SỐ\n- Chất liệu: silicon platinum\n- Kích thước: 22 × 6 cm\n- Số lượng: 1 cái (màu pastel ngẫu nhiên)\n- Xuất xứ: Hàn Quốc"
+    },
+    "BR": {
+     "title": "Colher de arroz de silicone EDIF Coreia 22 cm | Espátula de arroz que não risca a panela | 1 peça",
+     "description": "Colher de arroz de silicone EDIF — peça de 22 cm feita de silicone platinum, produzida na Coreia. A cabeça macia e arredondada mexe e serve o arroz sem amassar os grãos e sem riscar panelas de revestimento ou tigelas de cerâmica. 1 peça por pedido, em cor pastel coreana. 1.791 avaliações na Coreia, nota 4.83.\n\nPOR QUE VALE A PENA\n- Silicone platinum: cabeça e cabo em silicone platinum de grau alimentício.\n- Não risca: a borda macia protege panelas antiaderentes e tigelas.\n- Cabo de 22 cm: comprido o bastante para longe da panela quente.\n- Não amassa o arroz: a face larga e plana solta os grãos.\n- Furo no cabo para pendurar.\n\nCOMO USAR\n1. Deslize a cabeça por baixo do arroz e levante com cuidado.\n2. Vire o arroz na panela em vez de apertar.\n3. Sirva e enxágue com água morna — o arroz solta fácil.\n\nCUIDADOS\n- Não corte nem raspe panela seca com a borda.\n- Enxágue com água morna e sabão neutro; seque.\n- Evite contato com chama direta.\n\nESPECIFICAÇÕES\n- Material: silicone platinum\n- Tamanho: 22 × 6 cm\n- Quantidade: 1 peça (cor pastel aleatória)\n- Origem: Coreia (Made in Korea)"
+    },
+    "MX": {
+     "title": "Cuchara de arroz de silicona EDIF Corea 22 cm | Espátula para arroz que no raya la olla | 1 pieza",
+     "description": "Cuchara de arroz de silicona EDIF — pieza de 22 cm hecha de silicona platinum, fabricada en Corea. La cabeza suave y redondeada mezcla y sirve el arroz sin aplastar los granos y sin rayar ollas antiadherentes ni tazones de cerámica. 1 pieza por pedido, en color pastel coreano. 1,791 reseñas en Corea, calificación 4.83.\n\nPOR QUÉ CONVIENE\n- Silicona platinum: cabeza y mango de silicona platinum de grado alimenticio.\n- No raya: el borde suave protege ollas antiadherentes y tazones.\n- Mango de 22 cm: largo para mantener la mano lejos de la olla caliente.\n- No aplasta el arroz: la cara ancha y plana suelta los granos.\n- Orificio en el mango para colgar.\n\nCÓMO USAR\n1. Desliza la cabeza por debajo del arroz y levántalo con cuidado.\n2. Voltea el arroz en la olla en lugar de presionarlo.\n3. Sirve y enjuaga con agua tibia; el arroz se suelta fácil.\n\nCUIDADOS\n- No cortes ni raspes una olla seca con el borde.\n- Enjuaga con agua tibia y jabón suave; seca.\n- Evita el contacto con llama directa.\n\nESPECIFICACIONES\n- Material: silicona platinum\n- Tamaño: 22 × 6 cm\n- Cantidad: 1 pieza (color pastel aleatorio)\n- Origen: Corea (Made in Korea)"
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "rice paddle",
+    "silicone rice spoon",
+    "korean rice paddle",
+    "edif",
+    "non stick rice paddle",
+    "rice cooker spoon",
+    "kitchen utensil",
+    "korean kitchen",
+    "made in korea",
+    "platinum silicone"
+   ],
+   "specs": {
+    "product": "EDIF Korean Silicone Rice Paddle",
+    "material": "Platinum silicone",
+    "size": "22 × 6 cm",
+    "colour": "Soft pastel (1 pc, assorted)",
+    "heat": "Do not place over open flame",
+    "care": "Warm water rinse, air-dry",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "SILICONE RICE PADDLE · 22 CM · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "KOREAN SILICONE · 1,791 REVIEWS",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "SG": 7.9,
+    "PH": 379,
+    "MY": 22.9,
+    "VN": 153000,
+    "BR": 33.9,
+    "MX": 149
+   },
+   "bait_discount_pct": {
+    "SG": 43.2,
+    "PH": 43.3,
+    "MY": 46.6,
+    "VN": 47.8,
+    "BR": 41.5,
+    "MX": 37.7
+   },
+   "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번",
+    "BR": "1번",
+    "MX": "1번"
+   }
+  },
+  {
+   "no": "02",
+   "folder": "02_all_stainless_sink_drain_cap",
+   "slug": "all_stainless_sink_drain_cap",
+   "tier": "bait",
+   "brand": "KOREA MANSE",
+   "title": "Korean All-Stainless Sink Drain Cap | Brushed Steel Drain Cover for Kitchen Sink | 1 pc | Made in Korea",
+   "description": "ALL-STAINLESS SINK DRAIN CAP — BRUSHED STEEL COVER THAT RINSES CLEAN, 1,499 KOREAN REVIEWS.\nKITCHEN SINK DRAIN · DRAIN COVER · CUTLERY GUARD · EASY RINSE — ONE ALL-STAINLESS DRAIN CAP, MANY WAYS TO USE IT.\nThis all-stainless sink drain cap covers the kitchen drain with a brushed steel dome. Water passes around the rim while spoons and chopsticks stay out, and the steel surface rinses clean under the tap. One cap per order, made in Korea. 1,499 Korean reviews at ★4.89.\n\nWHY YOU'LL LOVE IT\n· All-stainless build — Made fully from stainless steel with a brushed finish that resists rust and stains.\n· Covers the drain — A low dome hides what is below the drain and keeps cutlery from falling in.\n· Water keeps draining — Openings around the rim let water flow through while the cap stays in place.\n· Wipes clean — No plastic parts to stain — rinse under the tap or use a sponge.\n· 1,499 Korean reviews — ★4.89 from 1,499 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Kitchen sink drain\n· Drain cover\n· Cutlery guard\n· Easy rinse\n· Odour hygiene\n· Daily clean\n\nAll-stainless sink drain cap · 1 pc · brushed stainless steel · made in Korea.\n\nWHAT YOU GET\n1 × all-stainless sink drain cap.\n\nHOW TO USE\n1. Measure — Check the diameter of your sink drain opening before ordering.\n2. Rinse the drain — Clean the sink drain and remove any old cover.\n3. Place the cap — Set the cap over the drain so the rim openings stay clear.\n\nWHEN IT'S BEST\n· Every dishwash · weekly drain cleaning · when a plastic cover turns yellow or smelly.\n· Kitchen sink drain — also fits round drains of the same size.\n\nSIZE & SPECS\n1 × all-stainless sink drain cap · brushed stainless steel · made in Korea\n\nCARE & CAUTIONS\nMeasure the drain opening and clean away any old cover first. Lift and rinse the rim weekly so water keeps flowing around the cap.\n\nKeywords: sink drain cover, drain cap, stainless drain cover, kitchen sink cap, korean sink drain, drain strainer cover, sink accessory, kitchen sink accessory, made in korea, 304 stainless",
+   "parent_sku": "EBT-B90-02-KR-KMS-DRAINCAP",
+   "category_path": "Home & Living > Kitchenware > Others",
+   "global_category_id": 101237,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 106664,
+     "attribute_value_list": [
+      {
+       "value_id": 20997,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1501,
+       "original_value_name": "Stainless Steel"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 14071,
+       "original_value_name": "Rust Resistant"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 14082,
+       "original_value_name": "Corrosion Resistant"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 11607,
+       "original_value_name": "Durable"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101306,
+     "attribute_value_list": [
+      {
+       "value_id": 11855,
+       "original_value_name": "1"
+      }
+     ]
+    }
+   ],
+   "krw_price": 19902,
+   "prices": {
+    "SG": 18.9,
+    "PH": 909,
+    "MY": 57.9,
+    "VN": 396000,
+    "BR": 86.9,
+    "MX": 339
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.15,
+   "package_size_cm": {
+    "length": 15,
+    "width": 15,
+    "height": 4
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-82591-mxctcyzisa3d73",
+    "sg-11134201-825a0-mxctcyzm6j2v5d",
+    "sg-11134201-8258c-mxctcyznnv2b76",
+    "sg-11134201-8259p-mxctcyvorzfk38",
+    "sg-11134201-825b2-mxctcyzzixac81",
+    "sg-11134201-825af-mxctczwf5g5va9",
+    "sg-11134201-8259w-mxctd00q20ap84",
+    "sg-11134201-8258j-mxctd006uvbx81",
+    "sg-11134201-825al-mxctd01c6gb8bf"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Nắp thoát nước bồn rửa inox 304 Hàn Quốc | Nắp đậy lỗ thoát nước chậu rửa bát | 1 cái | Made in Korea",
+     "description": "Nắp thoát nước bồn rửa bằng inox — nắp đậy lỗ thoát nước chậu rửa bếp làm hoàn toàn bằng thép không gỉ, sản xuất tại Hàn Quốc. Nắp dạng vòm thấp che lỗ thoát nước, nước và vụn nhỏ chảy qua khe viền trong khi thìa, đũa không rơi xuống dưới. Lau rửa vài giây. Mỗi đơn 1 chiếc. 1.499 đánh giá Hàn Quốc, điểm 4.89.\n\nVÌ SAO ĐÁNG DÙNG\n- Toàn bộ inox: nắp làm hoàn toàn bằng thép không gỉ, bề mặt xước mờ chống gỉ và chống ố.\n- Che lỗ thoát nước: vòm thấp che phần dưới lỗ thoát, giữ thìa đũa ở trên.\n- Nước vẫn thoát: khe quanh viền cho nước chảy qua khi nắp vẫn nằm nguyên chỗ.\n- Lau rửa nhanh: không có chi tiết nhựa để ố — rửa dưới vòi hoặc dùng bọt biển.\n- 1.499 đánh giá Hàn Quốc, điểm 4.89.\n\nCÁCH LẮP\n1. Đo đường kính lỗ thoát nước bồn rửa trước khi đặt hàng.\n2. Làm sạch lỗ thoát và lấy nắp cũ ra.\n3. Đặt nắp lên lỗ thoát sao cho khe viền không bị che.\n\nLƯU Ý\n- Hãy đo đường kính lỗ thoát nước — mỗi bồn rửa có kích thước khác nhau.\n- Mỗi tuần nhấc nắp ra rửa viền để nước luôn thoát nhanh.\n- Dùng bọt biển mềm; tránh búi sắt làm xước bề mặt.\n\nTHÔNG SỐ\n- Chất liệu: thép không gỉ\n- Bề mặt: xước mờ (brushed)\n- Số lượng: 1 cái\n- Xuất xứ: Hàn Quốc"
+    },
+    "BR": {
+     "title": "Tampa de ralo inox 304 coreana para pia de cozinha | Cobre o ralo e deixa a água escoar | 1 peça | Made in Korea",
+     "description": "Tampa de ralo toda em inox — tampa em cúpula baixa feita inteiramente de aço inoxidável, fabricada na Coreia. Cobre a abertura do ralo da pia enquanto a água e pequenos restos passam pela borda e os talheres ficam de fora. Substitui tampa de plástico ou desgastada e sai limpa em segundos. 1 peça por pedido. 1.499 avaliações na Coreia, nota 4.89.\n\nPOR QUE VALE A PENA\n- Toda em inox: aço inoxidável com acabamento escovado que resiste a ferrugem e manchas.\n- Cobre o ralo: cúpula baixa esconde a abertura e segura talheres.\n- A água continua escoando: frestas na borda deixam a água passar.\n- Limpeza rápida: não há partes de plástico para manchar — enxágue ou use esponja.\n- 1.499 avaliações na Coreia, nota 4.89.\n\nCOMO INSTALAR\n1. Meça o diâmetro da abertura do ralo antes de comprar.\n2. Limpe o ralo e remova a tampa antiga.\n3. Coloque a tampa sobre o ralo sem cobrir as frestas da borda.\n\nCUIDADOS\n- Meça o diâmetro do seu ralo — as pias variam.\n- Levante e enxágue a borda uma vez por semana.\n- Use esponja macia; evite palha de aço para não riscar o escovado.\n\nESPECIFICAÇÕES\n- Material: aço inoxidável\n- Acabamento: escovado\n- Quantidade: 1 peça\n- Origem: Coreia (Made in Korea)"
+    },
+    "MX": {
+     "title": "Tapa de coladera de acero inoxidable 304 coreana para fregadero | Cubre la coladera y deja pasar el agua | 1 pieza",
+     "description": "Tapa de coladera totalmente de acero inoxidable — tapa en cúpula baja fabricada en Corea. Cubre la abertura de la coladera del fregadero mientras el agua y los restos pequeños pasan por el borde y los cubiertos quedan afuera. Reemplaza la tapa de plástico o desgastada y se limpia en segundos. 1 pieza por pedido. 1,499 reseñas en Corea, calificación 4.89.\n\nPOR QUÉ CONVIENE\n- Todo acero inoxidable: acabado cepillado que resiste óxido y manchas.\n- Cubre la coladera: cúpula baja esconde la abertura y detiene los cubiertos.\n- El agua sigue drenando: las ranuras del borde dejan pasar el agua.\n- Limpieza rápida: sin piezas de plástico que se manchen — enjuaga o usa esponja.\n- 1,499 reseñas en Corea, calificación 4.89.\n\nCÓMO COLOCARLA\n1. Mide el diámetro de la abertura de la coladera antes de comprar.\n2. Limpia la coladera y retira la tapa anterior.\n3. Coloca la tapa sobre la coladera sin tapar las ranuras del borde.\n\nCUIDADOS\n- Mide el diámetro de tu coladera — los fregaderos varían.\n- Levanta y enjuaga el borde una vez por semana.\n- Usa esponja suave; evita la fibra de acero para no rayar el cepillado.\n\nESPECIFICACIONES\n- Material: acero inoxidable\n- Acabado: cepillado\n- Cantidad: 1 pieza\n- Origen: Corea (Made in Korea)"
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "sink drain cover",
+    "drain cap",
+    "stainless drain cover",
+    "kitchen sink cap",
+    "korean sink drain",
+    "drain strainer cover",
+    "sink accessory",
+    "kitchen sink accessory",
+    "made in korea",
+    "304 stainless"
+   ],
+   "specs": {
+    "product": "Korean All-Stainless Sink Drain Cap",
+    "material": "Stainless steel",
+    "finish": "Brushed",
+    "use": "Kitchen sink drain cover",
+    "shape": "Low dome",
+    "care": "Rinse or dishwasher",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "ALL-STAINLESS SINK DRAIN CAP · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "ALL-STAINLESS · 1,499 REVIEWS",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "SG": 11.9,
+    "PH": 579,
+    "MY": 34.9,
+    "VN": 230000,
+    "BR": 58.9,
+    "MX": 239
+   },
+   "bait_discount_pct": {
+    "SG": 37.0,
+    "PH": 36.3,
+    "MY": 39.7,
+    "VN": 41.9,
+    "BR": 32.2,
+    "MX": 29.5
+   },
+   "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번",
+    "BR": "1번",
+    "MX": "1번"
+   }
+  },
+  {
+   "no": "03",
+   "folder": "03_moderhouse_drawer_divider_medium",
+   "slug": "moderhouse_drawer_divider_medium",
+   "tier": "bait",
+   "brand": "MODERHOUSE",
+   "title": "MODERHOUSE Korean Drawer Divider Box Medium | Stackable Storage Tray | Safe PP | 1 pc | Made in Korea",
+   "description": "DRAWER DIVIDER TRAY — MADE IN KOREA, STACKS SIDE BY SIDE, 4,912 KOREAN REVIEWS.\nKITCHEN DRAWER · VANITY & BATHROOM · CUTLERY TRAY · COSMETICS — ONE DRAWER DIVIDER BOX, MANY WAYS TO USE IT.\nMODERHOUSE Drawer Divider Box is a medium open-top tray made in Korea from safe PP plastic. Use it in kitchen, vanity, bathroom or desk drawers to separate cutlery, cosmetics, socks and small supplies. The straight walls let trays line up and stack. One tray per order. 4,912 Korean reviews at ★4.75.\n\nWHY YOU'LL LOVE IT\n· Made in Korea — Produced in Korea by MODERHOUSE with a safe-material certification.\n· Safe PP plastic — Food-contact-grade polypropylene with a smooth, matte finish.\n· Straight walls — Square corners let several trays sit side by side without gaps.\n· Stackable — Stack two or more trays to make your own compartment layout.\n· 4,912 Korean reviews — ★4.75 from 4,912 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Kitchen drawer\n· Vanity & bathroom\n· Cutlery tray\n· Cosmetics\n· Sock & underwear\n· Desk & pantry\n\nMODERHOUSE Drawer Divider Box · medium · 1 pc · safe PP · made in Korea.\n\nWHAT YOU GET\n1 × MODERHOUSE Drawer Divider Box (medium).\n\nHOW TO USE\n1. Measure — Check your drawer width and depth before ordering.\n2. Drop in — Place the tray where you want the compartment to start.\n3. Fill & line up — Fill it and place more trays side by side or stacked.\n\nWHEN IT'S BEST\n· When a drawer gets messy · after moving · for a new pantry or vanity.\n· Kitchen cutlery drawer, vanity drawer, bathroom shelf or desk drawer.\n\nSIZE & SPECS\n1 × MODERHOUSE drawer divider box · medium · safe PP · made in Korea\n\nCARE & CAUTIONS\nMeasure your drawer width and depth before ordering. Wipe clean and dry before filling again.\n\nKeywords: drawer organizer, drawer divider, storage tray, kitchen drawer organizer, korean organizer, moderhouse, plastic divider, vanity organizer, sock organizer, made in korea",
+   "parent_sku": "EBT-B90-03-KR-MDH-DIV-M",
+   "category_path": "Home & Living > Home Organizers > Storage Boxes, Bags & Baskets",
+   "global_category_id": 101254,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 106664,
+     "attribute_value_list": [
+      {
+       "value_id": 20997,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100048,
+     "attribute_value_list": [
+      {
+       "value_id": 506,
+       "original_value_name": "Boxes"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1207,
+       "original_value_name": "Plastic"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 14084,
+       "original_value_name": "Sturdy"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 1116,
+       "original_value_name": "Adjustable"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100827,
+     "attribute_value_list": [
+      {
+       "value_id": 4362,
+       "original_value_name": "Stackable"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101428,
+     "attribute_value_list": [
+      {
+       "value_id": 13407,
+       "original_value_name": "Home Supplies"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101492,
+     "attribute_value_list": [
+      {
+       "value_id": 13400,
+       "original_value_name": "Kitchen"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101306,
+     "attribute_value_list": [
+      {
+       "value_id": 11855,
+       "original_value_name": "1"
+      }
+     ]
+    }
+   ],
+   "krw_price": 10425,
+   "prices": {
+    "SG": 9.9,
+    "PH": 459,
+    "MY": 29.9,
+    "VN": 203000,
+    "BR": 51.9,
+    "MX": 219
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.09,
+   "package_size_cm": {
+    "length": 11,
+    "width": 16,
+    "height": 5
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8259q-mxctd179q39v2f",
+    "sg-11134201-82596-mxctd11cbzep39",
+    "sg-11134201-825ay-mxctd125immx63",
+    "sg-11134201-8257s-mxctd0y9y59925",
+    "sg-11134201-825a3-mxctd12w60ibb1",
+    "sg-11134201-8258u-mxctd1zqky6vea",
+    "sg-11134201-8258y-mxctd226290fbe",
+    "sg-11134201-8258d-mxctd248s6jkf9",
+    "sg-11134201-8258b-mxctd2c3z8d0f8"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Hộp chia ngăn tủ kéo MODERHOUSE Hàn Quốc cỡ vừa | Khay nhựa PP an toàn xếp chồng | 1 cái | Made in Korea",
+     "description": "Hộp chia ngăn tủ kéo MODERHOUSE — khay chia ngăn dạng hở, cỡ vừa, sản xuất tại Hàn Quốc từ nhựa PP an toàn. Thả vào tủ kéo bếp, bàn trang điểm hay tủ đồ để tách thìa đũa, mỹ phẩm, tất hoặc đồ nhỏ. Thành vuông giúp các khay xếp sát nhau và xếp chồng. Mỗi đơn 1 khay cỡ vừa. 4.912 đánh giá Hàn Quốc, điểm 4.75.\n\nVÌ SAO ĐÁNG DÙNG\n- Sản xuất tại Hàn Quốc: MODERHOUSE sản xuất trong nước với chứng nhận vật liệu an toàn.\n- Nhựa PP an toàn: polypropylene tiếp xúc thực phẩm, bề mặt mờ mịn.\n- Thành vuông: góc vuông giúp nhiều khay đứng sát nhau không hở.\n- Xếp chồng: chồng 2 khay trở lên để tự tạo bố cục ngăn.\n- 4.912 đánh giá Hàn Quốc, điểm 4.75.\n\nCÁCH DÙNG\n1. Đo chiều rộng và chiều sâu tủ kéo trước khi đặt hàng.\n2. Đặt khay vào chỗ muốn bắt đầu chia ngăn.\n3. Xếp đồ vào và đặt thêm khay cạnh nhau hoặc chồng lên.\n\nLƯU Ý\n- Lai bằng khăn ẩm hoặc rửa dưới vòi.\n- Tránh nơi nhiệt độ cao, không để gần lửa.\n- Khay để hở phía trên — hãy đo chiều sâu tủ kéo.\n\nTHÔNG SỐ\n- Sản phẩm: Hộp chia ngăn tủ kéo MODERHOUSE\n- Cỡ: vừa (1 cái)\n- Chất liệu: nhựa PP an toàn\n- Kiểu: khay hở, xếp chồng được\n- Xuất xứ: Hàn Quốc"
+    },
+    "BR": {
+     "title": "Caixa divisória de gaveta MODERHOUSE Coreia tamanho médio | Bandeja PP segura empilhável | 1 peça | Made in Korea",
+     "description": "Caixa divisória de gaveta MODERHOUSE — bandeja aberta de tamanho médio, fabricada na Coreia em plástico PP seguro. Coloque na gaveta da cozinha, da penteadeira ou do armário para separar talheres, cosméticos, meias e itens pequenos. As paredes retas deixam as bandejas alinhadas lado a lado e empilháveis. 1 bandeja média por pedido. 4.912 avaliações na Coreia, nota 4.75.\n\nPOR QUE VALE A PENA\n- Feita na Coreia: produzida pela MODERHOUSE com certificação de material seguro.\n- PP seguro: polipropileno de uso alimentar, acabamento fosco liso.\n- Paredes retas: cantos quadrados alinham várias bandejas sem folga.\n- Empilhável: empilhe duas ou mais para montar seu layout.\n- 4.912 avaliações na Coreia, nota 4.75.\n\nCOMO USAR\n1. Meça a largura e a profundidade da gaveta antes de comprar.\n2. Coloque a bandeja onde quer começar a divisão.\n3. Preencha e posicione outras bandejas ao lado ou empilhadas.\n\nCUIDADOS\n- Limpe com pano úmido ou enxágue na torneira.\n- Evite calor e chama.\n- A bandeja é aberta em cima — confira a profundidade da gaveta.\n\nESPECIFICAÇÕES\n- Produto: Caixa divisória de gaveta MODERHOUSE\n- Tamanho: médio (1 peça)\n- Material: plástico PP seguro\n- Tipo: bandeja aberta, empilhável\n- Origem: Coreia (Made in Korea)"
+    },
+    "MX": {
+     "title": "Caja divisoria para cajón MODERHOUSE Corea tamaño mediano | Bandeja de PP segura apilable | 1 pieza | Made in Korea",
+     "description": "Caja divisoria para cajón MODERHOUSE — bandeja abierta de tamaño mediano, fabricada en Corea con plástico PP seguro. Colócala en el cajón de la cocina, tocador o clóset para separar cubiertos, cosméticos, calcetines y cosas pequeñas. Las paredes rectas permiten alinear varias bandejas y apilarlas. 1 bandeja mediana por pedido. 4,912 reseñas en Corea, calificación 4.75.\n\nPOR QUÉ CONVIENE\n- Hecha en Corea: MODERHOUSE la produce con certificación de material seguro.\n- PP seguro: polipropileno de contacto alimentario, acabado mate liso.\n- Paredes rectas: las esquinas cuadradas alinean las bandejas sin huecos.\n- Apilable: apila dos o más para armar tu propio diseño.\n- 4,912 reseñas en Corea, calificación 4.75.\n\nCÓMO USAR\n1. Mide el ancho y la profundidad del cajón antes de comprar.\n2. Coloca la bandeja donde quieras empezar a dividir.\n3. Llena y coloca más bandejas al lado o apiladas.\n\nCUIDADOS\n- Limpia con paño húmedo o enjuaga bajo la llave.\n- Evita calor y llama.\n- La bandeja es abierta por arriba — revisa la profundidad del cajón.\n\nESPECIFICACIONES\n- Producto: Caja divisoria para cajón MODERHOUSE\n- Tamaño: mediano (1 pieza)\n- Material: plástico PP seguro\n- Tipo: bandeja abierta, apilable\n- Origen: Corea (Made in Korea)"
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "drawer organizer",
+    "drawer divider",
+    "storage tray",
+    "kitchen drawer organizer",
+    "korean organizer",
+    "moderhouse",
+    "plastic divider",
+    "vanity organizer",
+    "sock organizer",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "MODERHOUSE Drawer Divider Box",
+    "size": "Medium (1 pc)",
+    "material": "Safe PP plastic",
+    "type": "Open-top tray",
+    "feature": "Stackable · straight walls",
+    "care": "Wipe or rinse clean",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "DRAWER DIVIDER · MEDIUM · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "KOREAN PP · 4,912 REVIEWS",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "SG": 5.9,
+    "PH": 239,
+    "MY": 15.9,
+    "VN": 102000,
+    "BR": 29.9,
+    "MX": 139
+   },
+   "bait_discount_pct": {
+    "SG": 40.4,
+    "PH": 47.9,
+    "MY": 46.8,
+    "VN": 49.8,
+    "BR": 42.4,
+    "MX": 36.5
+   },
+   "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번",
+    "MX": "1번"
+   }
+  },
+  {
+   "no": "04",
+   "folder": "04_iniif_s_hook_304_1pc",
+   "slug": "iniif_s_hook_304_1pc",
+   "tier": "bait",
+   "brand": "INIIF",
+   "title": "INIIF Korean 304 Stainless S-Hook 1.9x7cm | Hanging Hook for Kitchen Rail & Pot Rack | 1 pc | Made in Korea",
+   "description": "STAINLESS 304 S-HOOK — 1.9 × 7 CM, HANGS POTS & TOOLS, MADE IN KOREA, 2,067 REVIEWS.\nKITCHEN RAIL · POT & PAN STORAGE · MUG & CUP · TOWEL & CLOTH — ONE 304 STAINLESS S-HOOK, MANY WAYS TO USE IT.\nINIIF S-Hook is a small S-shaped hanging hook made in Korea from stainless steel 304. Hang it on a rail, rack or pegboard for ladles, mugs, towels or pans — no drilling needed. The curved ends hold on to the rail and keep the loop in place. One hook per order. 2,067 Korean reviews at ★4.84.\n\nWHY YOU'LL LOVE IT\n· Stainless steel 304 — Rust-resistant 304 stainless steel made for humid kitchens and bathrooms.\n· S-shape grip — The curved top hooks over the rail and the lower curve holds the hanging loop.\n· 1.9 × 7 cm size — Small and strong — for utensils, mugs, towels, pans, herb baskets and planters.\n· No tools, no drilling — Hangs in one second on any rail, rack, hook bar or pegboard.\n· 2,067 Korean reviews — ★4.84 from 2,067 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Kitchen rail\n· Pot & pan storage\n· Mug & cup\n· Towel & cloth\n· Utensil hanging\n· Balcony plants\n\nINIIF S-Hook · 1 pc · stainless steel 304 · 1.9 × 7 cm · made in Korea.\n\nWHAT YOU GET\n1 × INIIF 304 stainless S-Hook (1.9 × 7 cm).\n\nHOW TO USE\n1. Hook the top — Hang the upper curve over a rail, rack or pegboard hook.\n2. Hang the item — Slip the loop or handle of a utensil, mug or pan through the lower curve.\n3. Balance — Space hooks evenly so the rail carries the weight safely.\n\nWHEN IT'S BEST\n· Hanging utensils · reorganising a pot rack · drying towels · hanging plants.\n· Kitchen rail, pot rack, pegboard, bathroom towel bar or balcony rail.\n\nSIZE & SPECS\n1 × INIIF S-hook · 1.9 × 7 cm · stainless steel 304 · made in Korea\n\nCARE & CAUTIONS\nCheck the thickness of your rail — the curved opening must fit over it. Wipe dry after use and keep in a drawer or on the rail.\n\nKeywords: s hook, stainless s hook, 304 s hook, kitchen hook, hanging hook, pot hook, rail hook, korean hook, made in korea, s hanger",
+   "parent_sku": "EBT-B90-04-KR-INI-SHOOK",
+   "category_path": "Home & Living > Home Organizers > Hooks",
+   "global_category_id": 101256,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 106664,
+     "attribute_value_list": [
+      {
+       "value_id": 20997,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1501,
+       "original_value_name": "Stainless Steel"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 14071,
+       "original_value_name": "Rust Resistant"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 11607,
+       "original_value_name": "Durable"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 14084,
+       "original_value_name": "Sturdy"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101306,
+     "attribute_value_list": [
+      {
+       "value_id": 11855,
+       "original_value_name": "1"
+      }
+     ]
+    }
+   ],
+   "krw_price": 8319,
+   "prices": {
+    "SG": 7.9,
+    "PH": 359,
+    "MY": 22.9,
+    "VN": 164000,
+    "BR": 30.9,
+    "MX": 149
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.02,
+   "package_size_cm": {
+    "length": 7,
+    "width": 2,
+    "height": 1
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825b4-mxctd3k0ujurbc",
+    "sg-11134201-8259p-mxctd3es9t7a8a",
+    "sg-11134201-8258s-mxctd3dnnlljed",
+    "sg-11134201-8258x-mxctd39w3r44b6",
+    "sg-11134201-8259j-mxctd3ctlyqe5e",
+    "sg-11134201-8259v-mxctd44qlxqre9",
+    "sg-11134201-82581-mxctd4e2d0yl34",
+    "sg-11134201-8259a-mxctd4gdwgf464",
+    "sg-11134201-825af-mxctd4gtxq8m47"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Móc chữ S inox 304 Hàn Quốc 1.9 x 7 cm | Móc treo dụng cụ bếp, nồi, khăn | 1 chiếc | Made in Korea",
+     "description": "Móc chữ S INIIF — móc treo hình chữ S, kích thước 1.9 × 7 cm, làm từ thép không gỉ 304, sản xuất tại Hàn Quốc. Treo lên thanh ray bếp, giá hay bảng lỗ để giữ muôi, vá, cốc, khăn hoặc nồi — không cần khoan, không cần keo. Hai đầu cong bám vào thanh và giữ quai treo cố định. Mỗi đơn 1 chiếc. 2.067 đánh giá Hàn Quốc, điểm 4.84.\n\nVÌ SAO ĐÁNG DÙNG\n- Inox 304: thép không gỉ 304 chống gỉ, phù hợp bếp và phòng tắm ẩm.\n- Dáng chữ S: đầu trên móc qua thanh ray, đầu dưới giữ quai vật cần treo.\n- Kích thước 1.9 × 7 cm: nhỏ gọn, chắc chắn cho dụng cụ, cốc, khăn, nồi nhỏ.\n- Không cần dụng cụ: treo trong một giây lên mọi thanh ray hoặc bảng lỗ.\n- 2.067 đánh giá Hàn Quốc, điểm 4.84.\n\nCÁCH DÙNG\n1. Móc đầu trên qua thanh ray hoặc bảng lỗ.\n2. Luồn quai hoặc tay cầm của dụng cụ, cốc, nồi qua đầu dưới.\n3. Rải đều các móc để thanh ray chịu lực an toàn.\n\nLƯU Ý\n- Lai khô sau khi dùng để giữ độ sáng của thép.\n- Không dùng cho tải quá vài ki-lô-gam.\n- Mỗi vật treo dùng một móc để hàng treo thẳng đẹp.\n\nTHÔNG SỐ\n- Chất liệu: thép không gỉ 304\n- Kích thước: 1.9 × 7 cm\n- Hình dáng: chữ S, hai đầu hở\n- Số lượng: 1 chiếc\n- Xuất xứ: Hàn Quốc"
+    },
+    "BR": {
+     "title": "Gancho em S inox 304 INIIF Coreia 1,9 x 7 cm | Para pendurar utensílios, panelas e toalhas | 1 peça | Made in Korea",
+     "description": "Gancho em S INIIF — gancho em formato de S medindo 1,9 × 7 cm, feito de aço inoxidável 304, fabricado na Coreia. Pendure no trilho da cozinha, grade ou painel para segurar conchas, espátulas, canecas, toalhas ou panelas — sem furar e sem cola. As pontas curvas encaixam no trilho e seguram a alça. 1 peça por pedido. 2.067 avaliações na Coreia, nota 4.84.\n\nPOR QUE VALE A PENA\n- Inox 304: aço inoxidável resistente a ferrugem para cozinha e banheiro úmidos.\n- Formato S: a curva de cima prende no trilho e a de baixo segura a alça.\n- Tamanho 1,9 × 7 cm: pequeno e firme para utensílios, canecas, toalhas e panelas.\n- Sem ferramentas: pendura em um segundo em qualquer trilho ou grade.\n- 2.067 avaliações na Coreia, nota 4.84.\n\nCOMO USAR\n1. Encaixe a curva de cima no trilho, grade ou painel.\n2. Passe a alça do utensílio, caneca ou panela pela curva de baixo.\n3. Distribua os ganchos para o trilho suportar o peso com segurança.\n\nCUIDADOS\n- Seque depois de usar para manter o brilho do aço.\n- Não use para cargas de vários quilos.\n- Um gancho por item deixa a fileira alinhada.\n\nESPECIFICAÇÕES\n- Material: aço inoxidável 304\n- Tamanho: 1,9 × 7 cm\n- Formato: gancho em S, pontas abertas\n- Quantidade: 1 peça\n- Origem: Coreia (Made in Korea)"
+    },
+    "MX": {
+     "title": "Gancho en S de acero inoxidable 304 INIIF Corea 1.9 x 7 cm | Para colgar utensilios, ollas y toallas | 1 pieza",
+     "description": "Gancho en S INIIF — gancho en forma de S de 1.9 × 7 cm, hecho de acero inoxidable 304, fabricado en Corea. Cuélgalo en el riel de la cocina, rejilla o tablero para sujetar cucharones, utensilios, tazas, toallas u ollas — sin taladrar ni usar pegamento. Los extremos curvos se apoyan en el riel y sostienen la argolla. 1 pieza por pedido. 2,067 reseñas en Corea, calificación 4.84.\n\nPOR QUÉ CONVIENE\n- Inox 304: acero inoxidable resistente al óxido para cocina y baño húmedos.\n- Forma de S: la curva superior se engancha en el riel y la inferior sujeta la argolla.\n- Tamaño 1.9 × 7 cm: pequeño y firme para utensilios, tazas, toallas y ollas.\n- Sin herramientas: se cuelga en un segundo en cualquier riel o tablero.\n- 2,067 reseñas en Corea, calificación 4.84.\n\nCÓMO USAR\n1. Engancha la curva superior en el riel, rejilla o tablero.\n2. Pasa la argolla del utensilio, taza u olla por la curva inferior.\n3. Reparte los ganchos para que el riel cargue el peso con seguridad.\n\nCUIDADOS\n- Seca después de usar para conservar el brillo del acero.\n- No lo uses con cargas de varios kilos.\n- Un gancho por artículo deja la fila alineada.\n\nESPECIFICACIONES\n- Material: acero inoxidable 304\n- Tamaño: 1.9 × 7 cm\n- Forma: gancho en S, extremos abiertos\n- Cantidad: 1 pieza\n- Origen: Corea (Made in Korea)"
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "s hook",
+    "stainless s hook",
+    "304 s hook",
+    "kitchen hook",
+    "hanging hook",
+    "pot hook",
+    "rail hook",
+    "korean hook",
+    "made in korea",
+    "s hanger"
+   ],
+   "specs": {
+    "product": "INIIF S-Hook",
+    "material": "Stainless steel 304",
+    "size": "1.9 × 7 cm",
+    "shape": "S-hook, open ends",
+    "use": "Rail · rack · pegboard",
+    "care": "Wipe dry after use",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "304 S-HOOK · 1.9 × 7 CM · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "STAINLESS 304 · 2,067 REVIEWS",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "SG": 4.9,
+    "PH": 189,
+    "MY": 11.9,
+    "VN": 82000,
+    "BR": 15.9,
+    "MX": 79
+   },
+   "bait_discount_pct": {
+    "SG": 38.0,
+    "PH": 47.4,
+    "MY": 48.0,
+    "VN": 50.0,
+    "BR": 48.5,
+    "MX": 47.0
+   },
+   "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번(50%상한)",
+    "MX": "1번"
+   }
+  },
+  {
+   "no": "05",
+   "folder": "05_edif_silicone_utensil_set_5pcs",
+   "slug": "edif_silicone_utensil_set_5pcs",
+   "tier": "main",
+   "brand": "EDIF",
+   "title": "EDIF Korean Silicone Kitchen Utensil Set 5pcs | Platinum Silicone Ladle Spoon Spatula Turner | Made in Korea",
+   "description": "5-PIECE SILICONE KITCHEN SET — PLATINUM SILICONE, FULL SIZE, NON-SCRATCH, MADE IN KOREA, 1,268 REVIEWS.\nSOUPS & STEWS · STIR-FRY · SERVING · SAUCE & GRAVY — ONE 5 PC SILICONE UTENSIL SET, MANY WAYS TO USE IT.\nEDIF's Korean-made 5-piece kitchen utensil set is made from platinum silicone with smooth handles. The set brings together a small ladle, a large ladle, a serving spoon, a spatula and a wide turner for soups, stews and stir-fries. Soft edges protect non-stick pans and coated pots. One set of 5 pieces per order. 1,268 Korean reviews at ★4.87.\n\nWHY YOU'LL LOVE IT\n· Platinum silicone — Food-grade platinum silicone heads and handles, one smooth piece with no joints.\n· 5 full-size pieces — Small ladle 15.5 cm · large ladle 28.3 cm · serving spoon 28 cm · spatula 29 cm · wide turner 32.2 cm.\n· Non-scratch edges — Soft silicone edges glide over non-stick pans and coated pots.\n· Easy to clean — Smooth surface resists stains — rinse under the tap and air-dry.\n· 1,268 Korean reviews — ★4.87 from 1,268 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Soups & stews\n· Stir-fry\n· Serving\n· Sauce & gravy\n· Non-stick pans\n· Baking & mixing\n\nEDIF Silicone Kitchen Utensil Set · 5 pcs · platinum silicone · made in Korea.\n\nWHAT YOU GET\n5 × EDIF silicone utensils: small ladle, large ladle, serving spoon, spatula, wide turner.\n\nHOW TO USE\n1. Pick the tool — Use the large ladle for soups, the turner for stir-fry, the spoon for serving.\n2. Cook gently — Stir and flip with the soft silicone edge to protect the pan coating.\n3. Rinse & hang — Rinse with warm water, dry and hang by the handle hole.\n\nWHEN IT'S BEST\n· Everyday cooking · soups and stews · stir-fry · serving · baking prep.\n· Soup pot, frying pan, mixing bowl and serving table.\n\nSIZE & SPECS\n5 × EDIF silicone utensils: small ladle (15.5 cm) · large ladle (28.3 cm) · serving spoon (28 cm) · spatula (29 cm) · wide turner (32.2 cm)\n\nCARE & CAUTIONS\nWash with warm water and mild dish soap before first use. Hang by the handle holes or keep in a utensil holder; keep away from open flame.\n\nKeywords: silicone utensil set, kitchen utensil set, silicone cooking tools, korean kitchen utensils, platinum silicone, spatula ladle turner set, edif, non stick utensils, cooking set, made in korea",
+   "parent_sku": "EBT-B90-05-KR-EDF-SET5",
+   "category_path": "Home & Living > Kitchenware > Spatulas & Cooking Tweezers",
+   "global_category_id": 101226,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 106664,
+     "attribute_value_list": [
+      {
+       "value_id": 20997,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1194,
+       "original_value_name": "Silicone"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 12209,
+       "original_value_name": "Heat Resistant"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 1134,
+       "original_value_name": "BPA Free"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 11607,
+       "original_value_name": "Durable"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101557,
+     "attribute_value_list": [
+      {
+       "value_id": 13730,
+       "original_value_name": "Set"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101306,
+     "attribute_value_list": [
+      {
+       "value_id": 11859,
+       "original_value_name": "5"
+      }
+     ]
+    }
+   ],
+   "krw_price": 72552,
+   "prices": {
+    "SG": 68.9,
+    "PH": 3279,
+    "MY": 214.9,
+    "VN": 1444000,
+    "BR": 330.9,
+    "MX": 1119
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {
+    "SG": 64.9,
+    "PH": 3109,
+    "MY": 203.9,
+    "VN": 1371000,
+    "BR": 313.9,
+    "MX": 1059
+   },
+   "net_krw_std_after_addon5": {
+    "SG": 3599,
+    "PH": 3622,
+    "MY": 3621,
+    "VN": 3528,
+    "BR": 3517,
+    "MX": 3762
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.5,
+   "package_size_cm": {
+    "length": 12,
+    "width": 32,
+    "height": 7
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825a4-mxctd5gw5pg354",
+    "sg-11134201-825ae-mxctd5hg7pcla3",
+    "sg-11134201-8258y-mxctd5guwsuv2c",
+    "sg-11134201-82589-mxctd5dzfl6q33",
+    "sg-11134201-825a3-mxctd5iax6ac59",
+    "sg-11134201-8259h-mxctd6hl0fmd01",
+    "sg-11134201-8259x-mxctd6ijte6s01",
+    "sg-11134201-8258f-mxctd6jhq045aa",
+    "sg-11134201-8258z-mxctd6k65d6q0d"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Bộ 5 dụng cụ nấu bếp silicon EDIF Hàn Quốc | Môi, thìa, vá, xẻng silicon platinum | Made in Korea",
+     "description": "Bộ 5 dụng cụ bếp silicon EDIF — bộ 5 dụng cụ cỡ lớn làm từ silicon platinum, sản xuất tại Hàn Quốc, cán liền một khối mịn. Bộ gồm môi nhỏ, môi lớn, thìa xới, thìa dẹt và xẻng lật: đủ cho canh, hầm và xào mà không làm trầy chảo chống dính. Mỗi đơn 1 bộ 5 món, một màu Hàn Quốc. 1.268 đánh giá Hàn Quốc, điểm 4.87.\n\nVÌ SAO ĐÁNG DÙNG\n- Silicon platinum: đầu và cán silicon platinum an toàn thực phẩm, liền một khối.\n- 5 món cỡ lớn: môi nhỏ 15.5 cm, môi lớn 28.3 cm, thìa xới 28 cm, thìa dẹt 29 cm, xẻng lật 32.2 cm.\n- Cạnh mềm không trầy: cạnh silicon lướt êm trên chảo chống dính và nồi tráng men.\n- Rửa nhanh: bề mặt mịn ít bám ố — rửa dưới vòi rồi phơi khô.\n- 1.268 đánh giá Hàn Quốc, điểm 4.87.\n\nCÁCH DÙNG\n1. Chọn dụng cụ phù hợp: môi lớn cho canh, xẻng lật cho món xào, thìa cho bày ra đĩa.\n2. Khuấy và lật nhẹ nhàng để bảo vệ lớp chống dính.\n3. Rửa bằng nước ấm, phơi khô và treo qua lỗ ở cán.\n\nLƯU Ý\n- Tránh lửa trực tiếp và đáy nồi đang rất nóng.\n- Dùng bọt biển mềm; tránh vật sắc nhọn và búi sắt.\n- Treo qua lỗ ở cuối cán để khô.\n\nTHÔNG SỐ\n- Chất liệu: silicon platinum\n- Gồm: môi nhỏ, môi lớn, thìa xới, thìa dẹt, xẻng lật\n- Kích thước: 15.5 / 28.3 / 28 / 29 / 32.2 cm\n- Màu: 1 màu Hàn Quốc (ngẫu nhiên)\n- Xuất xứ: Hàn Quốc"
+    },
+    "BR": {
+     "title": "Conjunto de 5 utensílios de cozinha em silicone EDIF Coreia | Concha, colher, espátula e virador | Made in Korea",
+     "description": "Conjunto de 5 utensílios de cozinha EDIF — peças grandes em silicone platinum, fabricadas na Coreia, com cabo moldado em uma só peça. Inclui concha pequena, concha grande, colher de servir, espátula e virador: tudo para sopas, ensopados e refogados sem riscar panelas antiaderentes. 1 conjunto de 5 peças por pedido, em uma cor coreana. 1.268 avaliações na Coreia, nota 4.87.\n\nPOR QUE VALE A PENA\n- Silicone platinum: cabeça e cabo em silicone platinum de grau alimentício, peça única.\n- 5 peças grandes: concha pequena 15,5 cm, concha grande 28,3 cm, colher 28 cm, espátula 29 cm, virador 32,2 cm.\n- Borda macia: desliza sobre panelas antiaderentes e revestidas sem riscar.\n- Lavagem fácil: superfície lisa solta a sujeira — enxágue e seque.\n- 1.268 avaliações na Coreia, nota 4.87.\n\nCOMO USAR\n1. Escolha a peça: concha grande para sopa, virador para refogar, colher para servir.\n2. Mexa e vire com a borda macia para proteger o revestimento.\n3. Enxágue com água morna, seque e pendure pelo furo do cabo.\n\nCUIDADOS\n- Evite chama direta e o fundo de panela muito quente.\n- Use esponja macia; evite facas e palha de aço.\n- Pendure pelo furo do cabo para secar.\n\nESPECIFICAÇÕES\n- Material: silicone platinum\n- Conteúdo: concha pequena, concha grande, colher de servir, espátula, virador\n- Tamanhos: 15,5 / 28,3 / 28 / 29 / 32,2 cm\n- Cor: 1 cor coreana (aleatória)\n- Origem: Coreia (Made in Korea)"
+    },
+    "MX": {
+     "title": "Juego de 5 utensilios de cocina de silicona EDIF Corea | Cucharón, cuchara, espátula y volteador | Made in Korea",
+     "description": "Juego de 5 utensilios de cocina EDIF — piezas grandes de silicona platinum, fabricadas en Corea, con mango moldeado en una sola pieza. Incluye cucharón pequeño, cucharón grande, cuchara de servir, espátula y volteador: todo para sopas, guisos y salteados sin rayar sartenes antiadherentes. 1 juego de 5 piezas por pedido, en un color coreano. 1,268 reseñas en Corea, calificación 4.87.\n\nPOR QUÉ CONVIENE\n- Silicona platinum: cabeza y mango de silicona platinum de grado alimenticio, pieza única.\n- 5 piezas grandes: cucharón pequeño 15.5 cm, cucharón grande 28.3 cm, cuchara 28 cm, espátula 29 cm, volteador 32.2 cm.\n- Borde suave: se desliza sobre sartenes antiadherentes y ollas recubiertas sin rayar.\n- Lavado fácil: la superficie lisa suelta la suciedad — enjuaga y seca.\n- 1,268 reseñas en Corea, calificación 4.87.\n\nCÓMO USAR\n1. Elige la pieza: cucharón grande para sopa, volteador para saltear, cuchara para servir.\n2. Mezcla y voltea con el borde suave para proteger el recubrimiento.\n3. Enjuaga con agua tibia, seca y cuelga por el orificio del mango.\n\nCUIDADOS\n- Evita llama directa y el fondo de una olla muy caliente.\n- Usa esponja suave; evita cuchillos y fibra de acero.\n- Cuelga por el orificio del mango para secar.\n\nESPECIFICACIONES\n- Material: silicona platinum\n- Contenido: cucharón pequeño, cucharón grande, cuchara de servir, espátula, volteador\n- Tamaños: 15.5 / 28.3 / 28 / 29 / 32.2 cm\n- Color: 1 color coreano (aleatorio)\n- Origen: Corea (Made in Korea)"
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "silicone utensil set",
+    "kitchen utensil set",
+    "silicone cooking tools",
+    "korean kitchen utensils",
+    "platinum silicone",
+    "spatula ladle turner set",
+    "edif",
+    "non stick utensils",
+    "cooking set",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "EDIF Silicone Kitchen Utensil Set (5 pcs)",
+    "material": "Platinum silicone",
+    "contents": "Small ladle · large ladle · serving spoon · spatula · wide turner",
+    "sizes": "15.5 / 28.3 / 28 / 29 / 32.2 cm",
+    "colour": "1 Korean colour (assorted)",
+    "care": "Warm water rinse, air-dry",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "5-PC SILICONE UTENSIL SET · MADE IN KOREA",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "close",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "PLATINUM SILICONE · 5 PCS",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "06",
+   "folder": "06_basteller_2tier_towel_shelf",
+   "slug": "basteller_2tier_towel_shelf",
+   "tier": "main",
+   "brand": "BASTELLER",
+   "title": "BASTELLER Korean 2-Tier Stainless Towel Shelf 54cm | No-Drill Bathroom Rack | Silver | Made in Korea",
+   "description": "2-TIER STAINLESS TOWEL SHELF — NO-DRILL BATHROOM RACK, MADE IN KOREA, 1,631 KOREAN REVIEWS.\nBATHROOM WALL · TOWEL SHELF · SHOWER ROOM · VANITY WALL — ONE 2-TIER TOWEL SHELF, MANY WAYS TO USE IT.\nBASTELLER 2-Tier Towel Shelf is made in Korea from stainless steel in a silver finish. The upper slatted shelf keeps folded towels or bottles off the counter, and the lower bar hangs a bath towel to dry. Mount it with the included adhesive kit without drilling, or with screws. One shelf per order. 1,631 Korean reviews at ★4.73.\n\nWHY YOU'LL LOVE IT\n· Made in Korea — Produced in Korea by BASTELLER from stainless steel.\n· 2 tiers in one rack — A slatted top shelf for folded towels or bottles and a lower bar for a bath towel.\n· No-drill adhesive mount — Stick it on with the included adhesive kit — no drilling, no wall damage.\n· Stainless steel — Rust-resistant steel made for humid bathroom air.\n· 1,631 Korean reviews — ★4.73 from 1,631 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Bathroom wall\n· Towel shelf\n· Shower room\n· Vanity wall\n· Kitchen wall\n· Laundry room\n\nBASTELLER 2-Tier Stainless Towel Shelf · 54 cm · 1 pc · stainless steel · made in Korea.\n\nWHAT YOU GET\n1 × BASTELLER 2-tier stainless towel shelf · adhesive kit.\n\nHOW TO USE\n1. Clean & dry — Wipe the wall clean and dry it completely before mounting.\n2. Apply the adhesive — Fix the adhesive pads on the brackets and press the rack onto the wall.\n3. Wait, then load — Wait for the adhesive to set before hanging towels or bottles.\n\nWHEN IT'S BEST\n· When towels pile on the counter · small bathrooms · shower room · vanity wall.\n· Bathroom wall above the towel area — also works in a laundry or kitchen corner.\n\nSIZE & SPECS\n1 × BASTELLER 2-tier stainless towel shelf (54 cm) · adhesive kit · made in Korea\n\nCARE & CAUTIONS\nClean and dry the wall before applying the adhesive mount. Wipe with a soft dry cloth; use mild soap when needed.\n\nKeywords: towel shelf, towel rack, bathroom shelf, stainless towel rack, no drill towel rack, 2 tier towel rack, korean bathroom, basteller, bathroom organizer, made in korea",
+   "parent_sku": "EBT-B90-06-KR-BST-SHELF2",
+   "category_path": "Home & Living > Bathrooms > Bathroom Racks & Cabinets",
+   "global_category_id": 101134,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 106664,
+     "attribute_value_list": [
+      {
+       "value_id": 20997,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100733,
+     "attribute_value_list": [
+      {
+       "value_id": 3820,
+       "original_value_name": "Rack"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100942,
+     "attribute_value_list": [
+      {
+       "original_value_name": "54 x 12 x 15.5 cm"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1501,
+       "original_value_name": "Stainless Steel"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 14071,
+       "original_value_name": "Rust Resistant"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 11607,
+       "original_value_name": "Durable"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 14084,
+       "original_value_name": "Sturdy"
+      }
+     ]
+    }
+   ],
+   "krw_price": 36750,
+   "prices": {
+    "SG": 34.9,
+    "PH": 1679,
+    "MY": 107.9,
+    "VN": 701000,
+    "BR": 231.9,
+    "MX": 729
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {
+    "SG": 32.9,
+    "PH": 1589,
+    "MY": 101.9,
+    "VN": 665000,
+    "BR": 219.9,
+    "MX": 689
+   },
+   "net_krw_std_after_addon5": {
+    "SG": 3639,
+    "PH": 3640,
+    "MY": 3749,
+    "VN": 3521,
+    "BR": 3514,
+    "MX": 3873
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.6,
+   "package_size_cm": {
+    "length": 16,
+    "width": 55,
+    "height": 5
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825al-mxctd7lh79cj62",
+    "sg-11134201-825b2-mxctd7kcmgbd7e",
+    "sg-11134201-8259p-mxctd7mlbaqh25",
+    "sg-11134201-8257u-mxctd7fx8cus5e",
+    "sg-11134201-825ac-mxctd7m29tlj76",
+    "sg-11134201-8259k-mxctd8kk5f6g57",
+    "sg-11134201-8258x-mxctd8l35hr3ff",
+    "sg-11134201-825ac-mxctd8rgxlp3ed",
+    "sg-11134201-8258w-mxctd8sen6ro28"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Kệ khăn 2 tầng inox BASTELLER Hàn Quốc 54 cm | Kệ phòng tắm không cần khoan | Màu bạc | Made in Korea",
+     "description": "Kệ khăn 2 tầng BASTELLER — kệ treo tường bằng thép không gỉ, sản xuất tại Hàn Quốc, màu bạc. Tầng trên dạng nan đặt khăn gấp hoặc chai lọ, thanh dưới treo khăn tắm lớn — một mảng tường làm việc của hai. Lắp bằng bộ keo dán kèm theo (không cần khoan) hoặc bằng ốc. Mỗi đơn 1 kệ. 1.631 đánh giá Hàn Quốc, điểm 4.73.\n\nVÌ SAO ĐÁNG DÙNG\n- Sản xuất tại Hàn Quốc: BASTELLER làm từ thép không gỉ.\n- 2 tầng trên một kệ: tầng nan để khăn gấp/chai lọ, thanh dưới treo khăn tắm.\n- Không cần khoan: dán bằng bộ keo kèm theo, không làm hỏng tường.\n- Thép không gỉ: chống gỉ, hợp không khí ẩm phòng tắm.\n- 1.631 đánh giá Hàn Quốc, điểm 4.73.\n\nCÁCH LẮP\n1. Lai sạch và lau khô tường hoàn toàn.\n2. Dán miếng keo lên chân kệ rồi ấn kệ vào tường.\n3. Chờ keo khô theo hướng dẫn rồi mới treo khăn, chai lọ.\n\nLƯU Ý\n- Lắp trên gạch men, kính hoặc kim loại nhẵn — không lắp trên giấy dán tường.\n- Chờ keo khô theo hướng dẫn trước khi chịu lực.\n- Lai khô bằng khăn mềm để giữ độ sáng.\n\nTHÔNG SỐ\n- Chất liệu: thép không gỉ\n- Chiều rộng: 54 cm\n- Tầng: 1 tầng nan + 1 thanh treo khăn\n- Cách lắp: keo dán không khoan hoặc ốc\n- Màu: bạc\n- Xuất xứ: Hàn Quốc"
+    },
+    "BR": {
+     "title": "Prateleira de toalhas 2 níveis inox BASTELLER Coreia 54 cm | Sem furar para banheiro | Prata | Made in Korea",
+     "description": "Prateleira de toalhas 2 níveis BASTELLER — prateleira de parede em aço inoxidável, fabricada na Coreia, na cor prata. A prateleira superior de ripas guarda toalhas dobradas ou frascos e a barra inferior pendura a toalha de banho — uma parede faz o trabalho de duas. Instalação com kit adesivo incluído (sem furar) ou com parafusos. 1 prateleira por pedido. 1.631 avaliações na Coreia, nota 4.73.\n\nPOR QUE VALE A PENA\n- Feita na Coreia: a BASTELLER produz em aço inoxidável.\n- 2 níveis em uma peça: prateleira de ripas em cima e barra de toalha embaixo.\n- Sem furar: cole com o kit adesivo incluído, sem danificar a parede.\n- Aço inoxidável: resiste a ferrugem no ar úmido do banheiro.\n- 1.631 avaliações na Coreia, nota 4.73.\n\nCOMO INSTALAR\n1. Limpe e seque bem a parede.\n2. Fixe as almofadas adesivas nos suportes e pressione a prateleira na parede.\n3. Aguarde o tempo indicado antes de pendurar toalhas ou frascos.\n\nCUIDADOS\n- Instale em azulejo, vidro ou metal liso — não em papel de parede.\n- Aguarde a cola secar conforme as instruções antes de carregar.\n- Seque com pano macio para manter o brilho.\n\nESPECIFICAÇÕES\n- Material: aço inoxidável\n- Largura: 54 cm\n- Níveis: prateleira de ripas + barra de toalha\n- Instalação: adesivo sem furar ou parafusos\n- Cor: prata\n- Origem: Coreia (Made in Korea)"
+    },
+    "MX": {
+     "title": "Repisa para toallas de 2 niveles inox BASTELLER Corea 54 cm | Sin taladrar para baño | Plata | Made in Korea",
+     "description": "Repisa para toallas de 2 niveles BASTELLER — repisa de pared de acero inoxidable, fabricada en Corea, color plata. La repisa superior de listones sostiene toallas dobladas o botellas y la barra inferior cuelga la toalla de baño: una pared hace el trabajo de dos. Se instala con el kit adhesivo incluido (sin taladrar) o con tornillos. 1 repisa por pedido. 1,631 reseñas en Corea, calificación 4.73.\n\nPOR QUÉ CONVIENE\n- Hecha en Corea: BASTELLER la fabrica en acero inoxidable.\n- 2 niveles en una pieza: repisa de listones arriba y barra de toalla abajo.\n- Sin taladrar: se pega con el kit adhesivo incluido, sin dañar la pared.\n- Acero inoxidable: resiste el óxido en el aire húmedo del baño.\n- 1,631 reseñas en Corea, calificación 4.73.\n\nCÓMO INSTALAR\n1. Limpia y seca bien la pared.\n2. Fija las almohadillas adhesivas en los soportes y presiona la repisa en la pared.\n3. Espera el tiempo indicado antes de colgar toallas o botellas.\n\nCUIDADOS\n- Instala en azulejo, vidrio o metal liso — no en papel tapiz.\n- Espera a que el adhesivo seque según las instrucciones antes de cargar.\n- Seca con paño suave para mantener el brillo.\n\nESPECIFICACIONES\n- Material: acero inoxidable\n- Ancho: 54 cm\n- Niveles: repisa de listones + barra de toalla\n- Instalación: adhesivo sin taladrar o tornillos\n- Color: plata\n- Origen: Corea (Made in Korea)"
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "towel shelf",
+    "towel rack",
+    "bathroom shelf",
+    "stainless towel rack",
+    "no drill towel rack",
+    "2 tier towel rack",
+    "korean bathroom",
+    "basteller",
+    "bathroom organizer",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "BASTELLER 2-Tier Stainless Towel Shelf",
+    "material": "Stainless steel",
+    "width": "54 cm",
+    "tiers": "Slatted shelf + towel bar",
+    "mount": "Adhesive (no-drill) or screws",
+    "finish": "Silver",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "2-TIER TOWEL SHELF · 54 CM · NO-DRILL",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "STAINLESS · 2 TIERS · NO-DRILL",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "07",
+   "folder": "07_parkliving_silicone_mini_utensil_4pcs",
+   "slug": "parkliving_silicone_mini_utensil_4pcs",
+   "tier": "main",
+   "brand": "PARKLIVING",
+   "title": "PARKLIVING Korean Silicone Mini Utensil Set 4pcs | Small Kitchen Tools Spoon Ladle Turner | Made in Korea",
+   "description": "MINI SILICONE UTENSIL SET — 4 SHORT TOOLS FOR SMALL POTS, MADE IN KOREA, 3,330 KOREAN REVIEWS.\nONE-PERSON KITCHEN · LUNCH BOX · RAMEN & SOUP · BABY FOOD — ONE MINI 4 PC UTENSIL SET, MANY WAYS TO USE IT.\nPARKLIVING's Korean-made mini silicone set includes four short-handled tools: a serving spoon, a ladle, a turner and a spatula. They fit small pots, lunch boxes and camping cookware, and the soft silicone edges protect non-stick coatings. One set of 4 pieces per order. 3,330 Korean reviews at ★4.83.\n\nWHY YOU'LL LOVE IT\n· Made in Korea — Produced in Korea by PARKLIVING from soft silicone.\n· 4 mini tools — Serving spoon, ladle, turner and spatula in one compact set.\n· Small-pot size — Short handles fit one-person pots, lunch boxes and camping cookware.\n· Soft pan-safe edge — Silicone edges do not scratch non-stick pans or lunch-box coatings.\n· 3,330 Korean reviews — ★4.83 from 3,330 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· One-person kitchen\n· Lunch box\n· Ramen & soup\n· Baby food\n· Camping\n· Small pans\n\nPARKLIVING Silicone Mini Utensil Set · 4 pcs · mini size · made in Korea.\n\nWHAT YOU GET\n4 × PARKLIVING mini silicone utensils: serving spoon, ladle, turner, spatula.\n\nHOW TO USE\n1. Pick a tool — Ladle for ramen and soup, turner for eggs, spoon and spatula for serving.\n2. Cook gently — Stir and flip with the soft edge to protect small non-stick pans.\n3. Rinse & dry — Rinse under warm water, dry and store in a drawer or hang by the hole.\n\nWHEN IT'S BEST\n· One-person meals · lunch-box prep · baby food · camping.\n· Small pot, lunch box, ramen pot and camping cookware.\n\nSIZE & SPECS\n4 × PARKLIVING mini silicone utensils: serving spoon · ladle · turner · spatula\n\nCARE & CAUTIONS\nWash with warm water and mild dish soap before first use. Dry and store in a drawer or hang by the handle hole; keep away from open flame.\n\nKeywords: mini utensil set, silicone mini utensils, korean kitchen tools, small cooking utensils, camping utensil set, parkliving, silicone spoon ladle, lunch box utensils, one person kitchen, made in korea",
+   "parent_sku": "EBT-B90-07-KR-PRK-MINI4",
+   "category_path": "Home & Living > Kitchenware > Spatulas & Cooking Tweezers",
+   "global_category_id": 101226,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 106664,
+     "attribute_value_list": [
+      {
+       "value_id": 20997,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1194,
+       "original_value_name": "Silicone"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 12209,
+       "original_value_name": "Heat Resistant"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 1134,
+       "original_value_name": "BPA Free"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 11607,
+       "original_value_name": "Durable"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101557,
+     "attribute_value_list": [
+      {
+       "value_id": 13730,
+       "original_value_name": "Set"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101306,
+     "attribute_value_list": [
+      {
+       "value_id": 11858,
+       "original_value_name": "4"
+      }
+     ]
+    }
+   ],
+   "krw_price": 42015,
+   "prices": {
+    "SG": 39.9,
+    "PH": 1929,
+    "MY": 123.9,
+    "VN": 832000,
+    "BR": 189.9,
+    "MX": 689
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {
+    "SG": 37.9,
+    "PH": 1829,
+    "MY": 116.9,
+    "VN": 790000,
+    "BR": 179.9,
+    "MX": 649
+   },
+   "net_krw_std_after_addon5": {
+    "SG": 4139,
+    "PH": 3537,
+    "MY": 3561,
+    "VN": 3513,
+    "BR": 3526,
+    "MX": 4012
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.3,
+   "package_size_cm": {
+    "length": 11,
+    "width": 26,
+    "height": 5
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8257x-mxctd9uo6uj68e",
+    "sg-11134201-8259t-mxctda0i2kurb8",
+    "sg-11134201-8259e-mxctd9t2brxb88",
+    "sg-11134201-82596-mxctd9u8e04ga5",
+    "sg-11134201-82583-mxctd9ukwwf287",
+    "sg-11134201-82580-mxctdaubqo7yc7",
+    "sg-11134201-82598-mxctdavyb478a9",
+    "sg-11134201-8259r-mxctdavqutqu35",
+    "sg-11134201-8259k-mxctdawlpwyh69"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Bộ 4 dụng cụ bếp mini silicon PARKLIVING Hàn Quốc | Thìa, môi, xẻng, vá cỡ nhỏ | Made in Korea",
+     "description": "Bộ 4 dụng cụ bếp mini silicon PARKLIVING — bộ 4 dụng cụ cán ngắn làm từ silicon mềm, sản xuất tại Hàn Quốc: thìa xới, môi, xẻng lật và vá dẹt. Vừa nồi nhỏ, hộp cơm, mì gói và nồi cắm trại; cạnh silicon mềm bảo vệ chảo chống dính. Mỗi đơn 1 bộ 4 món. 3.330 đánh giá Hàn Quốc, điểm 4.83.\n\nVÌ SAO ĐÁNG DÙNG\n- Sản xuất tại Hàn Quốc: PARKLIVING làm từ silicon mềm.\n- 4 món mini: thìa xới, môi, xẻng lật và vá dẹt trong một bộ gọn.\n- Cỡ nồi nhỏ: cán ngắn hợp bếp một người, hộp cơm và cắm trại.\n- Cạnh mềm không trầy: không làm xước chảo chống dính và hộp cơm.\n- 3.330 đánh giá Hàn Quốc, điểm 4.83.\n\nCÁCH DÙNG\n1. Chọn dụng cụ: môi cho mì và canh, xẻng cho trứng, thìa và vá để bày.\n2. Khuấy và lật bằng cạnh mềm để bảo vệ chảo nhỏ.\n3. Rửa bằng nước ấm, phơi khô và cất trong ngăn kéo hoặc treo qua lỗ.\n\nLƯU Ý\n- Tránh lửa trực tiếp.\n- Rửa ngay sau khi nấu — nước sốt trôi đi dễ.\n- Dùng bọt biển mềm; tránh vật sắc nhọn.\n\nTHÔNG SỐ\n- Gồm: thìa xới, môi, xẻng lật, vá dẹt\n- Cỡ: mini (cán ngắn)\n- Chất liệu: silicon\n- Số lượng: 1 bộ 4 món\n- Xuất xứ: Hàn Quốc"
+    },
+    "BR": {
+     "title": "Conjunto de 4 utensílios mini de silicone PARKLIVING Coreia | Colher, concha, virador e espátula | Made in Korea",
+     "description": "Conjunto de 4 utensílios mini de silicone PARKLIVING — peças de cabo curto em silicone macio, fabricadas na Coreia: colher de servir, concha, virador e espátula. Cabem em panelas pequenas, marmitas, miojo e cozinha de acampamento; a borda macia protege panelas antiaderentes. 1 conjunto de 4 peças por pedido. 3.330 avaliações na Coreia, nota 4.83.\n\nPOR QUE VALE A PENA\n- Feito na Coreia: a PARKLIVING produz em silicone macio.\n- 4 peças mini: colher, concha, virador e espátula em um conjunto compacto.\n- Tamanho para panela pequena: cabos curtos para cozinha individual e acampamento.\n- Borda macia: não risca panelas antiaderentes nem marmitas.\n- 3.330 avaliações na Coreia, nota 4.83.\n\nCOMO USAR\n1. Escolha a peça: concha para miojo e sopa, virador para ovos, colher e espátula para servir.\n2. Mexa e vire com a borda macia para proteger a panela.\n3. Enxágue com água morna, seque e guarde na gaveta ou pendure pelo furo.\n\nCUIDADOS\n- Evite chama direta.\n- Enxágue logo após cozinhar — molhos saem fácil.\n- Use esponja macia; evite facas afiadas.\n\nESPECIFICAÇÕES\n- Conteúdo: colher de servir, concha, virador, espátula\n- Tamanho: mini (cabos curtos)\n- Material: silicone\n- Quantidade: 1 conjunto de 4 peças\n- Origem: Coreia (Made in Korea)"
+    },
+    "MX": {
+     "title": "Juego de 4 utensilios mini de silicona PARKLIVING Corea | Cuchara, cucharón, volteador y espátula | Made in Korea",
+     "description": "Juego de 4 utensilios mini de silicona PARKLIVING — piezas de mango corto de silicona suave, fabricadas en Corea: cuchara de servir, cucharón, volteador y espátula. Caben en ollas pequeñas, loncheras, sopa instantánea y cocina de campamento; el borde suave protege sartenes antiadherentes. 1 juego de 4 piezas por pedido. 3,330 reseñas en Corea, calificación 4.83.\n\nPOR QUÉ CONVIENE\n- Hecho en Corea: PARKLIVING lo fabrica en silicona suave.\n- 4 piezas mini: cuchara, cucharón, volteador y espátula en un juego compacto.\n- Tamaño para olla pequeña: mangos cortos para cocina individual y campamento.\n- Borde suave: no raya sartenes antiadherentes ni loncheras.\n- 3,330 reseñas en Corea, calificación 4.83.\n\nCÓMO USAR\n1. Elige la pieza: cucharón para sopa instantánea, volteador para huevos, cuchara y espátula para servir.\n2. Mezcla y voltea con el borde suave para proteger la sartén.\n3. Enjuaga con agua tibia, seca y guarda en el cajón o cuelga por el orificio.\n\nCUIDADOS\n- Evita llama directa.\n- Enjuaga justo después de cocinar — las salsas salen fácil.\n- Usa esponja suave; evita cuchillos afilados.\n\nESPECIFICACIONES\n- Contenido: cuchara de servir, cucharón, volteador, espátula\n- Tamaño: mini (mangos cortos)\n- Material: silicona\n- Cantidad: 1 juego de 4 piezas\n- Origen: Corea (Made in Korea)"
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "mini utensil set",
+    "silicone mini utensils",
+    "korean kitchen tools",
+    "small cooking utensils",
+    "camping utensil set",
+    "parkliving",
+    "silicone spoon ladle",
+    "lunch box utensils",
+    "one person kitchen",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "PARKLIVING Silicone Mini Utensil Set",
+    "contents": "Serving spoon · ladle · turner · spatula",
+    "size": "Mini (short handles)",
+    "material": "Silicone",
+    "care": "Warm water rinse, air-dry",
+    "use": "Small pots, lunch box, camping",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "MINI SILICONE UTENSIL SET · 4 PCS",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "MINI 4 PCS · 3,330 REVIEWS",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "08",
+   "folder": "08_objetnuvo_swan_nonslip_hanger_10pcs",
+   "slug": "objetnuvo_swan_nonslip_hanger_10pcs",
+   "tier": "main",
+   "brand": "OBJET NUVO",
+   "title": "OBJET NUVO Korean Non-Slip Swan Hangers 10pcs | Shoulder-Bump Free Clothes Hanger | Made in Korea",
+   "description": "NON-SLIP SWAN HANGERS — SHOULDER-BUMP FREE, MADE IN KOREA, 10 PCS, 584 KOREAN REVIEWS.\nKNITWEAR · SHIRTS & BLOUSES · SILK & CAMISOLE · COAT WARDROBE — ONE NON-SLIP SWAN HANGER 10 PCS, MANY WAYS TO USE IT.\nOBJET NUVO Swan Hangers are Korean-made from PP with soft elastomer grip pads. The rounded swan shoulder line prevents shoulder bumps on knits and shirts while the pad keeps clothes from sliding off. Each hanger is 41.9 × 19 cm with a trouser bar, tie hook and strap notches. 10 pieces per order. 584 Korean reviews at ★4.84.\n\nWHY YOU'LL LOVE IT\n· Made in Korea — Produced in Korea by OBJET NUVO from Korean-made PP.\n· Shoulder-bump free — The swan curve is rounded high and wide so knits keep a smooth shoulder line.\n· Non-slip elastomer pad — Soft elastomer pads grip silk, knit and camisoles instead of letting them slide.\n· Trouser bar & hooks — A lower bar, tie hook and strap notches hold sets in one hanger.\n· 584 Korean reviews — ★4.84 from 584 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Knitwear\n· Shirts & blouses\n· Silk & camisole\n· Coat wardrobe\n· Trousers\n· Closet organising\n\nOBJET NUVO Non-Slip Swan Hanger · 10 pcs · 41.9 × 19 cm · PP + elastomer · made in Korea.\n\nWHAT YOU GET\n10 × OBJET NUVO non-slip swan hangers.\n\nHOW TO USE\n1. Slide the garment on — Hang from the rounded shoulders so the knit rests on the curve.\n2. Use the bar — Drape trousers or scarves over the lower bar.\n3. Line up — Use the same hanger across your wardrobe so clothes hang at one height.\n\nWHEN IT'S BEST\n· Organising a wardrobe · protecting knit shoulders · hanging delicate fabrics.\n· Wardrobe, closet rail, coat rack — for knits, shirts, silk and trousers.\n\nSIZE & SPECS\n10 × OBJET NUVO swan non-slip hangers · 41.9 × 19 cm · PP + elastomer pad · made in Korea\n\nCARE & CAUTIONS\nUse dry clothes on the hangers; wipe clean if needed. Keep on the rail or stack in a drawer — avoid placing heavy loads on one hanger.\n\nKeywords: nonslip hanger, swan hanger, shoulder bump free hanger, korean hanger, knit hanger, clothes hanger, wardrobe organizer, objet nuvo, slim hanger, made in korea",
+   "parent_sku": "EBT-B90-08-KR-OBJ-HANG10",
+   "category_path": "Home & Living > Home Organizers > Hangers & Pegs",
+   "global_category_id": 101253,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 106664,
+     "attribute_value_list": [
+      {
+       "value_id": 20997,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 358,
+       "original_value_name": "Multipack"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1207,
+       "original_value_name": "Plastic"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 12207,
+       "original_value_name": "Non-Slip"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 11607,
+       "original_value_name": "Durable"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100130,
+     "attribute_value_list": [
+      {
+       "value_id": 14084,
+       "original_value_name": "Sturdy"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101306,
+     "attribute_value_list": [
+      {
+       "value_id": 11864,
+       "original_value_name": "10"
+      }
+     ]
+    }
+   ],
+   "krw_price": 33591,
+   "prices": {
+    "SG": 31.9,
+    "PH": 1479,
+    "MY": 94.9,
+    "VN": 627000,
+    "BR": 194.9,
+    "MX": 639
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {
+    "SG": 29.9,
+    "PH": 1399,
+    "MY": 89.9,
+    "VN": 595000,
+    "BR": 184.9,
+    "MX": 599
+   },
+   "net_krw_std_after_addon5": {
+    "SG": 4270,
+    "PH": 3604,
+    "MY": 3550,
+    "VN": 3506,
+    "BR": 3619,
+    "MX": 3662
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.5,
+   "package_size_cm": {
+    "length": 20,
+    "width": 43,
+    "height": 4
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8259y-mxctdc79npxf7c",
+    "sg-11134201-825bc-mxctdc36vbwk57",
+    "sg-11134201-8259c-mxctdc2va59565",
+    "sg-11134201-825a2-mxctdc39yas36f",
+    "sg-11134201-825bd-mxctdc2wj50f06",
+    "sg-11134201-825at-mxctdd4q1fryff",
+    "sg-11134201-8258p-mxctdd4ex3wkea",
+    "sg-11134201-82588-mxctdd6v99ndc7",
+    "sg-11134201-8258s-mxctdd4ej283b8"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Móc treo áo chống trượt OBJET NUVO Hàn Quốc 10 chiếc | Không hằn vai | Móc thiên nga | Made in Korea",
+     "description": "Móc treo áo chống trượt OBJET NUVO — móc treo làm tại Hàn Quốc bằng nhựa PP với đệm elastomer mềm. Đường vai cong hình thiên nga giúp áo len, sơ mi không bị hằn vai, đệm chống trượt giữ lụa, áo len và áo hai dây không tuột. Mỗi móc 41.9 × 19 cm, có thanh treo quần, móc cà vạt và rãnh quai. Mỗi đơn 10 chiếc. 584 đánh giá Hàn Quốc, điểm 4.84.\n\nVÌ SAO ĐÁNG DÙNG\n- Sản xuất tại Hàn Quốc: OBJET NUVO làm từ nhựa PP trong nước.\n- Không hằn vai: vai cong rộng giúp áo len giữ đường vai phẳng.\n- Đệm elastomer chống trượt: giữ lụa, áo len, áo hai dây không trượt.\n- Thanh quần và móc: thanh dưới, móc cà vạt và rãnh quai giữ cả bộ trong một móc.\n- 584 đánh giá Hàn Quốc, điểm 4.84.\n\nCÁCH DÙNG\n1. Treo áo từ phần vai cong để áo len nằm trên đường cong.\n2. Vắt quần hoặc khăn qua thanh dưới.\n3. Dùng cùng loại móc cho cả tủ để quần áo cao đều nhau.\n\nLƯU Ý\n- Rất hợp với áo len — đường cong bảo vệ vai.\n- Lai bằng khăn ẩm.\n- Không treo áo quá nặng trên một móc.\n\nTHÔNG SỐ\n- Chất liệu: PP + đệm elastomer\n- Kích thước: 41.9 × 19 × 0.5 cm\n- Số lượng: 10 chiếc\n- Đặc điểm: chống trượt, không hằn vai\n- Xuất xứ: Hàn Quốc"
+    },
+    "BR": {
+     "title": "Cabides antideslizantes OBJET NUVO Coreia 10 peças | Sem marcar ombros | Cabide cisne | Made in Korea",
+     "description": "Cabides antideslizantes OBJET NUVO — feitos na Coreia em PP com almofadas de elastômero macio. A linha de ombro curva em formato de cisne evita marcas nos ombros de malhas e camisas, e as almofadas antideslizantes seguram seda, tricô e alças finas. Cada cabide tem 41,9 × 19 cm, com barra para calças, gancho para gravata e encaixes para alças. 10 peças por pedido. 584 avaliações na Coreia, nota 4.84.\n\nPOR QUE VALE A PENA\n- Feito na Coreia: PP nacional da OBJET NUVO.\n- Sem marcar os ombros: a curva larga mantém a linha do ombro das malhas.\n- Almofada de elastômero: segura seda, tricô e alças sem escorregar.\n- Barra e ganchos: barra inferior, gancho de gravata e encaixes de alça.\n- 584 avaliações na Coreia, nota 4.84.\n\nCOMO USAR\n1. Pendure a roupa pelos ombros curvos para a malha descansar na curva.\n2. Jogue calças ou lenços sobre a barra inferior.\n3. Use o mesmo cabide em todo o guarda-roupa para alinhar as roupas.\n\nCUIDADOS\n- Ótimo para malhas — a curva protege o ombro.\n- Limpe com pano úmido.\n- Não pendure casacos muito pesados em um só gancho.\n\nESPECIFICAÇÕES\n- Material: PP + almofada de elastômero\n- Tamanho: 41,9 × 19 × 0,5 cm\n- Quantidade: 10 peças\n- Características: antideslizante, não marca ombros\n- Origem: Coreia (Made in Korea)"
+    },
+    "MX": {
+     "title": "Ganchos antideslizantes OBJET NUVO Corea 10 piezas | No marca hombros | Gancho cisne | Made in Korea",
+     "description": "Ganchos antideslizantes OBJET NUVO — hechos en Corea de PP con almohadillas de elastómero suave. La línea de hombro curva en forma de cisne evita las marcas en los hombros de tejidos de punto y camisas, y las almohadillas antideslizantes sujetan seda, punto y tirantes. Cada gancho mide 41.9 × 19 cm, con barra para pantalón, gancho para corbata y muescas para tirantes. 10 piezas por pedido. 584 reseñas en Corea, calificación 4.84.\n\nPOR QUÉ CONVIENE\n- Hecho en Corea: PP nacional de OBJET NUVO.\n- No marca los hombros: la curva ancha mantiene la línea del hombro del tejido.\n- Almohadilla de elastómero: sujeta seda, punto y tirantes sin resbalar.\n- Barra y ganchos: barra inferior, gancho de corbata y muescas de tirante.\n- 584 reseñas en Corea, calificación 4.84.\n\nCÓMO USAR\n1. Cuelga la prenda por los hombros curvos para que el tejido descanse en la curva.\n2. Echa pantalones o bufandas sobre la barra inferior.\n3. Usa el mismo gancho en todo el clóset para alinear las prendas.\n\nCUIDADOS\n- Ideal para tejidos de punto — la curva protege el hombro.\n- Limpia con paño húmedo.\n- No cuelgues abrigos muy pesados en un solo gancho.\n\nESPECIFICACIONES\n- Material: PP + almohadilla de elastómero\n- Tamaño: 41.9 × 19 × 0.5 cm\n- Cantidad: 10 piezas\n- Características: antideslizante, no marca hombros\n- Origen: Corea (Made in Korea)"
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "nonslip hanger",
+    "swan hanger",
+    "shoulder bump free hanger",
+    "korean hanger",
+    "knit hanger",
+    "clothes hanger",
+    "wardrobe organizer",
+    "objet nuvo",
+    "slim hanger",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "OBJET NUVO Non-Slip Swan Hanger",
+    "material": "PP + elastomer pad",
+    "size": "41.9 × 19 × 0.5 cm",
+    "quantity": "10 pcs",
+    "feature": "Non-slip · shoulder-bump free",
+    "care": "Wipe clean",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "NON-SLIP SWAN HANGER · 10 PCS · MADE IN KOREA",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "NON-SLIP · MADE IN KOREA",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  }
+ ],
+ "addon_deal": {
+  "name": "EB Addon B90 Home 5%",
+  "end_time": 1806332400,
+  "promotion_purchase_limit": 5,
+  "sub_item_limit": 1000000,
+  "main": {
+   "SG": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "PH": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "MY": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "VN": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "BR": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "MX": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ]
+  },
+  "sub": {
+   "SG": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ],
+   "PH": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ],
+   "MY": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ],
+   "VN": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ],
+   "BR": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ],
+   "MX": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ]
+  }
+ },
+ "bait_discount_plan": {
+  "rule": "1번 방식: 정직한 정상가(정상 수수료 순익 +3,500원 선) 등록 + Discount Promotion BEP 할인 + purchase_limit=1 + promotion_stock=15",
+  "name": "EB Bait B90 Living",
+  "purchase_limit": 1,
+  "item_promotion_stock": 15,
+  "end_time": 1806332400,
+  "note": "batch90: SG·PH·MY·VN·BR·MX 6개국 · 미끼 4종 × 6마켓 = 24건 모두 1번 방식(BEP 할인 50% 상한 이하 또는 상한 조정) — 할인 90일 순익 전건 양수(+1원 이상). 비화장품·비전기·비식품·비의료기기 주방·욕실·수납."
+ },
+ "shop_categories": {
+  "SG": [
+   {
+    "name": "Home & Living",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08"
+    ]
+   }
+  ],
+  "PH": [
+   {
+    "name": "Home & Living",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08"
+    ]
+   }
+  ],
+  "MY": [
+   {
+    "name": "Home & Living",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08"
+    ]
+   }
+  ],
+  "VN": [
+   {
+    "name": "Home & Living",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08"
+    ]
+   }
+  ],
+  "BR": [
+   {
+    "name": "Home & Living",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08"
+    ]
+   }
+  ],
+  "MX": [
+   {
+    "name": "Home & Living",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08"
+    ]
+   }
+  ]
+ },
+ "browser_check": {
+  "representative_markets": [
+   "SG",
+   "PH"
+  ],
+  "max_representative": 2
+ }
+}

@@ -1,0 +1,228 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "EDIF",
+  "title": "EDIF Korean Silicone Kitchen Utensil Set 5pcs | Platinum Silicone Ladle Spoon Spatula Turner | Made in Korea",
+  "desc_parts": {
+    "hook": "5-PIECE SILICONE KITCHEN SET — PLATINUM SILICONE, FULL SIZE, NON-SCRATCH, MADE IN KOREA, 1,268 REVIEWS.",
+    "range": "SOUPS & STEWS · STIR-FRY · SERVING · SAUCE & GRAVY — ONE 5 PC SILICONE UTENSIL SET, MANY WAYS TO USE IT.",
+    "lead": "EDIF's Korean-made 5-piece kitchen utensil set is made from platinum silicone with smooth handles. The set brings together a small ladle, a large ladle, a serving spoon, a spatula and a wide turner for soups, stews and stir-fries. Soft edges protect non-stick pans and coated pots. One set of 5 pieces per order. 1,268 Korean reviews at ★4.87.",
+    "benefits": [
+      [
+        "Platinum silicone",
+        "Food-grade platinum silicone heads and handles, one smooth piece with no joints."
+      ],
+      [
+        "5 full-size pieces",
+        "Small ladle 15.5 cm · large ladle 28.3 cm · serving spoon 28 cm · spatula 29 cm · wide turner 32.2 cm."
+      ],
+      [
+        "Non-scratch edges",
+        "Soft silicone edges glide over non-stick pans and coated pots."
+      ],
+      [
+        "Easy to clean",
+        "Smooth surface resists stains — rinse under the tap and air-dry."
+      ],
+      [
+        "1,268 Korean reviews",
+        "★4.87 from 1,268 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Soups & stews",
+      "Stir-fry",
+      "Serving",
+      "Sauce & gravy",
+      "Non-stick pans",
+      "Baking & mixing"
+    ],
+    "also_uses": "EDIF Silicone Kitchen Utensil Set · 5 pcs · platinum silicone · made in Korea.",
+    "getting": "5 × EDIF silicone utensils: small ladle, large ladle, serving spoon, spatula, wide turner.",
+    "how_to_use": [
+      [
+        "Pick the tool",
+        "Use the large ladle for soups, the turner for stir-fry, the spoon for serving."
+      ],
+      [
+        "Cook gently",
+        "Stir and flip with the soft silicone edge to protect the pan coating."
+      ],
+      [
+        "Rinse & hang",
+        "Rinse with warm water, dry and hang by the handle hole."
+      ]
+    ],
+    "when": [
+      "Everyday cooking · soups and stews · stir-fry · serving · baking prep.",
+      "Soup pot, frying pan, mixing bowl and serving table."
+    ],
+    "specs": "5 × EDIF silicone utensils: small ladle (15.5 cm) · large ladle (28.3 cm) · serving spoon (28 cm) · spatula (29 cm) · wide turner (32.2 cm)",
+    "care": "Wash with warm water and mild dish soap before first use. Hang by the handle holes or keep in a utensil holder; keep away from open flame.",
+    "keywords": [
+      "silicone utensil set",
+      "kitchen utensil set",
+      "silicone cooking tools",
+      "korean kitchen utensils",
+      "platinum silicone",
+      "spatula ladle turner set",
+      "edif",
+      "non stick utensils",
+      "cooking set",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.5,
+  "dims_cm": {
+    "w": 32,
+    "l": 12,
+    "h": 7
+  },
+  "package_size_cm": {
+    "length": 12,
+    "width": 32,
+    "height": 7,
+    "note": "ESTIMATE for one 5-piece silicone utensil set in a long box — measure before shipping."
+  },
+  "target_sgd": 68.9,
+  "target_myr": 214.9,
+  "target_vnd": 1444000,
+  "target_php": 3279,
+  "target_brl": 330.9,
+  "target_mxn": 1119,
+  "krw_price": 72552,
+  "krw_price_formula": "SG S$68.9 × 1053 = 72552원 (reference; list price per market below)",
+  "prices": {
+    "SG": 68.9,
+    "PH": 3279,
+    "MY": 214.9,
+    "VN": 1444000,
+    "BR": 330.9,
+    "MX": 1119
+  },
+  "net_krw": {
+    "SG": 6954,
+    "PH": 6654,
+    "MY": 6534,
+    "VN": 6375,
+    "BR": 7165,
+    "MX": 7540
+  },
+  "net_krw_std": {
+    "SG": 6954,
+    "PH": 6654,
+    "MY": 6534,
+    "VN": 6375,
+    "BR": 7165,
+    "MX": 7540
+  },
+  "margin_pct": {
+    "SG": 9.6,
+    "PH": 9.8,
+    "MY": 8.9,
+    "VN": 8.5,
+    "BR": 8.3,
+    "MX": 8.8
+  },
+  "margin_pct_std": {
+    "SG": 9.6,
+    "PH": 9.8,
+    "MY": 8.9,
+    "VN": 8.5,
+    "BR": 8.3,
+    "MX": 8.8
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 64.9,
+    "PH": 3109,
+    "MY": 203.9,
+    "VN": 1371000,
+    "BR": 313.9,
+    "MX": 1059
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 3599,
+    "PH": 3622,
+    "MY": 3621,
+    "VN": 3528,
+    "BR": 3517,
+    "MX": 3762
+  },
+  "cogs_krw": 45900,
+  "billed_g": 500,
+  "vol_g": 448,
+  "category": "Home & Living > Kitchenware > Spatulas & Cooking Tweezers",
+  "category_id": "101226",
+  "parent_sku": "EBT-B90-05-KR-EDF-SET5",
+  "specs": {
+    "product": "EDIF Silicone Kitchen Utensil Set (5 pcs)",
+    "material": "Platinum silicone",
+    "contents": "Small ladle · large ladle · serving spoon · spatula · wide turner",
+    "sizes": "15.5 / 28.3 / 28 / 29 / 32.2 cm",
+    "colour": "1 Korean colour (assorted)",
+    "care": "Warm water rinse, air-dry",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "silicone utensil set",
+    "kitchen utensil set",
+    "silicone cooking tools",
+    "korean kitchen utensils",
+    "platinum silicone",
+    "spatula ladle turner set",
+    "edif",
+    "non stick utensils",
+    "cooking set",
+    "made in korea"
+  ],
+  "sourcing_note": "이디프 실리콘 조리도구 국산 주방 요리 도구 국자 5종 키친툴 세트 · 45,900원 · 리뷰 1,268 · ★4.87 (2026-12-31)",
+  "notes": "이디프 국산 실리콘 조리도구 5종 세트 · 플래티늄 실리콘 · 미니국자·대국자·요리스푼·스파츌라주걱·뒤집개 · 제조국 대한민국 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+  "local_price_evidence": "Naver listing 45,900원 1,268 reviews ★4.87; Ohou/Gmarket product info: platinum silicone, 5 pcs (15.5–32.2 cm), 제조국 대한민국. Comparable Korean silicone sets (실리팟 54,900원, 실리만 56,940원) confirm the price band.",
+  "bestseller_rank": "이디프 실리콘 조리도구 국산 주방 요리 도구 국자 5종 키친툴 세트 · 45,900원 · 리뷰 1,268 · ★4.87 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "PLATINUM SILICONE · 5 PCS",
+  "index": 5,
+  "folder": "05_edif_silicone_utensil_set_5pcs",
+  "slug": "edif_silicone_utensil_set_5pcs",
+  "mode": "kitchen",
+  "description": "5-PIECE SILICONE KITCHEN SET — PLATINUM SILICONE, FULL SIZE, NON-SCRATCH, MADE IN KOREA, 1,268 REVIEWS.\nSOUPS & STEWS · STIR-FRY · SERVING · SAUCE & GRAVY — ONE 5 PC SILICONE UTENSIL SET, MANY WAYS TO USE IT.\nEDIF's Korean-made 5-piece kitchen utensil set is made from platinum silicone with smooth handles. The set brings together a small ladle, a large ladle, a serving spoon, a spatula and a wide turner for soups, stews and stir-fries. Soft edges protect non-stick pans and coated pots. One set of 5 pieces per order. 1,268 Korean reviews at ★4.87.\n\nWHY YOU'LL LOVE IT\n· Platinum silicone — Food-grade platinum silicone heads and handles, one smooth piece with no joints.\n· 5 full-size pieces — Small ladle 15.5 cm · large ladle 28.3 cm · serving spoon 28 cm · spatula 29 cm · wide turner 32.2 cm.\n· Non-scratch edges — Soft silicone edges glide over non-stick pans and coated pots.\n· Easy to clean — Smooth surface resists stains — rinse under the tap and air-dry.\n· 1,268 Korean reviews — ★4.87 from 1,268 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Soups & stews\n· Stir-fry\n· Serving\n· Sauce & gravy\n· Non-stick pans\n· Baking & mixing\n\nEDIF Silicone Kitchen Utensil Set · 5 pcs · platinum silicone · made in Korea.\n\nWHAT YOU GET\n5 × EDIF silicone utensils: small ladle, large ladle, serving spoon, spatula, wide turner.\n\nHOW TO USE\n1. Pick the tool — Use the large ladle for soups, the turner for stir-fry, the spoon for serving.\n2. Cook gently — Stir and flip with the soft silicone edge to protect the pan coating.\n3. Rinse & hang — Rinse with warm water, dry and hang by the handle hole.\n\nWHEN IT'S BEST\n· Everyday cooking · soups and stews · stir-fry · serving · baking prep.\n· Soup pot, frying pan, mixing bowl and serving table.\n\nSIZE & SPECS\n5 × EDIF silicone utensils: small ladle (15.5 cm) · large ladle (28.3 cm) · serving spoon (28 cm) · spatula (29 cm) · wide turner (32.2 cm)\n\nCARE & CAUTIONS\nWash with warm water and mild dish soap before first use. Hang by the handle holes or keep in a utensil holder; keep away from open flame.\n\nKeywords: silicone utensil set, kitchen utensil set, silicone cooking tools, korean kitchen utensils, platinum silicone, spatula ladle turner set, edif, non stick utensils, cooking set, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use — 3 steps, care tips, when you'll use it (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825a4-mxctd5gw5pg354",
+    "sg-11134201-825ae-mxctd5hg7pcla3",
+    "sg-11134201-8258y-mxctd5guwsuv2c",
+    "sg-11134201-82589-mxctd5dzfl6q33",
+    "sg-11134201-825a3-mxctd5iax6ac59",
+    "sg-11134201-8259h-mxctd6hl0fmd01",
+    "sg-11134201-8259x-mxctd6ijte6s01",
+    "sg-11134201-8258f-mxctd6jhq045aa",
+    "sg-11134201-8258z-mxctd6k65d6q0d"
+  ]
+}

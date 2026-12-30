@@ -1,0 +1,235 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "INIIF",
+  "title": "INIIF Korean 304 Stainless S-Hook 1.9x7cm | Hanging Hook for Kitchen Rail & Pot Rack | 1 pc | Made in Korea",
+  "desc_parts": {
+    "hook": "STAINLESS 304 S-HOOK — 1.9 × 7 CM, HANGS POTS & TOOLS, MADE IN KOREA, 2,067 REVIEWS.",
+    "range": "KITCHEN RAIL · POT & PAN STORAGE · MUG & CUP · TOWEL & CLOTH — ONE 304 STAINLESS S-HOOK, MANY WAYS TO USE IT.",
+    "lead": "INIIF S-Hook is a small S-shaped hanging hook made in Korea from stainless steel 304. Hang it on a rail, rack or pegboard for ladles, mugs, towels or pans — no drilling needed. The curved ends hold on to the rail and keep the loop in place. One hook per order. 2,067 Korean reviews at ★4.84.",
+    "benefits": [
+      [
+        "Stainless steel 304",
+        "Rust-resistant 304 stainless steel made for humid kitchens and bathrooms."
+      ],
+      [
+        "S-shape grip",
+        "The curved top hooks over the rail and the lower curve holds the hanging loop."
+      ],
+      [
+        "1.9 × 7 cm size",
+        "Small and strong — for utensils, mugs, towels, pans, herb baskets and planters."
+      ],
+      [
+        "No tools, no drilling",
+        "Hangs in one second on any rail, rack, hook bar or pegboard."
+      ],
+      [
+        "2,067 Korean reviews",
+        "★4.84 from 2,067 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Kitchen rail",
+      "Pot & pan storage",
+      "Mug & cup",
+      "Towel & cloth",
+      "Utensil hanging",
+      "Balcony plants"
+    ],
+    "also_uses": "INIIF S-Hook · 1 pc · stainless steel 304 · 1.9 × 7 cm · made in Korea.",
+    "getting": "1 × INIIF 304 stainless S-Hook (1.9 × 7 cm).",
+    "how_to_use": [
+      [
+        "Hook the top",
+        "Hang the upper curve over a rail, rack or pegboard hook."
+      ],
+      [
+        "Hang the item",
+        "Slip the loop or handle of a utensil, mug or pan through the lower curve."
+      ],
+      [
+        "Balance",
+        "Space hooks evenly so the rail carries the weight safely."
+      ]
+    ],
+    "when": [
+      "Hanging utensils · reorganising a pot rack · drying towels · hanging plants.",
+      "Kitchen rail, pot rack, pegboard, bathroom towel bar or balcony rail."
+    ],
+    "specs": "1 × INIIF S-hook · 1.9 × 7 cm · stainless steel 304 · made in Korea",
+    "care": "Check the thickness of your rail — the curved opening must fit over it. Wipe dry after use and keep in a drawer or on the rail.",
+    "keywords": [
+      "s hook",
+      "stainless s hook",
+      "304 s hook",
+      "kitchen hook",
+      "hanging hook",
+      "pot hook",
+      "rail hook",
+      "korean hook",
+      "made in korea",
+      "s hanger"
+    ]
+  },
+  "weight_kg": 0.02,
+  "dims_cm": {
+    "w": 2,
+    "l": 7,
+    "h": 1
+  },
+  "package_size_cm": {
+    "length": 7,
+    "width": 2,
+    "height": 1,
+    "note": "ESTIMATE for one 7 cm stainless S-hook in a padded mailer — measure before shipping."
+  },
+  "target_sgd": 7.9,
+  "target_myr": 22.9,
+  "target_vnd": 164000,
+  "target_php": 359,
+  "target_brl": 30.9,
+  "target_mxn": 149,
+  "krw_price": 8319,
+  "krw_price_formula": "SG S$7.9 × 1053 = 8319원 (reference; list price per market below)",
+  "prices": {
+    "SG": 7.9,
+    "PH": 359,
+    "MY": 22.9,
+    "VN": 164000,
+    "BR": 30.9,
+    "MX": 149
+  },
+  "net_krw": {
+    "SG": 2617,
+    "PH": 1364,
+    "MY": 1732,
+    "VN": 1397,
+    "BR": 1131,
+    "MX": 159
+  },
+  "net_krw_std": {
+    "SG": 4083,
+    "PH": 3537,
+    "MY": 3737,
+    "VN": 3529,
+    "BR": 3634,
+    "MX": 3523
+  },
+  "margin_pct": {
+    "SG": 50.7,
+    "PH": 34.7,
+    "MY": 42.7,
+    "VN": 32.8,
+    "BR": 27.4,
+    "MX": 2.6
+  },
+  "margin_pct_std": {
+    "SG": 49.1,
+    "PH": 47.4,
+    "MY": 47.9,
+    "VN": 41.4,
+    "BR": 45.3,
+    "MX": 31.0
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 4.9,
+    "PH": 189,
+    "MY": 11.9,
+    "VN": 82000,
+    "BR": 15.9,
+    "MX": 79
+  },
+  "bait_discount_pct": {
+    "SG": 38.0,
+    "PH": 47.4,
+    "MY": 48.0,
+    "VN": 50.0,
+    "BR": 48.5,
+    "MX": 47.0
+  },
+  "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번(50%상한)",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 1400,
+  "billed_g": 20,
+  "vol_g": 2,
+  "category": "Home & Living > Home Organizers > Hooks",
+  "category_id": "101256",
+  "parent_sku": "EBT-B90-04-KR-INI-SHOOK",
+  "specs": {
+    "product": "INIIF S-Hook",
+    "material": "Stainless steel 304",
+    "size": "1.9 × 7 cm",
+    "shape": "S-hook, open ends",
+    "use": "Rail · rack · pegboard",
+    "care": "Wipe dry after use",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "s hook",
+    "stainless s hook",
+    "304 s hook",
+    "kitchen hook",
+    "hanging hook",
+    "pot hook",
+    "rail hook",
+    "korean hook",
+    "made in korea",
+    "s hanger"
+  ],
+  "sourcing_note": "이니프2 정육고리 S자고리 스텐304 1.9X7cm 국산 1개 · 1,400원 · 리뷰 2,067 · ★4.84 (2026-12-31)",
+  "notes": "이니프(INIIF) 스텐304 S고리(정육고리) 1.9×7cm 1pc · 제조국 국산 · 무게·치수 추정. 비전기·비화장품 수납 후크.",
+  "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+  "local_price_evidence": "Naver listing 1,400원 2,067 reviews ★4.84; Ohou product info 제조국 국산, 스텐304 1.9×7cm. Local: generic S-hooks are common and cheap; Korean 304 stainless hook targets buyers wanting rust-proof kitchen hardware.",
+  "bestseller_rank": "이니프2 정육고리 S자고리 S고리-스텐304 1.9X7cm 국산 1개 · 1,400원 · 리뷰 2,067 · ★4.84 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "STAINLESS 304 · 2,067 REVIEWS",
+  "index": 4,
+  "folder": "04_iniif_s_hook_304_1pc",
+  "slug": "iniif_s_hook_304_1pc",
+  "mode": "kitchen",
+  "description": "STAINLESS 304 S-HOOK — 1.9 × 7 CM, HANGS POTS & TOOLS, MADE IN KOREA, 2,067 REVIEWS.\nKITCHEN RAIL · POT & PAN STORAGE · MUG & CUP · TOWEL & CLOTH — ONE 304 STAINLESS S-HOOK, MANY WAYS TO USE IT.\nINIIF S-Hook is a small S-shaped hanging hook made in Korea from stainless steel 304. Hang it on a rail, rack or pegboard for ladles, mugs, towels or pans — no drilling needed. The curved ends hold on to the rail and keep the loop in place. One hook per order. 2,067 Korean reviews at ★4.84.\n\nWHY YOU'LL LOVE IT\n· Stainless steel 304 — Rust-resistant 304 stainless steel made for humid kitchens and bathrooms.\n· S-shape grip — The curved top hooks over the rail and the lower curve holds the hanging loop.\n· 1.9 × 7 cm size — Small and strong — for utensils, mugs, towels, pans, herb baskets and planters.\n· No tools, no drilling — Hangs in one second on any rail, rack, hook bar or pegboard.\n· 2,067 Korean reviews — ★4.84 from 2,067 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Kitchen rail\n· Pot & pan storage\n· Mug & cup\n· Towel & cloth\n· Utensil hanging\n· Balcony plants\n\nINIIF S-Hook · 1 pc · stainless steel 304 · 1.9 × 7 cm · made in Korea.\n\nWHAT YOU GET\n1 × INIIF 304 stainless S-Hook (1.9 × 7 cm).\n\nHOW TO USE\n1. Hook the top — Hang the upper curve over a rail, rack or pegboard hook.\n2. Hang the item — Slip the loop or handle of a utensil, mug or pan through the lower curve.\n3. Balance — Space hooks evenly so the rail carries the weight safely.\n\nWHEN IT'S BEST\n· Hanging utensils · reorganising a pot rack · drying towels · hanging plants.\n· Kitchen rail, pot rack, pegboard, bathroom towel bar or balcony rail.\n\nSIZE & SPECS\n1 × INIIF S-hook · 1.9 × 7 cm · stainless steel 304 · made in Korea\n\nCARE & CAUTIONS\nCheck the thickness of your rail — the curved opening must fit over it. Wipe dry after use and keep in a drawer or on the rail.\n\nKeywords: s hook, stainless s hook, 304 s hook, kitchen hook, hanging hook, pot hook, rail hook, korean hook, made in korea, s hanger",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use — 3 steps, care tips, when you'll use it (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825b4-mxctd3k0ujurbc",
+    "sg-11134201-8259p-mxctd3es9t7a8a",
+    "sg-11134201-8258s-mxctd3dnnlljed",
+    "sg-11134201-8258x-mxctd39w3r44b6",
+    "sg-11134201-8259j-mxctd3ctlyqe5e",
+    "sg-11134201-8259v-mxctd44qlxqre9",
+    "sg-11134201-82581-mxctd4e2d0yl34",
+    "sg-11134201-8259a-mxctd4gdwgf464",
+    "sg-11134201-825af-mxctd4gtxq8m47"
+  ]
+}

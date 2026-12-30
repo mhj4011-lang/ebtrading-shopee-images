@@ -1,0 +1,235 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "MODERHOUSE",
+  "title": "MODERHOUSE Korean Drawer Divider Box Medium | Stackable Storage Tray | Safe PP | 1 pc | Made in Korea",
+  "desc_parts": {
+    "hook": "DRAWER DIVIDER TRAY — MADE IN KOREA, STACKS SIDE BY SIDE, 4,912 KOREAN REVIEWS.",
+    "range": "KITCHEN DRAWER · VANITY & BATHROOM · CUTLERY TRAY · COSMETICS — ONE DRAWER DIVIDER BOX, MANY WAYS TO USE IT.",
+    "lead": "MODERHOUSE Drawer Divider Box is a medium open-top tray made in Korea from safe PP plastic. Use it in kitchen, vanity, bathroom or desk drawers to separate cutlery, cosmetics, socks and small supplies. The straight walls let trays line up and stack. One tray per order. 4,912 Korean reviews at ★4.75.",
+    "benefits": [
+      [
+        "Made in Korea",
+        "Produced in Korea by MODERHOUSE with a safe-material certification."
+      ],
+      [
+        "Safe PP plastic",
+        "Food-contact-grade polypropylene with a smooth, matte finish."
+      ],
+      [
+        "Straight walls",
+        "Square corners let several trays sit side by side without gaps."
+      ],
+      [
+        "Stackable",
+        "Stack two or more trays to make your own compartment layout."
+      ],
+      [
+        "4,912 Korean reviews",
+        "★4.75 from 4,912 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Kitchen drawer",
+      "Vanity & bathroom",
+      "Cutlery tray",
+      "Cosmetics",
+      "Sock & underwear",
+      "Desk & pantry"
+    ],
+    "also_uses": "MODERHOUSE Drawer Divider Box · medium · 1 pc · safe PP · made in Korea.",
+    "getting": "1 × MODERHOUSE Drawer Divider Box (medium).",
+    "how_to_use": [
+      [
+        "Measure",
+        "Check your drawer width and depth before ordering."
+      ],
+      [
+        "Drop in",
+        "Place the tray where you want the compartment to start."
+      ],
+      [
+        "Fill & line up",
+        "Fill it and place more trays side by side or stacked."
+      ]
+    ],
+    "when": [
+      "When a drawer gets messy · after moving · for a new pantry or vanity.",
+      "Kitchen cutlery drawer, vanity drawer, bathroom shelf or desk drawer."
+    ],
+    "specs": "1 × MODERHOUSE drawer divider box · medium · safe PP · made in Korea",
+    "care": "Measure your drawer width and depth before ordering. Wipe clean and dry before filling again.",
+    "keywords": [
+      "drawer organizer",
+      "drawer divider",
+      "storage tray",
+      "kitchen drawer organizer",
+      "korean organizer",
+      "moderhouse",
+      "plastic divider",
+      "vanity organizer",
+      "sock organizer",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.09,
+  "dims_cm": {
+    "w": 16,
+    "l": 11,
+    "h": 5
+  },
+  "package_size_cm": {
+    "length": 11,
+    "width": 16,
+    "height": 5,
+    "note": "ESTIMATE for one medium PP divider tray stacked — measure before shipping."
+  },
+  "target_sgd": 9.9,
+  "target_myr": 29.9,
+  "target_vnd": 203000,
+  "target_php": 459,
+  "target_brl": 51.9,
+  "target_mxn": 219,
+  "krw_price": 10425,
+  "krw_price_formula": "SG S$9.9 × 1053 = 10425원 (reference; list price per market below)",
+  "prices": {
+    "SG": 9.9,
+    "PH": 459,
+    "MY": 29.9,
+    "VN": 203000,
+    "BR": 51.9,
+    "MX": 219
+  },
+  "net_krw": {
+    "SG": 1888,
+    "PH": 809,
+    "MY": 1198,
+    "VN": 925,
+    "BR": 191,
+    "MX": 362
+  },
+  "net_krw_std": {
+    "SG": 3978,
+    "PH": 3640,
+    "MY": 3692,
+    "VN": 3538,
+    "BR": 3566,
+    "MX": 3563
+  },
+  "margin_pct": {
+    "SG": 30.4,
+    "PH": 16.3,
+    "MY": 22.1,
+    "VN": 17.4,
+    "BR": 2.5,
+    "MX": 3.4
+  },
+  "margin_pct_std": {
+    "SG": 38.2,
+    "PH": 38.1,
+    "MY": 36.2,
+    "VN": 33.5,
+    "BR": 26.5,
+    "MX": 21.4
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 5.9,
+    "PH": 239,
+    "MY": 15.9,
+    "VN": 102000,
+    "BR": 29.9,
+    "MX": 139
+  },
+  "bait_discount_pct": {
+    "SG": 40.4,
+    "PH": 47.9,
+    "MY": 46.8,
+    "VN": 49.8,
+    "BR": 42.4,
+    "MX": 36.5
+  },
+  "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 2340,
+  "billed_g": 150,
+  "vol_g": 147,
+  "category": "Home & Living > Home Organizers > Storage Boxes, Bags & Baskets",
+  "category_id": "101254",
+  "parent_sku": "EBT-B90-03-KR-MDH-DIV-M",
+  "specs": {
+    "product": "MODERHOUSE Drawer Divider Box",
+    "size": "Medium (1 pc)",
+    "material": "Safe PP plastic",
+    "type": "Open-top tray",
+    "feature": "Stackable · straight walls",
+    "care": "Wipe or rinse clean",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "drawer organizer",
+    "drawer divider",
+    "storage tray",
+    "kitchen drawer organizer",
+    "korean organizer",
+    "moderhouse",
+    "plastic divider",
+    "vanity organizer",
+    "sock organizer",
+    "made in korea"
+  ],
+  "sourcing_note": "모든집 국산 안심소재 서랍칸막이 중형 · 2,340원 · 리뷰 4,912 · ★4.75 (2026-12-31)",
+  "notes": "모든집 국산 안심소재 서랍칸막이 중형 1pc · 안심소재(PP) · 제조국 대한민국 · 무게·치수 추정. 중형 단품.",
+  "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+  "local_price_evidence": "Naver listing 2,340원 4,912 reviews ★4.75; 모든집 Ohou listings confirm 제조국 대한민국 and 안심소재 인증. Local SEA: drawer organizers are common (cheap PP); Korean-made certified tray is the differentiator at a bait price.",
+  "bestseller_rank": "모든집 국산 안심소재 서랍칸막이 중형 · 2,340원 · 리뷰 4,912 · ★4.75 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "KOREAN PP · 4,912 REVIEWS",
+  "index": 3,
+  "folder": "03_moderhouse_drawer_divider_medium",
+  "slug": "moderhouse_drawer_divider_medium",
+  "mode": "living",
+  "description": "DRAWER DIVIDER TRAY — MADE IN KOREA, STACKS SIDE BY SIDE, 4,912 KOREAN REVIEWS.\nKITCHEN DRAWER · VANITY & BATHROOM · CUTLERY TRAY · COSMETICS — ONE DRAWER DIVIDER BOX, MANY WAYS TO USE IT.\nMODERHOUSE Drawer Divider Box is a medium open-top tray made in Korea from safe PP plastic. Use it in kitchen, vanity, bathroom or desk drawers to separate cutlery, cosmetics, socks and small supplies. The straight walls let trays line up and stack. One tray per order. 4,912 Korean reviews at ★4.75.\n\nWHY YOU'LL LOVE IT\n· Made in Korea — Produced in Korea by MODERHOUSE with a safe-material certification.\n· Safe PP plastic — Food-contact-grade polypropylene with a smooth, matte finish.\n· Straight walls — Square corners let several trays sit side by side without gaps.\n· Stackable — Stack two or more trays to make your own compartment layout.\n· 4,912 Korean reviews — ★4.75 from 4,912 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Kitchen drawer\n· Vanity & bathroom\n· Cutlery tray\n· Cosmetics\n· Sock & underwear\n· Desk & pantry\n\nMODERHOUSE Drawer Divider Box · medium · 1 pc · safe PP · made in Korea.\n\nWHAT YOU GET\n1 × MODERHOUSE Drawer Divider Box (medium).\n\nHOW TO USE\n1. Measure — Check your drawer width and depth before ordering.\n2. Drop in — Place the tray where you want the compartment to start.\n3. Fill & line up — Fill it and place more trays side by side or stacked.\n\nWHEN IT'S BEST\n· When a drawer gets messy · after moving · for a new pantry or vanity.\n· Kitchen cutlery drawer, vanity drawer, bathroom shelf or desk drawer.\n\nSIZE & SPECS\n1 × MODERHOUSE drawer divider box · medium · safe PP · made in Korea\n\nCARE & CAUTIONS\nMeasure your drawer width and depth before ordering. Wipe clean and dry before filling again.\n\nKeywords: drawer organizer, drawer divider, storage tray, kitchen drawer organizer, korean organizer, moderhouse, plastic divider, vanity organizer, sock organizer, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259q-mxctd179q39v2f",
+    "sg-11134201-82596-mxctd11cbzep39",
+    "sg-11134201-825ay-mxctd125immx63",
+    "sg-11134201-8257s-mxctd0y9y59925",
+    "sg-11134201-825a3-mxctd12w60ibb1",
+    "sg-11134201-8258u-mxctd1zqky6vea",
+    "sg-11134201-8258y-mxctd226290fbe",
+    "sg-11134201-8258d-mxctd248s6jkf9",
+    "sg-11134201-8258b-mxctd2c3z8d0f8"
+  ]
+}

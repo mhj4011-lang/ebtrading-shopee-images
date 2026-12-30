@@ -1,0 +1,235 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "EDIF",
+  "title": "EDIF Korean Silicone Rice Paddle 22cm | Non-Scratch Rice Spoon | Platinum Silicone | Made in Korea",
+  "desc_parts": {
+    "hook": "SILICONE RICE PADDLE — PLATINUM SILICONE, 22 CM, NON-SCRATCH, 1,791 KOREAN REVIEWS.",
+    "range": "RICE MIXING · SERVING RICE · PORRIDGE · SAUCE & STIR — ONE SILICONE RICE PADDLE, MANY WAYS TO USE IT.",
+    "lead": "EDIF Korean Silicone Rice Paddle is a 22 cm rice spoon made from platinum silicone. It folds and scoops hot rice without breaking the grains, and its soft edge protects coated pots and ceramic bowls. One paddle per order, made in Korea. 1,791 Korean reviews at ★4.83.",
+    "benefits": [
+      [
+        "Platinum silicone",
+        "Soft, food-grade platinum silicone head and handle — flexible yet firm."
+      ],
+      [
+        "Non-scratch head",
+        "The rounded edge moves rice without scratching coated pots or bowls."
+      ],
+      [
+        "22 cm slim handle",
+        "Long enough to stay cool above a hot rice cooker, thin enough to grip easily."
+      ],
+      [
+        "Does not crush rice",
+        "The wide, flat face folds rice grain by grain for fluffier bowls."
+      ],
+      [
+        "1,791 Korean reviews",
+        "★4.83 from 1,791 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Rice mixing",
+      "Serving rice",
+      "Porridge",
+      "Sauce & stir",
+      "Baking batter",
+      "Baby food"
+    ],
+    "also_uses": "EDIF Korean Silicone Rice Paddle · 22 cm · 1 pc · platinum silicone · made in Korea.",
+    "getting": "1 × EDIF Korean Silicone Rice Paddle (22 cm).",
+    "how_to_use": [
+      [
+        "Scoop",
+        "Slide the flat head under the rice and lift it gently from the bottom."
+      ],
+      [
+        "Fold",
+        "Turn the rice over in the pot instead of pressing it down."
+      ],
+      [
+        "Serve & rinse",
+        "Serve, then rinse with warm water — sticky rice wipes off easily."
+      ]
+    ],
+    "when": [
+      "Every rice meal · meal prep · making porridge or baby food · baking batter.",
+      "Rice cooker, mixing bowl, porridge pot and baking bowl."
+    ],
+    "specs": "1 × EDIF silicone rice paddle · 22 cm · platinum silicone · made in Korea",
+    "care": "Rinse with warm water before first use. Hang it by the handle hole or stand it upright to dry.",
+    "keywords": [
+      "rice paddle",
+      "silicone rice spoon",
+      "korean rice paddle",
+      "edif",
+      "non stick rice paddle",
+      "rice cooker spoon",
+      "kitchen utensil",
+      "korean kitchen",
+      "made in korea",
+      "platinum silicone"
+    ]
+  },
+  "weight_kg": 0.06,
+  "dims_cm": {
+    "w": 23,
+    "l": 6,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 6,
+    "width": 23,
+    "height": 2,
+    "note": "ESTIMATE for one 22 cm silicone rice paddle in a poly mailer — measure before shipping."
+  },
+  "target_sgd": 13.9,
+  "target_myr": 42.9,
+  "target_vnd": 293000,
+  "target_php": 669,
+  "target_brl": 57.9,
+  "target_mxn": 239,
+  "krw_price": 14637,
+  "krw_price_formula": "SG S$13.9 × 1053 = 14637원 (reference; list price per market below)",
+  "prices": {
+    "SG": 13.9,
+    "PH": 669,
+    "MY": 42.9,
+    "VN": 293000,
+    "BR": 57.9,
+    "MX": 239
+  },
+  "net_krw": {
+    "SG": 692,
+    "PH": 136,
+    "MY": 188,
+    "VN": 31,
+    "BR": 26,
+    "MX": 112
+  },
+  "net_krw_std": {
+    "SG": 4031,
+    "PH": 3643,
+    "MY": 3737,
+    "VN": 3502,
+    "BR": 3650,
+    "MX": 3811
+  },
+  "margin_pct": {
+    "SG": 8.3,
+    "PH": 1.7,
+    "MY": 2.4,
+    "VN": 0.4,
+    "BR": 0.3,
+    "MX": 1.0
+  },
+  "margin_pct_std": {
+    "SG": 27.5,
+    "PH": 26.2,
+    "MY": 25.5,
+    "VN": 23.0,
+    "BR": 24.3,
+    "MX": 20.9
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 7.9,
+    "PH": 379,
+    "MY": 22.9,
+    "VN": 153000,
+    "BR": 33.9,
+    "MX": 149
+  },
+  "bait_discount_pct": {
+    "SG": 43.2,
+    "PH": 43.3,
+    "MY": 46.6,
+    "VN": 47.8,
+    "BR": 41.5,
+    "MX": 37.7
+  },
+  "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 6400,
+  "billed_g": 60,
+  "vol_g": 46,
+  "category": "Home & Living > Kitchenware > Spatulas & Cooking Tweezers",
+  "category_id": "101226",
+  "parent_sku": "EBT-B90-01-KR-EDF-RPAD",
+  "specs": {
+    "product": "EDIF Korean Silicone Rice Paddle",
+    "material": "Platinum silicone",
+    "size": "22 × 6 cm",
+    "colour": "Soft pastel (1 pc, assorted)",
+    "heat": "Do not place over open flame",
+    "care": "Warm water rinse, air-dry",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "rice paddle",
+    "silicone rice spoon",
+    "korean rice paddle",
+    "edif",
+    "non stick rice paddle",
+    "rice cooker spoon",
+    "kitchen utensil",
+    "korean kitchen",
+    "made in korea",
+    "platinum silicone"
+  ],
+  "sourcing_note": "EDIF 국산 실리콘 밥주걱 스푼 · 6,400원 · 리뷰 1,791 · ★4.83 (2026-12-31)",
+  "notes": "EDIF(이디프) 국산 실리콘 밥주걱 1pc · 플래티늄 실리콘 · 22×6cm · 제조국 대한민국 · 무게·치수 추정. 비화장품 주방용품.",
+  "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+  "local_price_evidence": "Korean Naver listing 6,400원 1,791 reviews ★4.83; Gmarket/Ohou product info: platinum silicone, 22–23 × 6 cm, 제조국 대한민국. Shopee/Lazada: Korean silicone rice paddles are a niche category; local generic paddles sell at low prices, this entry is a Korean-made 'made in Korea' premium at a bait price.",
+  "bestseller_rank": "EDIF 국산 실리콘 밥주걱 스푼 · 6,400원 · 리뷰 1,791 · ★4.83 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "KOREAN SILICONE · 1,791 REVIEWS",
+  "index": 1,
+  "folder": "01_edif_silicone_rice_paddle",
+  "slug": "edif_silicone_rice_paddle",
+  "mode": "kitchen",
+  "description": "SILICONE RICE PADDLE — PLATINUM SILICONE, 22 CM, NON-SCRATCH, 1,791 KOREAN REVIEWS.\nRICE MIXING · SERVING RICE · PORRIDGE · SAUCE & STIR — ONE SILICONE RICE PADDLE, MANY WAYS TO USE IT.\nEDIF Korean Silicone Rice Paddle is a 22 cm rice spoon made from platinum silicone. It folds and scoops hot rice without breaking the grains, and its soft edge protects coated pots and ceramic bowls. One paddle per order, made in Korea. 1,791 Korean reviews at ★4.83.\n\nWHY YOU'LL LOVE IT\n· Platinum silicone — Soft, food-grade platinum silicone head and handle — flexible yet firm.\n· Non-scratch head — The rounded edge moves rice without scratching coated pots or bowls.\n· 22 cm slim handle — Long enough to stay cool above a hot rice cooker, thin enough to grip easily.\n· Does not crush rice — The wide, flat face folds rice grain by grain for fluffier bowls.\n· 1,791 Korean reviews — ★4.83 from 1,791 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Rice mixing\n· Serving rice\n· Porridge\n· Sauce & stir\n· Baking batter\n· Baby food\n\nEDIF Korean Silicone Rice Paddle · 22 cm · 1 pc · platinum silicone · made in Korea.\n\nWHAT YOU GET\n1 × EDIF Korean Silicone Rice Paddle (22 cm).\n\nHOW TO USE\n1. Scoop — Slide the flat head under the rice and lift it gently from the bottom.\n2. Fold — Turn the rice over in the pot instead of pressing it down.\n3. Serve & rinse — Serve, then rinse with warm water — sticky rice wipes off easily.\n\nWHEN IT'S BEST\n· Every rice meal · meal prep · making porridge or baby food · baking batter.\n· Rice cooker, mixing bowl, porridge pot and baking bowl.\n\nSIZE & SPECS\n1 × EDIF silicone rice paddle · 22 cm · platinum silicone · made in Korea\n\nCARE & CAUTIONS\nRinse with warm water before first use. Hang it by the handle hole or stand it upright to dry.\n\nKeywords: rice paddle, silicone rice spoon, korean rice paddle, edif, non stick rice paddle, rice cooker spoon, kitchen utensil, korean kitchen, made in korea, platinum silicone",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use — 3 steps, care tips, when you'll use it (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825aw-mxctcwpzb75tb3",
+    "sg-11134201-825ba-mxctcwpw427465",
+    "sg-11134201-8258o-mxctcwpznvvj1a",
+    "sg-11134201-825b7-mxctcwlmkphc57",
+    "sg-11134201-8257w-mxctcwpc7mz654",
+    "sg-11134201-825b7-mxctcxmpfnz35b",
+    "sg-11134201-82596-mxctcxrfa61ldb",
+    "sg-11134201-8258t-mxctcxulreo0f4",
+    "sg-11134201-8259e-mxctcxrxqj2v18"
+  ]
+}

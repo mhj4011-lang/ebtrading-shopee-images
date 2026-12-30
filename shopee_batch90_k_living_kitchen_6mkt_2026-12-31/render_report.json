@@ -1,0 +1,660 @@
+{
+  "generated_at": "2026-12-31T01:42:26+09:00",
+  "spec": "/workspace/work/b90_build/batch_spec.json",
+  "out_root": "/workspace/downloads/shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+  "strict": true,
+  "guard_source": "imported from /workspace/work/shopee_mass_upload/build_mass_upload.py",
+  "products": [
+    {
+      "folder": "01_edif_silicone_rice_paddle",
+      "mode": "kitchen",
+      "seconds": 1.64,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "01_edif_silicone_rice_paddle:02",
+          "where": "p02.headline",
+          "msg": "34->31.0pt width 867/888 :: 'A platinum-silicone rice paddle that never scratches your po'"
+        },
+        {
+          "page": "01_edif_silicone_rice_paddle:02",
+          "where": "p02.big",
+          "msg": "36->24.0pt width 320/322 :: 'Platinum silicone rice paddle'"
+        },
+        {
+          "page": "01_edif_silicone_rice_paddle:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 322/322 :: 'Soft, food-grade platinum silicone head and handle — flexibl'"
+        },
+        {
+          "page": "01_edif_silicone_rice_paddle:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 319/322 :: 'The rounded edge moves rice without scratching coated pots o'"
+        },
+        {
+          "page": "01_edif_silicone_rice_paddle:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 316/322 :: 'Long enough to stay cool above a hot rice cooker, thin enoug'"
+        },
+        {
+          "page": "01_edif_silicone_rice_paddle:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.7pt lines=2 end=216/232 :: 'EDIF Korean Silicone Rice Paddle is pressed from platinum si'"
+        },
+        {
+          "page": "01_edif_silicone_rice_paddle:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & DETAILS · KOREAN SILICONE RICE PADDLE · 1 PC · 22 CM · REAL P…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 98,
+        "desc_len": 1948,
+        "krw_price": 14637,
+        "category_id": "101226",
+        "dims_cm": {
+          "w": 23,
+          "l": 6,
+          "h": 2
+        },
+        "weight_kg": 0.06,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 292
+    },
+    {
+      "folder": "02_all_stainless_sink_drain_cap",
+      "mode": "kitchen",
+      "seconds": 0.76,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "02_all_stainless_sink_drain_cap:02",
+          "where": "p02.big",
+          "msg": "36->31.0pt width 314/322 :: 'All-stainless drain cap'"
+        },
+        {
+          "page": "02_all_stainless_sink_drain_cap:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->10.4pt width 298/322 :: 'Brushed steel · covers the drain · rinses clean · made in Ko'"
+        },
+        {
+          "page": "02_all_stainless_sink_drain_cap:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 312/322 :: 'Made fully from stainless steel with a brushed finish that r'"
+        },
+        {
+          "page": "02_all_stainless_sink_drain_cap:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 319/322 :: 'A low dome hides what is below the drain and keeps cutlery f'"
+        },
+        {
+          "page": "02_all_stainless_sink_drain_cap:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 321/322 :: 'Openings around the rim let water flow through while the cap'"
+        },
+        {
+          "page": "02_all_stainless_sink_drain_cap:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'This Korean-made drain cap covers the sink drain opening wit'"
+        },
+        {
+          "page": "02_all_stainless_sink_drain_cap:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & DETAILS · KOREAN STAINLESS SINK DRAIN CAP · 1 PC · STAINLESS…"
+        },
+        {
+          "page": "02_all_stainless_sink_drain_cap:08",
+          "where": "p08.uses",
+          "msg": "12.5->12.0pt width 879/888 :: 'KITCHEN SINK DRAIN   ·   DRAIN COVER   ·   CUTLERY GUARD   ·'"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 103,
+        "desc_len": 2025,
+        "krw_price": 19902,
+        "category_id": "101237",
+        "dims_cm": {
+          "w": 15,
+          "l": 15,
+          "h": 4
+        },
+        "weight_kg": 0.15,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 294
+    },
+    {
+      "folder": "03_moderhouse_drawer_divider_medium",
+      "mode": "living",
+      "seconds": 0.77,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "03_moderhouse_drawer_divider_medium:02",
+          "where": "p02.headline",
+          "msg": "34->31.5pt width 881/888 :: 'A Korean-made drawer divider that makes one drawer neat.'"
+        },
+        {
+          "page": "03_moderhouse_drawer_divider_medium:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 316/322 :: 'Produced in Korea by MODERHOUSE with a safe-material certifi'"
+        },
+        {
+          "page": "03_moderhouse_drawer_divider_medium:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'MODERHOUSE Drawer Divider Box is an open-top tray made in Ko'"
+        },
+        {
+          "page": "03_moderhouse_drawer_divider_medium:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & DETAILS · KOREAN DRAWER DIVIDER TRAY · 1 PC · MEDIUM · REAL P…"
+        },
+        {
+          "page": "03_moderhouse_drawer_divider_medium:08",
+          "where": "p08.uses",
+          "msg": "12.5->10.5pt width 882/888 :: 'KITCHEN DRAWER   ·   VANITY & BATHROOM   ·   CUTLERY TRAY   '"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 101,
+        "desc_len": 1912,
+        "krw_price": 10425,
+        "category_id": "101254",
+        "dims_cm": {
+          "w": 16,
+          "l": 11,
+          "h": 5
+        },
+        "weight_kg": 0.09,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 286
+    },
+    {
+      "folder": "04_iniif_s_hook_304_1pc",
+      "mode": "kitchen",
+      "seconds": 0.78,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "04_iniif_s_hook_304_1pc:02",
+          "where": "p02.headline",
+          "msg": "34->26.5pt width 886/888 :: 'A small stainless 304 S-hook that hangs pots, tools and towe'"
+        },
+        {
+          "page": "04_iniif_s_hook_304_1pc:02",
+          "where": "p02.big",
+          "msg": "36->33.5pt width 316/322 :: '304 stainless S-hook'"
+        },
+        {
+          "page": "04_iniif_s_hook_304_1pc:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 295/322 :: 'Rust-resistant 304 stainless steel made for humid kitchens a'"
+        },
+        {
+          "page": "04_iniif_s_hook_304_1pc:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 319/322 :: 'The curved top hooks over the rail and the lower curve holds'"
+        },
+        {
+          "page": "04_iniif_s_hook_304_1pc:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 322/322 :: 'Small and strong — for utensils, mugs, towels, pans, herb ba'"
+        },
+        {
+          "page": "04_iniif_s_hook_304_1pc:03",
+          "where": "p03.headline",
+          "msg": "30->26.5pt width 886/888 :: 'A small stainless 304 S-hook that hangs pots, tools and towe'"
+        },
+        {
+          "page": "04_iniif_s_hook_304_1pc:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'INIIF S-Hook is a 1.9 × 7 cm S-shaped hook made in Korea fro'"
+        },
+        {
+          "page": "04_iniif_s_hook_304_1pc:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & DETAILS · KOREAN 304 STAINLESS S-HOOK · 1 PC · 1.9 × 7 CM · R…"
+        },
+        {
+          "page": "04_iniif_s_hook_304_1pc:08",
+          "where": "p08.uses",
+          "msg": "12.5->11.0pt width 869/888 :: 'KITCHEN RAIL   ·   POT & PAN STORAGE   ·   MUG & CUP   ·   T'"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 107,
+        "desc_len": 1990,
+        "krw_price": 8319,
+        "category_id": "101256",
+        "dims_cm": {
+          "w": 2,
+          "l": 7,
+          "h": 1
+        },
+        "weight_kg": 0.02,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 287
+    },
+    {
+      "folder": "05_edif_silicone_utensil_set_5pcs",
+      "mode": "kitchen",
+      "seconds": 0.79,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "05_edif_silicone_utensil_set_5pcs:02",
+          "where": "p02.big",
+          "msg": "36->27.0pt width 316/322 :: '5-pc platinum silicone set'"
+        },
+        {
+          "page": "05_edif_silicone_utensil_set_5pcs:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 298/322 :: 'Food-grade platinum silicone heads and handles, one smooth p'"
+        },
+        {
+          "page": "05_edif_silicone_utensil_set_5pcs:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 311/322 :: 'Small ladle 15.5 cm · large ladle 28.3 cm · serving spoon 28'"
+        },
+        {
+          "page": "05_edif_silicone_utensil_set_5pcs:02",
+          "where": "p02.what",
+          "msg": "12.2->11.4pt lines=5 end=828/834 :: \"EDIF's Korean-made 5-piece kitchen set is pressed from plati\""
+        },
+        {
+          "page": "05_edif_silicone_utensil_set_5pcs:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: \"EDIF's Korean-made 5-piece kitchen set is pressed from plati\""
+        },
+        {
+          "page": "05_edif_silicone_utensil_set_5pcs:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & DETAILS · KOREAN SILICONE KITCHEN UTENSIL SET · 5 PCS · FULL…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 108,
+        "desc_len": 2261,
+        "krw_price": 72552,
+        "category_id": "101226",
+        "dims_cm": {
+          "w": 32,
+          "l": 12,
+          "h": 7
+        },
+        "weight_kg": 0.5,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 293
+    },
+    {
+      "folder": "06_basteller_2tier_towel_shelf",
+      "mode": "bathroom",
+      "seconds": 0.82,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "06_basteller_2tier_towel_shelf:02",
+          "where": "p02.headline",
+          "msg": "34->27.0pt width 888/888 :: 'A Korean-made 2-tier stainless towel shelf that mounts witho'"
+        },
+        {
+          "page": "06_basteller_2tier_towel_shelf:02",
+          "where": "p02.big",
+          "msg": "36->26.5pt width 320/322 :: '2-tier stainless towel shelf'"
+        },
+        {
+          "page": "06_basteller_2tier_towel_shelf:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->9.9pt width 312/322 :: '54 cm · slatted shelf + towel bar · no-drill adhesive · made'"
+        },
+        {
+          "page": "06_basteller_2tier_towel_shelf:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 321/322 :: 'A slatted top shelf for folded towels or bottles and a lower'"
+        },
+        {
+          "page": "06_basteller_2tier_towel_shelf:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 305/322 :: 'Stick it on with the included adhesive kit — no drilling, no'"
+        },
+        {
+          "page": "06_basteller_2tier_towel_shelf:03",
+          "where": "p03.headline",
+          "msg": "30->27.0pt width 888/888 :: 'A Korean-made 2-tier stainless towel shelf that mounts witho'"
+        },
+        {
+          "page": "06_basteller_2tier_towel_shelf:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'BASTELLER 2-Tier Towel Shelf is made in Korea from stainless'"
+        },
+        {
+          "page": "06_basteller_2tier_towel_shelf:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & FINISH · KOREAN 2-TIER STAINLESS TOWEL SHELF · 1 PC · 54 CM…"
+        },
+        {
+          "page": "06_basteller_2tier_towel_shelf:08",
+          "where": "p08.uses",
+          "msg": "12.5->12.0pt width 872/888 :: 'BATHROOM WALL   ·   TOWEL SHELF   ·   SHOWER ROOM   ·   VANI'"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 100,
+        "desc_len": 2088,
+        "krw_price": 36750,
+        "category_id": "101134",
+        "dims_cm": {
+          "w": 55,
+          "l": 16,
+          "h": 5
+        },
+        "weight_kg": 0.6,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 296
+    },
+    {
+      "folder": "07_parkliving_silicone_mini_utensil_4pcs",
+      "mode": "kitchen",
+      "seconds": 0.76,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "07_parkliving_silicone_mini_utensil_4pcs:02",
+          "where": "p02.headline",
+          "msg": "34->25.5pt width 882/888 :: 'Four compact Korean silicone tools for small pots, lunch box'"
+        },
+        {
+          "page": "07_parkliving_silicone_mini_utensil_4pcs:02",
+          "where": "p02.big",
+          "msg": "36->22.5pt width 321/322 :: 'Mini silicone utensil set (4 pcs)'"
+        },
+        {
+          "page": "07_parkliving_silicone_mini_utensil_4pcs:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->8.9pt width 320/322 :: 'Serving spoon · ladle · turner · spatula · short handles · m'"
+        },
+        {
+          "page": "07_parkliving_silicone_mini_utensil_4pcs:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 322/322 :: 'Short handles fit one-person pots, lunch boxes and camping c'"
+        },
+        {
+          "page": "07_parkliving_silicone_mini_utensil_4pcs:03",
+          "where": "p03.headline",
+          "msg": "30->25.5pt width 882/888 :: 'Four compact Korean silicone tools for small pots, lunch box'"
+        },
+        {
+          "page": "07_parkliving_silicone_mini_utensil_4pcs:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: \"PARKLIVING's Korean-made mini set brings four short-handled \""
+        },
+        {
+          "page": "07_parkliving_silicone_mini_utensil_4pcs:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & DETAILS · KOREAN MINI SILICONE UTENSIL SET · 4 PCS · MINI SIZ…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 105,
+        "desc_len": 2056,
+        "krw_price": 42015,
+        "category_id": "101226",
+        "dims_cm": {
+          "w": 26,
+          "l": 11,
+          "h": 5
+        },
+        "weight_kg": 0.3,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 286
+    },
+    {
+      "folder": "08_objetnuvo_swan_nonslip_hanger_10pcs",
+      "mode": "living",
+      "seconds": 0.79,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "08_objetnuvo_swan_nonslip_hanger_10pcs:02",
+          "where": "p02.big",
+          "msg": "36->31.0pt width 311/322 :: 'Non-slip swan hanger'"
+        },
+        {
+          "page": "08_objetnuvo_swan_nonslip_hanger_10pcs:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 300/322 :: 'The swan curve is rounded high and wide so knits keep a smoo'"
+        },
+        {
+          "page": "08_objetnuvo_swan_nonslip_hanger_10pcs:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 314/322 :: 'Soft elastomer pads grip silk, knit and camisoles instead of'"
+        },
+        {
+          "page": "08_objetnuvo_swan_nonslip_hanger_10pcs:02",
+          "where": "p02.what",
+          "msg": "12.2->11.8pt lines=5 end=830/834 :: 'OBJET NUVO Swan Hangers are made in Korea from PP with soft '"
+        },
+        {
+          "page": "08_objetnuvo_swan_nonslip_hanger_10pcs:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'OBJET NUVO Swan Hangers are made in Korea from PP with soft '"
+        },
+        {
+          "page": "08_objetnuvo_swan_nonslip_hanger_10pcs:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & DETAILS · KOREAN NON-SLIP CLOTHES HANGER · 10 PCS · 41.9 × 19…"
+        },
+        {
+          "page": "08_objetnuvo_swan_nonslip_hanger_10pcs:08",
+          "where": "p08.uses",
+          "msg": "12.5->11.5pt width 877/888 :: 'KNITWEAR   ·   SHIRTS & BLOUSES   ·   SILK & CAMISOLE   ·   '"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 97,
+        "desc_len": 2094,
+        "krw_price": 33591,
+        "category_id": "101253",
+        "dims_cm": {
+          "w": 43,
+          "l": 20,
+          "h": 4
+        },
+        "weight_kg": 0.5,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 292
+    }
+  ],
+  "warnings": [],
+  "summary": {
+    "products": 8,
+    "elapsed_seconds": 7.28,
+    "overflows": 0,
+    "auto_shrinks": 58,
+    "guard_findings": 0,
+    "comparison_sheet": "/workspace/downloads/shopee_batch90_k_living_kitchen_6mkt_2026-12-31/00_comparison_thumbs_vs_sample.jpg"
+  }
+}

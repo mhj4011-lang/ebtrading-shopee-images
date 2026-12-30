@@ -1,0 +1,228 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "PARKLIVING",
+  "title": "PARKLIVING Korean Silicone Mini Utensil Set 4pcs | Small Kitchen Tools Spoon Ladle Turner | Made in Korea",
+  "desc_parts": {
+    "hook": "MINI SILICONE UTENSIL SET — 4 SHORT TOOLS FOR SMALL POTS, MADE IN KOREA, 3,330 KOREAN REVIEWS.",
+    "range": "ONE-PERSON KITCHEN · LUNCH BOX · RAMEN & SOUP · BABY FOOD — ONE MINI 4 PC UTENSIL SET, MANY WAYS TO USE IT.",
+    "lead": "PARKLIVING's Korean-made mini silicone set includes four short-handled tools: a serving spoon, a ladle, a turner and a spatula. They fit small pots, lunch boxes and camping cookware, and the soft silicone edges protect non-stick coatings. One set of 4 pieces per order. 3,330 Korean reviews at ★4.83.",
+    "benefits": [
+      [
+        "Made in Korea",
+        "Produced in Korea by PARKLIVING from soft silicone."
+      ],
+      [
+        "4 mini tools",
+        "Serving spoon, ladle, turner and spatula in one compact set."
+      ],
+      [
+        "Small-pot size",
+        "Short handles fit one-person pots, lunch boxes and camping cookware."
+      ],
+      [
+        "Soft pan-safe edge",
+        "Silicone edges do not scratch non-stick pans or lunch-box coatings."
+      ],
+      [
+        "3,330 Korean reviews",
+        "★4.83 from 3,330 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "One-person kitchen",
+      "Lunch box",
+      "Ramen & soup",
+      "Baby food",
+      "Camping",
+      "Small pans"
+    ],
+    "also_uses": "PARKLIVING Silicone Mini Utensil Set · 4 pcs · mini size · made in Korea.",
+    "getting": "4 × PARKLIVING mini silicone utensils: serving spoon, ladle, turner, spatula.",
+    "how_to_use": [
+      [
+        "Pick a tool",
+        "Ladle for ramen and soup, turner for eggs, spoon and spatula for serving."
+      ],
+      [
+        "Cook gently",
+        "Stir and flip with the soft edge to protect small non-stick pans."
+      ],
+      [
+        "Rinse & dry",
+        "Rinse under warm water, dry and store in a drawer or hang by the hole."
+      ]
+    ],
+    "when": [
+      "One-person meals · lunch-box prep · baby food · camping.",
+      "Small pot, lunch box, ramen pot and camping cookware."
+    ],
+    "specs": "4 × PARKLIVING mini silicone utensils: serving spoon · ladle · turner · spatula",
+    "care": "Wash with warm water and mild dish soap before first use. Dry and store in a drawer or hang by the handle hole; keep away from open flame.",
+    "keywords": [
+      "mini utensil set",
+      "silicone mini utensils",
+      "korean kitchen tools",
+      "small cooking utensils",
+      "camping utensil set",
+      "parkliving",
+      "silicone spoon ladle",
+      "lunch box utensils",
+      "one person kitchen",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.3,
+  "dims_cm": {
+    "w": 26,
+    "l": 11,
+    "h": 5
+  },
+  "package_size_cm": {
+    "length": 11,
+    "width": 26,
+    "height": 5,
+    "note": "ESTIMATE for one 4-piece mini silicone utensil set in a small box — measure before shipping."
+  },
+  "target_sgd": 39.9,
+  "target_myr": 123.9,
+  "target_vnd": 832000,
+  "target_php": 1929,
+  "target_brl": 189.9,
+  "target_mxn": 689,
+  "krw_price": 42015,
+  "krw_price_formula": "SG S$39.9 × 1053 = 42015원 (reference; list price per market below)",
+  "prices": {
+    "SG": 39.9,
+    "PH": 1929,
+    "MY": 123.9,
+    "VN": 832000,
+    "BR": 189.9,
+    "MX": 689
+  },
+  "net_krw": {
+    "SG": 5816,
+    "PH": 5321,
+    "MY": 5414,
+    "VN": 5151,
+    "BR": 5673,
+    "MX": 6531
+  },
+  "net_krw_std": {
+    "SG": 5816,
+    "PH": 5321,
+    "MY": 5414,
+    "VN": 5151,
+    "BR": 5673,
+    "MX": 6531
+  },
+  "margin_pct": {
+    "SG": 13.8,
+    "PH": 13.3,
+    "MY": 12.8,
+    "VN": 11.9,
+    "BR": 11.5,
+    "MX": 12.4
+  },
+  "margin_pct_std": {
+    "SG": 13.8,
+    "PH": 13.3,
+    "MY": 12.8,
+    "VN": 11.9,
+    "BR": 11.5,
+    "MX": 12.4
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 37.9,
+    "PH": 1829,
+    "MY": 116.9,
+    "VN": 790000,
+    "BR": 179.9,
+    "MX": 649
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 4139,
+    "PH": 3537,
+    "MY": 3561,
+    "VN": 3513,
+    "BR": 3526,
+    "MX": 4012
+  },
+  "cogs_krw": 24400,
+  "billed_g": 300,
+  "vol_g": 238,
+  "category": "Home & Living > Kitchenware > Spatulas & Cooking Tweezers",
+  "category_id": "101226",
+  "parent_sku": "EBT-B90-07-KR-PRK-MINI4",
+  "specs": {
+    "product": "PARKLIVING Silicone Mini Utensil Set",
+    "contents": "Serving spoon · ladle · turner · spatula",
+    "size": "Mini (short handles)",
+    "material": "Silicone",
+    "care": "Warm water rinse, air-dry",
+    "use": "Small pots, lunch box, camping",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "mini utensil set",
+    "silicone mini utensils",
+    "korean kitchen tools",
+    "small cooking utensils",
+    "camping utensil set",
+    "parkliving",
+    "silicone spoon ladle",
+    "lunch box utensils",
+    "one person kitchen",
+    "made in korea"
+  ],
+  "sourcing_note": "박리빙 국산 실리콘 조리도구 세트 요리스푼 국자 키친툴 미니 4종 세트 · 24,400원 · 리뷰 3,330 · ★4.83 (2026-12-31)",
+  "notes": "박리빙 국산 실리콘 미니 조리도구 4종 세트 · 실리콘 · 제조국 대한민국 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+  "local_price_evidence": "Naver listing 24,400원 3,330 reviews ★4.83; 박리빙 brand listings confirm 국산/국내산. Comparable Korean mini sets (유일홈 23,800, 달스네가게 27,300) confirm the price band.",
+  "bestseller_rank": "박리빙 국산 실리콘 조리도구 세트 미니 4종 · 24,400원 · 리뷰 3,330 · ★4.83 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "MINI 4 PCS · 3,330 REVIEWS",
+  "index": 7,
+  "folder": "07_parkliving_silicone_mini_utensil_4pcs",
+  "slug": "parkliving_silicone_mini_utensil_4pcs",
+  "mode": "kitchen",
+  "description": "MINI SILICONE UTENSIL SET — 4 SHORT TOOLS FOR SMALL POTS, MADE IN KOREA, 3,330 KOREAN REVIEWS.\nONE-PERSON KITCHEN · LUNCH BOX · RAMEN & SOUP · BABY FOOD — ONE MINI 4 PC UTENSIL SET, MANY WAYS TO USE IT.\nPARKLIVING's Korean-made mini silicone set includes four short-handled tools: a serving spoon, a ladle, a turner and a spatula. They fit small pots, lunch boxes and camping cookware, and the soft silicone edges protect non-stick coatings. One set of 4 pieces per order. 3,330 Korean reviews at ★4.83.\n\nWHY YOU'LL LOVE IT\n· Made in Korea — Produced in Korea by PARKLIVING from soft silicone.\n· 4 mini tools — Serving spoon, ladle, turner and spatula in one compact set.\n· Small-pot size — Short handles fit one-person pots, lunch boxes and camping cookware.\n· Soft pan-safe edge — Silicone edges do not scratch non-stick pans or lunch-box coatings.\n· 3,330 Korean reviews — ★4.83 from 3,330 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· One-person kitchen\n· Lunch box\n· Ramen & soup\n· Baby food\n· Camping\n· Small pans\n\nPARKLIVING Silicone Mini Utensil Set · 4 pcs · mini size · made in Korea.\n\nWHAT YOU GET\n4 × PARKLIVING mini silicone utensils: serving spoon, ladle, turner, spatula.\n\nHOW TO USE\n1. Pick a tool — Ladle for ramen and soup, turner for eggs, spoon and spatula for serving.\n2. Cook gently — Stir and flip with the soft edge to protect small non-stick pans.\n3. Rinse & dry — Rinse under warm water, dry and store in a drawer or hang by the hole.\n\nWHEN IT'S BEST\n· One-person meals · lunch-box prep · baby food · camping.\n· Small pot, lunch box, ramen pot and camping cookware.\n\nSIZE & SPECS\n4 × PARKLIVING mini silicone utensils: serving spoon · ladle · turner · spatula\n\nCARE & CAUTIONS\nWash with warm water and mild dish soap before first use. Dry and store in a drawer or hang by the handle hole; keep away from open flame.\n\nKeywords: mini utensil set, silicone mini utensils, korean kitchen tools, small cooking utensils, camping utensil set, parkliving, silicone spoon ladle, lunch box utensils, one person kitchen, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use — 3 steps, care tips, when you'll use it (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8257x-mxctd9uo6uj68e",
+    "sg-11134201-8259t-mxctda0i2kurb8",
+    "sg-11134201-8259e-mxctd9t2brxb88",
+    "sg-11134201-82596-mxctd9u8e04ga5",
+    "sg-11134201-82583-mxctd9ukwwf287",
+    "sg-11134201-82580-mxctdaubqo7yc7",
+    "sg-11134201-82598-mxctdavyb478a9",
+    "sg-11134201-8259r-mxctdavqutqu35",
+    "sg-11134201-8259k-mxctdawlpwyh69"
+  ]
+}

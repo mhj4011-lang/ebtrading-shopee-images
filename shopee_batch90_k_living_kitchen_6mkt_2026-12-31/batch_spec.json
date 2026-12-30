@@ -1,0 +1,5023 @@
+{
+ "batch": {
+  "id": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+  "out_root": "/workspace/downloads/shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+  "fx_krw_per_sgd": 1053,
+  "fx_krw_per_myr": 341,
+  "fx_krw_per_vnd": 0.052,
+  "fx_krw_per_php": 20.8,
+  "fx_krw_per_brl": 259.7,
+  "fx_krw_per_mxn": 76.2,
+  "default_host": "ebtrading.sg",
+  "right_brand": "EB TRADING  ·  SEOUL SELECT",
+  "logo": "/workspace/downloads/eb_trading_logo_1000x1000_large.png",
+  "compare_sample": "/workspace/downloads/sample_v3_refined_c.jpg",
+  "default_target_markets": [
+   "SG",
+   "PH",
+   "MY",
+   "VN",
+   "BR",
+   "MX"
+  ],
+  "category_ids": {}
+ },
+ "products": [
+  {
+   "folder": "01_edif_silicone_rice_paddle",
+   "slug": "edif_silicone_rice_paddle",
+   "brand": "EDIF",
+   "mode": "kitchen",
+   "palette": [
+    [
+     224,
+     236,
+     240
+    ],
+    [
+     64,
+     112,
+     132
+    ],
+    [
+     250,
+     252,
+     253
+    ],
+    [
+     206,
+     220,
+     226
+    ]
+   ],
+   "assets_dir": "/workspace/work/b90_build/assets_01_edif_silicone_rice_paddle",
+   "footer": "MADE IN KOREA  ·  SILICONE RICE PADDLE",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "SILICONE RICE PADDLE · 22 CM · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "KOREAN SILICONE · 1,791 REVIEWS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "1 PC · 22 CM · KOREAN SILICONE RICE PADDLE · MADE I…",
+     "headline": "A platinum-silicone rice paddle that never scratches your pot.",
+     "sub": "EDIF Korean Silicone Rice Paddle is pressed from platinum silicone with a slim 22 cm handle. The soft rounded head moves rice without crushing it and never scratches coated rice-cooker pots or ceramic bowls. One paddle per order, in a soft pastel colour. Made in Korea. 1,791 Korean reviews at ★4.83.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · PLATINUM SILICONE · 22 CM · 1,791…",
+     "headline": "Platinum silicone in a slim 22 cm form.",
+     "sub": "A soft, food-grade platinum silicone paddle that protects coated pots and ceramic bowls.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN SILICONE RICE PADDLE · 1 PC · 22 CM · REAL P…",
+     "headline": "See the paddle from every angle.",
+     "sub": "Real product photos of the EDIF rice paddle — colours and shape before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "RICE · SERVING · PORRIDGE · 1 PC · 22 CM",
+     "headline": "Three easy steps with the rice paddle.",
+     "sub": "Rice mixing · serving · porridge · baking · baby food.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "1 PC · 22 CM · MADE IN KOREA",
+     "headline": "Silicone Rice Paddle — the full spec.",
+     "sub": "Material, size and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 1 PC · 22 CM",
+     "headline": "One rice paddle, many ways to use it.",
+     "sub": "RICE MIXING · SERVING RICE · PORRIDGE · SAUCE & STIR · BAKING BATTER · BABY FOOD",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "EDIF KOREAN SILICONE RICE PADDLE · 1 PC · 22 CM",
+    "headline": "A platinum-silicone rice paddle that never scratches your pot.",
+    "sub": "EDIF Korean Silicone Rice Paddle is pressed from platinum silicone with a slim 22 cm handle. The soft rounded head moves rice without crushing it and never scratches coated rice-cooker pots or ceramic bowls. One paddle per order, in a soft pastel colour. Made in Korea. 1,791 Korean reviews at ★4.83.",
+    "chips": [
+     "MADE IN KOREA",
+     "1 pc · 22 cm",
+     "22 CM",
+     "PLATINUM SILICONE",
+     "1,791 REVIEWS"
+    ],
+    "uses": [
+     "RICE MIXING",
+     "SERVING RICE",
+     "PORRIDGE",
+     "SAUCE & STIR",
+     "BAKING BATTER",
+     "BABY FOOD"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  EDIF KOREAN SILICONE RICE PADDLE  ·  1 PC · 22 CM",
+    "big": "Platinum silicone rice paddle",
+    "big_sub": "22 cm · 1 pc · soft Korean colours · made in Korea",
+    "rows": [
+     [
+      "Platinum silicone",
+      "Soft, food-grade platinum silicone head and handle — flexible yet firm."
+     ],
+     [
+      "Non-scratch head",
+      "The rounded edge moves rice without scratching coated pots or bowls."
+     ],
+     [
+      "22 cm slim handle",
+      "Long enough to stay cool above a hot rice cooker, thin enough to grip eas…"
+     ],
+     [
+      "Does not crush rice",
+      "The wide, flat face folds rice grain by grain for fluffier bowls."
+     ],
+     [
+      "1,791 Korean reviews",
+      "★4.83 from 1,791 buyers on the Korean listing."
+     ]
+    ],
+    "what": "EDIF Korean Silicone Rice Paddle is pressed from platinum silicone with a slim 22 cm handle. The soft rounded head moves rice without crushing it and never scratches coated rice-cooker pots or ceramic bowls. One paddle per order, in a soft pastel colour. Made in Korea. 1,791 Korean reviews at ★4.83. Soft, food-grade platinum silicone head and handle — flexible yet firm.",
+    "what_line2": "1 × EDIF silicone rice paddle · 22 cm · platinum silicone · made in Korea",
+    "quote": "“EDIF silicone rice paddle — 22 × 6 cm platinum silicone rice spoon, 1 pc, made in Korea.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Rinse the paddle under water while the rice is still sticky — the silicone releases rice with one easy wipe."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  EDIF KOREAN SILICONE RICE PADDLE",
+    "numbers": [
+     [
+      "1,791",
+      "Korean reviews"
+     ],
+     [
+      "4.83★",
+      "average rating"
+     ],
+     [
+      "22 cm",
+      "paddle length"
+     ],
+     [
+      "1 pc",
+      "per order"
+     ]
+    ],
+    "numbers_note": "Review count and rating from the Korean listing (2026-12-31). Size from the EDIF product information.",
+    "reasons": [
+     [
+      "01",
+      "Platinum silicone",
+      "Soft, food-grade platinum silicone head and handle — flexible yet firm."
+     ],
+     [
+      "02",
+      "Non-scratch head",
+      "The rounded edge moves rice without scratching coated pots or bowls."
+     ],
+     [
+      "03",
+      "22 cm slim handle",
+      "Long enough to stay cool above a hot rice cooker, thin enough to grip easily."
+     ],
+     [
+      "04",
+      "Does not crush rice",
+      "The wide, flat face folds rice grain by grain for fluffier bowls."
+     ],
+     [
+      "05",
+      "1,791 Korean reviews",
+      "★4.83 from 1,791 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "EDIF Korean Silicone Rice Paddle"
+     ],
+     [
+      "Material",
+      "Platinum silicone"
+     ],
+     [
+      "Size",
+      "22 × 6 cm"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  EDIF KOREAN SILICONE RICE PADDLE  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "PLATINUM SILICONE",
+      "1 pc"
+     ],
+     [
+      "02",
+      "02",
+      "22 CM LENGTH",
+      "6 cm wide"
+     ],
+     [
+      "03",
+      "03",
+      "HANGING HOLE",
+      "easy storage"
+     ],
+     [
+      "04",
+      "04",
+      "MADE IN KOREA",
+      "EDIF"
+     ]
+    ],
+    "also": "EDIF Korean Silicone Rice Paddle · 22 cm · 1 pc · platinum silicone · made in Korea.",
+    "note": "One paddle per order; pastel colour is picked at random. Do not use near an open flame or cut with the edge."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  EDIF KOREAN SILICONE RICE PADDLE  ·  CLOSE-UP",
+    "stats": [
+     [
+      "1,791",
+      "Korean reviews"
+     ],
+     [
+      "4.83★",
+      "average rating"
+     ],
+     [
+      "22 cm",
+      "paddle length"
+     ]
+    ],
+    "stats_note": "Review count and rating from the Korean listing (2026-12-31). Size from the EDIF product information.",
+    "where": "Rice cooker, mixing bowl, porridge pot and baking bowl.",
+    "where_line2": "Hangs by the hole on a kitchen hook — takes up almost no drawer space."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  EDIF KOREAN SILICONE RICE PADDLE  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Scoop",
+      "Slide the flat head under the rice and lift it gently from the bottom."
+     ],
+     [
+      "STEP 2",
+      "Fold",
+      "Turn the rice over in the pot instead of pressing it down."
+     ],
+     [
+      "STEP 3",
+      "Serve & rinse",
+      "Serve, then rinse with warm water — sticky rice wipes off easily."
+     ]
+    ],
+    "tips": [
+     "Do not cut with a knife or scrape a dry pan with the edge.",
+     "Rinse with warm water and mild soap; dry standing or hanging by the hole.",
+     "Keep away from open flame — silicone softens over direct heat."
+    ],
+    "when": "Every rice meal · meal prep · making porridge or baby food · baking batter.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  EDIF KOREAN SILICONE RICE PADDLE  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "EDIF Korean Silicone Rice Paddle"
+     ],
+     [
+      "Material",
+      "Platinum silicone"
+     ],
+     [
+      "Size",
+      "22 × 6 cm"
+     ],
+     [
+      "Colour",
+      "Soft pastel (1 pc, assorted)"
+     ],
+     [
+      "Heat",
+      "Do not place over open flame"
+     ],
+     [
+      "Care",
+      "Warm water rinse, air-dry"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Rinse with warm water before first use.",
+    "storage": "Hang it by the handle hole or stand it upright to dry.",
+    "get": "1 × EDIF Korean Silicone Rice Paddle (22 cm).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "RICE MIXING",
+     "SERVING RICE",
+     "PORRIDGE",
+     "SAUCE & STIR",
+     "BAKING BATTER",
+     "BABY FOOD"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · RICE MIXING",
+      "title": "Hot rice, neat bowls",
+      "body": "Fold fresh rice with the wide flat head so every bowl stays fluffy.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · SERVING RICE",
+      "title": "Porridge & baby food",
+      "body": "Stir soft food without scratching the pot or the bowl.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · PORRIDGE",
+      "title": "Baking prep",
+      "body": "Scrape the last of the batter from the mixing bowl with the flexible edge.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · SILICONE RICE PADDLE — UP CLOSE",
+    "details": [
+     {
+      "head": "SOFT ROUNDED EDGE",
+      "body": "The flexible edge slides under rice and cleans the pot wall without scratches."
+     },
+     {
+      "head": "WIDE FLAT FACE",
+      "body": "The broad head folds rice gently instead of mashing it."
+     },
+     {
+      "head": "EASY TO CLEAN",
+      "body": "Silicone releases sticky rice quickly — rinse and air-dry."
+     }
+    ],
+    "note": "One paddle per order; pastel colour is picked at random. Do not use near an open flame or cut with the edge."
+   },
+   "p09": {
+    "faq": [
+     [
+      "What is it made of?",
+      "Platinum silicone, made in Korea."
+     ],
+     [
+      "How long is it?",
+      "About 22 cm long and 6 cm wide."
+     ],
+     [
+      "How many pieces come?",
+      "One rice paddle per order."
+     ],
+     [
+      "Which colour will I get?",
+      "A soft pastel colour from the EDIF range is picked at random."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · EDIF KOREAN SILICONE RICE PADDLE",
+    "why_now": [
+     "Platinum silicone, made in Korea",
+     "Non-scratch soft edge",
+     "22 cm slim handle with hanging hole",
+     "1,791 Korean reviews · ★4.83"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "EDIF",
+    "title": "EDIF Korean Silicone Rice Paddle 22cm | Non-Scratch Rice Spoon | Platinum Silicone | Made in Korea",
+    "desc_parts": {
+     "hook": "SILICONE RICE PADDLE — PLATINUM SILICONE, 22 CM, NON-SCRATCH, 1,791 KOREAN REVIEWS.",
+     "range": "RICE MIXING · SERVING RICE · PORRIDGE · SAUCE & STIR — ONE SILICONE RICE PADDLE, MANY WAYS TO USE IT.",
+     "lead": "EDIF Korean Silicone Rice Paddle is a 22 cm rice spoon made from platinum silicone. It folds and scoops hot rice without breaking the grains, and its soft edge protects coated pots and ceramic bowls. One paddle per order, made in Korea. 1,791 Korean reviews at ★4.83.",
+     "benefits": [
+      [
+       "Platinum silicone",
+       "Soft, food-grade platinum silicone head and handle — flexible yet firm."
+      ],
+      [
+       "Non-scratch head",
+       "The rounded edge moves rice without scratching coated pots or bowls."
+      ],
+      [
+       "22 cm slim handle",
+       "Long enough to stay cool above a hot rice cooker, thin enough to grip easily."
+      ],
+      [
+       "Does not crush rice",
+       "The wide, flat face folds rice grain by grain for fluffier bowls."
+      ],
+      [
+       "1,791 Korean reviews",
+       "★4.83 from 1,791 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Rice mixing",
+      "Serving rice",
+      "Porridge",
+      "Sauce & stir",
+      "Baking batter",
+      "Baby food"
+     ],
+     "also_uses": "EDIF Korean Silicone Rice Paddle · 22 cm · 1 pc · platinum silicone · made in Korea.",
+     "getting": "1 × EDIF Korean Silicone Rice Paddle (22 cm).",
+     "how_to_use": [
+      [
+       "Scoop",
+       "Slide the flat head under the rice and lift it gently from the bottom."
+      ],
+      [
+       "Fold",
+       "Turn the rice over in the pot instead of pressing it down."
+      ],
+      [
+       "Serve & rinse",
+       "Serve, then rinse with warm water — sticky rice wipes off easily."
+      ]
+     ],
+     "when": [
+      "Every rice meal · meal prep · making porridge or baby food · baking batter.",
+      "Rice cooker, mixing bowl, porridge pot and baking bowl."
+     ],
+     "specs": "1 × EDIF silicone rice paddle · 22 cm · platinum silicone · made in Korea",
+     "care": "Rinse with warm water before first use. Hang it by the handle hole or stand it upright to dry.",
+     "keywords": [
+      "rice paddle",
+      "silicone rice spoon",
+      "korean rice paddle",
+      "edif",
+      "non stick rice paddle",
+      "rice cooker spoon",
+      "kitchen utensil",
+      "korean kitchen",
+      "made in korea",
+      "platinum silicone"
+     ]
+    },
+    "weight_kg": 0.06,
+    "dims_cm": {
+     "w": 23,
+     "l": 6,
+     "h": 2
+    },
+    "package_size_cm": {
+     "length": 6,
+     "width": 23,
+     "height": 2,
+     "note": "ESTIMATE for one 22 cm silicone rice paddle in a poly mailer — measure before shipping."
+    },
+    "target_sgd": 13.9,
+    "target_myr": 42.9,
+    "target_vnd": 293000,
+    "target_php": 669,
+    "target_brl": 57.9,
+    "target_mxn": 239,
+    "krw_price": 14637,
+    "krw_price_formula": "SG S$13.9 × 1053 = 14637원 (reference; list price per market below)",
+    "prices": {
+     "SG": 13.9,
+     "PH": 669,
+     "MY": 42.9,
+     "VN": 293000,
+     "BR": 57.9,
+     "MX": 239
+    },
+    "net_krw": {
+     "SG": 692,
+     "PH": 136,
+     "MY": 188,
+     "VN": 31,
+     "BR": 26,
+     "MX": 112
+    },
+    "net_krw_std": {
+     "SG": 4031,
+     "PH": 3643,
+     "MY": 3737,
+     "VN": 3502,
+     "BR": 3650,
+     "MX": 3811
+    },
+    "margin_pct": {
+     "SG": 8.3,
+     "PH": 1.7,
+     "MY": 2.4,
+     "VN": 0.4,
+     "BR": 0.3,
+     "MX": 1.0
+    },
+    "margin_pct_std": {
+     "SG": 27.5,
+     "PH": 26.2,
+     "MY": 25.5,
+     "VN": 23.0,
+     "BR": 24.3,
+     "MX": 20.9
+    },
+    "tier": "bait",
+    "bait_discount": {
+     "SG": 7.9,
+     "PH": 379,
+     "MY": 22.9,
+     "VN": 153000,
+     "BR": 33.9,
+     "MX": 149
+    },
+    "bait_discount_pct": {
+     "SG": 43.2,
+     "PH": 43.3,
+     "MY": 46.6,
+     "VN": 47.8,
+     "BR": 41.5,
+     "MX": 37.7
+    },
+    "bait_scheme": {
+     "SG": "1번",
+     "PH": "1번",
+     "MY": "1번",
+     "VN": "1번",
+     "BR": "1번",
+     "MX": "1번"
+    },
+    "addon_sub_price": {},
+    "net_krw_std_after_addon5": {},
+    "cogs_krw": 6400,
+    "billed_g": 60,
+    "vol_g": 46,
+    "category": "Home & Living > Kitchenware > Spatulas & Cooking Tweezers",
+    "category_id": 101226,
+    "parent_sku": "EBT-B90-01-KR-EDF-RPAD",
+    "specs": {
+     "product": "EDIF Korean Silicone Rice Paddle",
+     "material": "Platinum silicone",
+     "size": "22 × 6 cm",
+     "colour": "Soft pastel (1 pc, assorted)",
+     "heat": "Do not place over open flame",
+     "care": "Warm water rinse, air-dry",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "rice paddle",
+     "silicone rice spoon",
+     "korean rice paddle",
+     "edif",
+     "non stick rice paddle",
+     "rice cooker spoon",
+     "kitchen utensil",
+     "korean kitchen",
+     "made in korea",
+     "platinum silicone"
+    ],
+    "sourcing_note": "EDIF 국산 실리콘 밥주걱 스푼 · 6,400원 · 리뷰 1,791 · ★4.83 (2026-12-31)",
+    "notes": "EDIF(이디프) 국산 실리콘 밥주걱 1pc · 플래티늄 실리콘 · 22×6cm · 제조국 대한민국 · 무게·치수 추정. 비화장품 주방용품.",
+    "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+    "local_price_evidence": "Korean Naver listing 6,400원 1,791 reviews ★4.83; Gmarket/Ohou product info: platinum silicone, 22–23 × 6 cm, 제조국 대한민국. Shopee/Lazada: Korean silicone rice paddles are a niche category; local generic paddles sell at low prices, this entry is a Korean-made 'made in Korea' premium at a bait price.",
+    "bestseller_rank": "EDIF 국산 실리콘 밥주걱 스푼 · 6,400원 · 리뷰 1,791 · ★4.83 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "KOREAN SILICONE · 1,791 REVIEWS"
+   }
+  },
+  {
+   "folder": "02_all_stainless_sink_drain_cap",
+   "slug": "all_stainless_sink_drain_cap",
+   "brand": "KOREA MANSE",
+   "mode": "kitchen",
+   "palette": [
+    [
+     228,
+     230,
+     233
+    ],
+    [
+     72,
+     78,
+     86
+    ],
+    [
+     250,
+     251,
+     252
+    ],
+    [
+     206,
+     210,
+     214
+    ]
+   ],
+   "assets_dir": "/workspace/work/b90_build/assets_02_all_stainless_sink_drain_cap",
+   "footer": "MADE IN KOREA  ·  SINK DRAIN CAP",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "ALL-STAINLESS SINK DRAIN CAP · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "ALL-STAINLESS · 1,499 REVIEWS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "1 PC · STAINLESS STEEL · KOREAN STAINLESS SINK DRAI…",
+     "headline": "An all-stainless sink drain cap that hides the drain.",
+     "sub": "This Korean-made drain cap covers the sink drain opening with a brushed stainless steel dome. Water and small scraps drain around the rim while spoons and chopsticks stay out. It replaces a plastic or worn cover and wipes clean in seconds. One cap per order, made in Korea. 1,499 Korean reviews at ★4.89.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · ALL-STAINLESS · BRUSHED FINISH ·…",
+     "headline": "All-stainless, down to the rim.",
+     "sub": "A brushed steel cap with rim openings that keep water flowing and cutlery out.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN STAINLESS SINK DRAIN CAP · 1 PC · STAINLESS…",
+     "headline": "See the drain cap in the sink.",
+     "sub": "Real photos of the stainless drain cap — top, rim and sink views.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "KITCHEN · DRAIN · CUTLERY · 1 PC · STAINLESS STEEL",
+     "headline": "Three steps to fit the drain cap.",
+     "sub": "Measure · clean the drain · place the cap.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "1 PC · STAINLESS STEEL · MADE IN KOREA",
+     "headline": "All-Stainless Sink Drain Cap — the full spec.",
+     "sub": "Material, finish and fit — check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 1 PC · STAINLESS STEEL",
+     "headline": "One cap, a cleaner sink every day.",
+     "sub": "KITCHEN SINK DRAIN · DRAIN COVER · CUTLERY GUARD · EASY RINSE · ODOUR HYGIENE · DAILY CLEAN",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "KOREAN ALL-STAINLESS SINK DRAIN CAP · 1 PC · STAINL…",
+    "headline": "An all-stainless sink drain cap that hides the drain.",
+    "sub": "This Korean-made drain cap covers the sink drain opening with a brushed stainless steel dome. Water and small scraps drain around the rim while spoons and chopsticks stay out. It replaces a plastic or worn cover and wipes clean in seconds. One cap per order, made in Korea. 1,499 Korean reviews at ★4.89.",
+    "chips": [
+     "MADE IN KOREA",
+     "1 pc · stainles…",
+     "ALL-STAINLESS",
+     "BRUSHED FINISH",
+     "1,499 REVIEWS"
+    ],
+    "uses": [
+     "KITCHEN SINK DRAIN",
+     "DRAIN COVER",
+     "CUTLERY GUARD",
+     "EASY RINSE",
+     "ODOUR HYGIENE",
+     "DAILY CLEAN"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  KOREAN ALL-STAINLESS SINK DRAIN CAP  ·  1 PC · STAINLESS STEEL",
+    "big": "All-stainless drain cap",
+    "big_sub": "Brushed steel · covers the drain · rinses clean · made in Korea",
+    "rows": [
+     [
+      "All-stainless build",
+      "Made fully from stainless steel with a brushed finish that resists rust a…"
+     ],
+     [
+      "Covers the drain",
+      "A low dome hides what is below the drain and keeps cutlery from falling i…"
+     ],
+     [
+      "Water keeps draining",
+      "Openings around the rim let water flow through while the cap stays in pla…"
+     ],
+     [
+      "Wipes clean",
+      "No plastic parts to stain — rinse under the tap or use a sponge."
+     ],
+     [
+      "1,499 Korean reviews",
+      "★4.89 from 1,499 buyers on the Korean listing."
+     ]
+    ],
+    "what": "This Korean-made drain cap covers the sink drain opening with a brushed stainless steel dome. Water and small scraps drain around the rim while spoons and chopsticks stay out. It replaces a plastic or worn cover and wipes clean in seconds. One cap per order, made in Korea. 1,499 Korean reviews at ★4.89. Made fully from stainless steel with a brushed finish that resists rust and stains.",
+    "what_line2": "1 × all-stainless sink drain cap · brushed stainless steel · made in Korea",
+    "quote": "“Korean all-stainless sink drain cap — brushed stainless steel drain cover for the kitchen sink, 1 pc, made in Korea.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Measure the diameter of your sink drain opening and compare with the cap size before ordering."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  KOREAN ALL-STAINLESS SINK DRAIN CAP",
+    "numbers": [
+     [
+      "1,499",
+      "Korean reviews"
+     ],
+     [
+      "4.89★",
+      "average rating"
+     ],
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "Steel",
+      "all-stainless"
+     ]
+    ],
+    "numbers_note": "Review count and rating from the Korean listing (2026-12-31). Material from the product name and listing.",
+    "reasons": [
+     [
+      "01",
+      "All-stainless build",
+      "Made fully from stainless steel with a brushed finish that resists rust and stains."
+     ],
+     [
+      "02",
+      "Covers the drain",
+      "A low dome hides what is below the drain and keeps cutlery from falling in."
+     ],
+     [
+      "03",
+      "Water keeps draining",
+      "Openings around the rim let water flow through while the cap stays in place."
+     ],
+     [
+      "04",
+      "Wipes clean",
+      "No plastic parts to stain — rinse under the tap or use a sponge."
+     ],
+     [
+      "05",
+      "1,499 Korean reviews",
+      "★4.89 from 1,499 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "Korean All-Stainless Sink Drain Cap"
+     ],
+     [
+      "Material",
+      "Stainless steel"
+     ],
+     [
+      "Finish",
+      "Brushed"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  KOREAN ALL-STAINLESS SINK DRAIN CAP  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "ALL-STAINLESS",
+      "stainless steel"
+     ],
+     [
+      "02",
+      "02",
+      "BRUSHED DOME",
+      "low profile"
+     ],
+     [
+      "03",
+      "03",
+      "RIM OPENINGS",
+      "water flows"
+     ],
+     [
+      "04",
+      "04",
+      "MADE IN KOREA",
+      "1 pc"
+     ]
+    ],
+    "also": "All-stainless sink drain cap · 1 pc · brushed stainless steel · made in Korea.",
+    "note": "Measure your sink drain diameter before ordering. One cap per order; colour is natural steel."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  KOREAN ALL-STAINLESS SINK DRAIN CAP  ·  CLOSE-UP",
+    "stats": [
+     [
+      "1,499",
+      "Korean reviews"
+     ],
+     [
+      "4.89★",
+      "average rating"
+     ],
+     [
+      "1 pc",
+      "per order"
+     ]
+    ],
+    "stats_note": "Review count and rating from the Korean listing (2026-12-31). Material from the product name and listing.",
+    "where": "Kitchen sink drain — also fits round drains of the same size.",
+    "where_line2": "Sits flat over the drain and takes no counter space."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  KOREAN ALL-STAINLESS SINK DRAIN CAP  ·  HOW TO FIT",
+    "steps": [
+     [
+      "STEP 1",
+      "Measure",
+      "Check the diameter of your sink drain opening before ordering."
+     ],
+     [
+      "STEP 2",
+      "Rinse the drain",
+      "Clean the sink drain and remove any old cover."
+     ],
+     [
+      "STEP 3",
+      "Place the cap",
+      "Set the cap over the drain so the rim openings stay clear."
+     ]
+    ],
+    "tips": [
+     "Check the drain diameter before ordering — sinks vary.",
+     "Lift the cap weekly and rinse the rim to keep water flowing.",
+     "Use a soft sponge; avoid steel wool that scratches the brushed finish."
+    ],
+    "when": "Every dishwash · weekly drain cleaning · when a plastic cover turns yellow or smelly.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  KOREAN ALL-STAINLESS SINK DRAIN CAP  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "Korean All-Stainless Sink Drain Cap"
+     ],
+     [
+      "Material",
+      "Stainless steel"
+     ],
+     [
+      "Finish",
+      "Brushed"
+     ],
+     [
+      "Use",
+      "Kitchen sink drain cover"
+     ],
+     [
+      "Shape",
+      "Low dome"
+     ],
+     [
+      "Care",
+      "Rinse or dishwasher"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Measure the drain opening and clean away any old cover first.",
+    "storage": "Lift and rinse the rim weekly so water keeps flowing around the cap.",
+    "get": "1 × all-stainless sink drain cap.",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "KITCHEN SINK DRAIN",
+     "DRAIN COVER",
+     "CUTLERY GUARD",
+     "EASY RINSE",
+     "ODOUR HYGIENE",
+     "DAILY CLEAN"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · KITCHEN SINK DRAIN",
+      "title": "Hides the drain",
+      "body": "Covers the drain opening so the sink looks clean from above.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · DRAIN COVER",
+      "title": "Keeps cutlery out",
+      "body": "Spoons and chopsticks stay above the rim instead of slipping in.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · CUTLERY GUARD",
+      "title": "Quick daily rinse",
+      "body": "Lift the cap, rinse the rim and put it back — water flows again.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · ALL-STAINLESS DRAIN CAP — UP CLOSE",
+    "details": [
+     {
+      "head": "BRUSHED FINISH",
+      "body": "A fine brushed surface resists water spots and wipes clean."
+     },
+     {
+      "head": "RUST-RESISTANT",
+      "body": "All-stainless steel is made for a wet sink every day."
+     },
+     {
+      "head": "EASY TO LIFT",
+      "body": "The raised dome is easy to grip and lift for weekly rinsing."
+     }
+    ],
+    "note": "Measure your sink drain diameter before ordering. One cap per order; colour is natural steel."
+   },
+   "p09": {
+    "faq": [
+     [
+      "Will it fit my sink?",
+      "Measure your drain opening first — this cap suits standard Korean round sink drains."
+     ],
+     [
+      "Is it really all stainless?",
+      "Yes, the listing describes the whole cap as stainless steel."
+     ],
+     [
+      "How many come?",
+      "One drain cap per order."
+     ],
+     [
+      "Can I put it in the dishwasher?",
+      "Rinse it by hand or in the dishwasher — steel dries fast."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · KOREAN ALL-STAINLESS SINK DRAIN CAP",
+    "why_now": [
+     "All-stainless, made in Korea",
+     "Brushed finish that rinses clean",
+     "Covers the drain and guards cutlery",
+     "1,499 Korean reviews · ★4.89"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "KOREA MANSE",
+    "title": "Korean All-Stainless Sink Drain Cap | Brushed Steel Drain Cover for Kitchen Sink | 1 pc | Made in Korea",
+    "desc_parts": {
+     "hook": "ALL-STAINLESS SINK DRAIN CAP — BRUSHED STEEL COVER THAT RINSES CLEAN, 1,499 KOREAN REVIEWS.",
+     "range": "KITCHEN SINK DRAIN · DRAIN COVER · CUTLERY GUARD · EASY RINSE — ONE ALL-STAINLESS DRAIN CAP, MANY WAYS TO USE IT.",
+     "lead": "This all-stainless sink drain cap covers the kitchen drain with a brushed steel dome. Water passes around the rim while spoons and chopsticks stay out, and the steel surface rinses clean under the tap. One cap per order, made in Korea. 1,499 Korean reviews at ★4.89.",
+     "benefits": [
+      [
+       "All-stainless build",
+       "Made fully from stainless steel with a brushed finish that resists rust and stains."
+      ],
+      [
+       "Covers the drain",
+       "A low dome hides what is below the drain and keeps cutlery from falling in."
+      ],
+      [
+       "Water keeps draining",
+       "Openings around the rim let water flow through while the cap stays in place."
+      ],
+      [
+       "Wipes clean",
+       "No plastic parts to stain — rinse under the tap or use a sponge."
+      ],
+      [
+       "1,499 Korean reviews",
+       "★4.89 from 1,499 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Kitchen sink drain",
+      "Drain cover",
+      "Cutlery guard",
+      "Easy rinse",
+      "Odour hygiene",
+      "Daily clean"
+     ],
+     "also_uses": "All-stainless sink drain cap · 1 pc · brushed stainless steel · made in Korea.",
+     "getting": "1 × all-stainless sink drain cap.",
+     "how_to_use": [
+      [
+       "Measure",
+       "Check the diameter of your sink drain opening before ordering."
+      ],
+      [
+       "Rinse the drain",
+       "Clean the sink drain and remove any old cover."
+      ],
+      [
+       "Place the cap",
+       "Set the cap over the drain so the rim openings stay clear."
+      ]
+     ],
+     "when": [
+      "Every dishwash · weekly drain cleaning · when a plastic cover turns yellow or smelly.",
+      "Kitchen sink drain — also fits round drains of the same size."
+     ],
+     "specs": "1 × all-stainless sink drain cap · brushed stainless steel · made in Korea",
+     "care": "Measure the drain opening and clean away any old cover first. Lift and rinse the rim weekly so water keeps flowing around the cap.",
+     "keywords": [
+      "sink drain cover",
+      "drain cap",
+      "stainless drain cover",
+      "kitchen sink cap",
+      "korean sink drain",
+      "drain strainer cover",
+      "sink accessory",
+      "kitchen sink accessory",
+      "made in korea",
+      "304 stainless"
+     ]
+    },
+    "weight_kg": 0.15,
+    "dims_cm": {
+     "w": 15,
+     "l": 15,
+     "h": 4
+    },
+    "package_size_cm": {
+     "length": 15,
+     "width": 15,
+     "height": 4,
+     "note": "ESTIMATE for one stainless drain cap in a small box — measure before shipping."
+    },
+    "target_sgd": 18.9,
+    "target_myr": 57.9,
+    "target_vnd": 396000,
+    "target_php": 909,
+    "target_brl": 86.9,
+    "target_mxn": 339,
+    "krw_price": 19902,
+    "krw_price_formula": "SG S$18.9 × 1053 = 19902원 (reference; list price per market below)",
+    "prices": {
+     "SG": 18.9,
+     "PH": 909,
+     "MY": 57.9,
+     "VN": 396000,
+     "BR": 86.9,
+     "MX": 339
+    },
+    "net_krw": {
+     "SG": 646,
+     "PH": 109,
+     "MY": 117,
+     "VN": 21,
+     "BR": 162,
+     "MX": 422
+    },
+    "net_krw_std": {
+     "SG": 3967,
+     "PH": 3583,
+     "MY": 3546,
+     "VN": 3505,
+     "BR": 3518,
+     "MX": 3560
+    },
+    "margin_pct": {
+     "SG": 5.2,
+     "PH": 0.9,
+     "MY": 1.0,
+     "VN": 0.2,
+     "BR": 1.1,
+     "MX": 2.3
+    },
+    "margin_pct_std": {
+     "SG": 19.9,
+     "PH": 19.0,
+     "MY": 18.0,
+     "VN": 17.0,
+     "BR": 15.6,
+     "MX": 13.8
+    },
+    "tier": "bait",
+    "bait_discount": {
+     "SG": 11.9,
+     "PH": 579,
+     "MY": 34.9,
+     "VN": 230000,
+     "BR": 58.9,
+     "MX": 239
+    },
+    "bait_discount_pct": {
+     "SG": 37.0,
+     "PH": 36.3,
+     "MY": 39.7,
+     "VN": 41.9,
+     "BR": 32.2,
+     "MX": 29.5
+    },
+    "bait_scheme": {
+     "SG": "1번",
+     "PH": "1번",
+     "MY": "1번",
+     "VN": "1번",
+     "BR": "1번",
+     "MX": "1번"
+    },
+    "addon_sub_price": {},
+    "net_krw_std_after_addon5": {},
+    "cogs_krw": 9900,
+    "billed_g": 150,
+    "vol_g": 150,
+    "category": "Home & Living > Kitchenware > Others",
+    "category_id": 101237,
+    "parent_sku": "EBT-B90-02-KR-KMS-DRAINCAP",
+    "specs": {
+     "product": "Korean All-Stainless Sink Drain Cap",
+     "material": "Stainless steel",
+     "finish": "Brushed",
+     "use": "Kitchen sink drain cover",
+     "shape": "Low dome",
+     "care": "Rinse or dishwasher",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "sink drain cover",
+     "drain cap",
+     "stainless drain cover",
+     "kitchen sink cap",
+     "korean sink drain",
+     "drain strainer cover",
+     "sink accessory",
+     "kitchen sink accessory",
+     "made in korea",
+     "304 stainless"
+    ],
+    "sourcing_note": "대한민국만세 국산 싱크대 올 스텐 배수구캡 · 9,900원 · 리뷰 1,499 · ★4.89 (2026-12-31)",
+    "notes": "대한민국만세 국산 싱크대 올 스텐 배수구캡 1pc · 스테인리스 · 제조국 대한민국(상품명 국산) · 무게·치수 추정. 비전기·비화장품 주방용품.",
+    "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+    "local_price_evidence": "Naver listing 9,900원 1,499 reviews ★4.89. Comparable Korean all-stainless drain covers (한샘, 리벨룸, 리빙스케치) sell at 11,600–17,000원, all made in Korea. Local SEA/BR/MX: generic plastic/stainless drain covers exist at low prices — this is a stainless 'made in Korea' upgrade at a bait price.",
+    "bestseller_rank": "대한민국만세 국산 싱크대 올 스텐 배수구캡 · 9,900원 · 리뷰 1,499 · ★4.89 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "ALL-STAINLESS · 1,499 REVIEWS"
+   }
+  },
+  {
+   "folder": "03_moderhouse_drawer_divider_medium",
+   "slug": "moderhouse_drawer_divider_medium",
+   "brand": "MODERHOUSE",
+   "mode": "living",
+   "palette": [
+    [
+     245,
+     241,
+     234
+    ],
+    [
+     112,
+     96,
+     78
+    ],
+    [
+     253,
+     251,
+     248
+    ],
+    [
+     226,
+     216,
+     202
+    ]
+   ],
+   "assets_dir": "/workspace/work/b90_build/assets_03_moderhouse_drawer_divider_medium",
+   "footer": "MADE IN KOREA  ·  DRAWER DIVIDER",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "DRAWER DIVIDER · MEDIUM · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "KOREAN PP · 4,912 REVIEWS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "1 PC · MEDIUM · KOREAN DRAWER DIVIDER TRAY · MADE I…",
+     "headline": "A Korean-made drawer divider that makes one drawer neat.",
+     "sub": "MODERHOUSE Drawer Divider Box is an open-top tray made in Korea from safe, food-contact-grade plastic. Drop it into a kitchen, bathroom or vanity drawer to separate cutlery, cosmetics, socks or small supplies. The straight walls stack and line up side by side. One medium tray per order. 4,912 Korean reviews at ★4.75.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · SAFE PP · STACKABLE TRAY · 4,912…",
+     "headline": "Straight walls, safe PP, made in Korea.",
+     "sub": "A square-cornered tray that lines up with its neighbours and stacks in the drawer.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN DRAWER DIVIDER TRAY · 1 PC · MEDIUM · REAL P…",
+     "headline": "See the divider tray in real drawers.",
+     "sub": "Real photos of the Korean drawer tray in kitchen, vanity and wardrobe drawers.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "KITCHEN · VANITY · CUTLERY · 1 PC · MEDIUM",
+     "headline": "Three steps to an organised drawer.",
+     "sub": "Check the drawer · drop the tray in · line up more trays.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "1 PC · MEDIUM · MADE IN KOREA",
+     "headline": "Drawer Divider Box — the full spec.",
+     "sub": "Size, material and care — check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 1 PC · MEDIUM",
+     "headline": "One tray, a tidy drawer everywhere.",
+     "sub": "KITCHEN DRAWER · VANITY & BATHROOM · CUTLERY TRAY · COSMETICS · SOCK & UNDERWEAR · DESK & PANTRY",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "MODERHOUSE KOREAN DRAWER DIVIDER BOX · 1 PC · MEDIUM",
+    "headline": "A Korean-made drawer divider that makes one drawer neat.",
+    "sub": "MODERHOUSE Drawer Divider Box is an open-top tray made in Korea from safe, food-contact-grade plastic. Drop it into a kitchen, bathroom or vanity drawer to separate cutlery, cosmetics, socks or small supplies. The straight walls stack and line up side by side. One medium tray per order. 4,912 Korean reviews at ★4.75.",
+    "chips": [
+     "MADE IN KOREA",
+     "1 pc · medium",
+     "MEDIUM TRAY",
+     "SAFE PP",
+     "4,912 REVIEWS"
+    ],
+    "uses": [
+     "KITCHEN DRAWER",
+     "VANITY & BATHROOM",
+     "CUTLERY TRAY",
+     "COSMETICS",
+     "SOCK & UNDERWEAR",
+     "DESK & PANTRY"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  MODERHOUSE KOREAN DRAWER DIVIDER BOX  ·  1 PC · MEDIUM",
+    "big": "Drawer divider tray",
+    "big_sub": "Medium · straight walls · stackable · made in Korea",
+    "rows": [
+     [
+      "Made in Korea",
+      "Produced in Korea by MODERHOUSE with a safe-material certification."
+     ],
+     [
+      "Safe PP plastic",
+      "Food-contact-grade polypropylene with a smooth, matte finish."
+     ],
+     [
+      "Straight walls",
+      "Square corners let several trays sit side by side without gaps."
+     ],
+     [
+      "Stackable",
+      "Stack two or more trays to make your own compartment layout."
+     ],
+     [
+      "4,912 Korean reviews",
+      "★4.75 from 4,912 buyers on the Korean listing."
+     ]
+    ],
+    "what": "MODERHOUSE Drawer Divider Box is an open-top tray made in Korea from safe, food-contact-grade plastic. Drop it into a kitchen, bathroom or vanity drawer to separate cutlery, cosmetics, socks or small supplies. The straight walls stack and line up side by side. One medium tray per order. 4,912 Korean reviews at ★4.75. Produced in Korea by MODERHOUSE with a safe-material certification.",
+    "what_line2": "1 × MODERHOUSE drawer divider box · medium · safe PP · made in Korea",
+    "quote": "“Korean drawer divider box — medium open tray in safe PP, made in Korea, 1 pc.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Measure your drawer depth first — the tray is open-top and needs a drawer at least as high as the walls."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  MODERHOUSE KOREAN DRAWER DIVIDER BOX",
+    "numbers": [
+     [
+      "4,912",
+      "Korean reviews"
+     ],
+     [
+      "4.75★",
+      "average rating"
+     ],
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "Medium",
+      "tray size"
+     ]
+    ],
+    "numbers_note": "Review count and rating from the Korean listing (2026-12-31). Material and origin from the product listing.",
+    "reasons": [
+     [
+      "01",
+      "Made in Korea",
+      "Produced in Korea by MODERHOUSE with a safe-material certification."
+     ],
+     [
+      "02",
+      "Safe PP plastic",
+      "Food-contact-grade polypropylene with a smooth, matte finish."
+     ],
+     [
+      "03",
+      "Straight walls",
+      "Square corners let several trays sit side by side without gaps."
+     ],
+     [
+      "04",
+      "Stackable",
+      "Stack two or more trays to make your own compartment layout."
+     ],
+     [
+      "05",
+      "4,912 Korean reviews",
+      "★4.75 from 4,912 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "MODERHOUSE Drawer Divider Box"
+     ],
+     [
+      "Size",
+      "Medium (1 pc)"
+     ],
+     [
+      "Material",
+      "Safe PP plastic"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  MODERHOUSE KOREAN DRAWER DIVIDER BOX  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "MEDIUM TRAY",
+      "1 pc"
+     ],
+     [
+      "02",
+      "02",
+      "SAFE PP",
+      "Korean-made"
+     ],
+     [
+      "03",
+      "03",
+      "STACKABLE",
+      "build your layout"
+     ],
+     [
+      "04",
+      "04",
+      "MADE IN KOREA",
+      "MODERHOUSE"
+     ]
+    ],
+    "also": "MODERHOUSE Drawer Divider Box · medium · 1 pc · safe PP · made in Korea.",
+    "note": "One medium tray per order. Check your drawer measurements first; keep away from heat and flame."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  MODERHOUSE KOREAN DRAWER DIVIDER BOX  ·  CLOSE-UP",
+    "stats": [
+     [
+      "4,912",
+      "Korean reviews"
+     ],
+     [
+      "4.75★",
+      "average rating"
+     ],
+     [
+      "1 pc",
+      "per order"
+     ]
+    ],
+    "stats_note": "Review count and rating from the Korean listing (2026-12-31). Material and origin from the product listing.",
+    "where": "Kitchen cutlery drawer, vanity drawer, bathroom shelf or desk drawer.",
+    "where_line2": "Slim walls and a flat base take up only the space you give it."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  MODERHOUSE KOREAN DRAWER DIVIDER BOX  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Measure",
+      "Check your drawer width and depth before ordering."
+     ],
+     [
+      "STEP 2",
+      "Drop in",
+      "Place the tray where you want the compartment to start."
+     ],
+     [
+      "STEP 3",
+      "Fill & line up",
+      "Fill it and place more trays side by side or stacked."
+     ]
+    ],
+    "tips": [
+     "Wipe with a damp cloth or rinse under the tap.",
+     "Do not place near heat or open flame.",
+     "Measure the drawer depth — the tray is open on top."
+    ],
+    "when": "When a drawer gets messy · after moving · for a new pantry or vanity.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  MODERHOUSE KOREAN DRAWER DIVIDER BOX  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "MODERHOUSE Drawer Divider Box"
+     ],
+     [
+      "Size",
+      "Medium (1 pc)"
+     ],
+     [
+      "Material",
+      "Safe PP plastic"
+     ],
+     [
+      "Type",
+      "Open-top tray"
+     ],
+     [
+      "Feature",
+      "Stackable · straight walls"
+     ],
+     [
+      "Care",
+      "Wipe or rinse clean"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Measure your drawer width and depth before ordering.",
+    "storage": "Wipe clean and dry before filling again.",
+    "get": "1 × MODERHOUSE Drawer Divider Box (medium).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "KITCHEN DRAWER",
+     "VANITY & BATHROOM",
+     "CUTLERY TRAY",
+     "COSMETICS",
+     "SOCK & UNDERWEAR",
+     "DESK & PANTRY"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · KITCHEN DRAWER",
+      "title": "Kitchen drawer",
+      "body": "Separate spoons, forks and chopsticks so they stay in neat rows.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · VANITY & BATHROOM",
+      "title": "Vanity drawer",
+      "body": "Group skincare and make-up in one tray and see everything at once.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · CUTLERY TRAY",
+      "title": "Wardrobe drawer",
+      "body": "Roll socks and underwear into neat little compartments.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · DRAWER DIVIDER BOX — UP CLOSE",
+    "details": [
+     {
+      "head": "STRAIGHT WALLS",
+      "body": "Square corners let trays sit flush side by side without wasted gaps."
+     },
+     {
+      "head": "SMOOTH MATTE EDGE",
+      "body": "Rounded top edges are soft to the touch and easy to wipe."
+     },
+     {
+      "head": "OPEN-TOP DESIGN",
+      "body": "See and reach everything in the drawer at a glance."
+     }
+    ],
+    "note": "One medium tray per order. Check your drawer measurements first; keep away from heat and flame."
+   },
+   "p09": {
+    "faq": [
+     [
+      "What is it made of?",
+      "Safe PP plastic, made in Korea."
+     ],
+     [
+      "What size is this?",
+      "One medium tray — check the drawer measurements before ordering."
+     ],
+     [
+      "Can I stack them?",
+      "Yes, the straight walls let trays stack to build your own layout."
+     ],
+     [
+      "How many come?",
+      "One medium divider tray per order."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · MODERHOUSE KOREAN DRAWER DIVIDER BOX",
+    "why_now": [
+     "Made in Korea with safe PP",
+     "Straight walls line up side by side",
+     "Stackable for a custom layout",
+     "4,912 Korean reviews · ★4.75"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "MODERHOUSE",
+    "title": "MODERHOUSE Korean Drawer Divider Box Medium | Stackable Storage Tray | Safe PP | 1 pc | Made in Korea",
+    "desc_parts": {
+     "hook": "DRAWER DIVIDER TRAY — MADE IN KOREA, STACKS SIDE BY SIDE, 4,912 KOREAN REVIEWS.",
+     "range": "KITCHEN DRAWER · VANITY & BATHROOM · CUTLERY TRAY · COSMETICS — ONE DRAWER DIVIDER BOX, MANY WAYS TO USE IT.",
+     "lead": "MODERHOUSE Drawer Divider Box is a medium open-top tray made in Korea from safe PP plastic. Use it in kitchen, vanity, bathroom or desk drawers to separate cutlery, cosmetics, socks and small supplies. The straight walls let trays line up and stack. One tray per order. 4,912 Korean reviews at ★4.75.",
+     "benefits": [
+      [
+       "Made in Korea",
+       "Produced in Korea by MODERHOUSE with a safe-material certification."
+      ],
+      [
+       "Safe PP plastic",
+       "Food-contact-grade polypropylene with a smooth, matte finish."
+      ],
+      [
+       "Straight walls",
+       "Square corners let several trays sit side by side without gaps."
+      ],
+      [
+       "Stackable",
+       "Stack two or more trays to make your own compartment layout."
+      ],
+      [
+       "4,912 Korean reviews",
+       "★4.75 from 4,912 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Kitchen drawer",
+      "Vanity & bathroom",
+      "Cutlery tray",
+      "Cosmetics",
+      "Sock & underwear",
+      "Desk & pantry"
+     ],
+     "also_uses": "MODERHOUSE Drawer Divider Box · medium · 1 pc · safe PP · made in Korea.",
+     "getting": "1 × MODERHOUSE Drawer Divider Box (medium).",
+     "how_to_use": [
+      [
+       "Measure",
+       "Check your drawer width and depth before ordering."
+      ],
+      [
+       "Drop in",
+       "Place the tray where you want the compartment to start."
+      ],
+      [
+       "Fill & line up",
+       "Fill it and place more trays side by side or stacked."
+      ]
+     ],
+     "when": [
+      "When a drawer gets messy · after moving · for a new pantry or vanity.",
+      "Kitchen cutlery drawer, vanity drawer, bathroom shelf or desk drawer."
+     ],
+     "specs": "1 × MODERHOUSE drawer divider box · medium · safe PP · made in Korea",
+     "care": "Measure your drawer width and depth before ordering. Wipe clean and dry before filling again.",
+     "keywords": [
+      "drawer organizer",
+      "drawer divider",
+      "storage tray",
+      "kitchen drawer organizer",
+      "korean organizer",
+      "moderhouse",
+      "plastic divider",
+      "vanity organizer",
+      "sock organizer",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.09,
+    "dims_cm": {
+     "w": 16,
+     "l": 11,
+     "h": 5
+    },
+    "package_size_cm": {
+     "length": 11,
+     "width": 16,
+     "height": 5,
+     "note": "ESTIMATE for one medium PP divider tray stacked — measure before shipping."
+    },
+    "target_sgd": 9.9,
+    "target_myr": 29.9,
+    "target_vnd": 203000,
+    "target_php": 459,
+    "target_brl": 51.9,
+    "target_mxn": 219,
+    "krw_price": 10425,
+    "krw_price_formula": "SG S$9.9 × 1053 = 10425원 (reference; list price per market below)",
+    "prices": {
+     "SG": 9.9,
+     "PH": 459,
+     "MY": 29.9,
+     "VN": 203000,
+     "BR": 51.9,
+     "MX": 219
+    },
+    "net_krw": {
+     "SG": 1888,
+     "PH": 809,
+     "MY": 1198,
+     "VN": 925,
+     "BR": 191,
+     "MX": 362
+    },
+    "net_krw_std": {
+     "SG": 3978,
+     "PH": 3640,
+     "MY": 3692,
+     "VN": 3538,
+     "BR": 3566,
+     "MX": 3563
+    },
+    "margin_pct": {
+     "SG": 30.4,
+     "PH": 16.3,
+     "MY": 22.1,
+     "VN": 17.4,
+     "BR": 2.5,
+     "MX": 3.4
+    },
+    "margin_pct_std": {
+     "SG": 38.2,
+     "PH": 38.1,
+     "MY": 36.2,
+     "VN": 33.5,
+     "BR": 26.5,
+     "MX": 21.4
+    },
+    "tier": "bait",
+    "bait_discount": {
+     "SG": 5.9,
+     "PH": 239,
+     "MY": 15.9,
+     "VN": 102000,
+     "BR": 29.9,
+     "MX": 139
+    },
+    "bait_discount_pct": {
+     "SG": 40.4,
+     "PH": 47.9,
+     "MY": 46.8,
+     "VN": 49.8,
+     "BR": 42.4,
+     "MX": 36.5
+    },
+    "bait_scheme": {
+     "SG": "1번(50%상한)",
+     "PH": "1번(50%상한)",
+     "MY": "1번(50%상한)",
+     "VN": "1번(50%상한)",
+     "BR": "1번",
+     "MX": "1번"
+    },
+    "addon_sub_price": {},
+    "net_krw_std_after_addon5": {},
+    "cogs_krw": 2340,
+    "billed_g": 150,
+    "vol_g": 147,
+    "category": "Home & Living > Home Organizers > Storage Boxes, Bags & Baskets",
+    "category_id": 101254,
+    "parent_sku": "EBT-B90-03-KR-MDH-DIV-M",
+    "specs": {
+     "product": "MODERHOUSE Drawer Divider Box",
+     "size": "Medium (1 pc)",
+     "material": "Safe PP plastic",
+     "type": "Open-top tray",
+     "feature": "Stackable · straight walls",
+     "care": "Wipe or rinse clean",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "drawer organizer",
+     "drawer divider",
+     "storage tray",
+     "kitchen drawer organizer",
+     "korean organizer",
+     "moderhouse",
+     "plastic divider",
+     "vanity organizer",
+     "sock organizer",
+     "made in korea"
+    ],
+    "sourcing_note": "모든집 국산 안심소재 서랍칸막이 중형 · 2,340원 · 리뷰 4,912 · ★4.75 (2026-12-31)",
+    "notes": "모든집 국산 안심소재 서랍칸막이 중형 1pc · 안심소재(PP) · 제조국 대한민국 · 무게·치수 추정. 중형 단품.",
+    "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+    "local_price_evidence": "Naver listing 2,340원 4,912 reviews ★4.75; 모든집 Ohou listings confirm 제조국 대한민국 and 안심소재 인증. Local SEA: drawer organizers are common (cheap PP); Korean-made certified tray is the differentiator at a bait price.",
+    "bestseller_rank": "모든집 국산 안심소재 서랍칸막이 중형 · 2,340원 · 리뷰 4,912 · ★4.75 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "KOREAN PP · 4,912 REVIEWS"
+   }
+  },
+  {
+   "folder": "04_iniif_s_hook_304_1pc",
+   "slug": "iniif_s_hook_304_1pc",
+   "brand": "INIIF",
+   "mode": "kitchen",
+   "palette": [
+    [
+     235,
+     237,
+     238
+    ],
+    [
+     88,
+     94,
+     100
+    ],
+    [
+     250,
+     251,
+     251
+    ],
+    [
+     210,
+     214,
+     218
+    ]
+   ],
+   "assets_dir": "/workspace/work/b90_build/assets_04_iniif_s_hook_304_1pc",
+   "footer": "MADE IN KOREA  ·  STAINLESS S-HOOK",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "304 S-HOOK · 1.9 × 7 CM · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "STAINLESS 304 · 2,067 REVIEWS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "1 PC · 1.9 × 7 CM · KOREAN 304 STAINLESS S-HOOK · M…",
+     "headline": "A small stainless 304 S-hook that hangs pots, tools and towels in seconds.",
+     "sub": "INIIF S-Hook is a 1.9 × 7 cm S-shaped hook made in Korea from stainless steel 304. Hang it on a kitchen rail, rack or pegboard to hold ladles, utensils, mugs, towels or pans — no drilling, no adhesive. The curved ends catch the rail and the hanging loop stays in place. One hook per order. 2,067 Korean reviews at ★4.84.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · STAINLESS 304 · 1.9 × 7 CM · 2,06…",
+     "headline": "304 stainless, bent into a simple S.",
+     "sub": "Rust-resistant stainless steel with smooth rounded wire ends.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN 304 STAINLESS S-HOOK · 1 PC · 1.9 × 7 CM · R…",
+     "headline": "See the S-hook up close.",
+     "sub": "Real photos of the Korean stainless S-hook — size and finish.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "KITCHEN · POT · MUG · 1 PC · 1.9 × 7 CM",
+     "headline": "Three seconds to hang it.",
+     "sub": "Hook the top · hang the item · space them evenly.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "1 PC · 1.9 × 7 CM · MADE IN KOREA",
+     "headline": "S-Hook — the full spec.",
+     "sub": "Material, size and use — check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 1 PC · 1.9 × 7 CM",
+     "headline": "One small hook, many jobs.",
+     "sub": "KITCHEN RAIL · POT & PAN STORAGE · MUG & CUP · TOWEL & CLOTH · UTENSIL HANGING · BALCONY PLANTS",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "INIIF KOREAN 304 STAINLESS S-HOOK · 1 PC · 1.9 × 7…",
+    "headline": "A small stainless 304 S-hook that hangs pots, tools and towels in seconds.",
+    "sub": "INIIF S-Hook is a 1.9 × 7 cm S-shaped hook made in Korea from stainless steel 304. Hang it on a kitchen rail, rack or pegboard to hold ladles, utensils, mugs, towels or pans — no drilling, no adhesive. The curved ends catch the rail and the hanging loop stays in place. One hook per order. 2,067 Korean reviews at ★4.84.",
+    "chips": [
+     "MADE IN KOREA",
+     "1 pc · 1.9 × 7…",
+     "STAINLESS 304",
+     "1.9 × 7 CM",
+     "2,067 REVIEWS"
+    ],
+    "uses": [
+     "KITCHEN RAIL",
+     "POT & PAN STORAGE",
+     "MUG & CUP",
+     "TOWEL & CLOTH",
+     "UTENSIL HANGING",
+     "BALCONY PLANTS"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  INIIF KOREAN 304 STAINLESS S-HOOK  ·  1 PC · 1.9 × 7 CM",
+    "big": "304 stainless S-hook",
+    "big_sub": "1.9 × 7 cm · one piece · no tools · made in Korea",
+    "rows": [
+     [
+      "Stainless steel 304",
+      "Rust-resistant 304 stainless steel made for humid kitchens and bathrooms."
+     ],
+     [
+      "S-shape grip",
+      "The curved top hooks over the rail and the lower curve holds the hanging…"
+     ],
+     [
+      "1.9 × 7 cm size",
+      "Small and strong — for utensils, mugs, towels, pans, herb baskets and pla…"
+     ],
+     [
+      "No tools, no drilling",
+      "Hangs in one second on any rail, rack, hook bar or pegboard."
+     ],
+     [
+      "2,067 Korean reviews",
+      "★4.84 from 2,067 buyers on the Korean listing."
+     ]
+    ],
+    "what": "INIIF S-Hook is a 1.9 × 7 cm S-shaped hook made in Korea from stainless steel 304. Hang it on a kitchen rail, rack or pegboard to hold ladles, utensils, mugs, towels or pans — no drilling, no adhesive. The curved ends catch the rail and the hanging loop stays in place. One hook per order. 2,067 Korean reviews at ★4.84. Rust-resistant 304 stainless steel made for humid kitchens and bathrooms.",
+    "what_line2": "1 × INIIF S-hook · 1.9 × 7 cm · stainless steel 304 · made in Korea",
+    "quote": "“Korean S-hook — stainless steel 304, 1.9 × 7 cm, 1 pc, made in Korea.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Use one S-hook per item — spread heavy pots along the rail so the weight stays balanced."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  INIIF KOREAN 304 STAINLESS S-HOOK",
+    "numbers": [
+     [
+      "2,067",
+      "Korean reviews"
+     ],
+     [
+      "4.84★",
+      "average rating"
+     ],
+     [
+      "304",
+      "stainless steel"
+     ],
+     [
+      "1.9 × 7 cm",
+      "hook size"
+     ]
+    ],
+    "numbers_note": "Review count and rating from the Korean listing (2026-12-31). Size and material from the product listing.",
+    "reasons": [
+     [
+      "01",
+      "Stainless steel 304",
+      "Rust-resistant 304 stainless steel made for humid kitchens and bathrooms."
+     ],
+     [
+      "02",
+      "S-shape grip",
+      "The curved top hooks over the rail and the lower curve holds the hanging loop."
+     ],
+     [
+      "03",
+      "1.9 × 7 cm size",
+      "Small and strong — for utensils, mugs, towels, pans, herb baskets and planters."
+     ],
+     [
+      "04",
+      "No tools, no drilling",
+      "Hangs in one second on any rail, rack, hook bar or pegboard."
+     ],
+     [
+      "05",
+      "2,067 Korean reviews",
+      "★4.84 from 2,067 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "INIIF S-Hook"
+     ],
+     [
+      "Material",
+      "Stainless steel 304"
+     ],
+     [
+      "Size",
+      "1.9 × 7 cm"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  INIIF KOREAN 304 STAINLESS S-HOOK  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "STAINLESS 304",
+      "rust-resistant"
+     ],
+     [
+      "02",
+      "02",
+      "S-SHAPED",
+      "hangs instantly"
+     ],
+     [
+      "03",
+      "03",
+      "1.9 × 7 CM",
+      "small & strong"
+     ],
+     [
+      "04",
+      "04",
+      "MADE IN KOREA",
+      "1 pc"
+     ]
+    ],
+    "also": "INIIF S-Hook · 1 pc · stainless steel 304 · 1.9 × 7 cm · made in Korea.",
+    "note": "One S-hook per order. Check your rail thickness; keep the load light."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  INIIF KOREAN 304 STAINLESS S-HOOK  ·  CLOSE-UP",
+    "stats": [
+     [
+      "2,067",
+      "Korean reviews"
+     ],
+     [
+      "4.84★",
+      "average rating"
+     ],
+     [
+      "304",
+      "stainless steel"
+     ]
+    ],
+    "stats_note": "Review count and rating from the Korean listing (2026-12-31). Size and material from the product listing.",
+    "where": "Kitchen rail, pot rack, pegboard, bathroom towel bar or balcony rail.",
+    "where_line2": "Adds almost no weight and can be moved whenever the layout changes."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  INIIF KOREAN 304 STAINLESS S-HOOK  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Hook the top",
+      "Hang the upper curve over a rail, rack or pegboard hook."
+     ],
+     [
+      "STEP 2",
+      "Hang the item",
+      "Slip the loop or handle of a utensil, mug or pan through the lower curve."
+     ],
+     [
+      "STEP 3",
+      "Balance",
+      "Space hooks evenly so the rail carries the weight safely."
+     ]
+    ],
+    "tips": [
+     "Wipe dry after use to keep the steel shiny.",
+     "Do not use for loads over a few kilograms.",
+     "Use one hook per item for a neat, straight row."
+    ],
+    "when": "Hanging utensils · reorganising a pot rack · drying towels · hanging plants.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  INIIF KOREAN 304 STAINLESS S-HOOK  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "INIIF S-Hook"
+     ],
+     [
+      "Material",
+      "Stainless steel 304"
+     ],
+     [
+      "Size",
+      "1.9 × 7 cm"
+     ],
+     [
+      "Shape",
+      "S-hook, open ends"
+     ],
+     [
+      "Use",
+      "Rail · rack · pegboard"
+     ],
+     [
+      "Care",
+      "Wipe dry after use"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Check the thickness of your rail — the curved opening must fit over it.",
+    "storage": "Wipe dry after use and keep in a drawer or on the rail.",
+    "get": "1 × INIIF 304 stainless S-Hook (1.9 × 7 cm).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "KITCHEN RAIL",
+     "POT & PAN STORAGE",
+     "MUG & CUP",
+     "TOWEL & CLOTH",
+     "UTENSIL HANGING",
+     "BALCONY PLANTS"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · KITCHEN RAIL",
+      "title": "Kitchen rail",
+      "body": "Hang ladles, spatulas and mugs in a straight, easy-to-reach row.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · POT & PAN STORAGE",
+      "title": "Pot & pan rack",
+      "body": "Lift pans off the counter and hang them by the handle.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · MUG & CUP",
+      "title": "Balcony & bathroom",
+      "body": "Hang small plants or towels on any rail with one hook.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · 304 STAINLESS S-HOOK — UP CLOSE",
+    "details": [
+     {
+      "head": "SMOOTH SHINE",
+      "body": "Polished 304 stainless steel with rounded wire ends that do not snag."
+     },
+     {
+      "head": "OPEN S-CURVE",
+      "body": "Both ends stay open so you can move the hook to any rail in seconds."
+     },
+     {
+      "head": "LIGHT BUT STURDY",
+      "body": "Solid stainless rod holds utensils and small pots without bending."
+     }
+    ],
+    "note": "One S-hook per order. Check your rail thickness; keep the load light."
+   },
+   "p09": {
+    "faq": [
+     [
+      "What size is it?",
+      "About 1.9 cm wide and 7 cm long."
+     ],
+     [
+      "What is it made of?",
+      "Stainless steel 304, made in Korea."
+     ],
+     [
+      "How much weight can it hold?",
+      "It is made for utensils, mugs and light pans — keep loads light."
+     ],
+     [
+      "How many come?",
+      "One S-hook per order."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · INIIF KOREAN 304 STAINLESS S-HOOK",
+    "why_now": [
+     "Stainless steel 304, made in Korea",
+     "Hangs on any rail in a second",
+     "Small 1.9 × 7 cm size",
+     "2,067 Korean reviews · ★4.84"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "INIIF",
+    "title": "INIIF Korean 304 Stainless S-Hook 1.9x7cm | Hanging Hook for Kitchen Rail & Pot Rack | 1 pc | Made in Korea",
+    "desc_parts": {
+     "hook": "STAINLESS 304 S-HOOK — 1.9 × 7 CM, HANGS POTS & TOOLS, MADE IN KOREA, 2,067 REVIEWS.",
+     "range": "KITCHEN RAIL · POT & PAN STORAGE · MUG & CUP · TOWEL & CLOTH — ONE 304 STAINLESS S-HOOK, MANY WAYS TO USE IT.",
+     "lead": "INIIF S-Hook is a small S-shaped hanging hook made in Korea from stainless steel 304. Hang it on a rail, rack or pegboard for ladles, mugs, towels or pans — no drilling needed. The curved ends hold on to the rail and keep the loop in place. One hook per order. 2,067 Korean reviews at ★4.84.",
+     "benefits": [
+      [
+       "Stainless steel 304",
+       "Rust-resistant 304 stainless steel made for humid kitchens and bathrooms."
+      ],
+      [
+       "S-shape grip",
+       "The curved top hooks over the rail and the lower curve holds the hanging loop."
+      ],
+      [
+       "1.9 × 7 cm size",
+       "Small and strong — for utensils, mugs, towels, pans, herb baskets and planters."
+      ],
+      [
+       "No tools, no drilling",
+       "Hangs in one second on any rail, rack, hook bar or pegboard."
+      ],
+      [
+       "2,067 Korean reviews",
+       "★4.84 from 2,067 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Kitchen rail",
+      "Pot & pan storage",
+      "Mug & cup",
+      "Towel & cloth",
+      "Utensil hanging",
+      "Balcony plants"
+     ],
+     "also_uses": "INIIF S-Hook · 1 pc · stainless steel 304 · 1.9 × 7 cm · made in Korea.",
+     "getting": "1 × INIIF 304 stainless S-Hook (1.9 × 7 cm).",
+     "how_to_use": [
+      [
+       "Hook the top",
+       "Hang the upper curve over a rail, rack or pegboard hook."
+      ],
+      [
+       "Hang the item",
+       "Slip the loop or handle of a utensil, mug or pan through the lower curve."
+      ],
+      [
+       "Balance",
+       "Space hooks evenly so the rail carries the weight safely."
+      ]
+     ],
+     "when": [
+      "Hanging utensils · reorganising a pot rack · drying towels · hanging plants.",
+      "Kitchen rail, pot rack, pegboard, bathroom towel bar or balcony rail."
+     ],
+     "specs": "1 × INIIF S-hook · 1.9 × 7 cm · stainless steel 304 · made in Korea",
+     "care": "Check the thickness of your rail — the curved opening must fit over it. Wipe dry after use and keep in a drawer or on the rail.",
+     "keywords": [
+      "s hook",
+      "stainless s hook",
+      "304 s hook",
+      "kitchen hook",
+      "hanging hook",
+      "pot hook",
+      "rail hook",
+      "korean hook",
+      "made in korea",
+      "s hanger"
+     ]
+    },
+    "weight_kg": 0.02,
+    "dims_cm": {
+     "w": 2,
+     "l": 7,
+     "h": 1
+    },
+    "package_size_cm": {
+     "length": 7,
+     "width": 2,
+     "height": 1,
+     "note": "ESTIMATE for one 7 cm stainless S-hook in a padded mailer — measure before shipping."
+    },
+    "target_sgd": 7.9,
+    "target_myr": 22.9,
+    "target_vnd": 164000,
+    "target_php": 359,
+    "target_brl": 30.9,
+    "target_mxn": 149,
+    "krw_price": 8319,
+    "krw_price_formula": "SG S$7.9 × 1053 = 8319원 (reference; list price per market below)",
+    "prices": {
+     "SG": 7.9,
+     "PH": 359,
+     "MY": 22.9,
+     "VN": 164000,
+     "BR": 30.9,
+     "MX": 149
+    },
+    "net_krw": {
+     "SG": 2617,
+     "PH": 1364,
+     "MY": 1732,
+     "VN": 1397,
+     "BR": 1131,
+     "MX": 159
+    },
+    "net_krw_std": {
+     "SG": 4083,
+     "PH": 3537,
+     "MY": 3737,
+     "VN": 3529,
+     "BR": 3634,
+     "MX": 3523
+    },
+    "margin_pct": {
+     "SG": 50.7,
+     "PH": 34.7,
+     "MY": 42.7,
+     "VN": 32.8,
+     "BR": 27.4,
+     "MX": 2.6
+    },
+    "margin_pct_std": {
+     "SG": 49.1,
+     "PH": 47.4,
+     "MY": 47.9,
+     "VN": 41.4,
+     "BR": 45.3,
+     "MX": 31.0
+    },
+    "tier": "bait",
+    "bait_discount": {
+     "SG": 4.9,
+     "PH": 189,
+     "MY": 11.9,
+     "VN": 82000,
+     "BR": 15.9,
+     "MX": 79
+    },
+    "bait_discount_pct": {
+     "SG": 38.0,
+     "PH": 47.4,
+     "MY": 48.0,
+     "VN": 50.0,
+     "BR": 48.5,
+     "MX": 47.0
+    },
+    "bait_scheme": {
+     "SG": "1번(50%상한)",
+     "PH": "1번(50%상한)",
+     "MY": "1번(50%상한)",
+     "VN": "1번(50%상한)",
+     "BR": "1번(50%상한)",
+     "MX": "1번"
+    },
+    "addon_sub_price": {},
+    "net_krw_std_after_addon5": {},
+    "cogs_krw": 1400,
+    "billed_g": 20,
+    "vol_g": 2,
+    "category": "Home & Living > Home Organizers > Hooks",
+    "category_id": 101256,
+    "parent_sku": "EBT-B90-04-KR-INI-SHOOK",
+    "specs": {
+     "product": "INIIF S-Hook",
+     "material": "Stainless steel 304",
+     "size": "1.9 × 7 cm",
+     "shape": "S-hook, open ends",
+     "use": "Rail · rack · pegboard",
+     "care": "Wipe dry after use",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "s hook",
+     "stainless s hook",
+     "304 s hook",
+     "kitchen hook",
+     "hanging hook",
+     "pot hook",
+     "rail hook",
+     "korean hook",
+     "made in korea",
+     "s hanger"
+    ],
+    "sourcing_note": "이니프2 정육고리 S자고리 스텐304 1.9X7cm 국산 1개 · 1,400원 · 리뷰 2,067 · ★4.84 (2026-12-31)",
+    "notes": "이니프(INIIF) 스텐304 S고리(정육고리) 1.9×7cm 1pc · 제조국 국산 · 무게·치수 추정. 비전기·비화장품 수납 후크.",
+    "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+    "local_price_evidence": "Naver listing 1,400원 2,067 reviews ★4.84; Ohou product info 제조국 국산, 스텐304 1.9×7cm. Local: generic S-hooks are common and cheap; Korean 304 stainless hook targets buyers wanting rust-proof kitchen hardware.",
+    "bestseller_rank": "이니프2 정육고리 S자고리 S고리-스텐304 1.9X7cm 국산 1개 · 1,400원 · 리뷰 2,067 · ★4.84 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "STAINLESS 304 · 2,067 REVIEWS"
+   }
+  },
+  {
+   "folder": "05_edif_silicone_utensil_set_5pcs",
+   "slug": "edif_silicone_utensil_set_5pcs",
+   "brand": "EDIF",
+   "mode": "kitchen",
+   "palette": [
+    [
+     238,
+     232,
+     228
+    ],
+    [
+     108,
+     84,
+     80
+    ],
+    [
+     252,
+     250,
+     249
+    ],
+    [
+     222,
+     212,
+     208
+    ]
+   ],
+   "assets_dir": "/workspace/work/b90_build/assets_05_edif_silicone_utensil_set_5pcs",
+   "footer": "MADE IN KOREA  ·  SILICONE UTENSIL SET",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "5-PC SILICONE UTENSIL SET · MADE IN KOREA",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "close",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "PLATINUM SILICONE · 5 PCS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "5 PCS · FULL SIZE · KOREAN SILICONE KITCHEN UTENSIL…",
+     "headline": "Five full-size silicone tools that protect your pans.",
+     "sub": "EDIF's Korean-made 5-piece kitchen set is pressed from platinum silicone with smooth, one-piece handles. It includes a small ladle, a large ladle, a serving spoon, a spatula and a wide turner — everything for soups, stews and stir-fries, without marks on non-stick pans. One set of 5 pieces per order in a Korean colour. 1,268 Korean reviews at ★4.87.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · PLATINUM SILICONE · 5 FULL-SIZE P…",
+     "headline": "Platinum silicone, one smooth piece per tool.",
+     "sub": "Five full-size utensils with soft, pan-safe edges and a hole for hanging.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN SILICONE KITCHEN UTENSIL SET · 5 PCS · FULL…",
+     "headline": "See the set from every angle.",
+     "sub": "Real photos of the 5-piece Korean silicone set — shape, colour and finish.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "SOUPS · STIR-FRY · SERVING · 5 PCS · FULL SIZE",
+     "headline": "Three steps from pot to plate.",
+     "sub": "Soups & stews · stir-fry · serving · sauce · non-stick pans · baking.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "5 PCS · FULL SIZE · MADE IN KOREA",
+     "headline": "Silicone Utensil Set — the full spec.",
+     "sub": "Pieces, sizes and care — check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 5 PCS · FULL SIZE",
+     "headline": "Five tools, every pot in the kitchen.",
+     "sub": "SOUPS & STEWS · STIR-FRY · SERVING · SAUCE & GRAVY · NON-STICK PANS · BAKING & MIXING",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "EDIF KOREAN SILICONE KITCHEN UTENSIL SET · 5 PCS ·…",
+    "headline": "Five full-size silicone tools that protect your pans.",
+    "sub": "EDIF's Korean-made 5-piece kitchen set is pressed from platinum silicone with smooth, one-piece handles. It includes a small ladle, a large ladle, a serving spoon, a spatula and a wide turner — everything for soups, stews and stir-fries, without marks on non-stick pans. One set of 5 pieces per order in a Korean colour. 1,268 Korean reviews at ★4.87.",
+    "chips": [
+     "MADE IN KOREA",
+     "5 pcs · full si…",
+     "5 PIECES",
+     "PLATINUM SILICONE",
+     "1,268 REVIEWS"
+    ],
+    "uses": [
+     "SOUPS & STEWS",
+     "STIR-FRY",
+     "SERVING",
+     "SAUCE & GRAVY",
+     "NON-STICK PANS",
+     "BAKING & MIXING"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  EDIF KOREAN SILICONE KITCHEN UTENSIL SET  ·  5 PCS · FULL SIZE",
+    "big": "5-pc platinum silicone set",
+    "big_sub": "5 full-size tools · platinum silicone · made in Korea",
+    "rows": [
+     [
+      "Platinum silicone",
+      "Food-grade platinum silicone heads and handles, one smooth piece with no…"
+     ],
+     [
+      "5 full-size pieces",
+      "Small ladle 15.5 cm · large ladle 28.3 cm · serving spoon 28 cm · spatula…"
+     ],
+     [
+      "Non-scratch edges",
+      "Soft silicone edges glide over non-stick pans and coated pots."
+     ],
+     [
+      "Easy to clean",
+      "Smooth surface resists stains — rinse under the tap and air-dry."
+     ],
+     [
+      "1,268 Korean reviews",
+      "★4.87 from 1,268 buyers on the Korean listing."
+     ]
+    ],
+    "what": "EDIF's Korean-made 5-piece kitchen set is pressed from platinum silicone with smooth, one-piece handles. It includes a small ladle, a large ladle, a serving spoon, a spatula and a wide turner — everything for soups, stews and stir-fries, without marks on non-stick pans. One set of 5 pieces per order in a Korean colour. 1,268 Korean reviews at ★4.87. Food-grade platinum silicone heads and handles, one smooth piece with no joints.",
+    "what_line2": "5 × EDIF silicone utensils: small ladle (15.5 cm) · large ladle (28.3 cm) · serving spoon (28 cm) · spatula (29 cm) · wide turner (32.2 cm)",
+    "quote": "“EDIF silicone kitchen utensil set — 5 full-size pieces in platinum silicone, made in Korea.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Hang each tool by the handle hole or stand them in a crock — the one-piece silicone is easy to rinse and dries fast."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  EDIF KOREAN SILICONE KITCHEN UTENSIL SET",
+    "numbers": [
+     [
+      "5 pcs",
+      "in the set"
+     ],
+     [
+      "1,268",
+      "Korean reviews"
+     ],
+     [
+      "4.87★",
+      "average rating"
+     ],
+     [
+      "32 cm",
+      "longest tool"
+     ]
+    ],
+    "numbers_note": "Review count and rating from the Korean listing (2026-12-31). Sizes from the EDIF product information.",
+    "reasons": [
+     [
+      "01",
+      "Platinum silicone",
+      "Food-grade platinum silicone heads and handles, one smooth piece with no joints."
+     ],
+     [
+      "02",
+      "5 full-size pieces",
+      "Small ladle 15.5 cm · large ladle 28.3 cm · serving spoon 28 cm · spatula 29 cm · wide turner 32.2 cm."
+     ],
+     [
+      "03",
+      "Non-scratch edges",
+      "Soft silicone edges glide over non-stick pans and coated pots."
+     ],
+     [
+      "04",
+      "Easy to clean",
+      "Smooth surface resists stains — rinse under the tap and air-dry."
+     ],
+     [
+      "05",
+      "1,268 Korean reviews",
+      "★4.87 from 1,268 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "EDIF Silicone Kitchen Utensil Set (5 pcs)"
+     ],
+     [
+      "Material",
+      "Platinum silicone"
+     ],
+     [
+      "Contents",
+      "Small ladle · large ladle · serving spoon · spatula · wide turner"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  EDIF KOREAN SILICONE KITCHEN UTENSIL SET  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "SMALL LADLE",
+      "7 × 15.5 cm"
+     ],
+     [
+      "02",
+      "02",
+      "LARGE LADLE",
+      "9.2 × 28.3 cm"
+     ],
+     [
+      "03",
+      "03",
+      "SERVING SPOON & SPATULA",
+      "28 cm · 29 cm"
+     ],
+     [
+      "04",
+      "04",
+      "WIDE TURNER",
+      "7 × 32.2 cm"
+     ]
+    ],
+    "also": "EDIF Silicone Kitchen Utensil Set · 5 pcs · platinum silicone · made in Korea.",
+    "note": "One set of 5 pieces per order; colour is picked at random. Keep away from open flame."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  EDIF KOREAN SILICONE KITCHEN UTENSIL SET  ·  CLOSE-UP",
+    "stats": [
+     [
+      "5 pcs",
+      "in the set"
+     ],
+     [
+      "1,268",
+      "Korean reviews"
+     ],
+     [
+      "4.87★",
+      "average rating"
+     ]
+    ],
+    "stats_note": "Review count and rating from the Korean listing (2026-12-31). Sizes from the EDIF product information.",
+    "where": "Soup pot, frying pan, mixing bowl and serving table.",
+    "where_line2": "Hangs on a rail by the handle holes — keeps the countertop clear."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  EDIF KOREAN SILICONE KITCHEN UTENSIL SET  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Pick the tool",
+      "Use the large ladle for soups, the turner for stir-fry, the spoon for serving."
+     ],
+     [
+      "STEP 2",
+      "Cook gently",
+      "Stir and flip with the soft silicone edge to protect the pan coating."
+     ],
+     [
+      "STEP 3",
+      "Rinse & hang",
+      "Rinse with warm water, dry and hang by the handle hole."
+     ]
+    ],
+    "tips": [
+     "Keep away from open flame and the base of a hot pan.",
+     "Use a soft sponge; avoid sharp knives or metal scourers.",
+     "Hang by the handle hole to dry."
+    ],
+    "when": "Everyday cooking · soups and stews · stir-fry · serving · baking prep.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  EDIF KOREAN SILICONE KITCHEN UTENSIL SET  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "EDIF Silicone Kitchen Utensil Set (5 pcs)"
+     ],
+     [
+      "Material",
+      "Platinum silicone"
+     ],
+     [
+      "Contents",
+      "Small ladle · large ladle · serving spoon · spatula · wide turner"
+     ],
+     [
+      "Sizes",
+      "15.5 / 28.3 / 28 / 29 / 32.2 cm"
+     ],
+     [
+      "Colour",
+      "1 Korean colour (assorted)"
+     ],
+     [
+      "Care",
+      "Warm water rinse, air-dry"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Wash with warm water and mild dish soap before first use.",
+    "storage": "Hang by the handle holes or keep in a utensil holder; keep away from open flame.",
+    "get": "5 × EDIF silicone utensils: small ladle, large ladle, serving spoon, spatula, wide turner.",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "SOUPS & STEWS",
+     "STIR-FRY",
+     "SERVING",
+     "SAUCE & GRAVY",
+     "NON-STICK PANS",
+     "BAKING & MIXING"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · SOUPS & STEWS",
+      "title": "Soup & stew",
+      "body": "Ladle hot soup with the deep large ladle and serve in one move.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · STIR-FRY",
+      "title": "Stir-fry & eggs",
+      "body": "Flip with the wide slotted turner on non-stick pans without scratches.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · SERVING",
+      "title": "Serving & baking",
+      "body": "Spoon, scrape and mix with the spoon and spatula.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · 5 PC SILICONE UTENSIL SET — UP CLOSE",
+    "details": [
+     {
+      "head": "ONE-PIECE SILICONE",
+      "body": "Head and handle are moulded in one piece — no seams for food to hide in."
+     },
+     {
+      "head": "SOFT PAN-SAFE EDGE",
+      "body": "The flexible edge slides under food without scratching non-stick coatings."
+     },
+     {
+      "head": "HANDLE HOLE",
+      "body": "Each tool has a hole at the end for a hook or utensil rail."
+     }
+    ],
+    "note": "One set of 5 pieces per order; colour is picked at random. Keep away from open flame."
+   },
+   "p09": {
+    "faq": [
+     [
+      "What is included?",
+      "5 pieces: small ladle, large ladle, serving spoon, spatula and wide turner."
+     ],
+     [
+      "What is it made of?",
+      "Platinum silicone, made in Korea."
+     ],
+     [
+      "Can I use it on non-stick pans?",
+      "Yes — the soft silicone edge is made for coated pans."
+     ],
+     [
+      "Which colour will I get?",
+      "One Korean colour from the EDIF range is picked at random for the set."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · EDIF KOREAN SILICONE KITCHEN UTENSIL SET",
+    "why_now": [
+     "5 full-size platinum silicone tools",
+     "Made in Korea by EDIF",
+     "Soft non-scratch edges",
+     "1,268 Korean reviews · ★4.87"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "EDIF",
+    "title": "EDIF Korean Silicone Kitchen Utensil Set 5pcs | Platinum Silicone Ladle Spoon Spatula Turner | Made in Korea",
+    "desc_parts": {
+     "hook": "5-PIECE SILICONE KITCHEN SET — PLATINUM SILICONE, FULL SIZE, NON-SCRATCH, MADE IN KOREA, 1,268 REVIEWS.",
+     "range": "SOUPS & STEWS · STIR-FRY · SERVING · SAUCE & GRAVY — ONE 5 PC SILICONE UTENSIL SET, MANY WAYS TO USE IT.",
+     "lead": "EDIF's Korean-made 5-piece kitchen utensil set is made from platinum silicone with smooth handles. The set brings together a small ladle, a large ladle, a serving spoon, a spatula and a wide turner for soups, stews and stir-fries. Soft edges protect non-stick pans and coated pots. One set of 5 pieces per order. 1,268 Korean reviews at ★4.87.",
+     "benefits": [
+      [
+       "Platinum silicone",
+       "Food-grade platinum silicone heads and handles, one smooth piece with no joints."
+      ],
+      [
+       "5 full-size pieces",
+       "Small ladle 15.5 cm · large ladle 28.3 cm · serving spoon 28 cm · spatula 29 cm · wide turner 32.2 cm."
+      ],
+      [
+       "Non-scratch edges",
+       "Soft silicone edges glide over non-stick pans and coated pots."
+      ],
+      [
+       "Easy to clean",
+       "Smooth surface resists stains — rinse under the tap and air-dry."
+      ],
+      [
+       "1,268 Korean reviews",
+       "★4.87 from 1,268 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Soups & stews",
+      "Stir-fry",
+      "Serving",
+      "Sauce & gravy",
+      "Non-stick pans",
+      "Baking & mixing"
+     ],
+     "also_uses": "EDIF Silicone Kitchen Utensil Set · 5 pcs · platinum silicone · made in Korea.",
+     "getting": "5 × EDIF silicone utensils: small ladle, large ladle, serving spoon, spatula, wide turner.",
+     "how_to_use": [
+      [
+       "Pick the tool",
+       "Use the large ladle for soups, the turner for stir-fry, the spoon for serving."
+      ],
+      [
+       "Cook gently",
+       "Stir and flip with the soft silicone edge to protect the pan coating."
+      ],
+      [
+       "Rinse & hang",
+       "Rinse with warm water, dry and hang by the handle hole."
+      ]
+     ],
+     "when": [
+      "Everyday cooking · soups and stews · stir-fry · serving · baking prep.",
+      "Soup pot, frying pan, mixing bowl and serving table."
+     ],
+     "specs": "5 × EDIF silicone utensils: small ladle (15.5 cm) · large ladle (28.3 cm) · serving spoon (28 cm) · spatula (29 cm) · wide turner (32.2 cm)",
+     "care": "Wash with warm water and mild dish soap before first use. Hang by the handle holes or keep in a utensil holder; keep away from open flame.",
+     "keywords": [
+      "silicone utensil set",
+      "kitchen utensil set",
+      "silicone cooking tools",
+      "korean kitchen utensils",
+      "platinum silicone",
+      "spatula ladle turner set",
+      "edif",
+      "non stick utensils",
+      "cooking set",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.5,
+    "dims_cm": {
+     "w": 32,
+     "l": 12,
+     "h": 7
+    },
+    "package_size_cm": {
+     "length": 12,
+     "width": 32,
+     "height": 7,
+     "note": "ESTIMATE for one 5-piece silicone utensil set in a long box — measure before shipping."
+    },
+    "target_sgd": 68.9,
+    "target_myr": 214.9,
+    "target_vnd": 1444000,
+    "target_php": 3279,
+    "target_brl": 330.9,
+    "target_mxn": 1119,
+    "krw_price": 72552,
+    "krw_price_formula": "SG S$68.9 × 1053 = 72552원 (reference; list price per market below)",
+    "prices": {
+     "SG": 68.9,
+     "PH": 3279,
+     "MY": 214.9,
+     "VN": 1444000,
+     "BR": 330.9,
+     "MX": 1119
+    },
+    "net_krw": {
+     "SG": 6954,
+     "PH": 6654,
+     "MY": 6534,
+     "VN": 6375,
+     "BR": 7165,
+     "MX": 7540
+    },
+    "net_krw_std": {
+     "SG": 6954,
+     "PH": 6654,
+     "MY": 6534,
+     "VN": 6375,
+     "BR": 7165,
+     "MX": 7540
+    },
+    "margin_pct": {
+     "SG": 9.6,
+     "PH": 9.8,
+     "MY": 8.9,
+     "VN": 8.5,
+     "BR": 8.3,
+     "MX": 8.8
+    },
+    "margin_pct_std": {
+     "SG": 9.6,
+     "PH": 9.8,
+     "MY": 8.9,
+     "VN": 8.5,
+     "BR": 8.3,
+     "MX": 8.8
+    },
+    "tier": "main",
+    "bait_discount": {},
+    "bait_discount_pct": {},
+    "bait_scheme": {},
+    "addon_sub_price": {
+     "SG": 64.9,
+     "PH": 3109,
+     "MY": 203.9,
+     "VN": 1371000,
+     "BR": 313.9,
+     "MX": 1059
+    },
+    "net_krw_std_after_addon5": {
+     "SG": 3599,
+     "PH": 3622,
+     "MY": 3621,
+     "VN": 3528,
+     "BR": 3517,
+     "MX": 3762
+    },
+    "cogs_krw": 45900,
+    "billed_g": 500,
+    "vol_g": 448,
+    "category": "Home & Living > Kitchenware > Spatulas & Cooking Tweezers",
+    "category_id": 101226,
+    "parent_sku": "EBT-B90-05-KR-EDF-SET5",
+    "specs": {
+     "product": "EDIF Silicone Kitchen Utensil Set (5 pcs)",
+     "material": "Platinum silicone",
+     "contents": "Small ladle · large ladle · serving spoon · spatula · wide turner",
+     "sizes": "15.5 / 28.3 / 28 / 29 / 32.2 cm",
+     "colour": "1 Korean colour (assorted)",
+     "care": "Warm water rinse, air-dry",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "silicone utensil set",
+     "kitchen utensil set",
+     "silicone cooking tools",
+     "korean kitchen utensils",
+     "platinum silicone",
+     "spatula ladle turner set",
+     "edif",
+     "non stick utensils",
+     "cooking set",
+     "made in korea"
+    ],
+    "sourcing_note": "이디프 실리콘 조리도구 국산 주방 요리 도구 국자 5종 키친툴 세트 · 45,900원 · 리뷰 1,268 · ★4.87 (2026-12-31)",
+    "notes": "이디프 국산 실리콘 조리도구 5종 세트 · 플래티늄 실리콘 · 미니국자·대국자·요리스푼·스파츌라주걱·뒤집개 · 제조국 대한민국 · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+    "local_price_evidence": "Naver listing 45,900원 1,268 reviews ★4.87; Ohou/Gmarket product info: platinum silicone, 5 pcs (15.5–32.2 cm), 제조국 대한민국. Comparable Korean silicone sets (실리팟 54,900원, 실리만 56,940원) confirm the price band.",
+    "bestseller_rank": "이디프 실리콘 조리도구 국산 주방 요리 도구 국자 5종 키친툴 세트 · 45,900원 · 리뷰 1,268 · ★4.87 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "PLATINUM SILICONE · 5 PCS"
+   }
+  },
+  {
+   "folder": "06_basteller_2tier_towel_shelf",
+   "slug": "basteller_2tier_towel_shelf",
+   "brand": "BASTELLER",
+   "mode": "bathroom",
+   "palette": [
+    [
+     232,
+     235,
+     238
+    ],
+    [
+     70,
+     80,
+     92
+    ],
+    [
+     250,
+     251,
+     252
+    ],
+    [
+     210,
+     216,
+     222
+    ]
+   ],
+   "assets_dir": "/workspace/work/b90_build/assets_06_basteller_2tier_towel_shelf",
+   "footer": "MADE IN KOREA  ·  TOWEL SHELF",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "2-TIER TOWEL SHELF · 54 CM · NO-DRILL",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "STAINLESS · 2 TIERS · NO-DRILL",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "1 PC · 54 CM · KOREAN 2-TIER STAINLESS TOWEL SHELF…",
+     "headline": "A Korean-made 2-tier stainless towel shelf that mounts without drilling.",
+     "sub": "BASTELLER 2-Tier Towel Shelf is made in Korea from stainless steel with a silver finish. The upper slatted shelf holds folded towels or bottles and the lower bar hangs a bath towel, so one wall does the work of two. Mount it with the included adhesive kit — no drill — or with screws. One shelf per order. 1,631 Korean reviews at ★4.73.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · STAINLESS STEEL · 2 TIERS · NO-DR…",
+     "headline": "Two tiers, one wall, no drilling.",
+     "sub": "A slatted shelf and a towel bar in one stainless frame with an adhesive mount.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN 2-TIER STAINLESS TOWEL SHELF · 1 PC · 54 CM…",
+     "headline": "See the shelf in use.",
+     "sub": "Real photos of the 2-tier towel shelf — on the wall, loaded and close up.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "BATHROOM · TOWEL · SHOWER · 1 PC · 54 CM",
+     "headline": "Three steps to mount the shelf.",
+     "sub": "Clean and dry · apply adhesive · wait then load.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "1 PC · 54 CM · MADE IN KOREA",
+     "headline": "2-Tier Towel Shelf — the full spec.",
+     "sub": "Size, material and mounting — check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 1 PC · 54 CM",
+     "headline": "One wall rack, many rooms.",
+     "sub": "BATHROOM WALL · TOWEL SHELF · SHOWER ROOM · VANITY WALL · KITCHEN WALL · LAUNDRY ROOM",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "BASTELLER KOREAN 2-TIER STAINLESS TOWEL SHELF · 1 P…",
+    "headline": "A Korean-made 2-tier stainless towel shelf that mounts without drilling.",
+    "sub": "BASTELLER 2-Tier Towel Shelf is made in Korea from stainless steel with a silver finish. The upper slatted shelf holds folded towels or bottles and the lower bar hangs a bath towel, so one wall does the work of two. Mount it with the included adhesive kit — no drill — or with screws. One shelf per order. 1,631 Korean reviews at ★4.73.",
+    "chips": [
+     "MADE IN KOREA",
+     "1 pc · 54 cm",
+     "2 TIERS",
+     "NO-DRILL",
+     "1,631 REVIEWS"
+    ],
+    "uses": [
+     "BATHROOM WALL",
+     "TOWEL SHELF",
+     "SHOWER ROOM",
+     "VANITY WALL",
+     "KITCHEN WALL",
+     "LAUNDRY ROOM"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  BASTELLER KOREAN 2-TIER STAINLESS TOWEL SHELF  ·  1 PC · 54 CM",
+    "big": "2-tier stainless towel shelf",
+    "big_sub": "54 cm · slatted shelf + towel bar · no-drill adhesive · made in Korea",
+    "rows": [
+     [
+      "Made in Korea",
+      "Produced in Korea by BASTELLER from stainless steel."
+     ],
+     [
+      "2 tiers in one rack",
+      "A slatted top shelf for folded towels or bottles and a lower bar for a ba…"
+     ],
+     [
+      "No-drill adhesive mount",
+      "Stick it on with the included adhesive kit — no drilling, no wall damage."
+     ],
+     [
+      "Stainless steel",
+      "Rust-resistant steel made for humid bathroom air."
+     ],
+     [
+      "1,631 Korean reviews",
+      "★4.73 from 1,631 buyers on the Korean listing."
+     ]
+    ],
+    "what": "BASTELLER 2-Tier Towel Shelf is made in Korea from stainless steel with a silver finish. The upper slatted shelf holds folded towels or bottles and the lower bar hangs a bath towel, so one wall does the work of two. Mount it with the included adhesive kit — no drill — or with screws. One shelf per order. 1,631 Korean reviews at ★4.73. Produced in Korea by BASTELLER from stainless steel.",
+    "what_line2": "1 × BASTELLER 2-tier stainless towel shelf (54 cm) · adhesive kit · made in Korea",
+    "quote": "“BASTELLER Korean 2-tier stainless towel shelf — no-drill bathroom rack with shelf and towel bar, made in Korea.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Clean and dry the wall, press the adhesive pad on and wait before hanging towels — a clean, flat tile surface holds best."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  BASTELLER KOREAN 2-TIER STAINLESS TOWEL SHELF",
+    "numbers": [
+     [
+      "1,631",
+      "Korean reviews"
+     ],
+     [
+      "4.73★",
+      "average rating"
+     ],
+     [
+      "54 cm",
+      "shelf width"
+     ],
+     [
+      "2 tiers",
+      "shelf + towel bar"
+     ]
+    ],
+    "numbers_note": "Review count and rating from the Korean listing (2026-12-31). Size and material from the product listing.",
+    "reasons": [
+     [
+      "01",
+      "Made in Korea",
+      "Produced in Korea by BASTELLER from stainless steel."
+     ],
+     [
+      "02",
+      "2 tiers in one rack",
+      "A slatted top shelf for folded towels or bottles and a lower bar for a bath towel."
+     ],
+     [
+      "03",
+      "No-drill adhesive mount",
+      "Stick it on with the included adhesive kit — no drilling, no wall damage."
+     ],
+     [
+      "04",
+      "Stainless steel",
+      "Rust-resistant steel made for humid bathroom air."
+     ],
+     [
+      "05",
+      "1,631 Korean reviews",
+      "★4.73 from 1,631 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "BASTELLER 2-Tier Stainless Towel Shelf"
+     ],
+     [
+      "Material",
+      "Stainless steel"
+     ],
+     [
+      "Width",
+      "54 cm"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  BASTELLER KOREAN 2-TIER STAINLESS TOWEL SHELF  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "SLATTED TOP SHELF",
+      "54 cm wide"
+     ],
+     [
+      "02",
+      "02",
+      "LOWER TOWEL BAR",
+      "hangs a towel"
+     ],
+     [
+      "03",
+      "03",
+      "NO-DRILL MOUNT",
+      "adhesive kit"
+     ],
+     [
+      "04",
+      "04",
+      "MADE IN KOREA",
+      "stainless steel"
+     ]
+    ],
+    "also": "BASTELLER 2-Tier Stainless Towel Shelf · 54 cm · 1 pc · stainless steel · made in Korea.",
+    "note": "One shelf per order. Mount on clean, smooth tile, glass or metal; follow the adhesive instructions before loading."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  BASTELLER KOREAN 2-TIER STAINLESS TOWEL SHELF  ·  CLOSE-UP",
+    "stats": [
+     [
+      "1,631",
+      "Korean reviews"
+     ],
+     [
+      "4.73★",
+      "average rating"
+     ],
+     [
+      "54 cm",
+      "shelf width"
+     ]
+    ],
+    "stats_note": "Review count and rating from the Korean listing (2026-12-31). Size and material from the product listing.",
+    "where": "Bathroom wall above the towel area — also works in a laundry or kitchen corner.",
+    "where_line2": "Uses the wall, so the countertop and floor stay clear."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  BASTELLER KOREAN 2-TIER STAINLESS TOWEL SHELF  ·  HOW TO MOUNT",
+    "steps": [
+     [
+      "STEP 1",
+      "Clean & dry",
+      "Wipe the wall clean and dry it completely before mounting."
+     ],
+     [
+      "STEP 2",
+      "Apply the adhesive",
+      "Fix the adhesive pads on the brackets and press the rack onto the wall."
+     ],
+     [
+      "STEP 3",
+      "Wait, then load",
+      "Wait for the adhesive to set before hanging towels or bottles."
+     ]
+    ],
+    "tips": [
+     "Mount on smooth tile, glass or metal — not on wallpaper or unpainted wood.",
+     "Wait as the adhesive instructions say before loading.",
+     "Wipe dry with a soft cloth to keep the steel shiny."
+    ],
+    "when": "When towels pile on the counter · small bathrooms · shower room · vanity wall.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  BASTELLER KOREAN 2-TIER STAINLESS TOWEL SHELF  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "BASTELLER 2-Tier Stainless Towel Shelf"
+     ],
+     [
+      "Material",
+      "Stainless steel"
+     ],
+     [
+      "Width",
+      "54 cm"
+     ],
+     [
+      "Tiers",
+      "Slatted shelf + towel bar"
+     ],
+     [
+      "Mount",
+      "Adhesive (no-drill) or screws"
+     ],
+     [
+      "Finish",
+      "Silver"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Clean and dry the wall before applying the adhesive mount.",
+    "storage": "Wipe with a soft dry cloth; use mild soap when needed.",
+    "get": "1 × BASTELLER 2-tier stainless towel shelf · adhesive kit.",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "BATHROOM WALL",
+     "TOWEL SHELF",
+     "SHOWER ROOM",
+     "VANITY WALL",
+     "KITCHEN WALL",
+     "LAUNDRY ROOM"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · BATHROOM WALL",
+      "title": "Bathroom wall",
+      "body": "Fold towels on the top shelf and hang a bath towel below to dry.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · TOWEL SHELF",
+      "title": "Shower room",
+      "body": "Keep shampoo bottles on the slatted shelf where water drains away.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · SHOWER ROOM",
+      "title": "Kitchen or laundry",
+      "body": "Hang dish towels and store bottles on one compact wall rack.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · 2-TIER TOWEL SHELF — UP CLOSE",
+    "details": [
+     {
+      "head": "STAINLESS STEEL",
+      "body": "Rust-resistant steel with a clean silver finish for humid bathrooms."
+     },
+     {
+      "head": "SLATTED SHELF",
+      "body": "Open slats let water drain and air flow around towels and bottles."
+     },
+     {
+      "head": "ROUNDED EDGES",
+      "body": "Polished tube ends and rounded corners are safe to reach for."
+     }
+    ],
+    "note": "One shelf per order. Mount on clean, smooth tile, glass or metal; follow the adhesive instructions before loading."
+   },
+   "p09": {
+    "faq": [
+     [
+      "Do I need to drill?",
+      "No — an adhesive kit is included for no-drill mounting; screws can be used as an option."
+     ],
+     [
+      "How wide is it?",
+      "About 54 cm wide."
+     ],
+     [
+      "What is it made of?",
+      "Stainless steel, made in Korea."
+     ],
+     [
+      "What surface can it stick to?",
+      "Clean, smooth tile, glass or metal — not wallpaper."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · BASTELLER KOREAN 2-TIER STAINLESS TOWEL SHELF",
+    "why_now": [
+     "Made in Korea, stainless steel",
+     "2 tiers: shelf + towel bar",
+     "No-drill adhesive mount",
+     "1,631 Korean reviews · ★4.73"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "BASTELLER",
+    "title": "BASTELLER Korean 2-Tier Stainless Towel Shelf 54cm | No-Drill Bathroom Rack | Silver | Made in Korea",
+    "desc_parts": {
+     "hook": "2-TIER STAINLESS TOWEL SHELF — NO-DRILL BATHROOM RACK, MADE IN KOREA, 1,631 KOREAN REVIEWS.",
+     "range": "BATHROOM WALL · TOWEL SHELF · SHOWER ROOM · VANITY WALL — ONE 2-TIER TOWEL SHELF, MANY WAYS TO USE IT.",
+     "lead": "BASTELLER 2-Tier Towel Shelf is made in Korea from stainless steel in a silver finish. The upper slatted shelf keeps folded towels or bottles off the counter, and the lower bar hangs a bath towel to dry. Mount it with the included adhesive kit without drilling, or with screws. One shelf per order. 1,631 Korean reviews at ★4.73.",
+     "benefits": [
+      [
+       "Made in Korea",
+       "Produced in Korea by BASTELLER from stainless steel."
+      ],
+      [
+       "2 tiers in one rack",
+       "A slatted top shelf for folded towels or bottles and a lower bar for a bath towel."
+      ],
+      [
+       "No-drill adhesive mount",
+       "Stick it on with the included adhesive kit — no drilling, no wall damage."
+      ],
+      [
+       "Stainless steel",
+       "Rust-resistant steel made for humid bathroom air."
+      ],
+      [
+       "1,631 Korean reviews",
+       "★4.73 from 1,631 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Bathroom wall",
+      "Towel shelf",
+      "Shower room",
+      "Vanity wall",
+      "Kitchen wall",
+      "Laundry room"
+     ],
+     "also_uses": "BASTELLER 2-Tier Stainless Towel Shelf · 54 cm · 1 pc · stainless steel · made in Korea.",
+     "getting": "1 × BASTELLER 2-tier stainless towel shelf · adhesive kit.",
+     "how_to_use": [
+      [
+       "Clean & dry",
+       "Wipe the wall clean and dry it completely before mounting."
+      ],
+      [
+       "Apply the adhesive",
+       "Fix the adhesive pads on the brackets and press the rack onto the wall."
+      ],
+      [
+       "Wait, then load",
+       "Wait for the adhesive to set before hanging towels or bottles."
+      ]
+     ],
+     "when": [
+      "When towels pile on the counter · small bathrooms · shower room · vanity wall.",
+      "Bathroom wall above the towel area — also works in a laundry or kitchen corner."
+     ],
+     "specs": "1 × BASTELLER 2-tier stainless towel shelf (54 cm) · adhesive kit · made in Korea",
+     "care": "Clean and dry the wall before applying the adhesive mount. Wipe with a soft dry cloth; use mild soap when needed.",
+     "keywords": [
+      "towel shelf",
+      "towel rack",
+      "bathroom shelf",
+      "stainless towel rack",
+      "no drill towel rack",
+      "2 tier towel rack",
+      "korean bathroom",
+      "basteller",
+      "bathroom organizer",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.6,
+    "dims_cm": {
+     "w": 55,
+     "l": 16,
+     "h": 5
+    },
+    "package_size_cm": {
+     "length": 16,
+     "width": 55,
+     "height": 5,
+     "note": "ESTIMATE for one 54 cm stainless 2-tier shelf in a flat box — measure before shipping."
+    },
+    "target_sgd": 34.9,
+    "target_myr": 107.9,
+    "target_vnd": 701000,
+    "target_php": 1679,
+    "target_brl": 231.9,
+    "target_mxn": 729,
+    "krw_price": 36750,
+    "krw_price_formula": "SG S$34.9 × 1053 = 36750원 (reference; list price per market below)",
+    "prices": {
+     "SG": 34.9,
+     "PH": 1679,
+     "MY": 107.9,
+     "VN": 701000,
+     "BR": 231.9,
+     "MX": 729
+    },
+    "net_krw": {
+     "SG": 5316,
+     "PH": 5141,
+     "MY": 5337,
+     "VN": 4925,
+     "BR": 6090,
+     "MX": 6392
+    },
+    "net_krw_std": {
+     "SG": 5316,
+     "PH": 5141,
+     "MY": 5337,
+     "VN": 4925,
+     "BR": 6090,
+     "MX": 6392
+    },
+    "margin_pct": {
+     "SG": 14.5,
+     "PH": 14.7,
+     "MY": 14.5,
+     "VN": 13.5,
+     "BR": 10.1,
+     "MX": 11.5
+    },
+    "margin_pct_std": {
+     "SG": 14.5,
+     "PH": 14.7,
+     "MY": 14.5,
+     "VN": 13.5,
+     "BR": 10.1,
+     "MX": 11.5
+    },
+    "tier": "main",
+    "bait_discount": {},
+    "bait_discount_pct": {},
+    "bait_scheme": {},
+    "addon_sub_price": {
+     "SG": 32.9,
+     "PH": 1589,
+     "MY": 101.9,
+     "VN": 665000,
+     "BR": 219.9,
+     "MX": 689
+    },
+    "net_krw_std_after_addon5": {
+     "SG": 3639,
+     "PH": 3640,
+     "MY": 3749,
+     "VN": 3521,
+     "BR": 3514,
+     "MX": 3873
+    },
+    "cogs_krw": 17000,
+    "billed_g": 740,
+    "vol_g": 733,
+    "category": "Home & Living > Bathrooms > Bathroom Racks & Cabinets",
+    "category_id": 101134,
+    "parent_sku": "EBT-B90-06-KR-BST-SHELF2",
+    "specs": {
+     "product": "BASTELLER 2-Tier Stainless Towel Shelf",
+     "material": "Stainless steel",
+     "width": "54 cm",
+     "tiers": "Slatted shelf + towel bar",
+     "mount": "Adhesive (no-drill) or screws",
+     "finish": "Silver",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "towel shelf",
+     "towel rack",
+     "bathroom shelf",
+     "stainless towel rack",
+     "no drill towel rack",
+     "2 tier towel rack",
+     "korean bathroom",
+     "basteller",
+     "bathroom organizer",
+     "made in korea"
+    ],
+    "sourcing_note": "바스텔러 국산 무타공 욕실 스텐 2단 수건 선반 실버 · 17,000원 · 리뷰 1,631 · ★4.73 (2026-12-31)",
+    "notes": "바스텔러 국산 무타공 욕실 스텐 2단 수건 선반 54cm 실버 · 스테인리스 · 제조국 대한민국 · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+    "local_price_evidence": "Naver listing 17,000원 1,631 reviews ★4.73; auction brand store lists 국산 2단 수건걸이 선반 16,000원; Coupang 변형 54cm 확인. Local SEA/BR/MX: 2-tier stainless racks are mostly Chinese-made (Lazada PH ~₱300–600; Shopee BR R$44–69; MX $397–485) — Korean-made at a premium is the differentiator.",
+    "bestseller_rank": "바스텔러 국산 무타공 욕실 스텐 2단 수건 선반 실버 · 17,000원 · 리뷰 1,631 · ★4.73 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "STAINLESS · 2 TIERS · NO-DRILL"
+   }
+  },
+  {
+   "folder": "07_parkliving_silicone_mini_utensil_4pcs",
+   "slug": "parkliving_silicone_mini_utensil_4pcs",
+   "brand": "PARKLIVING",
+   "mode": "kitchen",
+   "palette": [
+    [
+     234,
+     240,
+     240
+    ],
+    [
+     70,
+     122,
+     128
+    ],
+    [
+     250,
+     252,
+     252
+    ],
+    [
+     210,
+     226,
+     226
+    ]
+   ],
+   "assets_dir": "/workspace/work/b90_build/assets_07_parkliving_silicone_mini_utensil_4pcs",
+   "footer": "MADE IN KOREA  ·  MINI UTENSIL SET",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "MINI SILICONE UTENSIL SET · 4 PCS",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "MINI 4 PCS · 3,330 REVIEWS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "4 PCS · MINI SIZE · KOREAN MINI SILICONE UTENSIL SE…",
+     "headline": "Four compact Korean silicone tools for small pots, lunch boxes and camping.",
+     "sub": "PARKLIVING's Korean-made mini set brings four short-handled silicone tools — serving spoon, ladle, turner and spatula — to small kitchens. They fit small pots, ramen, baby food and lunch-box cooking, and pack easily for camping. The soft silicone edges protect non-stick pans. One set of 4 pieces per order. 3,330 Korean reviews at ★4.83.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · MINI 4 PIECES · PLATINUM SILICONE…",
+     "headline": "Four mini tools, one compact set.",
+     "sub": "Short silicone handles made for small pots, lunch boxes and camping.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN MINI SILICONE UTENSIL SET · 4 PCS · MINI SIZ…",
+     "headline": "See the mini set from every angle.",
+     "sub": "Real product photos of the 4-piece mini silicone set.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "ONE-PERSON · LUNCH · RAMEN · 4 PCS · MINI SIZE",
+     "headline": "Three easy steps with the mini tools.",
+     "sub": "One-person meals · lunch box · baby food · camping.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "4 PCS · MINI SIZE · MADE IN KOREA",
+     "headline": "Mini Utensil Set — the full spec.",
+     "sub": "Contents, size and care — check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 4 PCS · MINI SIZE",
+     "headline": "One mini set, small kitchens everywhere.",
+     "sub": "ONE-PERSON KITCHEN · LUNCH BOX · RAMEN & SOUP · BABY FOOD · CAMPING · SMALL PANS",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "PARKLIVING KOREAN SILICONE MINI UTENSIL SET · 4 PCS…",
+    "headline": "Four compact Korean silicone tools for small pots, lunch boxes and camping.",
+    "sub": "PARKLIVING's Korean-made mini set brings four short-handled silicone tools — serving spoon, ladle, turner and spatula — to small kitchens. They fit small pots, ramen, baby food and lunch-box cooking, and pack easily for camping. The soft silicone edges protect non-stick pans. One set of 4 pieces per order. 3,330 Korean reviews at ★4.83.",
+    "chips": [
+     "MADE IN KOREA",
+     "4 pcs · mini si…",
+     "MINI 4 PCS",
+     "SOFT SILICONE",
+     "3,330 REVIEWS"
+    ],
+    "uses": [
+     "ONE-PERSON KITCHEN",
+     "LUNCH BOX",
+     "RAMEN & SOUP",
+     "BABY FOOD",
+     "CAMPING",
+     "SMALL PANS"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  PARKLIVING KOREAN SILICONE MINI UTENSIL SET  ·  4 PCS · MINI SIZE",
+    "big": "Mini silicone utensil set (4 pcs)",
+    "big_sub": "Serving spoon · ladle · turner · spatula · short handles · made in Korea",
+    "rows": [
+     [
+      "Made in Korea",
+      "Produced in Korea by PARKLIVING from soft silicone."
+     ],
+     [
+      "4 mini tools",
+      "Serving spoon, ladle, turner and spatula in one compact set."
+     ],
+     [
+      "Small-pot size",
+      "Short handles fit one-person pots, lunch boxes and camping cookware."
+     ],
+     [
+      "Soft pan-safe edge",
+      "Silicone edges do not scratch non-stick pans or lunch-box coatings."
+     ],
+     [
+      "3,330 Korean reviews",
+      "★4.83 from 3,330 buyers on the Korean listing."
+     ]
+    ],
+    "what": "PARKLIVING's Korean-made mini set brings four short-handled silicone tools — serving spoon, ladle, turner and spatula — to small kitchens. They fit small pots, ramen, baby food and lunch-box cooking, and pack easily for camping. The soft silicone edges protect non-stick pans. One set of 4 pieces per order. 3,330 Korean reviews at ★4.83. Produced in Korea by PARKLIVING from soft silicone.",
+    "what_line2": "4 × PARKLIVING mini silicone utensils: serving spoon · ladle · turner · spatula",
+    "quote": "“PARKLIVING Korean silicone mini utensil set — 4 short-handled pieces, made in Korea.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Great for one-person kitchens — use the ladle for ramen, the turner for eggs and the spoon for rice."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  PARKLIVING KOREAN SILICONE MINI UTENSIL SET",
+    "numbers": [
+     [
+      "4 pcs",
+      "in the set"
+     ],
+     [
+      "3,330",
+      "Korean reviews"
+     ],
+     [
+      "4.83★",
+      "average rating"
+     ],
+     [
+      "Mini",
+      "short-handled"
+     ]
+    ],
+    "numbers_note": "Review count and rating from the Korean listing (2026-12-31). Contents from the product name and listing.",
+    "reasons": [
+     [
+      "01",
+      "Made in Korea",
+      "Produced in Korea by PARKLIVING from soft silicone."
+     ],
+     [
+      "02",
+      "4 mini tools",
+      "Serving spoon, ladle, turner and spatula in one compact set."
+     ],
+     [
+      "03",
+      "Small-pot size",
+      "Short handles fit one-person pots, lunch boxes and camping cookware."
+     ],
+     [
+      "04",
+      "Soft pan-safe edge",
+      "Silicone edges do not scratch non-stick pans or lunch-box coatings."
+     ],
+     [
+      "05",
+      "3,330 Korean reviews",
+      "★4.83 from 3,330 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "PARKLIVING Silicone Mini Utensil Set"
+     ],
+     [
+      "Contents",
+      "Serving spoon · ladle · turner · spatula"
+     ],
+     [
+      "Size",
+      "Mini (short handles)"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  PARKLIVING KOREAN SILICONE MINI UTENSIL SET  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "SERVING SPOON",
+      "mini"
+     ],
+     [
+      "02",
+      "02",
+      "LADLE",
+      "mini"
+     ],
+     [
+      "03",
+      "03",
+      "TURNER & SPATULA",
+      "mini"
+     ],
+     [
+      "04",
+      "04",
+      "MADE IN KOREA",
+      "PARKLIVING"
+     ]
+    ],
+    "also": "PARKLIVING Silicone Mini Utensil Set · 4 pcs · mini size · made in Korea.",
+    "note": "One set of 4 mini pieces per order. Keep away from open flame."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  PARKLIVING KOREAN SILICONE MINI UTENSIL SET  ·  CLOSE-UP",
+    "stats": [
+     [
+      "4 pcs",
+      "in the set"
+     ],
+     [
+      "3,330",
+      "Korean reviews"
+     ],
+     [
+      "4.83★",
+      "average rating"
+     ]
+    ],
+    "stats_note": "Review count and rating from the Korean listing (2026-12-31). Contents from the product name and listing.",
+    "where": "Small pot, lunch box, ramen pot and camping cookware.",
+    "where_line2": "Short handles fit a drawer or lunch bag — easy to pack for trips."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  PARKLIVING KOREAN SILICONE MINI UTENSIL SET  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Pick a tool",
+      "Ladle for ramen and soup, turner for eggs, spoon and spatula for serving."
+     ],
+     [
+      "STEP 2",
+      "Cook gently",
+      "Stir and flip with the soft edge to protect small non-stick pans."
+     ],
+     [
+      "STEP 3",
+      "Rinse & dry",
+      "Rinse under warm water, dry and store in a drawer or hang by the hole."
+     ]
+    ],
+    "tips": [
+     "Keep away from open flame.",
+     "Rinse right after cooking — sauces wipe off easily.",
+     "A gentle sponge is plenty; avoid sharp knives."
+    ],
+    "when": "One-person meals · lunch-box prep · baby food · camping.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  PARKLIVING KOREAN SILICONE MINI UTENSIL SET  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "PARKLIVING Silicone Mini Utensil Set"
+     ],
+     [
+      "Contents",
+      "Serving spoon · ladle · turner · spatula"
+     ],
+     [
+      "Size",
+      "Mini (short handles)"
+     ],
+     [
+      "Material",
+      "Silicone"
+     ],
+     [
+      "Care",
+      "Warm water rinse, air-dry"
+     ],
+     [
+      "Use",
+      "Small pots, lunch box, camping"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Wash with warm water and mild dish soap before first use.",
+    "storage": "Dry and store in a drawer or hang by the handle hole; keep away from open flame.",
+    "get": "4 × PARKLIVING mini silicone utensils: serving spoon, ladle, turner, spatula.",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "ONE-PERSON KITCHEN",
+     "LUNCH BOX",
+     "RAMEN & SOUP",
+     "BABY FOOD",
+     "CAMPING",
+     "SMALL PANS"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · ONE-PERSON KITCHEN",
+      "title": "One-person kitchen",
+      "body": "Cook ramen and eggs with tools that fit a small pot.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · LUNCH BOX",
+      "title": "Lunch box",
+      "body": "Pack the mini tools in a lunch bag for work or school.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · RAMEN & SOUP",
+      "title": "Camping",
+      "body": "Light and compact — take the set on a camping trip.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · MINI 4 PC UTENSIL SET — UP CLOSE",
+    "details": [
+     {
+      "head": "SHORT HANDLES",
+      "body": "Made for small pots, lunch boxes and one-person kitchens."
+     },
+     {
+      "head": "SOFT EDGES",
+      "body": "Silicone edges do not scratch small non-stick pans."
+     },
+     {
+      "head": "PACKABLE",
+      "body": "Light and compact — fits a lunch bag or camping box."
+     }
+    ],
+    "note": "One set of 4 mini pieces per order. Keep away from open flame."
+   },
+   "p09": {
+    "faq": [
+     [
+      "What is included?",
+      "4 pieces: serving spoon, ladle, turner and spatula."
+     ],
+     [
+      "What is it made of?",
+      "Silicone, made in Korea by PARKLIVING."
+     ],
+     [
+      "Are these full size?",
+      "No — they are mini tools for small pots, lunch boxes and camping."
+     ],
+     [
+      "How many sets come?",
+      "One set of 4 pieces per order."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · PARKLIVING KOREAN SILICONE MINI UTENSIL SET",
+    "why_now": [
+     "Made in Korea by PARKLIVING",
+     "4 mini tools in one set",
+     "Soft, pan-safe silicone",
+     "3,330 Korean reviews · ★4.83"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "PARKLIVING",
+    "title": "PARKLIVING Korean Silicone Mini Utensil Set 4pcs | Small Kitchen Tools Spoon Ladle Turner | Made in Korea",
+    "desc_parts": {
+     "hook": "MINI SILICONE UTENSIL SET — 4 SHORT TOOLS FOR SMALL POTS, MADE IN KOREA, 3,330 KOREAN REVIEWS.",
+     "range": "ONE-PERSON KITCHEN · LUNCH BOX · RAMEN & SOUP · BABY FOOD — ONE MINI 4 PC UTENSIL SET, MANY WAYS TO USE IT.",
+     "lead": "PARKLIVING's Korean-made mini silicone set includes four short-handled tools: a serving spoon, a ladle, a turner and a spatula. They fit small pots, lunch boxes and camping cookware, and the soft silicone edges protect non-stick coatings. One set of 4 pieces per order. 3,330 Korean reviews at ★4.83.",
+     "benefits": [
+      [
+       "Made in Korea",
+       "Produced in Korea by PARKLIVING from soft silicone."
+      ],
+      [
+       "4 mini tools",
+       "Serving spoon, ladle, turner and spatula in one compact set."
+      ],
+      [
+       "Small-pot size",
+       "Short handles fit one-person pots, lunch boxes and camping cookware."
+      ],
+      [
+       "Soft pan-safe edge",
+       "Silicone edges do not scratch non-stick pans or lunch-box coatings."
+      ],
+      [
+       "3,330 Korean reviews",
+       "★4.83 from 3,330 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "One-person kitchen",
+      "Lunch box",
+      "Ramen & soup",
+      "Baby food",
+      "Camping",
+      "Small pans"
+     ],
+     "also_uses": "PARKLIVING Silicone Mini Utensil Set · 4 pcs · mini size · made in Korea.",
+     "getting": "4 × PARKLIVING mini silicone utensils: serving spoon, ladle, turner, spatula.",
+     "how_to_use": [
+      [
+       "Pick a tool",
+       "Ladle for ramen and soup, turner for eggs, spoon and spatula for serving."
+      ],
+      [
+       "Cook gently",
+       "Stir and flip with the soft edge to protect small non-stick pans."
+      ],
+      [
+       "Rinse & dry",
+       "Rinse under warm water, dry and store in a drawer or hang by the hole."
+      ]
+     ],
+     "when": [
+      "One-person meals · lunch-box prep · baby food · camping.",
+      "Small pot, lunch box, ramen pot and camping cookware."
+     ],
+     "specs": "4 × PARKLIVING mini silicone utensils: serving spoon · ladle · turner · spatula",
+     "care": "Wash with warm water and mild dish soap before first use. Dry and store in a drawer or hang by the handle hole; keep away from open flame.",
+     "keywords": [
+      "mini utensil set",
+      "silicone mini utensils",
+      "korean kitchen tools",
+      "small cooking utensils",
+      "camping utensil set",
+      "parkliving",
+      "silicone spoon ladle",
+      "lunch box utensils",
+      "one person kitchen",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.3,
+    "dims_cm": {
+     "w": 26,
+     "l": 11,
+     "h": 5
+    },
+    "package_size_cm": {
+     "length": 11,
+     "width": 26,
+     "height": 5,
+     "note": "ESTIMATE for one 4-piece mini silicone utensil set in a small box — measure before shipping."
+    },
+    "target_sgd": 39.9,
+    "target_myr": 123.9,
+    "target_vnd": 832000,
+    "target_php": 1929,
+    "target_brl": 189.9,
+    "target_mxn": 689,
+    "krw_price": 42015,
+    "krw_price_formula": "SG S$39.9 × 1053 = 42015원 (reference; list price per market below)",
+    "prices": {
+     "SG": 39.9,
+     "PH": 1929,
+     "MY": 123.9,
+     "VN": 832000,
+     "BR": 189.9,
+     "MX": 689
+    },
+    "net_krw": {
+     "SG": 5816,
+     "PH": 5321,
+     "MY": 5414,
+     "VN": 5151,
+     "BR": 5673,
+     "MX": 6531
+    },
+    "net_krw_std": {
+     "SG": 5816,
+     "PH": 5321,
+     "MY": 5414,
+     "VN": 5151,
+     "BR": 5673,
+     "MX": 6531
+    },
+    "margin_pct": {
+     "SG": 13.8,
+     "PH": 13.3,
+     "MY": 12.8,
+     "VN": 11.9,
+     "BR": 11.5,
+     "MX": 12.4
+    },
+    "margin_pct_std": {
+     "SG": 13.8,
+     "PH": 13.3,
+     "MY": 12.8,
+     "VN": 11.9,
+     "BR": 11.5,
+     "MX": 12.4
+    },
+    "tier": "main",
+    "bait_discount": {},
+    "bait_discount_pct": {},
+    "bait_scheme": {},
+    "addon_sub_price": {
+     "SG": 37.9,
+     "PH": 1829,
+     "MY": 116.9,
+     "VN": 790000,
+     "BR": 179.9,
+     "MX": 649
+    },
+    "net_krw_std_after_addon5": {
+     "SG": 4139,
+     "PH": 3537,
+     "MY": 3561,
+     "VN": 3513,
+     "BR": 3526,
+     "MX": 4012
+    },
+    "cogs_krw": 24400,
+    "billed_g": 300,
+    "vol_g": 238,
+    "category": "Home & Living > Kitchenware > Spatulas & Cooking Tweezers",
+    "category_id": 101226,
+    "parent_sku": "EBT-B90-07-KR-PRK-MINI4",
+    "specs": {
+     "product": "PARKLIVING Silicone Mini Utensil Set",
+     "contents": "Serving spoon · ladle · turner · spatula",
+     "size": "Mini (short handles)",
+     "material": "Silicone",
+     "care": "Warm water rinse, air-dry",
+     "use": "Small pots, lunch box, camping",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "mini utensil set",
+     "silicone mini utensils",
+     "korean kitchen tools",
+     "small cooking utensils",
+     "camping utensil set",
+     "parkliving",
+     "silicone spoon ladle",
+     "lunch box utensils",
+     "one person kitchen",
+     "made in korea"
+    ],
+    "sourcing_note": "박리빙 국산 실리콘 조리도구 세트 요리스푼 국자 키친툴 미니 4종 세트 · 24,400원 · 리뷰 3,330 · ★4.83 (2026-12-31)",
+    "notes": "박리빙 국산 실리콘 미니 조리도구 4종 세트 · 실리콘 · 제조국 대한민국 · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+    "local_price_evidence": "Naver listing 24,400원 3,330 reviews ★4.83; 박리빙 brand listings confirm 국산/국내산. Comparable Korean mini sets (유일홈 23,800, 달스네가게 27,300) confirm the price band.",
+    "bestseller_rank": "박리빙 국산 실리콘 조리도구 세트 미니 4종 · 24,400원 · 리뷰 3,330 · ★4.83 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "MINI 4 PCS · 3,330 REVIEWS"
+   }
+  },
+  {
+   "folder": "08_objetnuvo_swan_nonslip_hanger_10pcs",
+   "slug": "objetnuvo_swan_nonslip_hanger_10pcs",
+   "brand": "OBJET NUVO",
+   "mode": "living",
+   "palette": [
+    [
+     236,
+     232,
+     226
+    ],
+    [
+     96,
+     82,
+     70
+    ],
+    [
+     251,
+     250,
+     248
+    ],
+    [
+     222,
+     214,
+     204
+    ]
+   ],
+   "assets_dir": "/workspace/work/b90_build/assets_08_objetnuvo_swan_nonslip_hanger_10pcs",
+   "footer": "MADE IN KOREA  ·  SWAN HANGER",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "NON-SLIP SWAN HANGER · 10 PCS · MADE IN KOREA",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "NON-SLIP · MADE IN KOREA",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "10 PCS · 41.9 × 19 CM · KOREAN NON-SLIP CLOTHES HAN…",
+     "headline": "Swan-curved hangers that keep knit shoulders smooth.",
+     "sub": "OBJET NUVO Swan Hangers are made in Korea from PP with soft elastomer grip pads. The rounded swan shoulder line stops shoulder bumps on knits and shirts, and the non-slip pads keep silk, knitwear and camisoles in place. Each hanger is 41.9 × 19 cm with trouser bar, tie hook and strap notches. 10 pieces per order. 584 Korean reviews at ★4.84.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · SHOULDER-BUMP FREE · NON-SLIP · 1…",
+     "headline": "A swan curve that saves knit shoulders.",
+     "sub": "Rounded PP shoulders with soft elastomer pads so clothes stay put.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN NON-SLIP CLOTHES HANGER · 10 PCS · 41.9 × 19…",
+     "headline": "See the hangers in a real wardrobe.",
+     "sub": "Real photos of the Korean swan hanger — shoulders, pads and storage.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "KNITWEAR · SHIRTS · SILK · 10 PCS · 41.9 × 19 CM",
+     "headline": "Three steps for a neater wardrobe.",
+     "sub": "Slide on · use the bar · line up the same hangers.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "10 PCS · 41.9 × 19 CM · MADE IN KOREA",
+     "headline": "Swan Hanger — the full spec.",
+     "sub": "Size, material and quantity — check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 10 PCS · 41.9 × 19 CM",
+     "headline": "One hanger for the whole wardrobe.",
+     "sub": "KNITWEAR · SHIRTS & BLOUSES · SILK & CAMISOLE · COAT WARDROBE · TROUSERS · CLOSET ORGANISING",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "OBJET NUVO KOREAN NON-SLIP SWAN HANGERS · 10 PCS ·…",
+    "headline": "Swan-curved hangers that keep knit shoulders smooth.",
+    "sub": "OBJET NUVO Swan Hangers are made in Korea from PP with soft elastomer grip pads. The rounded swan shoulder line stops shoulder bumps on knits and shirts, and the non-slip pads keep silk, knitwear and camisoles in place. Each hanger is 41.9 × 19 cm with trouser bar, tie hook and strap notches. 10 pieces per order. 584 Korean reviews at ★4.84.",
+    "chips": [
+     "MADE IN KOREA",
+     "10 pcs · 41.9 ×…",
+     "SHOULDER-SAFE",
+     "NON-SLIP PAD",
+     "10 PCS"
+    ],
+    "uses": [
+     "KNITWEAR",
+     "SHIRTS & BLOUSES",
+     "SILK & CAMISOLE",
+     "COAT WARDROBE",
+     "TROUSERS",
+     "CLOSET ORGANISING"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  OBJET NUVO KOREAN NON-SLIP SWAN HANGERS  ·  10 PCS · 41.9 × 19 CM",
+    "big": "Non-slip swan hanger",
+    "big_sub": "Shoulder-safe · non-slip · 10 pcs · made in Korea",
+    "rows": [
+     [
+      "Made in Korea",
+      "Produced in Korea by OBJET NUVO from Korean-made PP."
+     ],
+     [
+      "Shoulder-bump free",
+      "The swan curve is rounded high and wide so knits keep a smooth shoulder l…"
+     ],
+     [
+      "Non-slip elastomer pad",
+      "Soft elastomer pads grip silk, knit and camisoles instead of letting them…"
+     ],
+     [
+      "Trouser bar & hooks",
+      "A lower bar, tie hook and strap notches hold sets in one hanger."
+     ],
+     [
+      "584 Korean reviews",
+      "★4.84 from 584 buyers on the Korean listing."
+     ]
+    ],
+    "what": "OBJET NUVO Swan Hangers are made in Korea from PP with soft elastomer grip pads. The rounded swan shoulder line stops shoulder bumps on knits and shirts, and the non-slip pads keep silk, knitwear and camisoles in place. Each hanger is 41.9 × 19 cm with trouser bar, tie hook and strap notches. 10 pieces per order. 584 Korean reviews at ★4.84. Produced in Korea by OBJET NUVO from Korean-made PP.",
+    "what_line2": "10 × OBJET NUVO swan non-slip hangers · 41.9 × 19 cm · PP + elastomer pad · made in Korea",
+    "quote": "“OBJET NUVO Korean swan non-slip hanger — PP body, elastomer pad, shoulder-bump free, made in Korea.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Hang knits and shirts on the rounded shoulders — the curve takes the weight along the shoulder line instead of a sharp edge."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  OBJET NUVO KOREAN NON-SLIP SWAN HANGERS",
+    "numbers": [
+     [
+      "10 pcs",
+      "per order"
+     ],
+     [
+      "584",
+      "Korean reviews"
+     ],
+     [
+      "4.84★",
+      "average rating"
+     ],
+     [
+      "41.9 × 19 cm",
+      "each hanger"
+     ]
+    ],
+    "numbers_note": "Review count and rating from the Korean listing (2026-12-31). Size and material from the product listing.",
+    "reasons": [
+     [
+      "01",
+      "Made in Korea",
+      "Produced in Korea by OBJET NUVO from Korean-made PP."
+     ],
+     [
+      "02",
+      "Shoulder-bump free",
+      "The swan curve is rounded high and wide so knits keep a smooth shoulder line."
+     ],
+     [
+      "03",
+      "Non-slip elastomer pad",
+      "Soft elastomer pads grip silk, knit and camisoles instead of letting them slide."
+     ],
+     [
+      "04",
+      "Trouser bar & hooks",
+      "A lower bar, tie hook and strap notches hold sets in one hanger."
+     ],
+     [
+      "05",
+      "584 Korean reviews",
+      "★4.84 from 584 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "OBJET NUVO Non-Slip Swan Hanger"
+     ],
+     [
+      "Material",
+      "PP + elastomer pad"
+     ],
+     [
+      "Size",
+      "41.9 × 19 × 0.5 cm"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  OBJET NUVO KOREAN NON-SLIP SWAN HANGERS  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "SWAN SHOULDER",
+      "41.9 × 19 cm"
+     ],
+     [
+      "02",
+      "02",
+      "NON-SLIP PAD",
+      "elastomer"
+     ],
+     [
+      "03",
+      "03",
+      "TROUSER BAR & HOOK",
+      "set ready"
+     ],
+     [
+      "04",
+      "04",
+      "MADE IN KOREA",
+      "10 pcs"
+     ]
+    ],
+    "also": "OBJET NUVO Non-Slip Swan Hanger · 10 pcs · 41.9 × 19 cm · PP + elastomer · made in Korea.",
+    "note": "10 hangers per order. Colours from the range are picked at random. Wipe clean; do not overload."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  OBJET NUVO KOREAN NON-SLIP SWAN HANGERS  ·  CLOSE-UP",
+    "stats": [
+     [
+      "10 pcs",
+      "per order"
+     ],
+     [
+      "584",
+      "Korean reviews"
+     ],
+     [
+      "4.84★",
+      "average rating"
+     ]
+    ],
+    "stats_note": "Review count and rating from the Korean listing (2026-12-31). Size and material from the product listing.",
+    "where": "Wardrobe, closet rail, coat rack — for knits, shirts, silk and trousers.",
+    "where_line2": "Slim 5 mm body takes less rail space than wooden hangers."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  OBJET NUVO KOREAN NON-SLIP SWAN HANGERS  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Slide the garment on",
+      "Hang from the rounded shoulders so the knit rests on the curve."
+     ],
+     [
+      "STEP 2",
+      "Use the bar",
+      "Drape trousers or scarves over the lower bar."
+     ],
+     [
+      "STEP 3",
+      "Line up",
+      "Use the same hanger across your wardrobe so clothes hang at one height."
+     ]
+    ],
+    "tips": [
+     "Great for knits — the curve protects the shoulder line.",
+     "Wipe clean with a damp cloth.",
+     "Do not hang very heavy coats on one hook."
+    ],
+    "when": "Organising a wardrobe · protecting knit shoulders · hanging delicate fabrics.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  OBJET NUVO KOREAN NON-SLIP SWAN HANGERS  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "OBJET NUVO Non-Slip Swan Hanger"
+     ],
+     [
+      "Material",
+      "PP + elastomer pad"
+     ],
+     [
+      "Size",
+      "41.9 × 19 × 0.5 cm"
+     ],
+     [
+      "Quantity",
+      "10 pcs"
+     ],
+     [
+      "Feature",
+      "Non-slip · shoulder-bump free"
+     ],
+     [
+      "Care",
+      "Wipe clean"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Use dry clothes on the hangers; wipe clean if needed.",
+    "storage": "Keep on the rail or stack in a drawer — avoid placing heavy loads on one hanger.",
+    "get": "10 × OBJET NUVO non-slip swan hangers.",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "KNITWEAR",
+     "SHIRTS & BLOUSES",
+     "SILK & CAMISOLE",
+     "COAT WARDROBE",
+     "TROUSERS",
+     "CLOSET ORGANISING"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · KNITWEAR",
+      "title": "Knitwear drawer",
+      "body": "Hang sweaters on the swan shoulders so they keep their shape.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · SHIRTS & BLOUSES",
+      "title": "Shirt & blouse rail",
+      "body": "Non-slip pads hold silk and blouses in place.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · SILK & CAMISOLE",
+      "title": "Trousers & scarves",
+      "body": "Use the lower bar and tie hook to hang sets in one hanger.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · NON-SLIP SWAN HANGER 10 PCS — UP CLOSE",
+    "details": [
+     {
+      "head": "ROUNDED SWAN CURVE",
+      "body": "The shoulder line curves gently so knits stay smooth."
+     },
+     {
+      "head": "ELASTOMER GRIP",
+      "body": "Soft pads hold silk and knit without leaving marks."
+     },
+     {
+      "head": "SLIM PROFILE",
+      "body": "Slim PP body saves space in the wardrobe."
+     }
+    ],
+    "note": "10 hangers per order. Colours from the range are picked at random. Wipe clean; do not overload."
+   },
+   "p09": {
+    "faq": [
+     [
+      "How many hangers come?",
+      "10 pieces per order."
+     ],
+     [
+      "What size are they?",
+      "Each hanger is 41.9 × 19 cm with a 5 mm slim profile."
+     ],
+     [
+      "Will they mark knit shoulders?",
+      "The rounded swan shoulders are designed to avoid shoulder bumps."
+     ],
+     [
+      "What are they made of?",
+      "PP with soft elastomer grip pads, made in Korea."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · OBJET NUVO KOREAN NON-SLIP SWAN HANGERS",
+    "why_now": [
+     "Made in Korea, Korean PP",
+     "Shoulder-bump free swan curve",
+     "Non-slip elastomer pads",
+     "584 Korean reviews · ★4.84"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "OBJET NUVO",
+    "title": "OBJET NUVO Korean Non-Slip Swan Hangers 10pcs | Shoulder-Bump Free Clothes Hanger | Made in Korea",
+    "desc_parts": {
+     "hook": "NON-SLIP SWAN HANGERS — SHOULDER-BUMP FREE, MADE IN KOREA, 10 PCS, 584 KOREAN REVIEWS.",
+     "range": "KNITWEAR · SHIRTS & BLOUSES · SILK & CAMISOLE · COAT WARDROBE — ONE NON-SLIP SWAN HANGER 10 PCS, MANY WAYS TO USE IT.",
+     "lead": "OBJET NUVO Swan Hangers are Korean-made from PP with soft elastomer grip pads. The rounded swan shoulder line prevents shoulder bumps on knits and shirts while the pad keeps clothes from sliding off. Each hanger is 41.9 × 19 cm with a trouser bar, tie hook and strap notches. 10 pieces per order. 584 Korean reviews at ★4.84.",
+     "benefits": [
+      [
+       "Made in Korea",
+       "Produced in Korea by OBJET NUVO from Korean-made PP."
+      ],
+      [
+       "Shoulder-bump free",
+       "The swan curve is rounded high and wide so knits keep a smooth shoulder line."
+      ],
+      [
+       "Non-slip elastomer pad",
+       "Soft elastomer pads grip silk, knit and camisoles instead of letting them slide."
+      ],
+      [
+       "Trouser bar & hooks",
+       "A lower bar, tie hook and strap notches hold sets in one hanger."
+      ],
+      [
+       "584 Korean reviews",
+       "★4.84 from 584 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Knitwear",
+      "Shirts & blouses",
+      "Silk & camisole",
+      "Coat wardrobe",
+      "Trousers",
+      "Closet organising"
+     ],
+     "also_uses": "OBJET NUVO Non-Slip Swan Hanger · 10 pcs · 41.9 × 19 cm · PP + elastomer · made in Korea.",
+     "getting": "10 × OBJET NUVO non-slip swan hangers.",
+     "how_to_use": [
+      [
+       "Slide the garment on",
+       "Hang from the rounded shoulders so the knit rests on the curve."
+      ],
+      [
+       "Use the bar",
+       "Drape trousers or scarves over the lower bar."
+      ],
+      [
+       "Line up",
+       "Use the same hanger across your wardrobe so clothes hang at one height."
+      ]
+     ],
+     "when": [
+      "Organising a wardrobe · protecting knit shoulders · hanging delicate fabrics.",
+      "Wardrobe, closet rail, coat rack — for knits, shirts, silk and trousers."
+     ],
+     "specs": "10 × OBJET NUVO swan non-slip hangers · 41.9 × 19 cm · PP + elastomer pad · made in Korea",
+     "care": "Use dry clothes on the hangers; wipe clean if needed. Keep on the rail or stack in a drawer — avoid placing heavy loads on one hanger.",
+     "keywords": [
+      "nonslip hanger",
+      "swan hanger",
+      "shoulder bump free hanger",
+      "korean hanger",
+      "knit hanger",
+      "clothes hanger",
+      "wardrobe organizer",
+      "objet nuvo",
+      "slim hanger",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.5,
+    "dims_cm": {
+     "w": 43,
+     "l": 20,
+     "h": 4
+    },
+    "package_size_cm": {
+     "length": 20,
+     "width": 43,
+     "height": 4,
+     "note": "ESTIMATE for 10 slim PP hangers stacked in a box — measure before shipping."
+    },
+    "target_sgd": 31.9,
+    "target_myr": 94.9,
+    "target_vnd": 627000,
+    "target_php": 1479,
+    "target_brl": 194.9,
+    "target_mxn": 639,
+    "krw_price": 33591,
+    "krw_price_formula": "SG S$31.9 × 1053 = 33591원 (reference; list price per market below)",
+    "prices": {
+     "SG": 31.9,
+     "PH": 1479,
+     "MY": 94.9,
+     "VN": 627000,
+     "BR": 194.9,
+     "MX": 639
+    },
+    "net_krw": {
+     "SG": 5948,
+     "PH": 4937,
+     "MY": 4874,
+     "VN": 4754,
+     "BR": 5765,
+     "MX": 6181
+    },
+    "net_krw_std": {
+     "SG": 5948,
+     "PH": 4937,
+     "MY": 4874,
+     "VN": 4754,
+     "BR": 5765,
+     "MX": 6181
+    },
+    "margin_pct": {
+     "SG": 17.7,
+     "PH": 16.0,
+     "MY": 15.1,
+     "VN": 14.6,
+     "BR": 11.4,
+     "MX": 12.7
+    },
+    "margin_pct_std": {
+     "SG": 17.7,
+     "PH": 16.0,
+     "MY": 15.1,
+     "VN": 14.6,
+     "BR": 11.4,
+     "MX": 12.7
+    },
+    "tier": "main",
+    "bait_discount": {},
+    "bait_discount_pct": {},
+    "bait_scheme": {},
+    "addon_sub_price": {
+     "SG": 29.9,
+     "PH": 1399,
+     "MY": 89.9,
+     "VN": 595000,
+     "BR": 184.9,
+     "MX": 599
+    },
+    "net_krw_std_after_addon5": {
+     "SG": 4270,
+     "PH": 3604,
+     "MY": 3550,
+     "VN": 3506,
+     "BR": 3619,
+     "MX": 3662
+    },
+    "cogs_krw": 15200,
+    "billed_g": 580,
+    "vol_g": 573,
+    "category": "Home & Living > Home Organizers > Hangers & Pegs",
+    "category_id": 101253,
+    "parent_sku": "EBT-B90-08-KR-OBJ-HANG10",
+    "specs": {
+     "product": "OBJET NUVO Non-Slip Swan Hanger",
+     "material": "PP + elastomer pad",
+     "size": "41.9 × 19 × 0.5 cm",
+     "quantity": "10 pcs",
+     "feature": "Non-slip · shoulder-bump free",
+     "care": "Wipe clean",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "nonslip hanger",
+     "swan hanger",
+     "shoulder bump free hanger",
+     "korean hanger",
+     "knit hanger",
+     "clothes hanger",
+     "wardrobe organizer",
+     "objet nuvo",
+     "slim hanger",
+     "made in korea"
+    ],
+    "sourcing_note": "오브제누보 논슬립 옷걸이 10개 어깨뿔방지 국산 스완옷걸이 · 15,200원 · 리뷰 243 · ★4.84 (20개 29,900원 리뷰 584 · ★4.84) (2026-12-31)",
+    "notes": "오브제누보(OBJET NUVO) 논슬립 스완 옷걸이 10개 · PP+엘라스토머 · 41.9×19×0.5cm · 제조국 국산 · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+    "local_price_evidence": "Naver listings: 10개 15,200원 ★4.84 (243 reviews), 20개 29,900원 ★4.84 (584 reviews); product info 제조국 국산, PP+elastomer, 419×190×5 mm. Coupang 20개 33,300원. Local: hanger multipacks are cheap Chinese products; Korean non-slip swan hanger is a premium niche.",
+    "bestseller_rank": "오브제누보 논슬립 어깨뿔방지 스완 옷걸이 10개 · 15,200원 · 리뷰 243 · ★4.84 / 20개 29,900원 리뷰 584 · ★4.84 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "NON-SLIP · MADE IN KOREA"
+   }
+  }
+ ]
+}

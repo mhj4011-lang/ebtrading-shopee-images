@@ -1,0 +1,228 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "BASTELLER",
+  "title": "BASTELLER Korean 2-Tier Stainless Towel Shelf 54cm | No-Drill Bathroom Rack | Silver | Made in Korea",
+  "desc_parts": {
+    "hook": "2-TIER STAINLESS TOWEL SHELF — NO-DRILL BATHROOM RACK, MADE IN KOREA, 1,631 KOREAN REVIEWS.",
+    "range": "BATHROOM WALL · TOWEL SHELF · SHOWER ROOM · VANITY WALL — ONE 2-TIER TOWEL SHELF, MANY WAYS TO USE IT.",
+    "lead": "BASTELLER 2-Tier Towel Shelf is made in Korea from stainless steel in a silver finish. The upper slatted shelf keeps folded towels or bottles off the counter, and the lower bar hangs a bath towel to dry. Mount it with the included adhesive kit without drilling, or with screws. One shelf per order. 1,631 Korean reviews at ★4.73.",
+    "benefits": [
+      [
+        "Made in Korea",
+        "Produced in Korea by BASTELLER from stainless steel."
+      ],
+      [
+        "2 tiers in one rack",
+        "A slatted top shelf for folded towels or bottles and a lower bar for a bath towel."
+      ],
+      [
+        "No-drill adhesive mount",
+        "Stick it on with the included adhesive kit — no drilling, no wall damage."
+      ],
+      [
+        "Stainless steel",
+        "Rust-resistant steel made for humid bathroom air."
+      ],
+      [
+        "1,631 Korean reviews",
+        "★4.73 from 1,631 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Bathroom wall",
+      "Towel shelf",
+      "Shower room",
+      "Vanity wall",
+      "Kitchen wall",
+      "Laundry room"
+    ],
+    "also_uses": "BASTELLER 2-Tier Stainless Towel Shelf · 54 cm · 1 pc · stainless steel · made in Korea.",
+    "getting": "1 × BASTELLER 2-tier stainless towel shelf · adhesive kit.",
+    "how_to_use": [
+      [
+        "Clean & dry",
+        "Wipe the wall clean and dry it completely before mounting."
+      ],
+      [
+        "Apply the adhesive",
+        "Fix the adhesive pads on the brackets and press the rack onto the wall."
+      ],
+      [
+        "Wait, then load",
+        "Wait for the adhesive to set before hanging towels or bottles."
+      ]
+    ],
+    "when": [
+      "When towels pile on the counter · small bathrooms · shower room · vanity wall.",
+      "Bathroom wall above the towel area — also works in a laundry or kitchen corner."
+    ],
+    "specs": "1 × BASTELLER 2-tier stainless towel shelf (54 cm) · adhesive kit · made in Korea",
+    "care": "Clean and dry the wall before applying the adhesive mount. Wipe with a soft dry cloth; use mild soap when needed.",
+    "keywords": [
+      "towel shelf",
+      "towel rack",
+      "bathroom shelf",
+      "stainless towel rack",
+      "no drill towel rack",
+      "2 tier towel rack",
+      "korean bathroom",
+      "basteller",
+      "bathroom organizer",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.6,
+  "dims_cm": {
+    "w": 55,
+    "l": 16,
+    "h": 5
+  },
+  "package_size_cm": {
+    "length": 16,
+    "width": 55,
+    "height": 5,
+    "note": "ESTIMATE for one 54 cm stainless 2-tier shelf in a flat box — measure before shipping."
+  },
+  "target_sgd": 34.9,
+  "target_myr": 107.9,
+  "target_vnd": 701000,
+  "target_php": 1679,
+  "target_brl": 231.9,
+  "target_mxn": 729,
+  "krw_price": 36750,
+  "krw_price_formula": "SG S$34.9 × 1053 = 36750원 (reference; list price per market below)",
+  "prices": {
+    "SG": 34.9,
+    "PH": 1679,
+    "MY": 107.9,
+    "VN": 701000,
+    "BR": 231.9,
+    "MX": 729
+  },
+  "net_krw": {
+    "SG": 5316,
+    "PH": 5141,
+    "MY": 5337,
+    "VN": 4925,
+    "BR": 6090,
+    "MX": 6392
+  },
+  "net_krw_std": {
+    "SG": 5316,
+    "PH": 5141,
+    "MY": 5337,
+    "VN": 4925,
+    "BR": 6090,
+    "MX": 6392
+  },
+  "margin_pct": {
+    "SG": 14.5,
+    "PH": 14.7,
+    "MY": 14.5,
+    "VN": 13.5,
+    "BR": 10.1,
+    "MX": 11.5
+  },
+  "margin_pct_std": {
+    "SG": 14.5,
+    "PH": 14.7,
+    "MY": 14.5,
+    "VN": 13.5,
+    "BR": 10.1,
+    "MX": 11.5
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 32.9,
+    "PH": 1589,
+    "MY": 101.9,
+    "VN": 665000,
+    "BR": 219.9,
+    "MX": 689
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 3639,
+    "PH": 3640,
+    "MY": 3749,
+    "VN": 3521,
+    "BR": 3514,
+    "MX": 3873
+  },
+  "cogs_krw": 17000,
+  "billed_g": 740,
+  "vol_g": 733,
+  "category": "Home & Living > Bathrooms > Bathroom Racks & Cabinets",
+  "category_id": "101134",
+  "parent_sku": "EBT-B90-06-KR-BST-SHELF2",
+  "specs": {
+    "product": "BASTELLER 2-Tier Stainless Towel Shelf",
+    "material": "Stainless steel",
+    "width": "54 cm",
+    "tiers": "Slatted shelf + towel bar",
+    "mount": "Adhesive (no-drill) or screws",
+    "finish": "Silver",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "towel shelf",
+    "towel rack",
+    "bathroom shelf",
+    "stainless towel rack",
+    "no drill towel rack",
+    "2 tier towel rack",
+    "korean bathroom",
+    "basteller",
+    "bathroom organizer",
+    "made in korea"
+  ],
+  "sourcing_note": "바스텔러 국산 무타공 욕실 스텐 2단 수건 선반 실버 · 17,000원 · 리뷰 1,631 · ★4.73 (2026-12-31)",
+  "notes": "바스텔러 국산 무타공 욕실 스텐 2단 수건 선반 54cm 실버 · 스테인리스 · 제조국 대한민국 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+  "local_price_evidence": "Naver listing 17,000원 1,631 reviews ★4.73; auction brand store lists 국산 2단 수건걸이 선반 16,000원; Coupang 변형 54cm 확인. Local SEA/BR/MX: 2-tier stainless racks are mostly Chinese-made (Lazada PH ~₱300–600; Shopee BR R$44–69; MX $397–485) — Korean-made at a premium is the differentiator.",
+  "bestseller_rank": "바스텔러 국산 무타공 욕실 스텐 2단 수건 선반 실버 · 17,000원 · 리뷰 1,631 · ★4.73 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "STAINLESS · 2 TIERS · NO-DRILL",
+  "index": 6,
+  "folder": "06_basteller_2tier_towel_shelf",
+  "slug": "basteller_2tier_towel_shelf",
+  "mode": "bathroom",
+  "description": "2-TIER STAINLESS TOWEL SHELF — NO-DRILL BATHROOM RACK, MADE IN KOREA, 1,631 KOREAN REVIEWS.\nBATHROOM WALL · TOWEL SHELF · SHOWER ROOM · VANITY WALL — ONE 2-TIER TOWEL SHELF, MANY WAYS TO USE IT.\nBASTELLER 2-Tier Towel Shelf is made in Korea from stainless steel in a silver finish. The upper slatted shelf keeps folded towels or bottles off the counter, and the lower bar hangs a bath towel to dry. Mount it with the included adhesive kit without drilling, or with screws. One shelf per order. 1,631 Korean reviews at ★4.73.\n\nWHY YOU'LL LOVE IT\n· Made in Korea — Produced in Korea by BASTELLER from stainless steel.\n· 2 tiers in one rack — A slatted top shelf for folded towels or bottles and a lower bar for a bath towel.\n· No-drill adhesive mount — Stick it on with the included adhesive kit — no drilling, no wall damage.\n· Stainless steel — Rust-resistant steel made for humid bathroom air.\n· 1,631 Korean reviews — ★4.73 from 1,631 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Bathroom wall\n· Towel shelf\n· Shower room\n· Vanity wall\n· Kitchen wall\n· Laundry room\n\nBASTELLER 2-Tier Stainless Towel Shelf · 54 cm · 1 pc · stainless steel · made in Korea.\n\nWHAT YOU GET\n1 × BASTELLER 2-tier stainless towel shelf · adhesive kit.\n\nHOW TO USE\n1. Clean & dry — Wipe the wall clean and dry it completely before mounting.\n2. Apply the adhesive — Fix the adhesive pads on the brackets and press the rack onto the wall.\n3. Wait, then load — Wait for the adhesive to set before hanging towels or bottles.\n\nWHEN IT'S BEST\n· When towels pile on the counter · small bathrooms · shower room · vanity wall.\n· Bathroom wall above the towel area — also works in a laundry or kitchen corner.\n\nSIZE & SPECS\n1 × BASTELLER 2-tier stainless towel shelf (54 cm) · adhesive kit · made in Korea\n\nCARE & CAUTIONS\nClean and dry the wall before applying the adhesive mount. Wipe with a soft dry cloth; use mild soap when needed.\n\nKeywords: towel shelf, towel rack, bathroom shelf, stainless towel rack, no drill towel rack, 2 tier towel rack, korean bathroom, basteller, bathroom organizer, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & finish — 3 photos, stats, where to use it",
+    "06": "How to use — 3 steps, maintenance tips, where to use it (3 photos)",
+    "07": "Dimensions & care specs — table, before you install, care & maintenance, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825al-mxctd7lh79cj62",
+    "sg-11134201-825b2-mxctd7kcmgbd7e",
+    "sg-11134201-8259p-mxctd7mlbaqh25",
+    "sg-11134201-8257u-mxctd7fx8cus5e",
+    "sg-11134201-825ac-mxctd7m29tlj76",
+    "sg-11134201-8259k-mxctd8kk5f6g57",
+    "sg-11134201-8258x-mxctd8l35hr3ff",
+    "sg-11134201-825ac-mxctd8rgxlp3ed",
+    "sg-11134201-8258w-mxctd8sen6ro28"
+  ]
+}

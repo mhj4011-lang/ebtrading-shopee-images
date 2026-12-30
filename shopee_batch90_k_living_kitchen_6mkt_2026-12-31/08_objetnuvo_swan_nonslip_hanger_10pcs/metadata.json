@@ -1,0 +1,228 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "OBJET NUVO",
+  "title": "OBJET NUVO Korean Non-Slip Swan Hangers 10pcs | Shoulder-Bump Free Clothes Hanger | Made in Korea",
+  "desc_parts": {
+    "hook": "NON-SLIP SWAN HANGERS — SHOULDER-BUMP FREE, MADE IN KOREA, 10 PCS, 584 KOREAN REVIEWS.",
+    "range": "KNITWEAR · SHIRTS & BLOUSES · SILK & CAMISOLE · COAT WARDROBE — ONE NON-SLIP SWAN HANGER 10 PCS, MANY WAYS TO USE IT.",
+    "lead": "OBJET NUVO Swan Hangers are Korean-made from PP with soft elastomer grip pads. The rounded swan shoulder line prevents shoulder bumps on knits and shirts while the pad keeps clothes from sliding off. Each hanger is 41.9 × 19 cm with a trouser bar, tie hook and strap notches. 10 pieces per order. 584 Korean reviews at ★4.84.",
+    "benefits": [
+      [
+        "Made in Korea",
+        "Produced in Korea by OBJET NUVO from Korean-made PP."
+      ],
+      [
+        "Shoulder-bump free",
+        "The swan curve is rounded high and wide so knits keep a smooth shoulder line."
+      ],
+      [
+        "Non-slip elastomer pad",
+        "Soft elastomer pads grip silk, knit and camisoles instead of letting them slide."
+      ],
+      [
+        "Trouser bar & hooks",
+        "A lower bar, tie hook and strap notches hold sets in one hanger."
+      ],
+      [
+        "584 Korean reviews",
+        "★4.84 from 584 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Knitwear",
+      "Shirts & blouses",
+      "Silk & camisole",
+      "Coat wardrobe",
+      "Trousers",
+      "Closet organising"
+    ],
+    "also_uses": "OBJET NUVO Non-Slip Swan Hanger · 10 pcs · 41.9 × 19 cm · PP + elastomer · made in Korea.",
+    "getting": "10 × OBJET NUVO non-slip swan hangers.",
+    "how_to_use": [
+      [
+        "Slide the garment on",
+        "Hang from the rounded shoulders so the knit rests on the curve."
+      ],
+      [
+        "Use the bar",
+        "Drape trousers or scarves over the lower bar."
+      ],
+      [
+        "Line up",
+        "Use the same hanger across your wardrobe so clothes hang at one height."
+      ]
+    ],
+    "when": [
+      "Organising a wardrobe · protecting knit shoulders · hanging delicate fabrics.",
+      "Wardrobe, closet rail, coat rack — for knits, shirts, silk and trousers."
+    ],
+    "specs": "10 × OBJET NUVO swan non-slip hangers · 41.9 × 19 cm · PP + elastomer pad · made in Korea",
+    "care": "Use dry clothes on the hangers; wipe clean if needed. Keep on the rail or stack in a drawer — avoid placing heavy loads on one hanger.",
+    "keywords": [
+      "nonslip hanger",
+      "swan hanger",
+      "shoulder bump free hanger",
+      "korean hanger",
+      "knit hanger",
+      "clothes hanger",
+      "wardrobe organizer",
+      "objet nuvo",
+      "slim hanger",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.5,
+  "dims_cm": {
+    "w": 43,
+    "l": 20,
+    "h": 4
+  },
+  "package_size_cm": {
+    "length": 20,
+    "width": 43,
+    "height": 4,
+    "note": "ESTIMATE for 10 slim PP hangers stacked in a box — measure before shipping."
+  },
+  "target_sgd": 31.9,
+  "target_myr": 94.9,
+  "target_vnd": 627000,
+  "target_php": 1479,
+  "target_brl": 194.9,
+  "target_mxn": 639,
+  "krw_price": 33591,
+  "krw_price_formula": "SG S$31.9 × 1053 = 33591원 (reference; list price per market below)",
+  "prices": {
+    "SG": 31.9,
+    "PH": 1479,
+    "MY": 94.9,
+    "VN": 627000,
+    "BR": 194.9,
+    "MX": 639
+  },
+  "net_krw": {
+    "SG": 5948,
+    "PH": 4937,
+    "MY": 4874,
+    "VN": 4754,
+    "BR": 5765,
+    "MX": 6181
+  },
+  "net_krw_std": {
+    "SG": 5948,
+    "PH": 4937,
+    "MY": 4874,
+    "VN": 4754,
+    "BR": 5765,
+    "MX": 6181
+  },
+  "margin_pct": {
+    "SG": 17.7,
+    "PH": 16.0,
+    "MY": 15.1,
+    "VN": 14.6,
+    "BR": 11.4,
+    "MX": 12.7
+  },
+  "margin_pct_std": {
+    "SG": 17.7,
+    "PH": 16.0,
+    "MY": 15.1,
+    "VN": 14.6,
+    "BR": 11.4,
+    "MX": 12.7
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 29.9,
+    "PH": 1399,
+    "MY": 89.9,
+    "VN": 595000,
+    "BR": 184.9,
+    "MX": 599
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 4270,
+    "PH": 3604,
+    "MY": 3550,
+    "VN": 3506,
+    "BR": 3619,
+    "MX": 3662
+  },
+  "cogs_krw": 15200,
+  "billed_g": 580,
+  "vol_g": 573,
+  "category": "Home & Living > Home Organizers > Hangers & Pegs",
+  "category_id": "101253",
+  "parent_sku": "EBT-B90-08-KR-OBJ-HANG10",
+  "specs": {
+    "product": "OBJET NUVO Non-Slip Swan Hanger",
+    "material": "PP + elastomer pad",
+    "size": "41.9 × 19 × 0.5 cm",
+    "quantity": "10 pcs",
+    "feature": "Non-slip · shoulder-bump free",
+    "care": "Wipe clean",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "nonslip hanger",
+    "swan hanger",
+    "shoulder bump free hanger",
+    "korean hanger",
+    "knit hanger",
+    "clothes hanger",
+    "wardrobe organizer",
+    "objet nuvo",
+    "slim hanger",
+    "made in korea"
+  ],
+  "sourcing_note": "오브제누보 논슬립 옷걸이 10개 어깨뿔방지 국산 스완옷걸이 · 15,200원 · 리뷰 243 · ★4.84 (20개 29,900원 리뷰 584 · ★4.84) (2026-12-31)",
+  "notes": "오브제누보(OBJET NUVO) 논슬립 스완 옷걸이 10개 · PP+엘라스토머 · 41.9×19×0.5cm · 제조국 국산 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch90_k_living_kitchen_6mkt_2026-12-31",
+  "local_price_evidence": "Naver listings: 10개 15,200원 ★4.84 (243 reviews), 20개 29,900원 ★4.84 (584 reviews); product info 제조국 국산, PP+elastomer, 419×190×5 mm. Coupang 20개 33,300원. Local: hanger multipacks are cheap Chinese products; Korean non-slip swan hanger is a premium niche.",
+  "bestseller_rank": "오브제누보 논슬립 어깨뿔방지 스완 옷걸이 10개 · 15,200원 · 리뷰 243 · ★4.84 / 20개 29,900원 리뷰 584 · ★4.84 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "NON-SLIP · MADE IN KOREA",
+  "index": 8,
+  "folder": "08_objetnuvo_swan_nonslip_hanger_10pcs",
+  "slug": "objetnuvo_swan_nonslip_hanger_10pcs",
+  "mode": "living",
+  "description": "NON-SLIP SWAN HANGERS — SHOULDER-BUMP FREE, MADE IN KOREA, 10 PCS, 584 KOREAN REVIEWS.\nKNITWEAR · SHIRTS & BLOUSES · SILK & CAMISOLE · COAT WARDROBE — ONE NON-SLIP SWAN HANGER 10 PCS, MANY WAYS TO USE IT.\nOBJET NUVO Swan Hangers are Korean-made from PP with soft elastomer grip pads. The rounded swan shoulder line prevents shoulder bumps on knits and shirts while the pad keeps clothes from sliding off. Each hanger is 41.9 × 19 cm with a trouser bar, tie hook and strap notches. 10 pieces per order. 584 Korean reviews at ★4.84.\n\nWHY YOU'LL LOVE IT\n· Made in Korea — Produced in Korea by OBJET NUVO from Korean-made PP.\n· Shoulder-bump free — The swan curve is rounded high and wide so knits keep a smooth shoulder line.\n· Non-slip elastomer pad — Soft elastomer pads grip silk, knit and camisoles instead of letting them slide.\n· Trouser bar & hooks — A lower bar, tie hook and strap notches hold sets in one hanger.\n· 584 Korean reviews — ★4.84 from 584 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Knitwear\n· Shirts & blouses\n· Silk & camisole\n· Coat wardrobe\n· Trousers\n· Closet organising\n\nOBJET NUVO Non-Slip Swan Hanger · 10 pcs · 41.9 × 19 cm · PP + elastomer · made in Korea.\n\nWHAT YOU GET\n10 × OBJET NUVO non-slip swan hangers.\n\nHOW TO USE\n1. Slide the garment on — Hang from the rounded shoulders so the knit rests on the curve.\n2. Use the bar — Drape trousers or scarves over the lower bar.\n3. Line up — Use the same hanger across your wardrobe so clothes hang at one height.\n\nWHEN IT'S BEST\n· Organising a wardrobe · protecting knit shoulders · hanging delicate fabrics.\n· Wardrobe, closet rail, coat rack — for knits, shirts, silk and trousers.\n\nSIZE & SPECS\n10 × OBJET NUVO swan non-slip hangers · 41.9 × 19 cm · PP + elastomer pad · made in Korea\n\nCARE & CAUTIONS\nUse dry clothes on the hangers; wipe clean if needed. Keep on the rail or stack in a drawer — avoid placing heavy loads on one hanger.\n\nKeywords: nonslip hanger, swan hanger, shoulder bump free hanger, korean hanger, knit hanger, clothes hanger, wardrobe organizer, objet nuvo, slim hanger, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259y-mxctdc79npxf7c",
+    "sg-11134201-825bc-mxctdc36vbwk57",
+    "sg-11134201-8259c-mxctdc2va59565",
+    "sg-11134201-825a2-mxctdc39yas36f",
+    "sg-11134201-825bd-mxctdc2wj50f06",
+    "sg-11134201-825at-mxctdd4q1fryff",
+    "sg-11134201-8258p-mxctdd4ex3wkea",
+    "sg-11134201-82588-mxctdd6v99ndc7",
+    "sg-11134201-8258s-mxctdd4ej283b8"
+  ]
+}

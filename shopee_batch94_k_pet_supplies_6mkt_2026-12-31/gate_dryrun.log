@@ -1,0 +1,15 @@
+spec: publish_spec · downloads/shopee_batch94_k_pet_supplies_6mkt_2026-12-31/publish_spec.json  (batch shopee_batch94_k_pet_supplies_6mkt_2026-12-31)
+사전 하드 게이트 결과: PASS — FAIL 0 · WARN 0
+  [PASS] ① 가격/환율
+  [PASS] ② Add-on 마진
+  [PASS] ③ Add-on 역할
+  [PASS] ④ MOQ/금지품목
+  [PASS] ⑤ 이미지 가드
+[DRY-RUN] 게시 계획 (API 호출·큐 저장 없음)
+  제품 8종 · 게시 예정 48 SKU  SG 8 · PH 8 · MY 8 · VN 8 · BR 8 · MX 8
+  Global 생성 8건 · Publish task 48건
+  이미지: 글로벌(SG) shopee_image_ids 9장×8종 재사용 · PH 재사용 0장/업로드 필요 72장 · MY 재사용 0장/업로드 필요 72장 · VN 재사용 0장/업로드 필요 72장 · BR 재사용 0장/업로드 필요 72장 · MX 재사용 0장/업로드 필요 72장
+  마켓 이미지 교체 40 SKU · 샵 카테고리 그룹 6개
+  Add-on 'EB Addon B94 Pet 5%': SG Main 4·Sub 4 / PH Main 4·Sub 4 / MY Main 4·Sub 4 / VN Main 4·Sub 4 / BR Main 4·Sub 4 / MX Main 4·Sub 4
+  현지어 1차 반영: VN 8건 · BR 8건 · MX 8건 → 재검증 큐 24건 등록 예정 (now + 15분)
+[DRY-RUN] 완료 — 라이브 API 호출 0회, 상태/큐 파일 변경 없음

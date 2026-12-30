@@ -1,0 +1,233 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "SUMSUM",
+  "title": "SUMSUM Korean Cotton Tug Rope Toy | 100% Cotton Hand-Knotted Rope for Dogs | Soft Tug Toy 1 pc | Made in Korea",
+  "desc_parts": {
+    "hook": "COTTON TUG ROPE — 100% COTTON, HAND-KNOTTED, NATURAL COLOUR, 275 KOREAN REVIEWS, MADE IN KOREA.",
+    "range": "TUG OF WAR · FETCH · GENTLE CHEW · INDOOR PLAY — ONE COTTON TUG ROPE, MANY WAYS TO USE IT.",
+    "lead": "SUMSUM Cotton Tug Rope is a Korean-made rope toy hand-knotted from soft 100% cotton. The knotted loops are easy to grip for tug-of-war, fetch and gentle chewing, and the cotton is natural with no added colour. 275 Korean reviews at ★4.85.",
+    "benefits": [
+      [
+        "100% cotton rope",
+        "Soft natural cotton rope with no added colour."
+      ],
+      [
+        "Hand-knotted in Korea",
+        "Tight hand knots hold the loops together for tug play."
+      ],
+      [
+        "Easy-grip loops",
+        "Loops on each end give you and your dog a place to hold."
+      ],
+      [
+        "Softer than hard toys",
+        "Cotton fibres are gentle on teeth and gums during play."
+      ],
+      [
+        "275 Korean reviews",
+        "★4.85 from 275 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Tug of war",
+      "Fetch",
+      "Gentle chew",
+      "Indoor play",
+      "Early training",
+      "Bonding time"
+    ],
+    "also_uses": "SUMSUM Cotton Tug Rope · 100% cotton · 1 pc · made in Korea.",
+    "getting": "1 × SUMSUM Cotton Tug Rope (100% cotton, hand-knotted).",
+    "how_to_use": [
+      [
+        "Hold one loop",
+        "Hold one end while your dog takes the other."
+      ],
+      [
+        "Tug gently",
+        "Pull gently side to side and let your dog win now and then."
+      ],
+      [
+        "Put it away",
+        "End the game and store the rope out of reach."
+      ]
+    ],
+    "when": [
+      "Daily play · training breaks · rainy days · bonding time after work.",
+      "Living room floor, hallway or yard for a short tug game."
+    ],
+    "specs": "1 × SUMSUM Cotton Tug Rope · 100% cotton · hand-knotted · made in Korea",
+    "care": "Check the knots and trim any loose fibres before the first game. Dry it fully and keep it in a toy basket.",
+    "keywords": [
+      "cotton tug rope",
+      "rope dog toy",
+      "tug of war toy",
+      "cotton rope toy",
+      "puppy tug toy",
+      "natural cotton toy",
+      "korean dog toy",
+      "sumsum",
+      "chew rope",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.06,
+  "dims_cm": {
+    "w": 14,
+    "l": 8,
+    "h": 4
+  },
+  "package_size_cm": {
+    "length": 8,
+    "width": 14,
+    "height": 4,
+    "note": "ESTIMATE for one cotton rope in a small mailer — measure before shipping."
+  },
+  "target_sgd": 11.9,
+  "target_myr": 36.9,
+  "target_vnd": 258000,
+  "target_php": 579,
+  "krw_price": 12531,
+  "krw_price_formula": "SG S$11.9 × 1053 = 12531원 (reference; list price per market below)",
+  "prices": {
+    "SG": 11.9,
+    "PH": 579,
+    "MY": 36.9,
+    "VN": 258000,
+    "BR": 52.9,
+    "MX": 229
+  },
+  "net_krw": {
+    "SG": 971,
+    "PH": 98,
+    "MY": 177,
+    "VN": 169,
+    "BR": 228,
+    "MX": 88
+  },
+  "net_krw_std": {
+    "SG": 3686,
+    "PH": 3518,
+    "MY": 3501,
+    "VN": 3523,
+    "BR": 3558,
+    "MX": 3919
+  },
+  "margin_pct": {
+    "SG": 13.4,
+    "PH": 1.5,
+    "MY": 2.7,
+    "VN": 2.5,
+    "BR": 2.8,
+    "MX": 0.8
+  },
+  "margin_pct_std": {
+    "SG": 29.4,
+    "PH": 29.2,
+    "MY": 27.8,
+    "VN": 26.3,
+    "BR": 25.9,
+    "MX": 22.5
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 6.9,
+    "PH": 309,
+    "MY": 18.9,
+    "VN": 129000,
+    "BR": 30.9,
+    "MX": 139
+  },
+  "bait_discount_pct": {
+    "SG": 42.0,
+    "PH": 46.6,
+    "MY": 48.8,
+    "VN": 50.0,
+    "BR": 41.6,
+    "MX": 39.3
+  },
+  "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번(50%상한)",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 4900,
+  "billed_g": 80,
+  "vol_g": 75,
+  "category": "Pet Supplies > Pet Accessories > Toys > Dog & Cat Toys > Chew, Bones & Balls",
+  "category_id": "101926",
+  "parent_sku": "EBT-B94-03-KR-SUM-CTR",
+  "specs": {
+    "product": "SUMSUM Cotton Tug Rope Toy",
+    "size": "1 pc · hand-knotted rope",
+    "material": "100% cotton",
+    "colour": "Natural (no added colour)",
+    "pet": "Small to medium dogs",
+    "care": "Hand wash · air dry",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "cotton tug rope",
+    "rope dog toy",
+    "tug of war toy",
+    "cotton rope toy",
+    "puppy tug toy",
+    "natural cotton toy",
+    "korean dog toy",
+    "sumsum",
+    "chew rope",
+    "made in korea"
+  ],
+  "sourcing_note": "숨숨일상 순면 강아지 터그놀이 장난감 · 4,900원 · 리뷰 275 · ★4.85 (2026-12-31)",
+  "notes": "숨숨일상 · 리스팅명 '국산 순면' · 면 100% 손매듭 터그 로프 · 1pc · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 4,900원, 275 reviews, ★4.85; sibling listing '순면 강아지 이갈이 터그놀이 장난감 국산' 4,900원 (109 reviews).",
+  "bestseller_rank": "숨숨일상 순면 강아지 터그놀이 장난감 · 4,900원 · 리뷰 275 · ★4.85 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "100% COTTON · 275 REVIEWS",
+  "index": 3,
+  "folder": "03_sumsum_cotton_tug_rope",
+  "slug": "sumsum_cotton_tug_rope",
+  "mode": "living",
+  "description": "COTTON TUG ROPE — 100% COTTON, HAND-KNOTTED, NATURAL COLOUR, 275 KOREAN REVIEWS, MADE IN KOREA.\nTUG OF WAR · FETCH · GENTLE CHEW · INDOOR PLAY — ONE COTTON TUG ROPE, MANY WAYS TO USE IT.\nSUMSUM Cotton Tug Rope is a Korean-made rope toy hand-knotted from soft 100% cotton. The knotted loops are easy to grip for tug-of-war, fetch and gentle chewing, and the cotton is natural with no added colour. 275 Korean reviews at ★4.85.\n\nWHY YOU'LL LOVE IT\n· 100% cotton rope — Soft natural cotton rope with no added colour.\n· Hand-knotted in Korea — Tight hand knots hold the loops together for tug play.\n· Easy-grip loops — Loops on each end give you and your dog a place to hold.\n· Softer than hard toys — Cotton fibres are gentle on teeth and gums during play.\n· 275 Korean reviews — ★4.85 from 275 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Tug of war\n· Fetch\n· Gentle chew\n· Indoor play\n· Early training\n· Bonding time\n\nSUMSUM Cotton Tug Rope · 100% cotton · 1 pc · made in Korea.\n\nWHAT YOU GET\n1 × SUMSUM Cotton Tug Rope (100% cotton, hand-knotted).\n\nHOW TO USE\n1. Hold one loop — Hold one end while your dog takes the other.\n2. Tug gently — Pull gently side to side and let your dog win now and then.\n3. Put it away — End the game and store the rope out of reach.\n\nWHEN IT'S BEST\n· Daily play · training breaks · rainy days · bonding time after work.\n· Living room floor, hallway or yard for a short tug game.\n\nSIZE & SPECS\n1 × SUMSUM Cotton Tug Rope · 100% cotton · hand-knotted · made in Korea\n\nCARE & CAUTIONS\nCheck the knots and trim any loose fibres before the first game. Dry it fully and keep it in a toy basket.\n\nKeywords: cotton tug rope, rope dog toy, tug of war toy, cotton rope toy, puppy tug toy, natural cotton toy, korean dog toy, sumsum, chew rope, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825av-mxctzzdu19g38b",
+    "sg-11134201-8257t-mxctzz6slxcj0c",
+    "sg-11134201-8259n-mxctzz7hkwtb86",
+    "sg-11134201-8258g-mxctzz6xep7j86",
+    "sg-11134201-82598-mxctzzbpoc1w0b",
+    "sg-11134201-8259f-mxcu0096lreq2f",
+    "sg-11134201-825at-mxcu0099an1a80",
+    "sg-11134201-8257y-mxcu00goq7f8ae",
+    "sg-11134201-825av-mxcu00d7sil597"
+  ]
+}

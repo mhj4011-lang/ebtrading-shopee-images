@@ -1,0 +1,226 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "PETHROOM",
+  "title": "PETHROOM Korean Silicone Massage Brush | 144 Soft Silicone Pins for Cats & Dogs | Loose Hair Brush | Made in Korea",
+  "desc_parts": {
+    "hook": "SILICONE MASSAGE BRUSH — 144 SOFT PINS, KOREAN SILICONE, LIFTS LOOSE HAIR, 51,639 KOREAN REVIEWS, MADE IN KOREA.",
+    "range": "DAILY BRUSHING · SHEDDING SEASON · BATH TIME · MASSAGE — ONE SILICONE MASSAGE BRUSH, MANY WAYS TO USE IT.",
+    "lead": "PETHROOM Silicone Massage Brush is a Korean-made brush with 144 soft silicone pins. Use it on a dry or wet coat to lift loose hair and give your cat or dog a gentle massage. Size 8 × 13.5 × 9 cm. 51,639 Korean reviews at ★4.3.",
+    "benefits": [
+      [
+        "144 soft silicone pins",
+        "Soft pins lift loose hair without scratching the skin."
+      ],
+      [
+        "Korean silicone",
+        "Made in Korea from 100% Korean silicone."
+      ],
+      [
+        "Gentle massage",
+        "The soft pins massage the skin while you brush."
+      ],
+      [
+        "Wet or dry coat",
+        "Use it on a dry coat or during bath time."
+      ],
+      [
+        "51,639 Korean reviews",
+        "★4.3 from 51,639 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Daily brushing",
+      "Shedding season",
+      "Bath time",
+      "Massage",
+      "Cats & dogs",
+      "Kittens & puppies"
+    ],
+    "also_uses": "PETHROOM Silicone Massage Brush · 144 pins · 8 × 13.5 × 9 cm · made in Korea.",
+    "getting": "1 × PETHROOM Silicone Massage Brush (8 × 13.5 × 9 cm).",
+    "how_to_use": [
+      [
+        "Brush gently",
+        "Brush along the coat with light pressure."
+      ],
+      [
+        "Lift loose hair",
+        "The pins pick up loose hair from the coat."
+      ],
+      [
+        "Rinse clean",
+        "Rinse the brush under water and let it dry."
+      ]
+    ],
+    "when": [
+      "Daily brushing · shedding season · bath time · after walks.",
+      "On the sofa, the grooming table or in the bath."
+    ],
+    "specs": "1 × PETHROOM Silicone Massage Brush · 8 × 13.5 × 9 cm · 144 silicone pins · made in Korea",
+    "care": "Rinse it once before first use. Rinse and air dry, then store in a dry place.",
+    "keywords": [
+      "silicone brush",
+      "dog brush",
+      "cat brush",
+      "pet massage brush",
+      "shedding brush",
+      "loose hair remover",
+      "bath brush",
+      "korean pet brush",
+      "pethroom",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.1,
+  "dims_cm": {
+    "w": 14,
+    "l": 10,
+    "h": 6
+  },
+  "package_size_cm": {
+    "length": 10,
+    "width": 14,
+    "height": 6,
+    "note": "ESTIMATE for one boxed brush in a small box — product size 8 × 13.5 × 9 cm."
+  },
+  "target_sgd": 31.9,
+  "target_myr": 96.9,
+  "target_vnd": 659000,
+  "target_php": 1529,
+  "krw_price": 33591,
+  "krw_price_formula": "SG S$31.9 × 1053 = 33591원 (reference; list price per market below)",
+  "prices": {
+    "SG": 31.9,
+    "PH": 1529,
+    "MY": 96.9,
+    "VN": 659000,
+    "BR": 134.9,
+    "MX": 509
+  },
+  "net_krw": {
+    "SG": 5954,
+    "PH": 4983,
+    "MY": 4945,
+    "VN": 4819,
+    "BR": 5184,
+    "MX": 5572
+  },
+  "net_krw_std": {
+    "SG": 5954,
+    "PH": 4983,
+    "MY": 4945,
+    "VN": 4819,
+    "BR": 5184,
+    "MX": 5572
+  },
+  "margin_pct": {
+    "SG": 17.7,
+    "PH": 15.7,
+    "MY": 15.0,
+    "VN": 14.1,
+    "BR": 14.8,
+    "MX": 14.4
+  },
+  "margin_pct_std": {
+    "SG": 17.7,
+    "PH": 15.7,
+    "MY": 15.0,
+    "VN": 14.1,
+    "BR": 14.8,
+    "MX": 14.4
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 29.9,
+    "PH": 1449,
+    "MY": 91.9,
+    "VN": 626000,
+    "BR": 127.9,
+    "MX": 479
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 4277,
+    "PH": 3649,
+    "MY": 3621,
+    "VN": 3532,
+    "BR": 3682,
+    "MX": 3682
+  },
+  "cogs_krw": 18900,
+  "billed_g": 140,
+  "vol_g": 140,
+  "category": "Pet Supplies > Pet Grooming > Hair Care",
+  "category_id": "100929",
+  "parent_sku": "EBT-B94-08-KR-PTR-SMB",
+  "specs": {
+    "product": "PETHROOM Silicone Massage Brush",
+    "size": "8 × 13.5 × 9 cm",
+    "material": "Silicone (Korea)",
+    "pins": "144 soft silicone pins",
+    "pet": "Cats · dogs",
+    "care": "Rinse with water · air dry",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "silicone brush",
+    "dog brush",
+    "cat brush",
+    "pet massage brush",
+    "shedding brush",
+    "loose hair remover",
+    "bath brush",
+    "korean pet brush",
+    "pethroom",
+    "made in korea"
+  ],
+  "sourcing_note": "페스룸 힐링브러쉬 죽은털제거 강아지 고양이 빗 · 18,900원 · 리뷰 51,639 · ★4.3 (2026-12-31)",
+  "notes": "페스룸(PETHROOM) · 144 실리콘 돌기 · 8×13.5×9cm · 국내산 100% 실리콘 표기 · 무게 추정.",
+  "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 18,900원, 51,639 reviews, ★4.3; Coupang listing '100% 국내산 실리콘 144개 돌기'; official pethroom.com 24,000원 → 18,900원, size 8 × 13.5 × 9 cm, 144 silicone pins.",
+  "bestseller_rank": "페스룸 힐링브러쉬 죽은털제거 강아지 고양이 빗 · 18,900원 · 리뷰 51,639 · ★4.3 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "144 PINS · 51,639 REVIEWS",
+  "index": 8,
+  "folder": "08_pethroom_healing_brush",
+  "slug": "pethroom_healing_brush",
+  "mode": "living",
+  "description": "SILICONE MASSAGE BRUSH — 144 SOFT PINS, KOREAN SILICONE, LIFTS LOOSE HAIR, 51,639 KOREAN REVIEWS, MADE IN KOREA.\nDAILY BRUSHING · SHEDDING SEASON · BATH TIME · MASSAGE — ONE SILICONE MASSAGE BRUSH, MANY WAYS TO USE IT.\nPETHROOM Silicone Massage Brush is a Korean-made brush with 144 soft silicone pins. Use it on a dry or wet coat to lift loose hair and give your cat or dog a gentle massage. Size 8 × 13.5 × 9 cm. 51,639 Korean reviews at ★4.3.\n\nWHY YOU'LL LOVE IT\n· 144 soft silicone pins — Soft pins lift loose hair without scratching the skin.\n· Korean silicone — Made in Korea from 100% Korean silicone.\n· Gentle massage — The soft pins massage the skin while you brush.\n· Wet or dry coat — Use it on a dry coat or during bath time.\n· 51,639 Korean reviews — ★4.3 from 51,639 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Daily brushing\n· Shedding season\n· Bath time\n· Massage\n· Cats & dogs\n· Kittens & puppies\n\nPETHROOM Silicone Massage Brush · 144 pins · 8 × 13.5 × 9 cm · made in Korea.\n\nWHAT YOU GET\n1 × PETHROOM Silicone Massage Brush (8 × 13.5 × 9 cm).\n\nHOW TO USE\n1. Brush gently — Brush along the coat with light pressure.\n2. Lift loose hair — The pins pick up loose hair from the coat.\n3. Rinse clean — Rinse the brush under water and let it dry.\n\nWHEN IT'S BEST\n· Daily brushing · shedding season · bath time · after walks.\n· On the sofa, the grooming table or in the bath.\n\nSIZE & SPECS\n1 × PETHROOM Silicone Massage Brush · 8 × 13.5 × 9 cm · 144 silicone pins · made in Korea\n\nCARE & CAUTIONS\nRinse it once before first use. Rinse and air dry, then store in a dry place.\n\nKeywords: silicone brush, dog brush, cat brush, pet massage brush, shedding brush, loose hair remover, bath brush, korean pet brush, pethroom, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259m-mxcu0a62d0yle2",
+    "sg-11134201-8258x-mxcu0a6ah72s75",
+    "sg-11134201-8259h-mxcu0a6bj60068",
+    "sg-11134201-825al-mxcu0a4yraisb4",
+    "sg-11134201-825aa-mxcu0a60hna6ca",
+    "sg-11134201-8259i-mxcu0b7yyc5cee",
+    "sg-11134201-825ac-mxcu0b7bw6iqa3",
+    "sg-11134201-8258i-mxcu0be4w2dzd8",
+    "sg-11134201-8258e-mxcu0b7v0gt9d6"
+  ]
+}

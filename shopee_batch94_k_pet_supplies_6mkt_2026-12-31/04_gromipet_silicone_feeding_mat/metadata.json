@@ -1,0 +1,233 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "GROMIPET",
+  "title": "GROMIPET Korean Silicone Pet Feeding Mat | Waterproof Wipe-Clean Bowl Mat for Dogs & Cats | 1 pc | Made in Korea",
+  "desc_parts": {
+    "hook": "SILICONE FEEDING MAT — KOREAN SILICONE, WIPE-CLEAN, NON-SLIP, SITS UNDER BOWLS, MADE IN KOREA.",
+    "range": "UNDER FOOD BOWLS · UNDER WATER BOWLS · UNDER A BOWL STAND · WET FOOD MEALS — ONE SILICONE FEEDING MAT, MANY WAYS TO USE IT.",
+    "lead": "GROMIPET Silicone Feeding Mat is a Korean-made mat that goes under your pet's bowls. It keeps the floor around the bowls clean, helps the mat stay in place while your pet eats, and wipes clean with water. 1 pc.",
+    "benefits": [
+      [
+        "Korean-made silicone",
+        "Made in Korea from soft silicone that lies flat under the bowls."
+      ],
+      [
+        "Catches spills",
+        "Sits under the bowls and keeps crumbs and water off the floor."
+      ],
+      [
+        "Non-slip surface",
+        "A grippy surface helps the mat and bowls stay in place."
+      ],
+      [
+        "Wipes clean",
+        "Rinse with water or wipe with a damp cloth after each meal."
+      ],
+      [
+        "Fits any bowl",
+        "Works under food bowls, water bowls and raised bowl stands."
+      ]
+    ],
+    "multi_use": [
+      "Under food bowls",
+      "Under water bowls",
+      "Under a bowl stand",
+      "Wet food meals",
+      "Travel & hotel",
+      "Cat & dog feeding"
+    ],
+    "also_uses": "GROMIPET Silicone Feeding Mat · 1 pc · made in Korea.",
+    "getting": "1 × GROMIPET Silicone Feeding Mat (1 pc).",
+    "how_to_use": [
+      [
+        "Place the mat",
+        "Lay the mat flat on the floor where your pet eats."
+      ],
+      [
+        "Set the bowls",
+        "Put the food and water bowls on top of the mat."
+      ],
+      [
+        "Wipe after meals",
+        "Wipe or rinse the mat and dry it flat."
+      ]
+    ],
+    "when": [
+      "Every meal · wet food days · after a bath · travel with your pet.",
+      "Under the food and water bowls at home, or in a pet carrier corner while travelling."
+    ],
+    "specs": "1 × GROMIPET Silicone Feeding Mat · 1 pc · made in Korea",
+    "care": "Wash with mild soap and water before first use and dry flat. Roll or fold and store in a dry place.",
+    "keywords": [
+      "pet feeding mat",
+      "silicone feeding mat",
+      "dog bowl mat",
+      "cat food mat",
+      "waterproof pet mat",
+      "non slip bowl mat",
+      "wipe clean pet mat",
+      "korean pet mat",
+      "gromipet",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.14,
+  "dims_cm": {
+    "w": 22,
+    "l": 8,
+    "h": 4
+  },
+  "package_size_cm": {
+    "length": 8,
+    "width": 22,
+    "height": 4,
+    "note": "ESTIMATE for one rolled silicone mat in a small box — measure before shipping."
+  },
+  "target_sgd": 15.9,
+  "target_myr": 48.9,
+  "target_vnd": 336000,
+  "target_php": 769,
+  "krw_price": 16743,
+  "krw_price_formula": "SG S$15.9 × 1053 = 16743원 (reference; list price per market below)",
+  "prices": {
+    "SG": 15.9,
+    "PH": 769,
+    "MY": 48.9,
+    "VN": 336000,
+    "BR": 74.9,
+    "MX": 299
+  },
+  "net_krw": {
+    "SG": 934,
+    "PH": 60,
+    "MY": 114,
+    "VN": 48,
+    "BR": 239,
+    "MX": 751
+  },
+  "net_krw_std": {
+    "SG": 3845,
+    "PH": 3621,
+    "MY": 3546,
+    "VN": 3532,
+    "BR": 3616,
+    "MX": 3656
+  },
+  "margin_pct": {
+    "SG": 9.0,
+    "PH": 0.6,
+    "MY": 1.2,
+    "VN": 0.5,
+    "BR": 1.9,
+    "MX": 4.7
+  },
+  "margin_pct_std": {
+    "SG": 23.0,
+    "PH": 22.6,
+    "MY": 21.3,
+    "VN": 20.2,
+    "BR": 18.6,
+    "MX": 16.0
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 9.9,
+    "PH": 459,
+    "MY": 27.9,
+    "VN": 185000,
+    "BR": 48.9,
+    "MX": 209
+  },
+  "bait_discount_pct": {
+    "SG": 37.7,
+    "PH": 40.3,
+    "MY": 42.9,
+    "VN": 44.9,
+    "BR": 34.7,
+    "MX": 30.1
+  },
+  "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 7590,
+  "billed_g": 140,
+  "vol_g": 117,
+  "category": "Pet Supplies > Pet Accessories > Bowls & Feeders",
+  "category_id": "100916",
+  "parent_sku": "EBT-B94-04-KR-GRM-SFM",
+  "specs": {
+    "product": "GROMIPET Silicone Feeding Mat",
+    "material": "Silicone",
+    "size": "1 pc · feeding mat",
+    "colour": "As shown",
+    "care": "Wipe clean · dry flat",
+    "use": "Under food & water bowls",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "pet feeding mat",
+    "silicone feeding mat",
+    "dog bowl mat",
+    "cat food mat",
+    "waterproof pet mat",
+    "non slip bowl mat",
+    "wipe clean pet mat",
+    "korean pet mat",
+    "gromipet",
+    "made in korea"
+  ],
+  "sourcing_note": "[국내산]그로미펫 반려동물 강아지 고양이 실리콘 식기매트 1개 · 7,590원 · 리뷰 82 (크림) (2026-12-31)",
+  "notes": "그로미펫 · 리스팅명 '[국내산]' · 실리콘 식기매트 · 1pc · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+  "local_price_evidence": "Listing title '[국내산]그로미펫 반려동물 강아지 고양이 실리콘 식기매트', 7,590원, 82 reviews (cream colour).",
+  "bestseller_rank": "[국내산]그로미펫 반려동물 강아지 고양이 실리콘 식기매트 1개 · 7,590원 · 리뷰 82 (크림) (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "KOREAN SILICONE · WIPE-CLEAN",
+  "index": 4,
+  "folder": "04_gromipet_silicone_feeding_mat",
+  "slug": "gromipet_silicone_feeding_mat",
+  "mode": "living",
+  "description": "SILICONE FEEDING MAT — KOREAN SILICONE, WIPE-CLEAN, NON-SLIP, SITS UNDER BOWLS, MADE IN KOREA.\nUNDER FOOD BOWLS · UNDER WATER BOWLS · UNDER A BOWL STAND · WET FOOD MEALS — ONE SILICONE FEEDING MAT, MANY WAYS TO USE IT.\nGROMIPET Silicone Feeding Mat is a Korean-made mat that goes under your pet's bowls. It keeps the floor around the bowls clean, helps the mat stay in place while your pet eats, and wipes clean with water. 1 pc.\n\nWHY YOU'LL LOVE IT\n· Korean-made silicone — Made in Korea from soft silicone that lies flat under the bowls.\n· Catches spills — Sits under the bowls and keeps crumbs and water off the floor.\n· Non-slip surface — A grippy surface helps the mat and bowls stay in place.\n· Wipes clean — Rinse with water or wipe with a damp cloth after each meal.\n· Fits any bowl — Works under food bowls, water bowls and raised bowl stands.\n\nMANY WAYS TO USE IT\n· Under food bowls\n· Under water bowls\n· Under a bowl stand\n· Wet food meals\n· Travel & hotel\n· Cat & dog feeding\n\nGROMIPET Silicone Feeding Mat · 1 pc · made in Korea.\n\nWHAT YOU GET\n1 × GROMIPET Silicone Feeding Mat (1 pc).\n\nHOW TO USE\n1. Place the mat — Lay the mat flat on the floor where your pet eats.\n2. Set the bowls — Put the food and water bowls on top of the mat.\n3. Wipe after meals — Wipe or rinse the mat and dry it flat.\n\nWHEN IT'S BEST\n· Every meal · wet food days · after a bath · travel with your pet.\n· Under the food and water bowls at home, or in a pet carrier corner while travelling.\n\nSIZE & SPECS\n1 × GROMIPET Silicone Feeding Mat · 1 pc · made in Korea\n\nCARE & CAUTIONS\nWash with mild soap and water before first use and dry flat. Roll or fold and store in a dry place.\n\nKeywords: pet feeding mat, silicone feeding mat, dog bowl mat, cat food mat, waterproof pet mat, non slip bowl mat, wipe clean pet mat, korean pet mat, gromipet, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-82590-mxcu01i78fml20",
+    "sg-11134201-82580-mxcu01iowsgv68",
+    "sg-11134201-825ac-mxcu01jo7yu6bb",
+    "sg-11134201-82598-mxcu01dlspaub4",
+    "sg-11134201-8259a-mxcu01iwbms7ef",
+    "sg-11134201-825ad-mxcu02ek1v6b16",
+    "sg-11134201-825bd-mxcu02jujfnk09",
+    "sg-11134201-825ac-mxcu02k9em1r9a",
+    "sg-11134201-825af-mxcu02lt4h059c"
+  ]
+}

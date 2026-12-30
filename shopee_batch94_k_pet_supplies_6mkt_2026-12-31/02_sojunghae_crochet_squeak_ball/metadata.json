@@ -1,0 +1,233 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "SOJUNGHAE",
+  "title": "SOJUNGHAE Korean Handmade Crochet Squeak Ball | Hand-Crocheted Dog & Cat Toy with Squeaker | 1 pc | Made in Korea",
+  "desc_parts": {
+    "hook": "CROCHET SQUEAK BALL — HAND-CROCHETED, SQUEAKER INSIDE, SOFT TEXTURE, 4.99★, 120 KOREAN REVIEWS, MADE IN KOREA.",
+    "range": "FETCH & CHASE · TUG & CHEW · SOLO PLAY · SMALL DOGS — ONE CROCHET SQUEAK BALL, MANY WAYS TO USE IT.",
+    "lead": "SOJUNGHAE Crochet Squeak Ball is a Korean-made toy hand-crocheted in soft yarn around a built-in squeaker. The bumpy crochet stitches are gentle on gums and easy for small mouths to hold. 1 pc, approx. 7 cm. 120 Korean reviews at ★4.99.",
+    "benefits": [
+      [
+        "Hand-crocheted in Korea",
+        "Each ball is crocheted by hand in Korea with soft yarn."
+      ],
+      [
+        "Squeaker inside",
+        "A squeaker inside makes a sound at every bite and bounce."
+      ],
+      [
+        "Bumpy stitches",
+        "Raised crochet stitches give a soft grip for small mouths."
+      ],
+      [
+        "Light and bouncy",
+        "Light enough to toss and small enough for small pets."
+      ],
+      [
+        "120 Korean reviews",
+        "★4.99 from 120 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Fetch & chase",
+      "Tug & chew",
+      "Solo play",
+      "Small dogs",
+      "Cat play",
+      "Gift"
+    ],
+    "also_uses": "SOJUNGHAE Crochet Squeak Ball · approx. 7 cm · 1 pc · made in Korea.",
+    "getting": "1 × SOJUNGHAE Crochet Squeak Ball (approx. 7 cm).",
+    "how_to_use": [
+      [
+        "Roll it",
+        "Roll the ball on the floor to start the chase."
+      ],
+      [
+        "Toss it",
+        "Toss it a short distance for fetch."
+      ],
+      [
+        "Reward",
+        "Hand it back as a reward after the game."
+      ]
+    ],
+    "when": [
+      "Daily play · rainy-day indoor games · after meals · greeting time.",
+      "On the floor at home, on the sofa or in the yard for a short game."
+    ],
+    "specs": "1 × SOJUNGHAE Crochet Squeak Ball · approx. 7 cm · yarn + squeaker · made in Korea",
+    "care": "Squeeze it once to check the squeaker and the seams. Keep it in a toy basket away from heat.",
+    "keywords": [
+      "crochet squeak ball",
+      "squeaky ball",
+      "crochet dog toy",
+      "handmade pet toy",
+      "cat ball toy",
+      "small dog toy",
+      "korean pet toy",
+      "knit ball",
+      "sojunghae",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.035,
+  "dims_cm": {
+    "w": 8,
+    "l": 8,
+    "h": 7
+  },
+  "package_size_cm": {
+    "length": 8,
+    "width": 8,
+    "height": 7,
+    "note": "ESTIMATE for one crochet ball in a small mailer — measure before shipping."
+  },
+  "target_sgd": 15.9,
+  "target_myr": 48.9,
+  "target_vnd": 337000,
+  "target_php": 769,
+  "krw_price": 16743,
+  "krw_price_formula": "SG S$15.9 × 1053 = 16743원 (reference; list price per market below)",
+  "prices": {
+    "SG": 15.9,
+    "PH": 769,
+    "MY": 48.9,
+    "VN": 337000,
+    "BR": 67.9,
+    "MX": 279
+  },
+  "net_krw": {
+    "SG": 1030,
+    "PH": 25,
+    "MY": 146,
+    "VN": 33,
+    "BR": 244,
+    "MX": 36
+  },
+  "net_krw_std": {
+    "SG": 3940,
+    "PH": 3586,
+    "MY": 3578,
+    "VN": 3504,
+    "BR": 3677,
+    "MX": 3968
+  },
+  "margin_pct": {
+    "SG": 9.9,
+    "PH": 0.3,
+    "MY": 1.5,
+    "VN": 0.3,
+    "BR": 2.2,
+    "MX": 0.3
+  },
+  "margin_pct_std": {
+    "SG": 23.5,
+    "PH": 22.4,
+    "MY": 21.5,
+    "VN": 20.0,
+    "BR": 20.9,
+    "MX": 18.7
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 9.9,
+    "PH": 459,
+    "MY": 27.9,
+    "VN": 186000,
+    "BR": 42.9,
+    "MX": 179
+  },
+  "bait_discount_pct": {
+    "SG": 37.7,
+    "PH": 40.3,
+    "MY": 42.9,
+    "VN": 44.8,
+    "BR": 36.8,
+    "MX": 35.8
+  },
+  "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 8000,
+  "billed_g": 80,
+  "vol_g": 75,
+  "category": "Pet Supplies > Pet Accessories > Toys > Dog & Cat Toys > Chew, Bones & Balls",
+  "category_id": "101926",
+  "parent_sku": "EBT-B94-02-KR-SJH-CKSB",
+  "specs": {
+    "product": "SOJUNGHAE Handmade Crochet Squeak Ball",
+    "size": "Approx. 7 cm · 1 pc",
+    "material": "Soft yarn · squeaker",
+    "finish": "Hand-crocheted",
+    "pet": "Small dogs · cats",
+    "care": "Hand wash · air dry",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "crochet squeak ball",
+    "squeaky ball",
+    "crochet dog toy",
+    "handmade pet toy",
+    "cat ball toy",
+    "small dog toy",
+    "korean pet toy",
+    "knit ball",
+    "sojunghae",
+    "made in korea"
+  ],
+  "sourcing_note": "수제 삑삑이공 국산 강아지 장난감 토이 고양이 뜨개 장난감공 · 8,000원 · 리뷰 120 · ★4.99 (2026-12-31)",
+  "notes": "소중해 수제 토이 · 리스팅명 '국산' · 손뜨개 삑삑이 공 · 1pc · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 8,000원, 120 reviews, ★4.99, title '수제 삑삑이공 국산'; same maker's other handmade toys 7,000~10,000원.",
+  "bestseller_rank": "수제 삑삑이공 국산 강아지 장난감 토이 고양이 뜨개 장난감공 · 8,000원 · 리뷰 120 · ★4.99 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "HAND-CROCHETED · 120 REVIEWS",
+  "index": 2,
+  "folder": "02_sojunghae_crochet_squeak_ball",
+  "slug": "sojunghae_crochet_squeak_ball",
+  "mode": "living",
+  "description": "CROCHET SQUEAK BALL — HAND-CROCHETED, SQUEAKER INSIDE, SOFT TEXTURE, 4.99★, 120 KOREAN REVIEWS, MADE IN KOREA.\nFETCH & CHASE · TUG & CHEW · SOLO PLAY · SMALL DOGS — ONE CROCHET SQUEAK BALL, MANY WAYS TO USE IT.\nSOJUNGHAE Crochet Squeak Ball is a Korean-made toy hand-crocheted in soft yarn around a built-in squeaker. The bumpy crochet stitches are gentle on gums and easy for small mouths to hold. 1 pc, approx. 7 cm. 120 Korean reviews at ★4.99.\n\nWHY YOU'LL LOVE IT\n· Hand-crocheted in Korea — Each ball is crocheted by hand in Korea with soft yarn.\n· Squeaker inside — A squeaker inside makes a sound at every bite and bounce.\n· Bumpy stitches — Raised crochet stitches give a soft grip for small mouths.\n· Light and bouncy — Light enough to toss and small enough for small pets.\n· 120 Korean reviews — ★4.99 from 120 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Fetch & chase\n· Tug & chew\n· Solo play\n· Small dogs\n· Cat play\n· Gift\n\nSOJUNGHAE Crochet Squeak Ball · approx. 7 cm · 1 pc · made in Korea.\n\nWHAT YOU GET\n1 × SOJUNGHAE Crochet Squeak Ball (approx. 7 cm).\n\nHOW TO USE\n1. Roll it — Roll the ball on the floor to start the chase.\n2. Toss it — Toss it a short distance for fetch.\n3. Reward — Hand it back as a reward after the game.\n\nWHEN IT'S BEST\n· Daily play · rainy-day indoor games · after meals · greeting time.\n· On the floor at home, on the sofa or in the yard for a short game.\n\nSIZE & SPECS\n1 × SOJUNGHAE Crochet Squeak Ball · approx. 7 cm · yarn + squeaker · made in Korea\n\nCARE & CAUTIONS\nSqueeze it once to check the squeaker and the seams. Keep it in a toy basket away from heat.\n\nKeywords: crochet squeak ball, squeaky ball, crochet dog toy, handmade pet toy, cat ball toy, small dog toy, korean pet toy, knit ball, sojunghae, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259u-mxctzww3kvmm9e",
+    "sg-11134201-825an-mxctzwwuqivne8",
+    "sg-11134201-8258g-mxctzwwbku1072",
+    "sg-11134201-825ah-mxctzwxa9kwp11",
+    "sg-11134201-825an-mxctzwx68xzsb5",
+    "sg-11134201-8259f-mxctzxxw9rmm6a",
+    "sg-11134201-8258n-mxctzxyqfkm6aa",
+    "sg-11134201-8259c-mxctzy44wf137a",
+    "sg-11134201-8259l-mxctzy0my5tte5"
+  ]
+}

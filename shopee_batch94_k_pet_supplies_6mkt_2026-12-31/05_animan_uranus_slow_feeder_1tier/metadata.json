@@ -1,0 +1,226 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "ANIMAN",
+  "title": "ANIMAN Korean Slow Feeder Bowl 14cm | 100% KCC Silicone | Slow Eating Bowl for Small Dogs & Cats | Made in Korea",
+  "desc_parts": {
+    "hook": "URANUS SLOW FEEDER — 100% KOREAN KCC SILICONE, 14 CM FOR SMALL DOGS & CATS, RIDGES SLOW EATING, 350 KOREAN REVIEWS.",
+    "range": "DAILY MEALS · FAST EATERS · SMALL DOGS · CATS — ONE SLOW FEEDER BOWL, MANY WAYS TO USE IT.",
+    "lead": "ANIMAN Uranus Slow Feeder is a Korean-made 1-tier bowl in 100% Korean KCC silicone. Curved ridges in the bowl make small dogs and cats eat around the grooves, so a meal lasts longer instead of being swallowed in one go. 14 cm. 350 Korean reviews at ★4.95.",
+    "benefits": [
+      [
+        "100% Korean silicone",
+        "Made in Korea from KCC silicone used for food contact."
+      ],
+      [
+        "Ridges slow eating",
+        "Curved grooves make pets eat around them instead of gulping."
+      ],
+      [
+        "14 cm small size",
+        "A compact bowl made for small dogs and cats."
+      ],
+      [
+        "Handles on both sides",
+        "Ring-shaped handles make the bowl easy to carry and steady."
+      ],
+      [
+        "350 Korean reviews",
+        "★4.95 from 350 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Daily meals",
+      "Fast eaters",
+      "Small dogs",
+      "Cats",
+      "Wet & dry food",
+      "Travel bowl"
+    ],
+    "also_uses": "ANIMAN Uranus Slow Feeder · 14 cm · KCC silicone · made in Korea.",
+    "getting": "1 × ANIMAN Uranus Slow Feeder Bowl (1-tier · 14 cm).",
+    "how_to_use": [
+      [
+        "Place the bowl",
+        "Set the bowl on a flat surface or on a stand."
+      ],
+      [
+        "Add food",
+        "Spread food around the grooves."
+      ],
+      [
+        "Wash after meals",
+        "Rinse it or put it in the dishwasher."
+      ]
+    ],
+    "when": [
+      "Every meal · for fast eaters · wet or dry food · travel.",
+      "On the floor, a feeding mat or a raised stand in the kitchen."
+    ],
+    "specs": "1 × ANIMAN Uranus Slow Feeder 1-tier · 14 cm · KCC silicone · made in Korea",
+    "care": "Wash in warm water before first use. Wash and dry, then stack or store in a cabinet.",
+    "keywords": [
+      "slow feeder",
+      "slow feeder bowl",
+      "silicone dog bowl",
+      "cat slow feeder",
+      "anti gulp bowl",
+      "puppy bowl",
+      "korean pet bowl",
+      "microwave safe bowl",
+      "animan",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.13,
+  "dims_cm": {
+    "w": 15,
+    "l": 15,
+    "h": 5
+  },
+  "package_size_cm": {
+    "length": 15,
+    "width": 15,
+    "height": 5,
+    "note": "ESTIMATE for one 14 cm silicone bowl in a small box — measure before shipping."
+  },
+  "target_sgd": 32.9,
+  "target_myr": 102.9,
+  "target_vnd": 694000,
+  "target_php": 1599,
+  "krw_price": 34644,
+  "krw_price_formula": "SG S$32.9 × 1053 = 34644원 (reference; list price per market below)",
+  "prices": {
+    "SG": 32.9,
+    "PH": 1599,
+    "MY": 102.9,
+    "VN": 694000,
+    "BR": 148.9,
+    "MX": 549
+  },
+  "net_krw": {
+    "SG": 5372,
+    "PH": 4838,
+    "MY": 5165,
+    "VN": 4898,
+    "BR": 5372,
+    "MX": 5567
+  },
+  "net_krw_std": {
+    "SG": 5372,
+    "PH": 4838,
+    "MY": 5165,
+    "VN": 4898,
+    "BR": 5372,
+    "MX": 5567
+  },
+  "margin_pct": {
+    "SG": 15.5,
+    "PH": 14.5,
+    "MY": 14.7,
+    "VN": 13.6,
+    "BR": 13.9,
+    "MX": 13.3
+  },
+  "margin_pct_std": {
+    "SG": 15.5,
+    "PH": 14.5,
+    "MY": 14.7,
+    "VN": 13.6,
+    "BR": 13.9,
+    "MX": 13.3
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 30.9,
+    "PH": 1519,
+    "MY": 96.9,
+    "VN": 659000,
+    "BR": 140.9,
+    "MX": 519
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 3695,
+    "PH": 3504,
+    "MY": 3576,
+    "VN": 3533,
+    "BR": 3654,
+    "MX": 3678
+  },
+  "cogs_krw": 19900,
+  "billed_g": 190,
+  "vol_g": 188,
+  "category": "Pet Supplies > Pet Accessories > Bowls & Feeders",
+  "category_id": "100916",
+  "parent_sku": "EBT-B94-05-KR-ANM-URS1",
+  "specs": {
+    "product": "ANIMAN Uranus Slow Feeder Bowl 1-Tier",
+    "size": "14 cm · 1 pc",
+    "material": "KCC silicone (Korea)",
+    "tier": "1-tier bowl",
+    "safe_for": "Microwave · boiling water · dishwasher",
+    "pet": "Small dogs · cats",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "slow feeder",
+    "slow feeder bowl",
+    "silicone dog bowl",
+    "cat slow feeder",
+    "anti gulp bowl",
+    "puppy bowl",
+    "korean pet bowl",
+    "microwave safe bowl",
+    "animan",
+    "made in korea"
+  ],
+  "sourcing_note": "천왕성시리즈 소형견 강아지 고양이 급체방지 슬로우 실리콘 식기 밥그릇 1단 · 19,900원 · 리뷰 350 · ★4.95 (2026-12-31)",
+  "notes": "애니먼 · 상품고시 제조국 국산(대한민국) · 공식몰 '100% 국내 생산 KCC 프리미엄 실리콘' · 14cm 1단 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 19,900원, 350 reviews, ★4.95; distributor 상품고시 제조국 대한민국; official animan.co.kr '100% 국내 생산 KCC 프리미엄 실리콘', 14 cm.",
+  "bestseller_rank": "천왕성시리즈 소형견 강아지 고양이 급체방지 슬로우 실리콘 식기 밥그릇 1단 · 19,900원 · 리뷰 350 · ★4.95 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "KCC SILICONE · 14 CM · 350 REVIEWS",
+  "index": 5,
+  "folder": "05_animan_uranus_slow_feeder_1tier",
+  "slug": "animan_uranus_slow_feeder_1tier",
+  "mode": "living",
+  "description": "URANUS SLOW FEEDER — 100% KOREAN KCC SILICONE, 14 CM FOR SMALL DOGS & CATS, RIDGES SLOW EATING, 350 KOREAN REVIEWS.\nDAILY MEALS · FAST EATERS · SMALL DOGS · CATS — ONE SLOW FEEDER BOWL, MANY WAYS TO USE IT.\nANIMAN Uranus Slow Feeder is a Korean-made 1-tier bowl in 100% Korean KCC silicone. Curved ridges in the bowl make small dogs and cats eat around the grooves, so a meal lasts longer instead of being swallowed in one go. 14 cm. 350 Korean reviews at ★4.95.\n\nWHY YOU'LL LOVE IT\n· 100% Korean silicone — Made in Korea from KCC silicone used for food contact.\n· Ridges slow eating — Curved grooves make pets eat around them instead of gulping.\n· 14 cm small size — A compact bowl made for small dogs and cats.\n· Handles on both sides — Ring-shaped handles make the bowl easy to carry and steady.\n· 350 Korean reviews — ★4.95 from 350 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Daily meals\n· Fast eaters\n· Small dogs\n· Cats\n· Wet & dry food\n· Travel bowl\n\nANIMAN Uranus Slow Feeder · 14 cm · KCC silicone · made in Korea.\n\nWHAT YOU GET\n1 × ANIMAN Uranus Slow Feeder Bowl (1-tier · 14 cm).\n\nHOW TO USE\n1. Place the bowl — Set the bowl on a flat surface or on a stand.\n2. Add food — Spread food around the grooves.\n3. Wash after meals — Rinse it or put it in the dishwasher.\n\nWHEN IT'S BEST\n· Every meal · for fast eaters · wet or dry food · travel.\n· On the floor, a feeding mat or a raised stand in the kitchen.\n\nSIZE & SPECS\n1 × ANIMAN Uranus Slow Feeder 1-tier · 14 cm · KCC silicone · made in Korea\n\nCARE & CAUTIONS\nWash in warm water before first use. Wash and dry, then stack or store in a cabinet.\n\nKeywords: slow feeder, slow feeder bowl, silicone dog bowl, cat slow feeder, anti gulp bowl, puppy bowl, korean pet bowl, microwave safe bowl, animan, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-82592-mxcu03mcqxi652",
+    "sg-11134201-8257z-mxcu03m2rdp5ca",
+    "sg-11134201-8257v-mxcu03m550r632",
+    "sg-11134201-8259k-mxcu03lzu13592",
+    "sg-11134201-825av-mxcu03maoiyo7e",
+    "sg-11134201-825as-mxcu04n9smxse1",
+    "sg-11134201-825a8-mxcu04o7fevp79",
+    "sg-11134201-8258h-mxcu04mdbyf526",
+    "sg-11134201-82582-mxcu04n9bs49a1"
+  ]
+}

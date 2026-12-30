@@ -1,0 +1,4973 @@
+{
+ "batch": {
+  "id": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+  "out_root": "/workspace/downloads/shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+  "fx_krw_per_sgd": 1053,
+  "fx_krw_per_myr": 341,
+  "fx_krw_per_vnd": 0.052,
+  "fx_krw_per_php": 20.8,
+  "default_host": "ebtrading.sg",
+  "right_brand": "EB TRADING  ·  SEOUL SELECT",
+  "logo": "/workspace/downloads/eb_trading_logo_1000x1000_large.png",
+  "compare_sample": "/workspace/downloads/sample_v3_refined_c.jpg",
+  "default_target_markets": [
+   "SG",
+   "PH",
+   "MY",
+   "VN",
+   "BR",
+   "MX"
+  ],
+  "category_ids": {}
+ },
+ "products": [
+  {
+   "folder": "01_3651_catnip_cushion_medium",
+   "slug": "3651_catnip_cushion_medium",
+   "brand": "3651",
+   "mode": "living",
+   "palette": [
+    [
+     250,
+     245,
+     233
+    ],
+    [
+     28,
+     40,
+     68
+    ],
+    [
+     255,
+     253,
+     247
+    ],
+    [
+     240,
+     196,
+     96
+    ]
+   ],
+   "assets_dir": "/workspace/work/b94_build/assets_3651_catnip_cushion_medium",
+   "footer": "MADE IN KOREA  ·  CATNIP CUSHION  ·  PLUSH",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "PANPANG CATNIP CUSHION · MEDIUM · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "CATNIP · 699 REVIEWS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "1 PC · MEDIUM · CATNIP INSIDE · KOREAN CATNIP CUSHI…",
+     "headline": "A Korean catnip cushion made for cats to hug, kick and curl up with.",
+     "sub": "3651 Pangpang Catnip Cushion is a Korean-made plush pillow with catnip inside. Cats hug it, bite it and rub their cheeks on it, and many owners say it becomes their cat's favourite companion. Medium size, 1 pc. 699 Korean reviews at ★4.79.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · CATNIP-STUFFED CUSHION · SOFT PLU…",
+     "headline": "What makes this catnip cushion different.",
+     "sub": "Made in Korea · catnip-stuffed cushion · soft plush cover · medium size · 699 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN CATNIP CUSHION TOY · 1 PC · MEDIUM · CATNIP…",
+     "headline": "See the real catnip cushion.",
+     "sub": "Real product photos of the catnip cushion — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "DAILY · HUG · SCRATCH · 1 PC · MEDIUM · CATNIP INSI…",
+     "headline": "Three easy steps with the catnip cushion.",
+     "sub": "Daily play · nap time · quiet evenings · welcome gift for a new cat.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "1 PC · MEDIUM · CATNIP INSIDE · MADE IN KOREA",
+     "headline": "Catnip Cushion — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 1 PC · MEDIUM · CATNIP INSIDE",
+     "headline": "One catnip cushion, many ways to use it.",
+     "sub": "DAILY PLAY · HUG & NAP · SCRATCH & KICK · SOLO PLAY · MULTI-CAT HOME · GIFT FOR CAT OWNERS",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "3651 PANGPANG KOREAN CATNIP CUSHION · 1 PC · MEDIUM…",
+    "headline": "A Korean catnip cushion made for cats to hug, kick and curl up with.",
+    "sub": "3651 Pangpang Catnip Cushion is a Korean-made plush pillow with catnip inside. Cats hug it, bite it and rub their cheeks on it, and many owners say it becomes their cat's favourite companion. Medium size, 1 pc. 699 Korean reviews at ★4.79.",
+    "chips": [
+     "MADE IN KOREA",
+     "1 pc · medium ·…",
+     "CATNIP INSIDE",
+     "SOFT CUSHION",
+     "699 REVIEWS"
+    ],
+    "uses": [
+     "DAILY PLAY",
+     "HUG & NAP",
+     "SCRATCH & KICK",
+     "SOLO PLAY",
+     "MULTI-CAT HOME",
+     "GIFT FOR CAT OWNERS"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  3651 PANGPANG KOREAN CATNIP CUSHION  ·  1 PC · MEDIUM · CATNIP INSIDE",
+    "big": "Pangpang catnip cushion",
+    "big_sub": "Catnip inside · soft plush · 1 pc · made in Korea",
+    "rows": [
+     [
+      "Korean-made catnip cushion",
+      "Made in Korea with catnip inside a soft plush cushion."
+     ],
+     [
+      "Catnip inside",
+      "Cats bite, hug and knead the cushion when the catnip scent comes out."
+     ],
+     [
+      "Soft plush cover",
+      "A smooth plush cover that is gentle on paws and faces."
+     ],
+     [
+      "Medium size",
+      "Easy for a cat to hold with its front paws and rest its chin on."
+     ],
+     [
+      "699 Korean reviews",
+      "★4.79 from 699 buyers on the Korean listing."
+     ]
+    ],
+    "what": "3651 Pangpang Catnip Cushion is a Korean-made plush pillow with catnip inside. Cats hug it, bite it and rub their cheeks on it, and many owners say it becomes their cat's favourite companion. Medium size, 1 pc. 699 Korean reviews at ★4.79. Made in Korea with catnip inside a soft plush cushion.",
+    "what_line2": "1 × 3651 Pangpang Catnip Cushion · medium · plush cover with catnip inside · made in Korea",
+    "quote": "“3651 Pangpang Catnip Cushion — a Korean-made plush cat toy pillow with catnip inside, medium size, 1 pc.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Rub the cushion between your fingers to wake the catnip scent before play, and hand wash without detergent when it gets dusty."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  3651 PANGPANG KOREAN CATNIP CUSHION",
+    "numbers": [
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "699",
+      "Korean reviews"
+     ],
+     [
+      "4.79★",
+      "average rating"
+     ],
+     [
+      "Medium",
+      "size"
+     ]
+    ],
+    "numbers_note": "Review count and rating from the Korean listing (2026-12-31). Size from the product title.",
+    "reasons": [
+     [
+      "01",
+      "Korean-made catnip cushion",
+      "Made in Korea with catnip inside a soft plush cushion."
+     ],
+     [
+      "02",
+      "Catnip inside",
+      "Cats bite, hug and knead the cushion when the catnip scent comes out."
+     ],
+     [
+      "03",
+      "Soft plush cover",
+      "A smooth plush cover that is gentle on paws and faces."
+     ],
+     [
+      "04",
+      "Medium size",
+      "Easy for a cat to hold with its front paws and rest its chin on."
+     ],
+     [
+      "05",
+      "699 Korean reviews",
+      "★4.79 from 699 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "3651 Pangpang Catnip Cushion"
+     ],
+     [
+      "Type",
+      "Catnip pillow toy"
+     ],
+     [
+      "Size",
+      "Medium · 1 pc"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  3651 PANGPANG KOREAN CATNIP CUSHION  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "CATNIP INSIDE",
+      "herbal filling"
+     ],
+     [
+      "02",
+      "02",
+      "SOFT PLUSH",
+      "gentle cover"
+     ],
+     [
+      "03",
+      "03",
+      "MEDIUM SIZE",
+      "hug-friendly"
+     ],
+     [
+      "04",
+      "04",
+      "MADE IN KOREA",
+      "Korean made"
+     ]
+    ],
+    "also": "3651 Pangpang Catnip Cushion · medium · 1 pc · made in Korea.",
+    "note": "One cushion per order. Colours may vary by screen. Catnip reaction varies by cat."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  3651 PANGPANG KOREAN CATNIP CUSHION  ·  CLOSE-UP",
+    "stats": [
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "699",
+      "Korean reviews"
+     ],
+     [
+      "4.79★",
+      "average rating"
+     ]
+    ],
+    "stats_note": "Review count and rating from the Korean listing (2026-12-31). Size from the product title.",
+    "where": "On the floor, in a cat bed or on the sofa — wherever your cat likes to rest.",
+    "where_line2": "Light enough to toss or tuck into a carrier."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  3651 PANGPANG KOREAN CATNIP CUSHION  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Rub the cushion",
+      "Rub it between your fingers so the catnip scent comes out."
+     ],
+     [
+      "STEP 2",
+      "Place it near your cat",
+      "Put it on the floor or in the bed and let your cat explore."
+     ],
+     [
+      "STEP 3",
+      "Refresh the scent",
+      "Knead the filling now and then to bring the scent back."
+     ]
+    ],
+    "tips": [
+     "Hand wash in cool water without detergent and air dry in the shade.",
+     "Do not tumble dry — the plush cover may lose its softness.",
+     "Catnip reaction varies by cat — some cats ignore it at first."
+    ],
+    "when": "Daily play · nap time · quiet evenings · welcome gift for a new cat.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  3651 PANGPANG KOREAN CATNIP CUSHION  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "3651 Pangpang Catnip Cushion"
+     ],
+     [
+      "Type",
+      "Catnip pillow toy"
+     ],
+     [
+      "Size",
+      "Medium · 1 pc"
+     ],
+     [
+      "Cover",
+      "Soft plush"
+     ],
+     [
+      "Filling",
+      "Catnip blend"
+     ],
+     [
+      "Care",
+      "Hand wash · air dry"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Rub it between your fingers to wake the catnip scent.",
+    "storage": "Keep it in a dry place; store in a sealed bag to keep the scent longer.",
+    "get": "1 × 3651 Pangpang Catnip Cushion (medium size).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "DAILY PLAY",
+     "HUG & NAP",
+     "SCRATCH & KICK",
+     "SOLO PLAY",
+     "MULTI-CAT HOME",
+     "GIFT FOR CAT OWNERS"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · DAILY PLAY",
+      "title": "Play time",
+      "body": "Kick and hug the cushion during daily play.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · HUG & NAP",
+      "title": "Nap time",
+      "body": "Rest a chin on it after a round of play.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · SCRATCH & KICK",
+      "title": "Carrier ride",
+      "body": "Toss it into the carrier for a familiar scent.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · CATNIP CUSHION — UP CLOSE",
+    "details": [
+     {
+      "head": "CATNIP FILLING",
+      "body": "Catnip inside the cushion releases its scent when your cat bites or kneads it."
+     },
+     {
+      "head": "PLUSH COVER",
+      "body": "A soft plush cover that cats like to rub their cheeks against."
+     },
+     {
+      "head": "HUG SIZE",
+      "body": "Medium size that a cat can hold with its front paws and rest on."
+     }
+    ],
+    "note": "One cushion per order. Colours may vary by screen. Catnip reaction varies by cat."
+   },
+   "p09": {
+    "faq": [
+     [
+      "How many cushions come?",
+      "One cushion per order."
+     ],
+     [
+      "Does every cat react to catnip?",
+      "No — reactions vary by cat, and kittens or senior cats may ignore it."
+     ],
+     [
+      "Can I wash it?",
+      "Yes — hand wash in cool water without detergent and air dry."
+     ],
+     [
+      "Where is it made?",
+      "Made in Korea."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · 3651 PANGPANG KOREAN CATNIP CUSHION",
+    "why_now": [
+     "Korean-made catnip cushion",
+     "Catnip inside, soft plush cover",
+     "Medium hug-friendly size",
+     "699 Korean reviews · ★4.79"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "3651",
+    "title": "3651 Pangpang Korean Catnip Cushion Medium | Catnip Pillow Toy for Cats | Soft Plush Cat Toy 1 pc | Made in Korea",
+    "desc_parts": {
+     "hook": "PANPANG CATNIP CUSHION — CATNIP INSIDE, SOFT PLUSH CUSHION, MEDIUM SIZE, 699 KOREAN REVIEWS, MADE IN KOREA.",
+     "range": "DAILY PLAY · HUG & NAP · SCRATCH & KICK · SOLO PLAY — ONE CATNIP CUSHION, MANY WAYS TO USE IT.",
+     "lead": "3651 Pangpang Catnip Cushion is a Korean-made plush pillow with catnip inside. Cats hug it, bite it and rub their cheeks on it, and many owners say it becomes their cat's favourite companion. Medium size, 1 pc. 699 Korean reviews at ★4.79.",
+     "benefits": [
+      [
+       "Korean-made catnip cushion",
+       "Made in Korea with catnip inside a soft plush cushion."
+      ],
+      [
+       "Catnip inside",
+       "Cats bite, hug and knead the cushion when the catnip scent comes out."
+      ],
+      [
+       "Soft plush cover",
+       "A smooth plush cover that is gentle on paws and faces."
+      ],
+      [
+       "Medium size",
+       "Easy for a cat to hold with its front paws and rest its chin on."
+      ],
+      [
+       "699 Korean reviews",
+       "★4.79 from 699 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Daily play",
+      "Hug & nap",
+      "Scratch & kick",
+      "Solo play",
+      "Multi-cat home",
+      "Gift for cat owners"
+     ],
+     "also_uses": "3651 Pangpang Catnip Cushion · medium · 1 pc · made in Korea.",
+     "getting": "1 × 3651 Pangpang Catnip Cushion (medium size).",
+     "how_to_use": [
+      [
+       "Rub the cushion",
+       "Rub it between your fingers so the catnip scent comes out."
+      ],
+      [
+       "Place it near your cat",
+       "Put it on the floor or in the bed and let your cat explore."
+      ],
+      [
+       "Refresh the scent",
+       "Knead the filling now and then to bring the scent back."
+      ]
+     ],
+     "when": [
+      "Daily play · nap time · quiet evenings · welcome gift for a new cat.",
+      "On the floor, in a cat bed or on the sofa — wherever your cat likes to rest."
+     ],
+     "specs": "1 × 3651 Pangpang Catnip Cushion · medium · plush cover with catnip inside · made in Korea",
+     "care": "Rub it between your fingers to wake the catnip scent. Keep it in a dry place; store in a sealed bag to keep the scent longer.",
+     "keywords": [
+      "catnip cushion",
+      "catnip toy",
+      "cat toy pillow",
+      "catnip pillow",
+      "cat plush toy",
+      "kitten toy",
+      "cat kicker",
+      "cat hug toy",
+      "3651",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.03,
+    "dims_cm": {
+     "w": 12,
+     "l": 9,
+     "h": 4
+    },
+    "package_size_cm": {
+     "length": 9,
+     "width": 12,
+     "height": 4,
+     "note": "ESTIMATE for one cushion in a small mailer — measure before shipping."
+    },
+    "target_sgd": 11.9,
+    "target_myr": 34.9,
+    "target_vnd": 242000,
+    "target_php": 549,
+    "krw_price": 12531,
+    "krw_price_formula": "SG S$11.9 × 1053 = 12531원 (reference; list price per market below)",
+    "prices": {
+     "SG": 11.9,
+     "PH": 549,
+     "MY": 34.9,
+     "VN": 242000,
+     "BR": 49.9,
+     "MX": 219
+    },
+    "net_krw": {
+     "SG": 1581,
+     "PH": 103,
+     "MY": 446,
+     "VN": 363,
+     "BR": 59,
+     "MX": 698
+    },
+    "net_krw_std": {
+     "SG": 4296,
+     "PH": 3628,
+     "MY": 3582,
+     "VN": 3509,
+     "BR": 3524,
+     "MX": 3899
+    },
+    "margin_pct": {
+     "SG": 21.8,
+     "PH": 1.8,
+     "MY": 7.3,
+     "VN": 5.8,
+     "BR": 0.8,
+     "MX": 6.6
+    },
+    "margin_pct_std": {
+     "SG": 34.3,
+     "PH": 31.8,
+     "MY": 30.1,
+     "VN": 27.9,
+     "BR": 27.2,
+     "MX": 23.4
+    },
+    "tier": "bait",
+    "bait_discount": {
+     "SG": 6.9,
+     "PH": 279,
+     "MY": 17.9,
+     "VN": 121000,
+     "BR": 27.9,
+     "MX": 139
+    },
+    "bait_discount_pct": {
+     "SG": 42.0,
+     "PH": 49.2,
+     "MY": 48.7,
+     "VN": 50.0,
+     "BR": 44.1,
+     "MX": 36.5
+    },
+    "bait_scheme": {
+     "SG": "1번(50%상한)",
+     "PH": "1번",
+     "MY": "1번(50%상한)",
+     "VN": "1번(50%상한)",
+     "BR": "1번",
+     "MX": "1번"
+    },
+    "addon_sub_price": {},
+    "net_krw_std_after_addon5": {},
+    "cogs_krw": 4290,
+    "billed_g": 80,
+    "vol_g": 72,
+    "category": "Pet Supplies > Pet Accessories > Toys > Dog & Cat Toys > Others",
+    "category_id": 101928,
+    "parent_sku": "EBT-B94-01-KR-3651-CNPC",
+    "specs": {
+     "product": "3651 Pangpang Catnip Cushion",
+     "type": "Catnip pillow toy",
+     "size": "Medium · 1 pc",
+     "cover": "Soft plush",
+     "filling": "Catnip blend",
+     "care": "Hand wash · air dry",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "catnip cushion",
+     "catnip toy",
+     "cat toy pillow",
+     "catnip pillow",
+     "cat plush toy",
+     "kitten toy",
+     "cat kicker",
+     "cat hug toy",
+     "3651",
+     "made in korea"
+    ],
+    "sourcing_note": "3651 팡팡 국내산 고양이 캣닢 쿠션 중형 애착인형 · 4,290원 · 리뷰 699 · ★4.79 (2026-12-31)",
+    "notes": "3651 브랜드스토어 국내산 표기 · 캣닢 쿠션 중형 · 1pc · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 4,290원, 699 reviews, ★4.79, title '3651 팡팡 국내산 고양이 캣닢 쿠션 중형'; same brand line 대왕 11,000원 (3,298 reviews).",
+    "bestseller_rank": "3651 팡팡 국내산 고양이 캣닢 쿠션 중형 애착인형 · 4,290원 · 리뷰 699 · ★4.79 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "CATNIP · 699 REVIEWS"
+   }
+  },
+  {
+   "folder": "02_sojunghae_crochet_squeak_ball",
+   "slug": "sojunghae_crochet_squeak_ball",
+   "brand": "SOJUNGHAE",
+   "mode": "living",
+   "palette": [
+    [
+     248,
+     244,
+     236
+    ],
+    [
+     86,
+     64,
+     44
+    ],
+    [
+     255,
+     252,
+     246
+    ],
+    [
+     196,
+     170,
+     120
+    ]
+   ],
+   "assets_dir": "/workspace/work/b94_build/assets_sojunghae_crochet_squeak_ball",
+   "footer": "MADE IN KOREA  ·  CROCHET SQUEAK BALL  ·  HANDMADE",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "CROCHET SQUEAK BALL · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "HAND-CROCHETED · 120 REVIEWS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "1 PC · APPROX. 7 CM · YARN · KOREAN HANDMADE CROCHE…",
+     "headline": "A hand-crocheted squeak ball for dogs and cats, made in Korea.",
+     "sub": "SOJUNGHAE Crochet Squeak Ball is a Korean-made toy hand-crocheted in soft yarn around a built-in squeaker. The bumpy crochet stitches are gentle on gums and easy for small mouths to hold. 1 pc, approx. 7 cm. 120 Korean reviews at ★4.99.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · HAND-CROCHETED · SQUEAKER INSIDE…",
+     "headline": "What makes this crochet squeak ball different.",
+     "sub": "Made in Korea · hand-crocheted · squeaker inside · soft textured yarn · 120 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN HANDMADE CROCHET SQUEAK BALL · 1 PC · APPROX…",
+     "headline": "See the real crochet squeak ball.",
+     "sub": "Real product photos of the crochet squeak ball — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "FETCH · TUG · SOLO · 1 PC · APPROX. 7 CM · YARN",
+     "headline": "Three easy steps with the crochet squeak ball.",
+     "sub": "Daily play · rainy-day indoor games · after meals · greeting time.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "1 PC · APPROX. 7 CM · YARN · MADE IN KOREA",
+     "headline": "Crochet Squeak Ball — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 1 PC · APPROX. 7 CM · YARN",
+     "headline": "One crochet squeak ball, many ways to use it.",
+     "sub": "FETCH & CHASE · TUG & CHEW · SOLO PLAY · SMALL DOGS · CAT PLAY · GIFT",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "SOJUNGHAE HANDMADE CROCHET SQUEAK BALL · 1 PC · APP…",
+    "headline": "A hand-crocheted squeak ball for dogs and cats, made in Korea.",
+    "sub": "SOJUNGHAE Crochet Squeak Ball is a Korean-made toy hand-crocheted in soft yarn around a built-in squeaker. The bumpy crochet stitches are gentle on gums and easy for small mouths to hold. 1 pc, approx. 7 cm. 120 Korean reviews at ★4.99.",
+    "chips": [
+     "MADE IN KOREA",
+     "1 pc · approx.…",
+     "HAND-CROCHETED",
+     "SQUEAKER INSIDE",
+     "4.99★ · 120 REVIEWS"
+    ],
+    "uses": [
+     "FETCH & CHASE",
+     "TUG & CHEW",
+     "SOLO PLAY",
+     "SMALL DOGS",
+     "CAT PLAY",
+     "GIFT"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  SOJUNGHAE HANDMADE CROCHET SQUEAK BALL  ·  1 PC · APPROX. 7 CM · YARN",
+    "big": "Crochet squeak ball",
+    "big_sub": "Hand-crocheted · squeaker inside · made in Korea",
+    "rows": [
+     [
+      "Hand-crocheted in Korea",
+      "Each ball is crocheted by hand in Korea with soft yarn."
+     ],
+     [
+      "Squeaker inside",
+      "A squeaker inside makes a sound at every bite and bounce."
+     ],
+     [
+      "Bumpy stitches",
+      "Raised crochet stitches give a soft grip for small mouths."
+     ],
+     [
+      "Light and bouncy",
+      "Light enough to toss and small enough for small pets."
+     ],
+     [
+      "120 Korean reviews",
+      "★4.99 from 120 buyers on the Korean listing."
+     ]
+    ],
+    "what": "SOJUNGHAE Crochet Squeak Ball is a Korean-made toy hand-crocheted in soft yarn around a built-in squeaker. The bumpy crochet stitches are gentle on gums and easy for small mouths to hold. 1 pc, approx. 7 cm. 120 Korean reviews at ★4.99. Each ball is crocheted by hand in Korea with soft yarn.",
+    "what_line2": "1 × SOJUNGHAE Crochet Squeak Ball · approx. 7 cm · yarn + squeaker · made in Korea",
+    "quote": "“SOJUNGHAE Handmade Crochet Squeak Ball — hand-crocheted in Korea with a squeaker inside, 1 pc.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Let the ball air dry after drool or a wash, and check the stitches now and then — take it away if any yarn comes loose."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  SOJUNGHAE HANDMADE CROCHET SQUEAK BALL",
+    "numbers": [
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "120",
+      "Korean reviews"
+     ],
+     [
+      "4.99★",
+      "average rating"
+     ],
+     [
+      "≈7 cm",
+      "approx. size"
+     ]
+    ],
+    "numbers_note": "Review count and rating from the Korean listing (2026-12-31). Size is an estimate from the product photos.",
+    "reasons": [
+     [
+      "01",
+      "Hand-crocheted in Korea",
+      "Each ball is crocheted by hand in Korea with soft yarn."
+     ],
+     [
+      "02",
+      "Squeaker inside",
+      "A squeaker inside makes a sound at every bite and bounce."
+     ],
+     [
+      "03",
+      "Bumpy stitches",
+      "Raised crochet stitches give a soft grip for small mouths."
+     ],
+     [
+      "04",
+      "Light and bouncy",
+      "Light enough to toss and small enough for small pets."
+     ],
+     [
+      "05",
+      "120 Korean reviews",
+      "★4.99 from 120 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "SOJUNGHAE Handmade Crochet Squeak Ball"
+     ],
+     [
+      "Size",
+      "Approx. 7 cm · 1 pc"
+     ],
+     [
+      "Material",
+      "Soft yarn · squeaker"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  SOJUNGHAE HANDMADE CROCHET SQUEAK BALL  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "HAND-CROCHETED",
+      "soft yarn"
+     ],
+     [
+      "02",
+      "02",
+      "SQUEAKER INSIDE",
+      "sound at every bite"
+     ],
+     [
+      "03",
+      "03",
+      "BUMPY TEXTURE",
+      "gentle on gums"
+     ],
+     [
+      "04",
+      "04",
+      "MADE IN KOREA",
+      "Korean made"
+     ]
+    ],
+    "also": "SOJUNGHAE Crochet Squeak Ball · approx. 7 cm · 1 pc · made in Korea.",
+    "note": "One ball per order. Colour may vary by screen. Soft toy — supervise play and replace if worn."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  SOJUNGHAE HANDMADE CROCHET SQUEAK BALL  ·  CLOSE-UP",
+    "stats": [
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "120",
+      "Korean reviews"
+     ],
+     [
+      "4.99★",
+      "average rating"
+     ]
+    ],
+    "stats_note": "Review count and rating from the Korean listing (2026-12-31). Size is an estimate from the product photos.",
+    "where": "On the floor at home, on the sofa or in the yard for a short game.",
+    "where_line2": "Fits in a pocket or snack pouch for walks."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  SOJUNGHAE HANDMADE CROCHET SQUEAK BALL  ·  HOW TO PLAY",
+    "steps": [
+     [
+      "STEP 1",
+      "Roll it",
+      "Roll the ball on the floor to start the chase."
+     ],
+     [
+      "STEP 2",
+      "Toss it",
+      "Toss it a short distance for fetch."
+     ],
+     [
+      "STEP 3",
+      "Reward",
+      "Hand it back as a reward after the game."
+     ]
+    ],
+    "tips": [
+     "Air dry after use; hand wash gently and reshape while damp.",
+     "Check the stitches often and remove the toy if yarn comes loose.",
+     "Supervise play — this is a soft toy, not for heavy chewers."
+    ],
+    "when": "Daily play · rainy-day indoor games · after meals · greeting time.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  SOJUNGHAE HANDMADE CROCHET SQUEAK BALL  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "SOJUNGHAE Handmade Crochet Squeak Ball"
+     ],
+     [
+      "Size",
+      "Approx. 7 cm · 1 pc"
+     ],
+     [
+      "Material",
+      "Soft yarn · squeaker"
+     ],
+     [
+      "Finish",
+      "Hand-crocheted"
+     ],
+     [
+      "Pet",
+      "Small dogs · cats"
+     ],
+     [
+      "Care",
+      "Hand wash · air dry"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Squeeze it once to check the squeaker and the seams.",
+    "storage": "Keep it in a toy basket away from heat.",
+    "get": "1 × SOJUNGHAE Crochet Squeak Ball (approx. 7 cm).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "FETCH & CHASE",
+     "TUG & CHEW",
+     "SOLO PLAY",
+     "SMALL DOGS",
+     "CAT PLAY",
+     "GIFT"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · FETCH & CHASE",
+      "title": "Indoor fetch",
+      "body": "Roll or toss the ball along the hallway.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · TUG & CHEW",
+      "title": "Tug time",
+      "body": "Hold the ball and let your dog tug gently.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · SOLO PLAY",
+      "title": "Quiet play",
+      "body": "A small ball for a cat to bat around on the floor.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · CROCHET SQUEAK BALL — UP CLOSE",
+    "details": [
+     {
+      "head": "HAND CROCHET",
+      "body": "Each ball is crocheted by hand, so the stitch texture is raised and soft."
+     },
+     {
+      "head": "SQUEAKER",
+      "body": "A squeaker inside makes a sound when your pet bites or paws the ball."
+     },
+     {
+      "head": "SIZE FOR SMALL PETS",
+      "body": "About 7 cm across — sized for small dogs and cats."
+     }
+    ],
+    "note": "One ball per order. Colour may vary by screen. Soft toy — supervise play and replace if worn."
+   },
+   "p09": {
+    "faq": [
+     [
+      "How many balls come?",
+      "One squeak ball per order."
+     ],
+     [
+      "What size is it?",
+      "Approx. 7 cm across — suited to small dogs and cats."
+     ],
+     [
+      "Can I wash it?",
+      "Yes — hand wash gently and air dry; reshape while damp."
+     ],
+     [
+      "Where is it made?",
+      "Handmade in Korea."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · SOJUNGHAE HANDMADE CROCHET SQUEAK BALL",
+    "why_now": [
+     "Hand-crocheted in Korea",
+     "Squeaker inside",
+     "Soft textured stitches",
+     "120 Korean reviews · ★4.99"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "SOJUNGHAE",
+    "title": "SOJUNGHAE Korean Handmade Crochet Squeak Ball | Hand-Crocheted Dog & Cat Toy with Squeaker | 1 pc | Made in Korea",
+    "desc_parts": {
+     "hook": "CROCHET SQUEAK BALL — HAND-CROCHETED, SQUEAKER INSIDE, SOFT TEXTURE, 4.99★, 120 KOREAN REVIEWS, MADE IN KOREA.",
+     "range": "FETCH & CHASE · TUG & CHEW · SOLO PLAY · SMALL DOGS — ONE CROCHET SQUEAK BALL, MANY WAYS TO USE IT.",
+     "lead": "SOJUNGHAE Crochet Squeak Ball is a Korean-made toy hand-crocheted in soft yarn around a built-in squeaker. The bumpy crochet stitches are gentle on gums and easy for small mouths to hold. 1 pc, approx. 7 cm. 120 Korean reviews at ★4.99.",
+     "benefits": [
+      [
+       "Hand-crocheted in Korea",
+       "Each ball is crocheted by hand in Korea with soft yarn."
+      ],
+      [
+       "Squeaker inside",
+       "A squeaker inside makes a sound at every bite and bounce."
+      ],
+      [
+       "Bumpy stitches",
+       "Raised crochet stitches give a soft grip for small mouths."
+      ],
+      [
+       "Light and bouncy",
+       "Light enough to toss and small enough for small pets."
+      ],
+      [
+       "120 Korean reviews",
+       "★4.99 from 120 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Fetch & chase",
+      "Tug & chew",
+      "Solo play",
+      "Small dogs",
+      "Cat play",
+      "Gift"
+     ],
+     "also_uses": "SOJUNGHAE Crochet Squeak Ball · approx. 7 cm · 1 pc · made in Korea.",
+     "getting": "1 × SOJUNGHAE Crochet Squeak Ball (approx. 7 cm).",
+     "how_to_use": [
+      [
+       "Roll it",
+       "Roll the ball on the floor to start the chase."
+      ],
+      [
+       "Toss it",
+       "Toss it a short distance for fetch."
+      ],
+      [
+       "Reward",
+       "Hand it back as a reward after the game."
+      ]
+     ],
+     "when": [
+      "Daily play · rainy-day indoor games · after meals · greeting time.",
+      "On the floor at home, on the sofa or in the yard for a short game."
+     ],
+     "specs": "1 × SOJUNGHAE Crochet Squeak Ball · approx. 7 cm · yarn + squeaker · made in Korea",
+     "care": "Squeeze it once to check the squeaker and the seams. Keep it in a toy basket away from heat.",
+     "keywords": [
+      "crochet squeak ball",
+      "squeaky ball",
+      "crochet dog toy",
+      "handmade pet toy",
+      "cat ball toy",
+      "small dog toy",
+      "korean pet toy",
+      "knit ball",
+      "sojunghae",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.035,
+    "dims_cm": {
+     "w": 8,
+     "l": 8,
+     "h": 7
+    },
+    "package_size_cm": {
+     "length": 8,
+     "width": 8,
+     "height": 7,
+     "note": "ESTIMATE for one crochet ball in a small mailer — measure before shipping."
+    },
+    "target_sgd": 15.9,
+    "target_myr": 48.9,
+    "target_vnd": 337000,
+    "target_php": 769,
+    "krw_price": 16743,
+    "krw_price_formula": "SG S$15.9 × 1053 = 16743원 (reference; list price per market below)",
+    "prices": {
+     "SG": 15.9,
+     "PH": 769,
+     "MY": 48.9,
+     "VN": 337000,
+     "BR": 67.9,
+     "MX": 279
+    },
+    "net_krw": {
+     "SG": 1030,
+     "PH": 25,
+     "MY": 146,
+     "VN": 33,
+     "BR": 244,
+     "MX": 36
+    },
+    "net_krw_std": {
+     "SG": 3940,
+     "PH": 3586,
+     "MY": 3578,
+     "VN": 3504,
+     "BR": 3677,
+     "MX": 3968
+    },
+    "margin_pct": {
+     "SG": 9.9,
+     "PH": 0.3,
+     "MY": 1.5,
+     "VN": 0.3,
+     "BR": 2.2,
+     "MX": 0.3
+    },
+    "margin_pct_std": {
+     "SG": 23.5,
+     "PH": 22.4,
+     "MY": 21.5,
+     "VN": 20.0,
+     "BR": 20.9,
+     "MX": 18.7
+    },
+    "tier": "bait",
+    "bait_discount": {
+     "SG": 9.9,
+     "PH": 459,
+     "MY": 27.9,
+     "VN": 186000,
+     "BR": 42.9,
+     "MX": 179
+    },
+    "bait_discount_pct": {
+     "SG": 37.7,
+     "PH": 40.3,
+     "MY": 42.9,
+     "VN": 44.8,
+     "BR": 36.8,
+     "MX": 35.8
+    },
+    "bait_scheme": {
+     "SG": "1번",
+     "PH": "1번",
+     "MY": "1번",
+     "VN": "1번",
+     "BR": "1번",
+     "MX": "1번"
+    },
+    "addon_sub_price": {},
+    "net_krw_std_after_addon5": {},
+    "cogs_krw": 8000,
+    "billed_g": 80,
+    "vol_g": 75,
+    "category": "Pet Supplies > Pet Accessories > Toys > Dog & Cat Toys > Chew, Bones & Balls",
+    "category_id": 101926,
+    "parent_sku": "EBT-B94-02-KR-SJH-CKSB",
+    "specs": {
+     "product": "SOJUNGHAE Handmade Crochet Squeak Ball",
+     "size": "Approx. 7 cm · 1 pc",
+     "material": "Soft yarn · squeaker",
+     "finish": "Hand-crocheted",
+     "pet": "Small dogs · cats",
+     "care": "Hand wash · air dry",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "crochet squeak ball",
+     "squeaky ball",
+     "crochet dog toy",
+     "handmade pet toy",
+     "cat ball toy",
+     "small dog toy",
+     "korean pet toy",
+     "knit ball",
+     "sojunghae",
+     "made in korea"
+    ],
+    "sourcing_note": "수제 삑삑이공 국산 강아지 장난감 토이 고양이 뜨개 장난감공 · 8,000원 · 리뷰 120 · ★4.99 (2026-12-31)",
+    "notes": "소중해 수제 토이 · 리스팅명 '국산' · 손뜨개 삑삑이 공 · 1pc · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 8,000원, 120 reviews, ★4.99, title '수제 삑삑이공 국산'; same maker's other handmade toys 7,000~10,000원.",
+    "bestseller_rank": "수제 삑삑이공 국산 강아지 장난감 토이 고양이 뜨개 장난감공 · 8,000원 · 리뷰 120 · ★4.99 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "HAND-CROCHETED · 120 REVIEWS"
+   }
+  },
+  {
+   "folder": "03_sumsum_cotton_tug_rope",
+   "slug": "sumsum_cotton_tug_rope",
+   "brand": "SUMSUM",
+   "mode": "living",
+   "palette": [
+    [
+     244,
+     246,
+     238
+    ],
+    [
+     62,
+     78,
+     52
+    ],
+    [
+     255,
+     254,
+     248
+    ],
+    [
+     200,
+     190,
+     160
+    ]
+   ],
+   "assets_dir": "/workspace/work/b94_build/assets_sumsum_cotton_tug_rope",
+   "footer": "MADE IN KOREA  ·  COTTON TUG ROPE  ·  HAND-KNOTTED",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "COTTON TUG ROPE · 100% COTTON · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "100% COTTON · 275 REVIEWS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "1 PC · 100% COTTON · HAND-KNOTTED · KOREAN COTTON T…",
+     "headline": "A soft 100% cotton tug rope, hand-knotted in Korea for daily play.",
+     "sub": "SUMSUM Cotton Tug Rope is a Korean-made rope toy hand-knotted from soft 100% cotton. The knotted loops are easy to grip for tug-of-war, fetch and gentle chewing, and the cotton is natural with no added colour. 275 Korean reviews at ★4.85.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · 100% COTTON ROPE · HAND-KNOTTED ·…",
+     "headline": "What makes this cotton tug rope different.",
+     "sub": "Made in Korea · 100% cotton rope · hand-knotted · natural colour · 275 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN COTTON TUG ROPE TOY · 1 PC · 100% COTTON · H…",
+     "headline": "See the real cotton tug rope.",
+     "sub": "Real product photos of the cotton tug rope — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "TUG · FETCH · GENTLE · 1 PC · 100% COTTON · HAND-KN…",
+     "headline": "Three easy steps with the cotton tug rope.",
+     "sub": "Daily play · training breaks · rainy days · bonding time after work.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "1 PC · 100% COTTON · HAND-KNOTTED · MADE IN KOREA",
+     "headline": "Cotton Tug Rope — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 1 PC · 100% COTTON · HAND-KNOTTED",
+     "headline": "One cotton tug rope, many ways to use it.",
+     "sub": "TUG OF WAR · FETCH · GENTLE CHEW · INDOOR PLAY · EARLY TRAINING · BONDING TIME",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "SUMSUM KOREAN COTTON TUG ROPE TOY · 1 PC · 100% COT…",
+    "headline": "A soft 100% cotton tug rope, hand-knotted in Korea for daily play.",
+    "sub": "SUMSUM Cotton Tug Rope is a Korean-made rope toy hand-knotted from soft 100% cotton. The knotted loops are easy to grip for tug-of-war, fetch and gentle chewing, and the cotton is natural with no added colour. 275 Korean reviews at ★4.85.",
+    "chips": [
+     "MADE IN KOREA",
+     "1 pc · 100% cot…",
+     "100% COTTON",
+     "HAND-KNOTTED",
+     "275 REVIEWS"
+    ],
+    "uses": [
+     "TUG OF WAR",
+     "FETCH",
+     "GENTLE CHEW",
+     "INDOOR PLAY",
+     "EARLY TRAINING",
+     "BONDING TIME"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  SUMSUM KOREAN COTTON TUG ROPE TOY  ·  1 PC · 100% COTTON · HAND-KNOTTED",
+    "big": "Cotton tug rope",
+    "big_sub": "100% cotton · hand-knotted · natural colour · made in Korea",
+    "rows": [
+     [
+      "100% cotton rope",
+      "Soft natural cotton rope with no added colour."
+     ],
+     [
+      "Hand-knotted in Korea",
+      "Tight hand knots hold the loops together for tug play."
+     ],
+     [
+      "Easy-grip loops",
+      "Loops on each end give you and your dog a place to hold."
+     ],
+     [
+      "Softer than hard toys",
+      "Cotton fibres are gentle on teeth and gums during play."
+     ],
+     [
+      "275 Korean reviews",
+      "★4.85 from 275 buyers on the Korean listing."
+     ]
+    ],
+    "what": "SUMSUM Cotton Tug Rope is a Korean-made rope toy hand-knotted from soft 100% cotton. The knotted loops are easy to grip for tug-of-war, fetch and gentle chewing, and the cotton is natural with no added colour. 275 Korean reviews at ★4.85. Soft natural cotton rope with no added colour.",
+    "what_line2": "1 × SUMSUM Cotton Tug Rope · 100% cotton · hand-knotted · made in Korea",
+    "quote": "“SUMSUM Cotton Tug Rope — a hand-knotted 100% cotton tug toy for dogs, made in Korea, 1 pc.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Soak and air dry after outdoor play, and trim loose fibres instead of pulling them."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  SUMSUM KOREAN COTTON TUG ROPE TOY",
+    "numbers": [
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "275",
+      "Korean reviews"
+     ],
+     [
+      "4.85★",
+      "average rating"
+     ],
+     [
+      "100%",
+      "cotton rope"
+     ]
+    ],
+    "numbers_note": "Review count and rating from the Korean listing (2026-12-31). Material from the product title.",
+    "reasons": [
+     [
+      "01",
+      "100% cotton rope",
+      "Soft natural cotton rope with no added colour."
+     ],
+     [
+      "02",
+      "Hand-knotted in Korea",
+      "Tight hand knots hold the loops together for tug play."
+     ],
+     [
+      "03",
+      "Easy-grip loops",
+      "Loops on each end give you and your dog a place to hold."
+     ],
+     [
+      "04",
+      "Softer than hard toys",
+      "Cotton fibres are gentle on teeth and gums during play."
+     ],
+     [
+      "05",
+      "275 Korean reviews",
+      "★4.85 from 275 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "SUMSUM Cotton Tug Rope Toy"
+     ],
+     [
+      "Size",
+      "1 pc · hand-knotted rope"
+     ],
+     [
+      "Material",
+      "100% cotton"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  SUMSUM KOREAN COTTON TUG ROPE TOY  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "100% COTTON",
+      "natural fibre"
+     ],
+     [
+      "02",
+      "02",
+      "HAND-KNOTTED",
+      "firm knots"
+     ],
+     [
+      "03",
+      "03",
+      "TWO HANDLES",
+      "loops at both ends"
+     ],
+     [
+      "04",
+      "04",
+      "MADE IN KOREA",
+      "Korean made"
+     ]
+    ],
+    "also": "SUMSUM Cotton Tug Rope · 100% cotton · 1 pc · made in Korea.",
+    "note": "One rope per order. Colour may vary by screen. Supervise play and replace if frayed."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  SUMSUM KOREAN COTTON TUG ROPE TOY  ·  CLOSE-UP",
+    "stats": [
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "275",
+      "Korean reviews"
+     ],
+     [
+      "4.85★",
+      "average rating"
+     ]
+    ],
+    "stats_note": "Review count and rating from the Korean listing (2026-12-31). Material from the product title.",
+    "where": "Living room floor, hallway or yard for a short tug game.",
+    "where_line2": "Rolls up small — fits in a bag for trips."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  SUMSUM KOREAN COTTON TUG ROPE TOY  ·  HOW TO PLAY",
+    "steps": [
+     [
+      "STEP 1",
+      "Hold one loop",
+      "Hold one end while your dog takes the other."
+     ],
+     [
+      "STEP 2",
+      "Tug gently",
+      "Pull gently side to side and let your dog win now and then."
+     ],
+     [
+      "STEP 3",
+      "Put it away",
+      "End the game and store the rope out of reach."
+     ]
+    ],
+    "tips": [
+     "Supervise tug play and put the rope away after the game.",
+     "Hand wash in warm water and air dry fully before the next use.",
+     "Replace the rope when the knots start to come apart."
+    ],
+    "when": "Daily play · training breaks · rainy days · bonding time after work.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  SUMSUM KOREAN COTTON TUG ROPE TOY  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "SUMSUM Cotton Tug Rope Toy"
+     ],
+     [
+      "Size",
+      "1 pc · hand-knotted rope"
+     ],
+     [
+      "Material",
+      "100% cotton"
+     ],
+     [
+      "Colour",
+      "Natural (no added colour)"
+     ],
+     [
+      "Pet",
+      "Small to medium dogs"
+     ],
+     [
+      "Care",
+      "Hand wash · air dry"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Check the knots and trim any loose fibres before the first game.",
+    "storage": "Dry it fully and keep it in a toy basket.",
+    "get": "1 × SUMSUM Cotton Tug Rope (100% cotton, hand-knotted).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "TUG OF WAR",
+     "FETCH",
+     "GENTLE CHEW",
+     "INDOOR PLAY",
+     "EARLY TRAINING",
+     "BONDING TIME"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · TUG OF WAR",
+      "title": "Tug of war",
+      "body": "Hold one loop while your dog pulls the other.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · FETCH",
+      "title": "Training reward",
+      "body": "Use a short tug as a reward after a command.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · GENTLE CHEW",
+      "title": "Indoor fetch",
+      "body": "Toss the rope and let your dog bring it back.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · COTTON TUG ROPE — UP CLOSE",
+    "details": [
+     {
+      "head": "NATURAL COTTON",
+      "body": "The rope is 100% cotton with no added colour, so it is soft in the mouth."
+     },
+     {
+      "head": "HAND KNOTS",
+      "body": "Each loop is knotted by hand to hold up through a game of tug."
+     },
+     {
+      "head": "TWO LOOPS",
+      "body": "A loop at each end gives you and your dog a clear grip."
+     }
+    ],
+    "note": "One rope per order. Colour may vary by screen. Supervise play and replace if frayed."
+   },
+   "p09": {
+    "faq": [
+     [
+      "How many ropes come?",
+      "One tug rope per order."
+     ],
+     [
+      "Is it safe for puppies?",
+      "It is soft cotton, but supervise and stop play if the rope frays."
+     ],
+     [
+      "Can I wash it?",
+      "Yes — hand wash in warm water and air dry fully."
+     ],
+     [
+      "Where is it made?",
+      "Made in Korea."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · SUMSUM KOREAN COTTON TUG ROPE TOY",
+    "why_now": [
+     "100% cotton rope",
+     "Hand-knotted loops in Korea",
+     "Soft on teeth and gums",
+     "275 Korean reviews · ★4.85"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "SUMSUM",
+    "title": "SUMSUM Korean Cotton Tug Rope Toy | 100% Cotton Hand-Knotted Rope for Dogs | Soft Tug Toy 1 pc | Made in Korea",
+    "desc_parts": {
+     "hook": "COTTON TUG ROPE — 100% COTTON, HAND-KNOTTED, NATURAL COLOUR, 275 KOREAN REVIEWS, MADE IN KOREA.",
+     "range": "TUG OF WAR · FETCH · GENTLE CHEW · INDOOR PLAY — ONE COTTON TUG ROPE, MANY WAYS TO USE IT.",
+     "lead": "SUMSUM Cotton Tug Rope is a Korean-made rope toy hand-knotted from soft 100% cotton. The knotted loops are easy to grip for tug-of-war, fetch and gentle chewing, and the cotton is natural with no added colour. 275 Korean reviews at ★4.85.",
+     "benefits": [
+      [
+       "100% cotton rope",
+       "Soft natural cotton rope with no added colour."
+      ],
+      [
+       "Hand-knotted in Korea",
+       "Tight hand knots hold the loops together for tug play."
+      ],
+      [
+       "Easy-grip loops",
+       "Loops on each end give you and your dog a place to hold."
+      ],
+      [
+       "Softer than hard toys",
+       "Cotton fibres are gentle on teeth and gums during play."
+      ],
+      [
+       "275 Korean reviews",
+       "★4.85 from 275 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Tug of war",
+      "Fetch",
+      "Gentle chew",
+      "Indoor play",
+      "Early training",
+      "Bonding time"
+     ],
+     "also_uses": "SUMSUM Cotton Tug Rope · 100% cotton · 1 pc · made in Korea.",
+     "getting": "1 × SUMSUM Cotton Tug Rope (100% cotton, hand-knotted).",
+     "how_to_use": [
+      [
+       "Hold one loop",
+       "Hold one end while your dog takes the other."
+      ],
+      [
+       "Tug gently",
+       "Pull gently side to side and let your dog win now and then."
+      ],
+      [
+       "Put it away",
+       "End the game and store the rope out of reach."
+      ]
+     ],
+     "when": [
+      "Daily play · training breaks · rainy days · bonding time after work.",
+      "Living room floor, hallway or yard for a short tug game."
+     ],
+     "specs": "1 × SUMSUM Cotton Tug Rope · 100% cotton · hand-knotted · made in Korea",
+     "care": "Check the knots and trim any loose fibres before the first game. Dry it fully and keep it in a toy basket.",
+     "keywords": [
+      "cotton tug rope",
+      "rope dog toy",
+      "tug of war toy",
+      "cotton rope toy",
+      "puppy tug toy",
+      "natural cotton toy",
+      "korean dog toy",
+      "sumsum",
+      "chew rope",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.06,
+    "dims_cm": {
+     "w": 14,
+     "l": 8,
+     "h": 4
+    },
+    "package_size_cm": {
+     "length": 8,
+     "width": 14,
+     "height": 4,
+     "note": "ESTIMATE for one cotton rope in a small mailer — measure before shipping."
+    },
+    "target_sgd": 11.9,
+    "target_myr": 36.9,
+    "target_vnd": 258000,
+    "target_php": 579,
+    "krw_price": 12531,
+    "krw_price_formula": "SG S$11.9 × 1053 = 12531원 (reference; list price per market below)",
+    "prices": {
+     "SG": 11.9,
+     "PH": 579,
+     "MY": 36.9,
+     "VN": 258000,
+     "BR": 52.9,
+     "MX": 229
+    },
+    "net_krw": {
+     "SG": 971,
+     "PH": 98,
+     "MY": 177,
+     "VN": 169,
+     "BR": 228,
+     "MX": 88
+    },
+    "net_krw_std": {
+     "SG": 3686,
+     "PH": 3518,
+     "MY": 3501,
+     "VN": 3523,
+     "BR": 3558,
+     "MX": 3919
+    },
+    "margin_pct": {
+     "SG": 13.4,
+     "PH": 1.5,
+     "MY": 2.7,
+     "VN": 2.5,
+     "BR": 2.8,
+     "MX": 0.8
+    },
+    "margin_pct_std": {
+     "SG": 29.4,
+     "PH": 29.2,
+     "MY": 27.8,
+     "VN": 26.3,
+     "BR": 25.9,
+     "MX": 22.5
+    },
+    "tier": "bait",
+    "bait_discount": {
+     "SG": 6.9,
+     "PH": 309,
+     "MY": 18.9,
+     "VN": 129000,
+     "BR": 30.9,
+     "MX": 139
+    },
+    "bait_discount_pct": {
+     "SG": 42.0,
+     "PH": 46.6,
+     "MY": 48.8,
+     "VN": 50.0,
+     "BR": 41.6,
+     "MX": 39.3
+    },
+    "bait_scheme": {
+     "SG": "1번",
+     "PH": "1번",
+     "MY": "1번",
+     "VN": "1번(50%상한)",
+     "BR": "1번",
+     "MX": "1번"
+    },
+    "addon_sub_price": {},
+    "net_krw_std_after_addon5": {},
+    "cogs_krw": 4900,
+    "billed_g": 80,
+    "vol_g": 75,
+    "category": "Pet Supplies > Pet Accessories > Toys > Dog & Cat Toys > Chew, Bones & Balls",
+    "category_id": 101926,
+    "parent_sku": "EBT-B94-03-KR-SUM-CTR",
+    "specs": {
+     "product": "SUMSUM Cotton Tug Rope Toy",
+     "size": "1 pc · hand-knotted rope",
+     "material": "100% cotton",
+     "colour": "Natural (no added colour)",
+     "pet": "Small to medium dogs",
+     "care": "Hand wash · air dry",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "cotton tug rope",
+     "rope dog toy",
+     "tug of war toy",
+     "cotton rope toy",
+     "puppy tug toy",
+     "natural cotton toy",
+     "korean dog toy",
+     "sumsum",
+     "chew rope",
+     "made in korea"
+    ],
+    "sourcing_note": "숨숨일상 순면 강아지 터그놀이 장난감 · 4,900원 · 리뷰 275 · ★4.85 (2026-12-31)",
+    "notes": "숨숨일상 · 리스팅명 '국산 순면' · 면 100% 손매듭 터그 로프 · 1pc · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 4,900원, 275 reviews, ★4.85; sibling listing '순면 강아지 이갈이 터그놀이 장난감 국산' 4,900원 (109 reviews).",
+    "bestseller_rank": "숨숨일상 순면 강아지 터그놀이 장난감 · 4,900원 · 리뷰 275 · ★4.85 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "100% COTTON · 275 REVIEWS"
+   }
+  },
+  {
+   "folder": "04_gromipet_silicone_feeding_mat",
+   "slug": "gromipet_silicone_feeding_mat",
+   "brand": "GROMIPET",
+   "mode": "living",
+   "palette": [
+    [
+     244,
+     243,
+     240
+    ],
+    [
+     74,
+     70,
+     66
+    ],
+    [
+     255,
+     255,
+     252
+    ],
+    [
+     226,
+     208,
+     186
+    ]
+   ],
+   "assets_dir": "/workspace/work/b94_build/assets_gromipet_silicone_feeding_mat",
+   "footer": "MADE IN KOREA  ·  SILICONE FEEDING MAT  ·  WIPE-CLEAN",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "SILICONE FEEDING MAT · 1 PC · MADE IN KOREA",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "KOREAN SILICONE · WIPE-CLEAN",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "1 PC · SILICONE · WIPE-CLEAN · KOREAN SILICONE FEED…",
+     "headline": "A Korean silicone feeding mat that catches spills and wipes clean.",
+     "sub": "GROMIPET Silicone Feeding Mat is a Korean-made mat that goes under your pet's bowls. It keeps the floor around the bowls clean, helps the mat stay in place while your pet eats, and wipes clean with water. 1 pc.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · SILICONE · WIPE-CLEAN · NON-SLIP…",
+     "headline": "What makes this silicone feeding mat different.",
+     "sub": "Made in Korea · silicone · wipe-clean · non-slip surface · sits under food & water bowls · 112 listing reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN SILICONE FEEDING MAT · 1 PC · SILICONE · WIP…",
+     "headline": "See the real silicone feeding mat.",
+     "sub": "Real product photos of the silicone feeding mat — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "UNDER · UNDER · UNDER · 1 PC · SILICONE · WIPE-CLEAN",
+     "headline": "Three easy steps with the silicone feeding mat.",
+     "sub": "Every meal · wet food days · after a bath · travel with your pet.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "1 PC · SILICONE · WIPE-CLEAN · MADE IN KOREA",
+     "headline": "Silicone Feeding Mat — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 1 PC · SILICONE · WIPE-CLEAN",
+     "headline": "One silicone feeding mat, many ways to use it.",
+     "sub": "UNDER FOOD BOWLS · UNDER WATER BOWLS · UNDER A BOWL STAND · WET FOOD MEALS · TRAVEL & HOTEL · CAT & DOG FEEDING",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "GROMIPET KOREAN SILICONE PET FEEDING MAT · 1 PC · S…",
+    "headline": "A Korean silicone feeding mat that catches spills and wipes clean.",
+    "sub": "GROMIPET Silicone Feeding Mat is a Korean-made mat that goes under your pet's bowls. It keeps the floor around the bowls clean, helps the mat stay in place while your pet eats, and wipes clean with water. 1 pc.",
+    "chips": [
+     "MADE IN KOREA",
+     "1 pc · silicone…",
+     "KOREAN SILICONE",
+     "WIPE-CLEAN",
+     "NON-SLIP"
+    ],
+    "uses": [
+     "UNDER FOOD BOWLS",
+     "UNDER WATER BOWLS",
+     "UNDER A BOWL STAND",
+     "WET FOOD MEALS",
+     "TRAVEL & HOTEL",
+     "CAT & DOG FEEDING"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  GROMIPET KOREAN SILICONE PET FEEDING MAT  ·  1 PC · SILICONE · WIPE-CLEAN",
+    "big": "Silicone feeding mat",
+    "big_sub": "Wipe-clean silicone · non-slip · 1 pc · made in Korea",
+    "rows": [
+     [
+      "Korean-made silicone",
+      "Made in Korea from soft silicone that lies flat under the bowls."
+     ],
+     [
+      "Catches spills",
+      "Sits under the bowls and keeps crumbs and water off the floor."
+     ],
+     [
+      "Non-slip surface",
+      "A grippy surface helps the mat and bowls stay in place."
+     ],
+     [
+      "Wipes clean",
+      "Rinse with water or wipe with a damp cloth after each meal."
+     ],
+     [
+      "Fits any bowl",
+      "Works under food bowls, water bowls and raised bowl stands."
+     ]
+    ],
+    "what": "GROMIPET Silicone Feeding Mat is a Korean-made mat that goes under your pet's bowls. It keeps the floor around the bowls clean, helps the mat stay in place while your pet eats, and wipes clean with water. 1 pc. Made in Korea from soft silicone that lies flat under the bowls.",
+    "what_line2": "1 × GROMIPET Silicone Feeding Mat · 1 pc · made in Korea",
+    "quote": "“GROMIPET Silicone Feeding Mat — a Korean-made, wipe-clean silicone mat for pet bowls, 1 pc.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Wipe with a damp cloth after meals and wash with mild soap; dry flat before the next meal."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  GROMIPET KOREAN SILICONE PET FEEDING MAT",
+    "numbers": [
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "Silicone",
+      "material"
+     ],
+     [
+      "Non-slip",
+      "surface"
+     ],
+     [
+      "Made in Korea",
+      "origin"
+     ]
+    ],
+    "numbers_note": "Product details from the marketplace listing (2026-12-31). Review count on the listing: 82 (cream).",
+    "reasons": [
+     [
+      "01",
+      "Korean-made silicone",
+      "Made in Korea from soft silicone that lies flat under the bowls."
+     ],
+     [
+      "02",
+      "Catches spills",
+      "Sits under the bowls and keeps crumbs and water off the floor."
+     ],
+     [
+      "03",
+      "Non-slip surface",
+      "A grippy surface helps the mat and bowls stay in place."
+     ],
+     [
+      "04",
+      "Wipes clean",
+      "Rinse with water or wipe with a damp cloth after each meal."
+     ],
+     [
+      "05",
+      "Fits any bowl",
+      "Works under food bowls, water bowls and raised bowl stands."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "GROMIPET Silicone Feeding Mat"
+     ],
+     [
+      "Material",
+      "Silicone"
+     ],
+     [
+      "Size",
+      "1 pc · feeding mat"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  GROMIPET KOREAN SILICONE PET FEEDING MAT  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "KOREAN SILICONE",
+      "made in Korea"
+     ],
+     [
+      "02",
+      "02",
+      "CATCHES SPILLS",
+      "under the bowls"
+     ],
+     [
+      "03",
+      "03",
+      "NON-SLIP",
+      "stays in place"
+     ],
+     [
+      "04",
+      "04",
+      "WIPE-CLEAN",
+      "easy care"
+     ]
+    ],
+    "also": "GROMIPET Silicone Feeding Mat · 1 pc · made in Korea.",
+    "note": "One mat per order. Bowls, stand and toys in the photos are not included. This mat is not a chew toy."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  GROMIPET KOREAN SILICONE PET FEEDING MAT  ·  CLOSE-UP",
+    "stats": [
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "Silicone",
+      "material"
+     ],
+     [
+      "Non-slip",
+      "surface"
+     ]
+    ],
+    "stats_note": "Product details from the marketplace listing (2026-12-31). Review count on the listing: 82 (cream).",
+    "where": "Under the food and water bowls at home, or in a pet carrier corner while travelling.",
+    "where_line2": "Rolls or folds for travel."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  GROMIPET KOREAN SILICONE PET FEEDING MAT  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Place the mat",
+      "Lay the mat flat on the floor where your pet eats."
+     ],
+     [
+      "STEP 2",
+      "Set the bowls",
+      "Put the food and water bowls on top of the mat."
+     ],
+     [
+      "STEP 3",
+      "Wipe after meals",
+      "Wipe or rinse the mat and dry it flat."
+     ]
+    ],
+    "tips": [
+     "Wash with mild soap and water, then dry flat.",
+     "Do not place hot pots or sharp objects on the mat.",
+     "This mat is not a chew toy — remove it if your pet starts chewing."
+    ],
+    "when": "Every meal · wet food days · after a bath · travel with your pet.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  GROMIPET KOREAN SILICONE PET FEEDING MAT  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "GROMIPET Silicone Feeding Mat"
+     ],
+     [
+      "Material",
+      "Silicone"
+     ],
+     [
+      "Size",
+      "1 pc · feeding mat"
+     ],
+     [
+      "Colour",
+      "As shown"
+     ],
+     [
+      "Care",
+      "Wipe clean · dry flat"
+     ],
+     [
+      "Use",
+      "Under food & water bowls"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Wash with mild soap and water before first use and dry flat.",
+    "storage": "Roll or fold and store in a dry place.",
+    "get": "1 × GROMIPET Silicone Feeding Mat (1 pc).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "UNDER FOOD BOWLS",
+     "UNDER WATER BOWLS",
+     "UNDER A BOWL STAND",
+     "WET FOOD MEALS",
+     "TRAVEL & HOTEL",
+     "CAT & DOG FEEDING"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · UNDER FOOD BOWLS",
+      "title": "Meal time",
+      "body": "Put the bowls on the mat so spills stay off the floor.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · UNDER WATER BOWLS",
+      "title": "Wet food day",
+      "body": "Catch crumbs and water around the bowls.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · UNDER A BOWL STAND",
+      "title": "Travel",
+      "body": "Roll it out in a hotel room for your pet's bowls.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · SILICONE FEEDING MAT — UP CLOSE",
+    "details": [
+     {
+      "head": "SITS UNDER BOWLS",
+      "body": "Place it under food and water bowls to keep the floor around them clean."
+     },
+     {
+      "head": "GRIPPY SURFACE",
+      "body": "The silicone surface helps the mat stay in place on a hard floor."
+     },
+     {
+      "head": "EASY CARE",
+      "body": "Rinse with water or wipe with a damp cloth, then dry flat."
+     }
+    ],
+    "note": "One mat per order. Bowls, stand and toys in the photos are not included. This mat is not a chew toy."
+   },
+   "p09": {
+    "faq": [
+     [
+      "How many mats come?",
+      "One mat per order."
+     ],
+     [
+      "Can I put it in the dishwasher?",
+      "Hand rinse or wipe with mild soap and water, then dry flat."
+     ],
+     [
+      "What size is it?",
+      "A standard feeding mat for pet bowls — see the product photos for shape."
+     ],
+     [
+      "Where is it made?",
+      "Made in Korea."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · GROMIPET KOREAN SILICONE PET FEEDING MAT",
+    "why_now": [
+     "Korean-made silicone",
+     "Catches spills under the bowls",
+     "Non-slip and wipe-clean",
+     "Fits bowls and raised stands"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "GROMIPET",
+    "title": "GROMIPET Korean Silicone Pet Feeding Mat | Waterproof Wipe-Clean Bowl Mat for Dogs & Cats | 1 pc | Made in Korea",
+    "desc_parts": {
+     "hook": "SILICONE FEEDING MAT — KOREAN SILICONE, WIPE-CLEAN, NON-SLIP, SITS UNDER BOWLS, MADE IN KOREA.",
+     "range": "UNDER FOOD BOWLS · UNDER WATER BOWLS · UNDER A BOWL STAND · WET FOOD MEALS — ONE SILICONE FEEDING MAT, MANY WAYS TO USE IT.",
+     "lead": "GROMIPET Silicone Feeding Mat is a Korean-made mat that goes under your pet's bowls. It keeps the floor around the bowls clean, helps the mat stay in place while your pet eats, and wipes clean with water. 1 pc.",
+     "benefits": [
+      [
+       "Korean-made silicone",
+       "Made in Korea from soft silicone that lies flat under the bowls."
+      ],
+      [
+       "Catches spills",
+       "Sits under the bowls and keeps crumbs and water off the floor."
+      ],
+      [
+       "Non-slip surface",
+       "A grippy surface helps the mat and bowls stay in place."
+      ],
+      [
+       "Wipes clean",
+       "Rinse with water or wipe with a damp cloth after each meal."
+      ],
+      [
+       "Fits any bowl",
+       "Works under food bowls, water bowls and raised bowl stands."
+      ]
+     ],
+     "multi_use": [
+      "Under food bowls",
+      "Under water bowls",
+      "Under a bowl stand",
+      "Wet food meals",
+      "Travel & hotel",
+      "Cat & dog feeding"
+     ],
+     "also_uses": "GROMIPET Silicone Feeding Mat · 1 pc · made in Korea.",
+     "getting": "1 × GROMIPET Silicone Feeding Mat (1 pc).",
+     "how_to_use": [
+      [
+       "Place the mat",
+       "Lay the mat flat on the floor where your pet eats."
+      ],
+      [
+       "Set the bowls",
+       "Put the food and water bowls on top of the mat."
+      ],
+      [
+       "Wipe after meals",
+       "Wipe or rinse the mat and dry it flat."
+      ]
+     ],
+     "when": [
+      "Every meal · wet food days · after a bath · travel with your pet.",
+      "Under the food and water bowls at home, or in a pet carrier corner while travelling."
+     ],
+     "specs": "1 × GROMIPET Silicone Feeding Mat · 1 pc · made in Korea",
+     "care": "Wash with mild soap and water before first use and dry flat. Roll or fold and store in a dry place.",
+     "keywords": [
+      "pet feeding mat",
+      "silicone feeding mat",
+      "dog bowl mat",
+      "cat food mat",
+      "waterproof pet mat",
+      "non slip bowl mat",
+      "wipe clean pet mat",
+      "korean pet mat",
+      "gromipet",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.14,
+    "dims_cm": {
+     "w": 22,
+     "l": 8,
+     "h": 4
+    },
+    "package_size_cm": {
+     "length": 8,
+     "width": 22,
+     "height": 4,
+     "note": "ESTIMATE for one rolled silicone mat in a small box — measure before shipping."
+    },
+    "target_sgd": 15.9,
+    "target_myr": 48.9,
+    "target_vnd": 336000,
+    "target_php": 769,
+    "krw_price": 16743,
+    "krw_price_formula": "SG S$15.9 × 1053 = 16743원 (reference; list price per market below)",
+    "prices": {
+     "SG": 15.9,
+     "PH": 769,
+     "MY": 48.9,
+     "VN": 336000,
+     "BR": 74.9,
+     "MX": 299
+    },
+    "net_krw": {
+     "SG": 934,
+     "PH": 60,
+     "MY": 114,
+     "VN": 48,
+     "BR": 239,
+     "MX": 751
+    },
+    "net_krw_std": {
+     "SG": 3845,
+     "PH": 3621,
+     "MY": 3546,
+     "VN": 3532,
+     "BR": 3616,
+     "MX": 3656
+    },
+    "margin_pct": {
+     "SG": 9.0,
+     "PH": 0.6,
+     "MY": 1.2,
+     "VN": 0.5,
+     "BR": 1.9,
+     "MX": 4.7
+    },
+    "margin_pct_std": {
+     "SG": 23.0,
+     "PH": 22.6,
+     "MY": 21.3,
+     "VN": 20.2,
+     "BR": 18.6,
+     "MX": 16.0
+    },
+    "tier": "bait",
+    "bait_discount": {
+     "SG": 9.9,
+     "PH": 459,
+     "MY": 27.9,
+     "VN": 185000,
+     "BR": 48.9,
+     "MX": 209
+    },
+    "bait_discount_pct": {
+     "SG": 37.7,
+     "PH": 40.3,
+     "MY": 42.9,
+     "VN": 44.9,
+     "BR": 34.7,
+     "MX": 30.1
+    },
+    "bait_scheme": {
+     "SG": "1번",
+     "PH": "1번",
+     "MY": "1번",
+     "VN": "1번",
+     "BR": "1번",
+     "MX": "1번"
+    },
+    "addon_sub_price": {},
+    "net_krw_std_after_addon5": {},
+    "cogs_krw": 7590,
+    "billed_g": 140,
+    "vol_g": 117,
+    "category": "Pet Supplies > Pet Accessories > Bowls & Feeders",
+    "category_id": 100916,
+    "parent_sku": "EBT-B94-04-KR-GRM-SFM",
+    "specs": {
+     "product": "GROMIPET Silicone Feeding Mat",
+     "material": "Silicone",
+     "size": "1 pc · feeding mat",
+     "colour": "As shown",
+     "care": "Wipe clean · dry flat",
+     "use": "Under food & water bowls",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "pet feeding mat",
+     "silicone feeding mat",
+     "dog bowl mat",
+     "cat food mat",
+     "waterproof pet mat",
+     "non slip bowl mat",
+     "wipe clean pet mat",
+     "korean pet mat",
+     "gromipet",
+     "made in korea"
+    ],
+    "sourcing_note": "[국내산]그로미펫 반려동물 강아지 고양이 실리콘 식기매트 1개 · 7,590원 · 리뷰 82 (크림) (2026-12-31)",
+    "notes": "그로미펫 · 리스팅명 '[국내산]' · 실리콘 식기매트 · 1pc · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+    "local_price_evidence": "Listing title '[국내산]그로미펫 반려동물 강아지 고양이 실리콘 식기매트', 7,590원, 82 reviews (cream colour).",
+    "bestseller_rank": "[국내산]그로미펫 반려동물 강아지 고양이 실리콘 식기매트 1개 · 7,590원 · 리뷰 82 (크림) (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "KOREAN SILICONE · WIPE-CLEAN"
+   }
+  },
+  {
+   "folder": "05_animan_uranus_slow_feeder_1tier",
+   "slug": "animan_uranus_slow_feeder_1tier",
+   "brand": "ANIMAN",
+   "mode": "living",
+   "palette": [
+    [
+     238,
+     244,
+     242
+    ],
+    [
+     30,
+     84,
+     80
+    ],
+    [
+     252,
+     255,
+     254
+    ],
+    [
+     170,
+     220,
+     196
+    ]
+   ],
+   "assets_dir": "/workspace/work/b94_build/assets_animan_uranus_slow_feeder_1tier",
+   "footer": "MADE IN KOREA  ·  SLOW FEEDER BOWL  ·  KCC SILICONE",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "URANUS SLOW FEEDER · KCC SILICONE · 14 CM",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "KCC SILICONE · 14 CM · 350 REVIEWS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "14 CM · 1 PC · KCC SILICONE · KOREAN SILICONE SLOW…",
+     "headline": "A Korean silicone slow feeder that helps fast eaters slow down.",
+     "sub": "ANIMAN Uranus Slow Feeder is a Korean-made 1-tier bowl in 100% Korean KCC silicone. Curved ridges in the bowl make small dogs and cats eat around the grooves, so a meal lasts longer instead of being swallowed in one go. 14 cm. 350 Korean reviews at ★4.95.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · 100% KOREAN KCC SILICONE · 14 CM…",
+     "headline": "What makes this slow feeder bowl different.",
+     "sub": "Made in Korea · 100% Korean KCC silicone · 14 cm for small dogs & cats · ridges slow eating · microwave & dishwasher safe · 350 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN SILICONE SLOW FEEDER BOWL · 14 CM · 1 PC · K…",
+     "headline": "See the real slow feeder bowl.",
+     "sub": "Real product photos of the slow feeder bowl — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "DAILY · FAST · SMALL · 14 CM · 1 PC · KCC SILICONE",
+     "headline": "Three easy steps with the slow feeder bowl.",
+     "sub": "Every meal · for fast eaters · wet or dry food · travel.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "14 CM · 1 PC · KCC SILICONE · MADE IN KOREA",
+     "headline": "Slow Feeder Bowl — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 14 CM · 1 PC · KCC SILICONE",
+     "headline": "One slow feeder bowl, many ways to use it.",
+     "sub": "DAILY MEALS · FAST EATERS · SMALL DOGS · CATS · WET & DRY FOOD · TRAVEL BOWL",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "ANIMAN URANUS SLOW FEEDER BOWL 1-TIER · 14 CM · 1 P…",
+    "headline": "A Korean silicone slow feeder that helps fast eaters slow down.",
+    "sub": "ANIMAN Uranus Slow Feeder is a Korean-made 1-tier bowl in 100% Korean KCC silicone. Curved ridges in the bowl make small dogs and cats eat around the grooves, so a meal lasts longer instead of being swallowed in one go. 14 cm. 350 Korean reviews at ★4.95.",
+    "chips": [
+     "MADE IN KOREA",
+     "14 cm · 1 pc ·…",
+     "KCC SILICONE",
+     "14 CM · 1-TIER",
+     "350 REVIEWS"
+    ],
+    "uses": [
+     "DAILY MEALS",
+     "FAST EATERS",
+     "SMALL DOGS",
+     "CATS",
+     "WET & DRY FOOD",
+     "TRAVEL BOWL"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  ANIMAN URANUS SLOW FEEDER BOWL 1-TIER  ·  14 CM · 1 PC · KCC SILICONE",
+    "big": "Uranus slow feeder",
+    "big_sub": "Korean KCC silicone · 14 cm · slow feeder · made in Korea",
+    "rows": [
+     [
+      "100% Korean silicone",
+      "Made in Korea from KCC silicone used for food contact."
+     ],
+     [
+      "Ridges slow eating",
+      "Curved grooves make pets eat around them instead of gulping."
+     ],
+     [
+      "14 cm small size",
+      "A compact bowl made for small dogs and cats."
+     ],
+     [
+      "Handles on both sides",
+      "Ring-shaped handles make the bowl easy to carry and steady."
+     ],
+     [
+      "350 Korean reviews",
+      "★4.95 from 350 buyers on the Korean listing."
+     ]
+    ],
+    "what": "ANIMAN Uranus Slow Feeder is a Korean-made 1-tier bowl in 100% Korean KCC silicone. Curved ridges in the bowl make small dogs and cats eat around the grooves, so a meal lasts longer instead of being swallowed in one go. 14 cm. 350 Korean reviews at ★4.95. Made in Korea from KCC silicone used for food contact.",
+    "what_line2": "1 × ANIMAN Uranus Slow Feeder 1-tier · 14 cm · KCC silicone · made in Korea",
+    "quote": "“ANIMAN Uranus Slow Feeder — a Korean-made silicone slow feeder bowl for small dogs and cats, 14 cm.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Wash before first use; the bowl is microwave, boiling-water and dishwasher safe."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  ANIMAN URANUS SLOW FEEDER BOWL 1-TIER",
+    "numbers": [
+     [
+      "14 cm",
+      "bowl size"
+     ],
+     [
+      "350",
+      "Korean reviews"
+     ],
+     [
+      "4.95★",
+      "average rating"
+     ],
+     [
+      "KCC",
+      "Korean silicone"
+     ]
+    ],
+    "numbers_note": "Review count, rating and price from the Korean listing (2026-12-31); size and material from the maker's product info.",
+    "reasons": [
+     [
+      "01",
+      "100% Korean silicone",
+      "Made in Korea from KCC silicone used for food contact."
+     ],
+     [
+      "02",
+      "Ridges slow eating",
+      "Curved grooves make pets eat around them instead of gulping."
+     ],
+     [
+      "03",
+      "14 cm small size",
+      "A compact bowl made for small dogs and cats."
+     ],
+     [
+      "04",
+      "Handles on both sides",
+      "Ring-shaped handles make the bowl easy to carry and steady."
+     ],
+     [
+      "05",
+      "350 Korean reviews",
+      "★4.95 from 350 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "ANIMAN Uranus Slow Feeder Bowl 1-Tier"
+     ],
+     [
+      "Size",
+      "14 cm · 1 pc"
+     ],
+     [
+      "Material",
+      "KCC silicone (Korea)"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  ANIMAN URANUS SLOW FEEDER BOWL 1-TIER  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "KCC SILICONE",
+      "100% Korean silicone"
+     ],
+     [
+      "02",
+      "02",
+      "SLOW-FEED RIDGES",
+      "curved grooves"
+     ],
+     [
+      "03",
+      "03",
+      "14 CM SIZE",
+      "small dogs & cats"
+     ],
+     [
+      "04",
+      "04",
+      "RING HANDLES",
+      "easy to carry"
+     ]
+    ],
+    "also": "ANIMAN Uranus Slow Feeder · 14 cm · KCC silicone · made in Korea.",
+    "note": "One 1-tier bowl per order. Colour may vary by screen. Do not use sharp utensils on the silicone."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  ANIMAN URANUS SLOW FEEDER BOWL 1-TIER  ·  CLOSE-UP",
+    "stats": [
+     [
+      "14 cm",
+      "bowl size"
+     ],
+     [
+      "350",
+      "Korean reviews"
+     ],
+     [
+      "4.95★",
+      "average rating"
+     ]
+    ],
+    "stats_note": "Review count, rating and price from the Korean listing (2026-12-31); size and material from the maker's product info.",
+    "where": "On the floor, a feeding mat or a raised stand in the kitchen.",
+    "where_line2": "Light and flexible — packs flat for trips."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  ANIMAN URANUS SLOW FEEDER BOWL 1-TIER  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Place the bowl",
+      "Set the bowl on a flat surface or on a stand."
+     ],
+     [
+      "STEP 2",
+      "Add food",
+      "Spread food around the grooves."
+     ],
+     [
+      "STEP 3",
+      "Wash after meals",
+      "Rinse it or put it in the dishwasher."
+     ]
+    ],
+    "tips": [
+     "Microwave, boiling water and dishwasher safe.",
+     "Do not use sharp utensils that may cut the silicone.",
+     "Check the bowl now and then and replace it if torn."
+    ],
+    "when": "Every meal · for fast eaters · wet or dry food · travel.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  ANIMAN URANUS SLOW FEEDER BOWL 1-TIER  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "ANIMAN Uranus Slow Feeder Bowl 1-Tier"
+     ],
+     [
+      "Size",
+      "14 cm · 1 pc"
+     ],
+     [
+      "Material",
+      "KCC silicone (Korea)"
+     ],
+     [
+      "Tier",
+      "1-tier bowl"
+     ],
+     [
+      "Safe for",
+      "Microwave · boiling water · dishwasher"
+     ],
+     [
+      "Pet",
+      "Small dogs · cats"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Wash in warm water before first use.",
+    "storage": "Wash and dry, then stack or store in a cabinet.",
+    "get": "1 × ANIMAN Uranus Slow Feeder Bowl (1-tier · 14 cm).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "DAILY MEALS",
+     "FAST EATERS",
+     "SMALL DOGS",
+     "CATS",
+     "WET & DRY FOOD",
+     "TRAVEL BOWL"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · DAILY MEALS",
+      "title": "Breakfast",
+      "body": "Spread dry food around the ridges for a slower meal.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · FAST EATERS",
+      "title": "Wet food",
+      "body": "Serve wet food in the grooves.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · SMALL DOGS",
+      "title": "Travel",
+      "body": "Pack the flexible bowl for a trip.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · SLOW FEEDER BOWL — UP CLOSE",
+    "details": [
+     {
+      "head": "SILICONE BOWL",
+      "body": "A soft silicone bowl made in Korea from KCC silicone."
+     },
+     {
+      "head": "CURVED RIDGES",
+      "body": "The ridges divide the food so your pet works around them while eating."
+     },
+     {
+      "head": "EASY CLEAN",
+      "body": "Rinse, boil or put it in the dishwasher — microwave safe too."
+     }
+    ],
+    "note": "One 1-tier bowl per order. Colour may vary by screen. Do not use sharp utensils on the silicone."
+   },
+   "p09": {
+    "faq": [
+     [
+      "What size is the bowl?",
+      "14 cm across, for small dogs and cats."
+     ],
+     [
+      "Is it one tier or two?",
+      "This listing is the 1-tier top bowl."
+     ],
+     [
+      "Can it go in the dishwasher?",
+      "Yes — dishwasher, microwave and boiling water safe."
+     ],
+     [
+      "Where is it made?",
+      "Made in Korea with Korean KCC silicone."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · ANIMAN URANUS SLOW FEEDER BOWL 1-TIER",
+    "why_now": [
+     "100% Korean KCC silicone",
+     "Ridges slow fast eaters",
+     "14 cm for small dogs & cats",
+     "350 Korean reviews · ★4.95"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "ANIMAN",
+    "title": "ANIMAN Korean Slow Feeder Bowl 14cm | 100% KCC Silicone | Slow Eating Bowl for Small Dogs & Cats | Made in Korea",
+    "desc_parts": {
+     "hook": "URANUS SLOW FEEDER — 100% KOREAN KCC SILICONE, 14 CM FOR SMALL DOGS & CATS, RIDGES SLOW EATING, 350 KOREAN REVIEWS.",
+     "range": "DAILY MEALS · FAST EATERS · SMALL DOGS · CATS — ONE SLOW FEEDER BOWL, MANY WAYS TO USE IT.",
+     "lead": "ANIMAN Uranus Slow Feeder is a Korean-made 1-tier bowl in 100% Korean KCC silicone. Curved ridges in the bowl make small dogs and cats eat around the grooves, so a meal lasts longer instead of being swallowed in one go. 14 cm. 350 Korean reviews at ★4.95.",
+     "benefits": [
+      [
+       "100% Korean silicone",
+       "Made in Korea from KCC silicone used for food contact."
+      ],
+      [
+       "Ridges slow eating",
+       "Curved grooves make pets eat around them instead of gulping."
+      ],
+      [
+       "14 cm small size",
+       "A compact bowl made for small dogs and cats."
+      ],
+      [
+       "Handles on both sides",
+       "Ring-shaped handles make the bowl easy to carry and steady."
+      ],
+      [
+       "350 Korean reviews",
+       "★4.95 from 350 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Daily meals",
+      "Fast eaters",
+      "Small dogs",
+      "Cats",
+      "Wet & dry food",
+      "Travel bowl"
+     ],
+     "also_uses": "ANIMAN Uranus Slow Feeder · 14 cm · KCC silicone · made in Korea.",
+     "getting": "1 × ANIMAN Uranus Slow Feeder Bowl (1-tier · 14 cm).",
+     "how_to_use": [
+      [
+       "Place the bowl",
+       "Set the bowl on a flat surface or on a stand."
+      ],
+      [
+       "Add food",
+       "Spread food around the grooves."
+      ],
+      [
+       "Wash after meals",
+       "Rinse it or put it in the dishwasher."
+      ]
+     ],
+     "when": [
+      "Every meal · for fast eaters · wet or dry food · travel.",
+      "On the floor, a feeding mat or a raised stand in the kitchen."
+     ],
+     "specs": "1 × ANIMAN Uranus Slow Feeder 1-tier · 14 cm · KCC silicone · made in Korea",
+     "care": "Wash in warm water before first use. Wash and dry, then stack or store in a cabinet.",
+     "keywords": [
+      "slow feeder",
+      "slow feeder bowl",
+      "silicone dog bowl",
+      "cat slow feeder",
+      "anti gulp bowl",
+      "puppy bowl",
+      "korean pet bowl",
+      "microwave safe bowl",
+      "animan",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.13,
+    "dims_cm": {
+     "w": 15,
+     "l": 15,
+     "h": 5
+    },
+    "package_size_cm": {
+     "length": 15,
+     "width": 15,
+     "height": 5,
+     "note": "ESTIMATE for one 14 cm silicone bowl in a small box — measure before shipping."
+    },
+    "target_sgd": 32.9,
+    "target_myr": 102.9,
+    "target_vnd": 694000,
+    "target_php": 1599,
+    "krw_price": 34644,
+    "krw_price_formula": "SG S$32.9 × 1053 = 34644원 (reference; list price per market below)",
+    "prices": {
+     "SG": 32.9,
+     "PH": 1599,
+     "MY": 102.9,
+     "VN": 694000,
+     "BR": 148.9,
+     "MX": 549
+    },
+    "net_krw": {
+     "SG": 5372,
+     "PH": 4838,
+     "MY": 5165,
+     "VN": 4898,
+     "BR": 5372,
+     "MX": 5567
+    },
+    "net_krw_std": {
+     "SG": 5372,
+     "PH": 4838,
+     "MY": 5165,
+     "VN": 4898,
+     "BR": 5372,
+     "MX": 5567
+    },
+    "margin_pct": {
+     "SG": 15.5,
+     "PH": 14.5,
+     "MY": 14.7,
+     "VN": 13.6,
+     "BR": 13.9,
+     "MX": 13.3
+    },
+    "margin_pct_std": {
+     "SG": 15.5,
+     "PH": 14.5,
+     "MY": 14.7,
+     "VN": 13.6,
+     "BR": 13.9,
+     "MX": 13.3
+    },
+    "tier": "main",
+    "bait_discount": {},
+    "bait_discount_pct": {},
+    "bait_scheme": {},
+    "addon_sub_price": {
+     "SG": 30.9,
+     "PH": 1519,
+     "MY": 96.9,
+     "VN": 659000,
+     "BR": 140.9,
+     "MX": 519
+    },
+    "net_krw_std_after_addon5": {
+     "SG": 3695,
+     "PH": 3504,
+     "MY": 3576,
+     "VN": 3533,
+     "BR": 3654,
+     "MX": 3678
+    },
+    "cogs_krw": 19900,
+    "billed_g": 190,
+    "vol_g": 188,
+    "category": "Pet Supplies > Pet Accessories > Bowls & Feeders",
+    "category_id": 100916,
+    "parent_sku": "EBT-B94-05-KR-ANM-URS1",
+    "specs": {
+     "product": "ANIMAN Uranus Slow Feeder Bowl 1-Tier",
+     "size": "14 cm · 1 pc",
+     "material": "KCC silicone (Korea)",
+     "tier": "1-tier bowl",
+     "safe_for": "Microwave · boiling water · dishwasher",
+     "pet": "Small dogs · cats",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "slow feeder",
+     "slow feeder bowl",
+     "silicone dog bowl",
+     "cat slow feeder",
+     "anti gulp bowl",
+     "puppy bowl",
+     "korean pet bowl",
+     "microwave safe bowl",
+     "animan",
+     "made in korea"
+    ],
+    "sourcing_note": "천왕성시리즈 소형견 강아지 고양이 급체방지 슬로우 실리콘 식기 밥그릇 1단 · 19,900원 · 리뷰 350 · ★4.95 (2026-12-31)",
+    "notes": "애니먼 · 상품고시 제조국 국산(대한민국) · 공식몰 '100% 국내 생산 KCC 프리미엄 실리콘' · 14cm 1단 · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 19,900원, 350 reviews, ★4.95; distributor 상품고시 제조국 대한민국; official animan.co.kr '100% 국내 생산 KCC 프리미엄 실리콘', 14 cm.",
+    "bestseller_rank": "천왕성시리즈 소형견 강아지 고양이 급체방지 슬로우 실리콘 식기 밥그릇 1단 · 19,900원 · 리뷰 350 · ★4.95 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "KCC SILICONE · 14 CM · 350 REVIEWS"
+   }
+  },
+  {
+   "folder": "06_agaprapet_kkinkkink_octopus_nosework",
+   "slug": "agaprapet_kkinkkink_octopus_nosework",
+   "brand": "AGAPRAPET",
+   "mode": "living",
+   "palette": [
+    [
+     246,
+     242,
+     250
+    ],
+    [
+     78,
+     54,
+     122
+    ],
+    [
+     254,
+     252,
+     255
+    ],
+    [
+     186,
+     168,
+     226
+    ]
+   ],
+   "assets_dir": "/workspace/work/b94_build/assets_agaprapet_kkinkkink_octopus_nosework",
+   "footer": "MADE IN KOREA  ·  NOSEWORK OCTOPUS  ·  SILICONE",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "KKINKKINK OCTOPUS · SILICONE · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "KOREAN SILICONE · 100 REVIEWS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "1 PC · SILICONE · FITS A PLASTIC BOTTLE · KOREAN SI…",
+     "headline": "A Korean silicone nosework toy that screws onto a bottle and hides snacks.",
+     "sub": "AGAPRAPET Kkinkkink Octopus is a Korean-made silicone nosework toy. The octopus cap fits a clear plastic bottle you already have — drop kibble into the bottle, screw the cap on and let your dog sniff and tip it out. 100 Korean reviews at ★4.63.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · SOFT SILICONE · SCREWS ONTO A PLA…",
+     "headline": "What makes this nosework octopus toy different.",
+     "sub": "Made in Korea · soft silicone · screws onto a plastic bottle · hide kibble inside · 100 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN SILICONE NOSEWORK TOY · 1 PC · SILICONE · FI…",
+     "headline": "See the real nosework octopus toy.",
+     "sub": "Real product photos of the nosework octopus toy — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "SNIFF · INDOOR · QUIET · 1 PC · SILICONE · FITS A P…",
+     "headline": "Three easy steps with the nosework octopus toy.",
+     "sub": "Rainy days · quiet afternoons · while you are busy · travel.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "1 PC · SILICONE · FITS A PLASTIC BOTTLE · MADE IN K…",
+     "headline": "Nosework Octopus Toy — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 1 PC · SILICONE · FITS A PLASTIC…",
+     "headline": "One nosework octopus toy, many ways to use it.",
+     "sub": "SNIFF & FIND · INDOOR PLAY · QUIET TIME · SMALL DOGS · SEPARATION TIME · TRAVEL",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "AGAPRAPET KKINKKINK OCTOPUS NOSEWORK TOY · 1 PC · S…",
+    "headline": "A Korean silicone nosework toy that screws onto a bottle and hides snacks.",
+    "sub": "AGAPRAPET Kkinkkink Octopus is a Korean-made silicone nosework toy. The octopus cap fits a clear plastic bottle you already have — drop kibble into the bottle, screw the cap on and let your dog sniff and tip it out. 100 Korean reviews at ★4.63.",
+    "chips": [
+     "MADE IN KOREA",
+     "1 pc · silicone…",
+     "KOREAN SILICONE",
+     "BOTTLE CAP TOY",
+     "100 REVIEWS"
+    ],
+    "uses": [
+     "SNIFF & FIND",
+     "INDOOR PLAY",
+     "QUIET TIME",
+     "SMALL DOGS",
+     "SEPARATION TIME",
+     "TRAVEL"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  AGAPRAPET KKINKKINK OCTOPUS NOSEWORK TOY  ·  1 PC · SILICONE · FITS A PLASTIC BOTTLE",
+    "big": "Kkinkkink octopus",
+    "big_sub": "Korean silicone · screws on a bottle · nosework play · made in Korea",
+    "rows": [
+     [
+      "Korean silicone",
+      "Made in Korea from soft silicone."
+     ],
+     [
+      "Fits a plastic bottle",
+      "Screws onto a clear plastic bottle you already have at home."
+     ],
+     [
+      "Nosework play",
+      "Hide kibble inside and let your dog sniff and tip the bottle."
+     ],
+     [
+      "Slow, focused play",
+      "Turns a snack into a sniffing game that keeps a dog busy."
+     ],
+     [
+      "100 Korean reviews",
+      "★4.63 from 100 buyers on the Korean listing."
+     ]
+    ],
+    "what": "AGAPRAPET Kkinkkink Octopus is a Korean-made silicone nosework toy. The octopus cap fits a clear plastic bottle you already have — drop kibble into the bottle, screw the cap on and let your dog sniff and tip it out. 100 Korean reviews at ★4.63. Made in Korea from soft silicone.",
+    "what_line2": "1 × AGAPRAPET Kkinkkink Octopus silicone cap · 1 pc · made in Korea",
+    "quote": "“AGAPRAPET Kkinkkink Octopus — a Korean-made silicone nosework toy that fits a plastic bottle, 1 pc.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Use a clean clear bottle and start with a few pieces of kibble so your dog learns the game quickly."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  AGAPRAPET KKINKKINK OCTOPUS NOSEWORK TOY",
+    "numbers": [
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "100",
+      "Korean reviews"
+     ],
+     [
+      "4.63★",
+      "average rating"
+     ],
+     [
+      "Silicone",
+      "Korean made"
+     ]
+    ],
+    "numbers_note": "Review count and rating from the Korean listing (2026-12-31). Material from the product title.",
+    "reasons": [
+     [
+      "01",
+      "Korean silicone",
+      "Made in Korea from soft silicone."
+     ],
+     [
+      "02",
+      "Fits a plastic bottle",
+      "Screws onto a clear plastic bottle you already have at home."
+     ],
+     [
+      "03",
+      "Nosework play",
+      "Hide kibble inside and let your dog sniff and tip the bottle."
+     ],
+     [
+      "04",
+      "Slow, focused play",
+      "Turns a snack into a sniffing game that keeps a dog busy."
+     ],
+     [
+      "05",
+      "100 Korean reviews",
+      "★4.63 from 100 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "AGAPRAPET Kkinkkink Octopus Nosework Toy"
+     ],
+     [
+      "Size",
+      "1 pc · cap only (bottle not included)"
+     ],
+     [
+      "Material",
+      "Silicone"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  AGAPRAPET KKINKKINK OCTOPUS NOSEWORK TOY  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "KOREAN SILICONE",
+      "soft cap"
+     ],
+     [
+      "02",
+      "02",
+      "BOTTLE FIT",
+      "uses a plastic bottle"
+     ],
+     [
+      "03",
+      "03",
+      "SNACK OPENING",
+      "hide kibble"
+     ],
+     [
+      "04",
+      "04",
+      "NOSE FIRST",
+      "sniffing game"
+     ]
+    ],
+    "also": "AGAPRAPET Kkinkkink Octopus · silicone · 1 pc · made in Korea.",
+    "note": "Cap only — bottle not included. Colour may vary by screen. Supervise play and check the bottle for sharp edges."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  AGAPRAPET KKINKKINK OCTOPUS NOSEWORK TOY  ·  CLOSE-UP",
+    "stats": [
+     [
+      "1 pc",
+      "per order"
+     ],
+     [
+      "100",
+      "Korean reviews"
+     ],
+     [
+      "4.63★",
+      "average rating"
+     ]
+    ],
+    "stats_note": "Review count and rating from the Korean listing (2026-12-31). Material from the product title.",
+    "where": "On the floor at home, in the yard or in a hotel room while travelling.",
+    "where_line2": "Small and light — fits in a bag with a bottle."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  AGAPRAPET KKINKKINK OCTOPUS NOSEWORK TOY  ·  HOW TO PLAY",
+    "steps": [
+     [
+      "STEP 1",
+      "Find a bottle",
+      "Use a clean clear plastic bottle."
+     ],
+     [
+      "STEP 2",
+      "Fill with kibble",
+      "Drop a few pieces of kibble into the bottle."
+     ],
+     [
+      "STEP 3",
+      "Screw on the cap",
+      "Screw the octopus onto the bottle and let your dog play."
+     ]
+    ],
+    "tips": [
+     "Wash the silicone cap in warm water after use.",
+     "Check the bottle for sharp edges before play.",
+     "Supervise play and remove the bottle if your dog chews it."
+    ],
+    "when": "Rainy days · quiet afternoons · while you are busy · travel.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  AGAPRAPET KKINKKINK OCTOPUS NOSEWORK TOY  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "AGAPRAPET Kkinkkink Octopus Nosework Toy"
+     ],
+     [
+      "Size",
+      "1 pc · cap only (bottle not included)"
+     ],
+     [
+      "Material",
+      "Silicone"
+     ],
+     [
+      "Fits",
+      "Clear plastic bottle"
+     ],
+     [
+      "Pet",
+      "Dogs"
+     ],
+     [
+      "Care",
+      "Wash in warm water"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Use a clean bottle and wash the cap before first use.",
+    "storage": "Wash and dry, then store in a drawer.",
+    "get": "1 × AGAPRAPET Kkinkkink Octopus silicone cap (bottle not included).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "SNIFF & FIND",
+     "INDOOR PLAY",
+     "QUIET TIME",
+     "SMALL DOGS",
+     "SEPARATION TIME",
+     "TRAVEL"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · SNIFF & FIND",
+      "title": "Rainy day",
+      "body": "Hide kibble in the bottle and let your dog work it out.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · INDOOR PLAY",
+      "title": "Quiet afternoon",
+      "body": "A sniffing game that keeps your dog busy.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · QUIET TIME",
+      "title": "Travel",
+      "body": "Pack the cap and use a bottle on the road.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · NOSEWORK OCTOPUS TOY — UP CLOSE",
+    "details": [
+     {
+      "head": "OCTOPUS CAP",
+      "body": "The octopus-shaped silicone cap is soft and easy for your dog to nudge."
+     },
+     {
+      "head": "USE ANY BOTTLE",
+      "body": "Screws onto a clear plastic bottle you already have at home."
+     },
+     {
+      "head": "SNIFFING GAME",
+      "body": "Kibble inside the bottle makes your dog sniff, paw and tip it out."
+     }
+    ],
+    "note": "Cap only — bottle not included. Colour may vary by screen. Supervise play and check the bottle for sharp edges."
+   },
+   "p09": {
+    "faq": [
+     [
+      "Is a bottle included?",
+      "No — use a clean clear plastic bottle you have at home."
+     ],
+     [
+      "What size bottle does it fit?",
+      "A standard clear plastic bottle."
+     ],
+     [
+      "Can I wash the cap?",
+      "Yes — wash in warm water after use."
+     ],
+     [
+      "Where is it made?",
+      "Made in Korea."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · AGAPRAPET KKINKKINK OCTOPUS NOSEWORK TOY",
+    "why_now": [
+     "Korean-made silicone cap",
+     "Screws onto a clear plastic bottle",
+     "Sniffing game with kibble",
+     "100 Korean reviews · ★4.63"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "AGAPRAPET",
+    "title": "AGAPRAPET Korean Silicone Nosework Octopus Toy | Bottle Cap Sniffing Puzzle for Dogs | 1 pc | Made in Korea",
+    "desc_parts": {
+     "hook": "KKINKKINK OCTOPUS — KOREAN SILICONE, SCREWS ONTO A BOTTLE, HIDE KIBBLE INSIDE, 100 KOREAN REVIEWS.",
+     "range": "SNIFF & FIND · INDOOR PLAY · QUIET TIME · SMALL DOGS — ONE NOSEWORK OCTOPUS TOY, MANY WAYS TO USE IT.",
+     "lead": "AGAPRAPET Kkinkkink Octopus is a Korean-made silicone nosework toy. The octopus cap fits a clear plastic bottle you already have — drop kibble into the bottle, screw the cap on and let your dog sniff and tip it out. 100 Korean reviews at ★4.63.",
+     "benefits": [
+      [
+       "Korean silicone",
+       "Made in Korea from soft silicone."
+      ],
+      [
+       "Fits a plastic bottle",
+       "Screws onto a clear plastic bottle you already have at home."
+      ],
+      [
+       "Nosework play",
+       "Hide kibble inside and let your dog sniff and tip the bottle."
+      ],
+      [
+       "Slow, focused play",
+       "Turns a snack into a sniffing game that keeps a dog busy."
+      ],
+      [
+       "100 Korean reviews",
+       "★4.63 from 100 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Sniff & find",
+      "Indoor play",
+      "Quiet time",
+      "Small dogs",
+      "Separation time",
+      "Travel"
+     ],
+     "also_uses": "AGAPRAPET Kkinkkink Octopus · silicone · 1 pc · made in Korea.",
+     "getting": "1 × AGAPRAPET Kkinkkink Octopus silicone cap (bottle not included).",
+     "how_to_use": [
+      [
+       "Find a bottle",
+       "Use a clean clear plastic bottle."
+      ],
+      [
+       "Fill with kibble",
+       "Drop a few pieces of kibble into the bottle."
+      ],
+      [
+       "Screw on the cap",
+       "Screw the octopus onto the bottle and let your dog play."
+      ]
+     ],
+     "when": [
+      "Rainy days · quiet afternoons · while you are busy · travel.",
+      "On the floor at home, in the yard or in a hotel room while travelling."
+     ],
+     "specs": "1 × AGAPRAPET Kkinkkink Octopus silicone cap · 1 pc · made in Korea",
+     "care": "Use a clean bottle and wash the cap before first use. Wash and dry, then store in a drawer.",
+     "keywords": [
+      "nosework toy",
+      "snuffle toy",
+      "silicone dog toy",
+      "snack puzzle",
+      "bottle toy",
+      "sniffing game",
+      "enrichment toy",
+      "korean dog toy",
+      "agaprapet",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.1,
+    "dims_cm": {
+     "w": 12,
+     "l": 12,
+     "h": 5
+    },
+    "package_size_cm": {
+     "length": 12,
+     "width": 12,
+     "height": 5,
+     "note": "ESTIMATE for one silicone cap with a small box — measure before shipping."
+    },
+    "target_sgd": 24.9,
+    "target_myr": 76.9,
+    "target_vnd": 522000,
+    "target_php": 1199,
+    "krw_price": 26220,
+    "krw_price_formula": "SG S$24.9 × 1053 = 26220원 (reference; list price per market below)",
+    "prices": {
+     "SG": 24.9,
+     "PH": 1199,
+     "MY": 76.9,
+     "VN": 522000,
+     "BR": 106.9,
+     "MX": 419
+    },
+    "net_krw": {
+     "SG": 5252,
+     "PH": 4606,
+     "MY": 4797,
+     "VN": 4590,
+     "BR": 4902,
+     "MX": 5513
+    },
+    "net_krw_std": {
+     "SG": 5252,
+     "PH": 4606,
+     "MY": 4797,
+     "VN": 4590,
+     "BR": 4902,
+     "MX": 5513
+    },
+    "margin_pct": {
+     "SG": 20.0,
+     "PH": 18.5,
+     "MY": 18.3,
+     "VN": 16.9,
+     "BR": 17.7,
+     "MX": 17.3
+    },
+    "margin_pct_std": {
+     "SG": 20.0,
+     "PH": 18.5,
+     "MY": 18.3,
+     "VN": 16.9,
+     "BR": 17.7,
+     "MX": 17.3
+    },
+    "tier": "main",
+    "bait_discount": {},
+    "bait_discount_pct": {},
+    "bait_scheme": {},
+    "addon_sub_price": {
+     "SG": 22.9,
+     "PH": 1139,
+     "MY": 72.9,
+     "VN": 495000,
+     "BR": 100.9,
+     "MX": 389
+    },
+    "net_krw_std_after_addon5": {
+     "SG": 3574,
+     "PH": 3605,
+     "MY": 3738,
+     "VN": 3537,
+     "BR": 3614,
+     "MX": 3624
+    },
+    "cogs_krw": 13900,
+    "billed_g": 120,
+    "vol_g": 120,
+    "category": "Pet Supplies > Pet Accessories > Toys > Dog & Cat Toys > Others",
+    "category_id": 101928,
+    "parent_sku": "EBT-B94-06-KR-AGP-KKO",
+    "specs": {
+     "product": "AGAPRAPET Kkinkkink Octopus Nosework Toy",
+     "size": "1 pc · cap only (bottle not included)",
+     "material": "Silicone",
+     "fits": "Clear plastic bottle",
+     "pet": "Dogs",
+     "care": "Wash in warm water",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "nosework toy",
+     "snuffle toy",
+     "silicone dog toy",
+     "snack puzzle",
+     "bottle toy",
+     "sniffing game",
+     "enrichment toy",
+     "korean dog toy",
+     "agaprapet",
+     "made in korea"
+    ],
+    "sourcing_note": "아가프라펫 킁킁문어 국산 실리콘 강아지 노즈워크 장난감 간식놀이 · 13,900원 · 리뷰 100 · ★4.63 (2026-12-31)",
+    "notes": "아가프라펫 · 리스팅명 '국산 실리콘' · 페트병 뚜껑형 노즈워크 · 1pc(병 미포함) · 무게·치수 추정.",
+    "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 13,900원, 100 reviews, ★4.63, title '아가프라펫 킁킁문어 국산 실리콘'; sibling L-set 15,900원 (139 reviews, ★4.65); marketplace listing '국내생산'.",
+    "bestseller_rank": "아가프라펫 킁킁문어 국산 실리콘 강아지 노즈워크 장난감 간식놀이 · 13,900원 · 리뷰 100 · ★4.63 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "KOREAN SILICONE · 100 REVIEWS"
+   }
+  },
+  {
+   "folder": "07_wowhanvit_shinnara_feeding_mat_xl",
+   "slug": "wowhanvit_shinnara_feeding_mat_xl",
+   "brand": "WOWHANVIT",
+   "mode": "living",
+   "palette": [
+    [
+     252,
+     246,
+     224
+    ],
+    [
+     92,
+     70,
+     20
+    ],
+    [
+     255,
+     253,
+     244
+    ],
+    [
+     240,
+     214,
+     128
+    ]
+   ],
+   "assets_dir": "/workspace/work/b94_build/assets_wowhanvit_shinnara_feeding_mat_xl",
+   "footer": "MADE IN KOREA  ·  XL FEEDING MAT  ·  SILICONE",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "SHINNARA XL MAT · 62 × 48 CM · SILICONE",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "62 × 48 CM · 194 REVIEWS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "62 × 48 CM · SILICONE · 1 PC · KOREAN XL SILICONE F…",
+     "headline": "Extra-large 62 × 48 cm Korean silicone mat for the feeding corner.",
+     "sub": "WOWHANVIT Shinnara XL Feeding Mat is a Korean-made silicone mat sized 62 × 48 cm. It covers the floor under bowls and a stand, catches spilled water and crumbs, and wipes clean in seconds. Made by a Korean pet-supply maker that produces 100% in Korea. 194 Korean reviews at ★4.87.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · EXTRA-LARGE 62 × 48 CM · WATERPRO…",
+     "headline": "What makes this XL feeding mat different.",
+     "sub": "Made in Korea · extra-large 62 × 48 cm · waterproof silicone · non-slip · wipes clean · 194 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN XL SILICONE FEEDING MAT · 62 × 48 CM · SILIC…",
+     "headline": "See the real XL feeding mat.",
+     "sub": "Real product photos of the XL feeding mat — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "DINING · UNDER · WATER · 62 × 48 CM · SILICONE · 1…",
+     "headline": "Three easy steps with the XL feeding mat.",
+     "sub": "Every meal · messy drinkers · wet food days · puppy training.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "62 × 48 CM · SILICONE · 1 PC · MADE IN KOREA",
+     "headline": "Xl Feeding Mat — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 62 × 48 CM · SILICONE · 1 PC",
+     "headline": "One XL feeding mat, many ways to use it.",
+     "sub": "DINING CORNER · UNDER A BOWL STAND · WATER BOWL AREA · WET FOOD MEALS · PUPPY AREA · MULTI-PET HOME",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "WOWHANVIT SHINNARA XL SILICONE FEEDING MAT 62 × 48…",
+    "headline": "Extra-large 62 × 48 cm Korean silicone mat for the feeding corner.",
+    "sub": "WOWHANVIT Shinnara XL Feeding Mat is a Korean-made silicone mat sized 62 × 48 cm. It covers the floor under bowls and a stand, catches spilled water and crumbs, and wipes clean in seconds. Made by a Korean pet-supply maker that produces 100% in Korea. 194 Korean reviews at ★4.87.",
+    "chips": [
+     "MADE IN KOREA",
+     "62 × 48 cm · si…",
+     "62 × 48 CM",
+     "WATERPROOF SILICONE",
+     "194 REVIEWS"
+    ],
+    "uses": [
+     "DINING CORNER",
+     "UNDER A BOWL STAND",
+     "WATER BOWL AREA",
+     "WET FOOD MEALS",
+     "PUPPY AREA",
+     "MULTI-PET HOME"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  WOWHANVIT SHINNARA XL SILICONE FEEDING MAT 62 × 48 CM  ·  62 × 48 CM · SILICONE · 1 PC",
+    "big": "Shinnara XL mat",
+    "big_sub": "62 × 48 cm · waterproof silicone · non-slip · made in Korea",
+    "rows": [
+     [
+      "Extra-large 62 × 48 cm",
+      "Covers the floor under bowls, a stand and the water bowl."
+     ],
+     [
+      "Waterproof silicone",
+      "Keeps spilled water from soaking through to the floor."
+     ],
+     [
+      "Non-slip surface",
+      "Helps the mat stay in place while your pet eats."
+     ],
+     [
+      "Wipes clean",
+      "Wipe with a cloth or rinse with water after meals."
+     ],
+     [
+      "194 Korean reviews",
+      "★4.87 from 194 buyers on the Korean listing."
+     ]
+    ],
+    "what": "WOWHANVIT Shinnara XL Feeding Mat is a Korean-made silicone mat sized 62 × 48 cm. It covers the floor under bowls and a stand, catches spilled water and crumbs, and wipes clean in seconds. Made by a Korean pet-supply maker that produces 100% in Korea. 194 Korean reviews at ★4.87. Covers the floor under bowls, a stand and the water bowl.",
+    "what_line2": "1 × WOWHANVIT Shinnara XL Feeding Mat · 62 × 48 cm · silicone · made in Korea",
+    "quote": "“WOWHANVIT Shinnara XL Feeding Mat — an extra-large 62 × 48 cm Korean silicone mat for pet bowls.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Lay it flat for a few hours after unrolling before putting bowls on top."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  WOWHANVIT SHINNARA XL SILICONE FEEDING MAT 62 × 48 CM",
+    "numbers": [
+     [
+      "62 × 48 cm",
+      "extra-large"
+     ],
+     [
+      "194",
+      "Korean reviews"
+     ],
+     [
+      "4.87★",
+      "average rating"
+     ],
+     [
+      "100%",
+      "made in Korea"
+     ]
+    ],
+    "numbers_note": "Review count, rating and price from the Korean listing (2026-12-31); size from the product info (62 × 48 cm).",
+    "reasons": [
+     [
+      "01",
+      "Extra-large 62 × 48 cm",
+      "Covers the floor under bowls, a stand and the water bowl."
+     ],
+     [
+      "02",
+      "Waterproof silicone",
+      "Keeps spilled water from soaking through to the floor."
+     ],
+     [
+      "03",
+      "Non-slip surface",
+      "Helps the mat stay in place while your pet eats."
+     ],
+     [
+      "04",
+      "Wipes clean",
+      "Wipe with a cloth or rinse with water after meals."
+     ],
+     [
+      "05",
+      "194 Korean reviews",
+      "★4.87 from 194 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "WOWHANVIT Shinnara XL Feeding Mat"
+     ],
+     [
+      "Size",
+      "62 × 48 cm · 1 pc"
+     ],
+     [
+      "Material",
+      "Silicone"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  WOWHANVIT SHINNARA XL SILICONE FEEDING MAT 62 × 48 CM  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "62 × 48 CM",
+      "extra-large"
+     ],
+     [
+      "02",
+      "02",
+      "WATERPROOF",
+      "silicone"
+     ],
+     [
+      "03",
+      "03",
+      "NON-SLIP",
+      "stays in place"
+     ],
+     [
+      "04",
+      "04",
+      "MADE IN KOREA",
+      "100% in Korea"
+     ]
+    ],
+    "also": "WOWHANVIT Shinnara XL Feeding Mat · 62 × 48 cm · silicone · made in Korea.",
+    "note": "One mat per order. Bowls and stand in the photos are not included. This mat is not a chew toy."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  WOWHANVIT SHINNARA XL SILICONE FEEDING MAT 62 × 48 CM  ·  CLOSE-UP",
+    "stats": [
+     [
+      "62 × 48 cm",
+      "extra-large"
+     ],
+     [
+      "194",
+      "Korean reviews"
+     ],
+     [
+      "4.87★",
+      "average rating"
+     ]
+    ],
+    "stats_note": "Review count, rating and price from the Korean listing (2026-12-31); size from the product info (62 × 48 cm).",
+    "where": "In the kitchen or dining corner under your pet's bowls and bowl stand.",
+    "where_line2": "Rolls up for storage or moving."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  WOWHANVIT SHINNARA XL SILICONE FEEDING MAT 62 × 48 CM  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Unroll and lay flat",
+      "Unroll the mat and let it lie flat for a few hours."
+     ],
+     [
+      "STEP 2",
+      "Set the bowls",
+      "Place bowls or a bowl stand on the mat."
+     ],
+     [
+      "STEP 3",
+      "Wipe after meals",
+      "Wipe or rinse the mat and dry it flat."
+     ]
+    ],
+    "tips": [
+     "Wipe with a damp cloth or rinse with water; dry flat.",
+     "Do not put hot pots or sharp objects on the mat.",
+     "This mat is not a chew toy — remove it if your pet starts chewing."
+    ],
+    "when": "Every meal · messy drinkers · wet food days · puppy training.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  WOWHANVIT SHINNARA XL SILICONE FEEDING MAT 62 × 48 CM  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "WOWHANVIT Shinnara XL Feeding Mat"
+     ],
+     [
+      "Size",
+      "62 × 48 cm · 1 pc"
+     ],
+     [
+      "Material",
+      "Silicone"
+     ],
+     [
+      "Surface",
+      "Non-slip · waterproof"
+     ],
+     [
+      "Care",
+      "Wipe clean · dry flat"
+     ],
+     [
+      "Use",
+      "Under bowls & stands"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Unroll and let it lie flat for a few hours before first use.",
+    "storage": "Roll it up and store in a dry place.",
+    "get": "1 × WOWHANVIT Shinnara XL Feeding Mat (62 × 48 cm).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "DINING CORNER",
+     "UNDER A BOWL STAND",
+     "WATER BOWL AREA",
+     "WET FOOD MEALS",
+     "PUPPY AREA",
+     "MULTI-PET HOME"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · DINING CORNER",
+      "title": "Dining corner",
+      "body": "Bowls and a stand sit on top of the mat.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · UNDER A BOWL STAND",
+      "title": "Water bowl",
+      "body": "Catch drips and splashes around the water bowl.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · WATER BOWL AREA",
+      "title": "Puppy days",
+      "body": "Keep the floor around the bowls clean during training.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · XL FEEDING MAT — UP CLOSE",
+    "details": [
+     {
+      "head": "EXTRA-LARGE SIZE",
+      "body": "62 × 48 cm covers a full feeding corner with bowls and a stand."
+     },
+     {
+      "head": "WATERPROOF SILICONE",
+      "body": "Spilled water stays on the mat instead of soaking the floor."
+     },
+     {
+      "head": "EASY CARE",
+      "body": "Wipe with a damp cloth or rinse with water and dry flat."
+     }
+    ],
+    "note": "One mat per order. Bowls and stand in the photos are not included. This mat is not a chew toy."
+   },
+   "p09": {
+    "faq": [
+     [
+      "What size is the mat?",
+      "62 × 48 cm — extra large for a feeding corner."
+     ],
+     [
+      "How many mats come?",
+      "One mat per order."
+     ],
+     [
+      "Can I wash it?",
+      "Wipe with a damp cloth or rinse with water and dry flat."
+     ],
+     [
+      "Where is it made?",
+      "Made in Korea by WOWHANVIT."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · WOWHANVIT SHINNARA XL SILICONE FEEDING MAT 62 × 48 CM",
+    "why_now": [
+     "Extra-large 62 × 48 cm",
+     "Waterproof Korean silicone",
+     "Non-slip and wipe-clean",
+     "194 Korean reviews · ★4.87"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "WOWHANVIT",
+    "title": "WOWHANVIT Shinnara XL Silicone Feeding Mat 62x48cm | Waterproof Non-Slip Pet Bowl Mat for Dogs & Cats | Made in Korea",
+    "desc_parts": {
+     "hook": "SHINNARA XL FEEDING MAT — 62 × 48 CM, WATERPROOF SILICONE, NON-SLIP, 194 KOREAN REVIEWS, MADE IN KOREA.",
+     "range": "DINING CORNER · UNDER A BOWL STAND · WATER BOWL AREA · WET FOOD MEALS — ONE XL FEEDING MAT, MANY WAYS TO USE IT.",
+     "lead": "WOWHANVIT Shinnara XL Feeding Mat is a Korean-made silicone mat sized 62 × 48 cm. It covers the floor under bowls and a stand, catches spilled water and crumbs, and wipes clean in seconds. Made by a Korean pet-supply maker that produces 100% in Korea. 194 Korean reviews at ★4.87.",
+     "benefits": [
+      [
+       "Extra-large 62 × 48 cm",
+       "Covers the floor under bowls, a stand and the water bowl."
+      ],
+      [
+       "Waterproof silicone",
+       "Keeps spilled water from soaking through to the floor."
+      ],
+      [
+       "Non-slip surface",
+       "Helps the mat stay in place while your pet eats."
+      ],
+      [
+       "Wipes clean",
+       "Wipe with a cloth or rinse with water after meals."
+      ],
+      [
+       "194 Korean reviews",
+       "★4.87 from 194 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Dining corner",
+      "Under a bowl stand",
+      "Water bowl area",
+      "Wet food meals",
+      "Puppy area",
+      "Multi-pet home"
+     ],
+     "also_uses": "WOWHANVIT Shinnara XL Feeding Mat · 62 × 48 cm · silicone · made in Korea.",
+     "getting": "1 × WOWHANVIT Shinnara XL Feeding Mat (62 × 48 cm).",
+     "how_to_use": [
+      [
+       "Unroll and lay flat",
+       "Unroll the mat and let it lie flat for a few hours."
+      ],
+      [
+       "Set the bowls",
+       "Place bowls or a bowl stand on the mat."
+      ],
+      [
+       "Wipe after meals",
+       "Wipe or rinse the mat and dry it flat."
+      ]
+     ],
+     "when": [
+      "Every meal · messy drinkers · wet food days · puppy training.",
+      "In the kitchen or dining corner under your pet's bowls and bowl stand."
+     ],
+     "specs": "1 × WOWHANVIT Shinnara XL Feeding Mat · 62 × 48 cm · silicone · made in Korea",
+     "care": "Unroll and let it lie flat for a few hours before first use. Roll it up and store in a dry place.",
+     "keywords": [
+      "extra large feeding mat",
+      "silicone pet mat",
+      "dog bowl mat",
+      "cat feeding mat",
+      "waterproof pet mat",
+      "non slip feeding mat",
+      "pet dining mat",
+      "korean pet mat",
+      "wowhanvit",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.6,
+    "dims_cm": {
+     "w": 45,
+     "l": 10,
+     "h": 8
+    },
+    "package_size_cm": {
+     "length": 10,
+     "width": 45,
+     "height": 8,
+     "note": "ESTIMATE for one 62 × 48 cm silicone mat rolled in a box — measure before shipping."
+    },
+    "target_sgd": 32.9,
+    "target_myr": 98.9,
+    "target_vnd": 652000,
+    "target_php": 1539,
+    "krw_price": 34644,
+    "krw_price_formula": "SG S$32.9 × 1053 = 34644원 (reference; list price per market below)",
+    "prices": {
+     "SG": 32.9,
+     "PH": 1539,
+     "MY": 98.9,
+     "VN": 652000,
+     "BR": 202.9,
+     "MX": 659
+    },
+    "net_krw": {
+     "SG": 5798,
+     "PH": 4951,
+     "MY": 4966,
+     "VN": 4795,
+     "BR": 5935,
+     "MX": 6164
+    },
+    "net_krw_std": {
+     "SG": 5798,
+     "PH": 4951,
+     "MY": 4966,
+     "VN": 4795,
+     "BR": 5935,
+     "MX": 6164
+    },
+    "margin_pct": {
+     "SG": 16.7,
+     "PH": 15.5,
+     "MY": 14.7,
+     "VN": 14.1,
+     "BR": 11.3,
+     "MX": 12.3
+    },
+    "margin_pct_std": {
+     "SG": 16.7,
+     "PH": 15.5,
+     "MY": 14.7,
+     "VN": 14.1,
+     "BR": 11.3,
+     "MX": 12.3
+    },
+    "tier": "main",
+    "bait_discount": {},
+    "bait_discount_pct": {},
+    "bait_scheme": {},
+    "addon_sub_price": {
+     "SG": 30.9,
+     "PH": 1459,
+     "MY": 93.9,
+     "VN": 619000,
+     "BR": 191.9,
+     "MX": 619
+    },
+    "net_krw_std_after_addon5": {
+     "SG": 4121,
+     "PH": 3618,
+     "MY": 3642,
+     "VN": 3508,
+     "BR": 3574,
+     "MX": 3645
+    },
+    "cogs_krw": 16020,
+    "billed_g": 600,
+    "vol_g": 600,
+    "category": "Pet Supplies > Pet Accessories > Bowls & Feeders",
+    "category_id": 100916,
+    "parent_sku": "EBT-B94-07-KR-WOW-SFMX",
+    "specs": {
+     "product": "WOWHANVIT Shinnara XL Feeding Mat",
+     "size": "62 × 48 cm · 1 pc",
+     "material": "Silicone",
+     "surface": "Non-slip · waterproof",
+     "care": "Wipe clean · dry flat",
+     "use": "Under bowls & stands",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "extra large feeding mat",
+     "silicone pet mat",
+     "dog bowl mat",
+     "cat feeding mat",
+     "waterproof pet mat",
+     "non slip feeding mat",
+     "pet dining mat",
+     "korean pet mat",
+     "wowhanvit",
+     "made in korea"
+    ],
+    "sourcing_note": "와우 국산 강아지 고양이 신나라 식기매트 초대형 미끄럼방지 논슬립 · 16,020원 · 리뷰 194 · ★4.87 (2026-12-31)",
+    "notes": "와우한빛(주) · 공식 '100% 국내생산' · 신나라 실리콘 식기매트 초대형 62×48cm · 무게·치수 추정(실측 필요).",
+    "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 16,020원, 194 reviews, ★4.87, title '국산 … 신나라 식기매트 초대형 미끄럼방지'; maker wowpad.co.kr '전제품 100% 국내생산'; size 62 × 48 cm.",
+    "bestseller_rank": "와우 국산 강아지 고양이 신나라 식기매트 초대형 미끄럼방지 논슬립 · 16,020원 · 리뷰 194 · ★4.87 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "62 × 48 CM · 194 REVIEWS"
+   }
+  },
+  {
+   "folder": "08_pethroom_healing_brush",
+   "slug": "pethroom_healing_brush",
+   "brand": "PETHROOM",
+   "mode": "living",
+   "palette": [
+    [
+     250,
+     244,
+     226
+    ],
+    [
+     34,
+     44,
+     92
+    ],
+    [
+     255,
+     253,
+     248
+    ],
+    [
+     248,
+     196,
+     60
+    ]
+   ],
+   "assets_dir": "/workspace/work/b94_build/assets_pethroom_healing_brush",
+   "footer": "MADE IN KOREA  ·  SILICONE MASSAGE BRUSH  ·  144 PINS",
+   "host": "ebtrading.sg",
+   "right_brand": "EB TRADING  ·  SEOUL SELECT",
+   "thumb": {
+    "spec_line": "SILICONE MASSAGE BRUSH · 144 PINS · MADE IN KOREA",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "144 PINS · 51,639 REVIEWS",
+    "fact_style": "navy"
+   },
+   "pages": {
+    "03": {
+     "kick_r": "8 × 13.5 × 9 CM · 144 PINS · KOREAN SILICONE GROOMI…",
+     "headline": "A Korean silicone brush with 144 soft pins for cats and dogs.",
+     "sub": "PETHROOM Silicone Massage Brush is a Korean-made brush with 144 soft silicone pins. Use it on a dry or wet coat to lift loose hair and give your cat or dog a gentle massage. Size 8 × 13.5 × 9 cm. 51,639 Korean reviews at ★4.3.",
+     "head_size": 30
+    },
+    "04": {
+     "kick_r": "MADE IN KOREA · 100% KOREAN SILICONE · 144 SOFT S…",
+     "headline": "What makes this silicone massage brush different.",
+     "sub": "Made in Korea · 100% Korean silicone · 144 soft silicone pins · lifts loose hair · 51,639 Korean reviews — the details you can see and check.",
+     "head_size": 31
+    },
+    "05": {
+     "kick_r": "KOREAN SILICONE GROOMING BRUSH · 8 × 13.5 × 9 CM ·…",
+     "headline": "See the real silicone massage brush.",
+     "sub": "Real product photos of the silicone massage brush — every angle before you order.",
+     "head_size": 31
+    },
+    "06": {
+     "kick_r": "DAILY · SHEDDING · BATH · 8 × 13.5 × 9 CM · 144 PINS",
+     "headline": "Three easy steps with the silicone massage brush.",
+     "sub": "Daily brushing · shedding season · bath time · after walks.",
+     "head_size": 31
+    },
+    "07": {
+     "kick_r": "8 × 13.5 × 9 CM · 144 PINS · MADE IN KOREA",
+     "headline": "Silicone Massage Brush — the full spec.",
+     "sub": "Size, material, use and care — everything to check before ordering.",
+     "head_size": 31
+    },
+    "08": {
+     "kick_r": "6 WAYS TO USE IT · 8 × 13.5 × 9 CM · 144 PINS",
+     "headline": "One silicone massage brush, many ways to use it.",
+     "sub": "DAILY BRUSHING · SHEDDING SEASON · BATH TIME · MASSAGE · CATS & DOGS · KITTENS & PUPPIES",
+     "head_size": 30
+    },
+    "09": {
+     "kick_r": "MADE IN KOREA · SHIPPED FROM KOREA",
+     "headline": "Questions before you order? Here are the answers.",
+     "sub": "Quick answers, the reasons to buy now, and how every order is packed and shipped.",
+     "head_size": 30
+    }
+   },
+   "p02": {
+    "kick_r": "PETHROOM KOREAN SILICONE MASSAGE BRUSH · 8 × 13.5 ×…",
+    "headline": "A Korean silicone brush with 144 soft pins for cats and dogs.",
+    "sub": "PETHROOM Silicone Massage Brush is a Korean-made brush with 144 soft silicone pins. Use it on a dry or wet coat to lift loose hair and give your cat or dog a gentle massage. Size 8 × 13.5 × 9 cm. 51,639 Korean reviews at ★4.3.",
+    "chips": [
+     "MADE IN KOREA",
+     "8 × 13.5 × 9 cm…",
+     "144 SOFT PINS",
+     "KOREAN SILICONE",
+     "51,639 REVIEWS"
+    ],
+    "uses": [
+     "DAILY BRUSHING",
+     "SHEDDING SEASON",
+     "BATH TIME",
+     "MASSAGE",
+     "CATS & DOGS",
+     "KITTENS & PUPPIES"
+    ],
+    "photo": "hero",
+    "caption": "REAL PRODUCT  ·  PETHROOM KOREAN SILICONE MASSAGE BRUSH  ·  8 × 13.5 × 9 CM · 144 PINS",
+    "big": "Silicone massage brush",
+    "big_sub": "144 soft silicone pins · Korean silicone · 8 × 13.5 × 9 cm",
+    "rows": [
+     [
+      "144 soft silicone pins",
+      "Soft pins lift loose hair without scratching the skin."
+     ],
+     [
+      "Korean silicone",
+      "Made in Korea from 100% Korean silicone."
+     ],
+     [
+      "Gentle massage",
+      "The soft pins massage the skin while you brush."
+     ],
+     [
+      "Wet or dry coat",
+      "Use it on a dry coat or during bath time."
+     ],
+     [
+      "51,639 Korean reviews",
+      "★4.3 from 51,639 buyers on the Korean listing."
+     ]
+    ],
+    "what": "PETHROOM Silicone Massage Brush is a Korean-made brush with 144 soft silicone pins. Use it on a dry or wet coat to lift loose hair and give your cat or dog a gentle massage. Size 8 × 13.5 × 9 cm. 51,639 Korean reviews at ★4.3. Soft pins lift loose hair without scratching the skin.",
+    "what_line2": "1 × PETHROOM Silicone Massage Brush · 8 × 13.5 × 9 cm · 144 silicone pins · made in Korea",
+    "quote": "“PETHROOM Silicone Massage Brush — a Korean-made silicone brush with 144 soft pins for cats and dogs.”",
+    "quote_src": "— maker's product info (translated)",
+    "tip": "Press gently and brush along the coat; rinse the pins under water after use and air dry."
+   },
+   "p03": {
+    "photo_a": "alt",
+    "photo_b": "close",
+    "caption": "REAL PRODUCT  ·  PETHROOM KOREAN SILICONE MASSAGE BRUSH",
+    "numbers": [
+     [
+      "144",
+      "silicone pins"
+     ],
+     [
+      "51,639",
+      "Korean reviews"
+     ],
+     [
+      "4.3★",
+      "average rating"
+     ],
+     [
+      "8 × 13.5 × 9 cm",
+      "size"
+     ]
+    ],
+    "numbers_note": "Review count and rating from the Korean listing (2026-12-31); size and pin count from the maker's product info.",
+    "reasons": [
+     [
+      "01",
+      "144 soft silicone pins",
+      "Soft pins lift loose hair without scratching the skin."
+     ],
+     [
+      "02",
+      "Korean silicone",
+      "Made in Korea from 100% Korean silicone."
+     ],
+     [
+      "03",
+      "Gentle massage",
+      "The soft pins massage the skin while you brush."
+     ],
+     [
+      "04",
+      "Wet or dry coat",
+      "Use it on a dry coat or during bath time."
+     ],
+     [
+      "05",
+      "51,639 Korean reviews",
+      "★4.3 from 51,639 buyers on the Korean listing."
+     ]
+    ],
+    "glance": [
+     [
+      "Product",
+      "PETHROOM Silicone Massage Brush"
+     ],
+     [
+      "Size",
+      "8 × 13.5 × 9 cm"
+     ],
+     [
+      "Material",
+      "Silicone (Korea)"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ]
+   },
+   "p04": {
+    "photo": "texture",
+    "caption": "REAL PRODUCT  ·  PETHROOM KOREAN SILICONE MASSAGE BRUSH  ·  DETAIL",
+    "items": [
+     [
+      "01",
+      "01",
+      "144 SOFT PINS",
+      "silicone pins"
+     ],
+     [
+      "02",
+      "02",
+      "KOREAN SILICONE",
+      "made in Korea"
+     ],
+     [
+      "03",
+      "03",
+      "MASSAGE",
+      "gentle on skin"
+     ],
+     [
+      "04",
+      "04",
+      "WET OR DRY",
+      "any time"
+     ]
+    ],
+    "also": "PETHROOM Silicone Massage Brush · 144 pins · 8 × 13.5 × 9 cm · made in Korea.",
+    "note": "One brush per order. Colour may vary by screen. Do not use on wounds or irritated skin."
+   },
+   "p05": {
+    "photos": [
+     "hero",
+     "close",
+     "texture"
+    ],
+    "caption": "REAL PRODUCT  ·  PETHROOM KOREAN SILICONE MASSAGE BRUSH  ·  CLOSE-UP",
+    "stats": [
+     [
+      "144",
+      "silicone pins"
+     ],
+     [
+      "51,639",
+      "Korean reviews"
+     ],
+     [
+      "4.3★",
+      "average rating"
+     ]
+    ],
+    "stats_note": "Review count and rating from the Korean listing (2026-12-31); size and pin count from the maker's product info.",
+    "where": "On the sofa, the grooming table or in the bath.",
+    "where_line2": "Fits in a hand and in a grooming drawer."
+   },
+   "p06": {
+    "photo": "model",
+    "caption": "REAL PRODUCT  ·  PETHROOM KOREAN SILICONE MASSAGE BRUSH  ·  HOW TO USE",
+    "steps": [
+     [
+      "STEP 1",
+      "Brush gently",
+      "Brush along the coat with light pressure."
+     ],
+     [
+      "STEP 2",
+      "Lift loose hair",
+      "The pins pick up loose hair from the coat."
+     ],
+     [
+      "STEP 3",
+      "Rinse clean",
+      "Rinse the brush under water and let it dry."
+     ]
+    ],
+    "tips": [
+     "Rinse with water after use and air dry.",
+     "Do not use on wounds or irritated skin.",
+     "Keep away from heat and sharp objects."
+    ],
+    "when": "Daily brushing · shedding season · bath time · after walks.",
+    "when_photos": [
+     "alt",
+     "hero",
+     "close"
+    ]
+   },
+   "p07": {
+    "photo": "hw",
+    "caption": "REAL PRODUCT  ·  PETHROOM KOREAN SILICONE MASSAGE BRUSH  ·  SPEC",
+    "rows": [
+     [
+      "Product",
+      "PETHROOM Silicone Massage Brush"
+     ],
+     [
+      "Size",
+      "8 × 13.5 × 9 cm"
+     ],
+     [
+      "Material",
+      "Silicone (Korea)"
+     ],
+     [
+      "Pins",
+      "144 soft silicone pins"
+     ],
+     [
+      "Pet",
+      "Cats · dogs"
+     ],
+     [
+      "Care",
+      "Rinse with water · air dry"
+     ],
+     [
+      "Origin",
+      "Made in Korea"
+     ]
+    ],
+    "before": "Rinse it once before first use.",
+    "storage": "Rinse and air dry, then store in a dry place.",
+    "get": "1 × PETHROOM Silicone Massage Brush (8 × 13.5 × 9 cm).",
+    "get_photo": "hero",
+    "get_photo2": "alt"
+   },
+   "p08": {
+    "uses": [
+     "DAILY BRUSHING",
+     "SHEDDING SEASON",
+     "BATH TIME",
+     "MASSAGE",
+     "CATS & DOGS",
+     "KITTENS & PUPPIES"
+    ],
+    "scenes": [
+     {
+      "tag": "01 · DAILY BRUSHING",
+      "title": "Daily brushing",
+      "body": "Go over the coat once a day to lift loose hair.",
+      "photo": "model"
+     },
+     {
+      "tag": "02 · SHEDDING SEASON",
+      "title": "Bath time",
+      "body": "Work it over a wet coat in the bath.",
+      "photo": "texture"
+     },
+     {
+      "tag": "03 · BATH TIME",
+      "title": "Shedding season",
+      "body": "Brush more often when the coat is shedding.",
+      "photo": "g2"
+     }
+    ],
+    "detail_photo": "close",
+    "detail_caption": "REAL PRODUCT · SILICONE MASSAGE BRUSH — UP CLOSE",
+    "details": [
+     {
+      "head": "SOFT SILICONE PINS",
+      "body": "144 flexible pins lift loose hair while going easy on the skin."
+     },
+     {
+      "head": "KOREAN SILICONE",
+      "body": "The brush is made in Korea from Korean silicone."
+     },
+     {
+      "head": "BATH OR BRUSH",
+      "body": "Use it on a dry coat or in the bath to work through a wet coat."
+     }
+    ],
+    "note": "One brush per order. Colour may vary by screen. Do not use on wounds or irritated skin."
+   },
+   "p09": {
+    "faq": [
+     [
+      "How many pins does it have?",
+      "144 soft silicone pins."
+     ],
+     [
+      "Can I use it in the bath?",
+      "Yes — on a dry coat or during bath time."
+     ],
+     [
+      "How do I clean it?",
+      "Rinse under water after use and air dry."
+     ],
+     [
+      "Where is it made?",
+      "Made in Korea."
+     ]
+    ],
+    "photo": "hw",
+    "photo_caption": "REAL PRODUCT · PETHROOM KOREAN SILICONE MASSAGE BRUSH",
+    "why_now": [
+     "144 soft silicone pins",
+     "100% Korean silicone",
+     "Wet or dry coat use",
+     "51,639 Korean reviews · ★4.3"
+    ],
+    "promise": "Genuine Korean product — checked and packed in Korea, shipped with tracking.",
+    "promise_chips": [
+     "MADE IN KOREA",
+     "GENUINE PRODUCT",
+     "SHIPPED FROM KOREA"
+    ]
+   },
+   "meta": {
+    "brand_id": 0,
+    "stock": 60,
+    "dts_days": 1,
+    "shelf_life": "24 Months",
+    "origin": "Korea",
+    "target_markets": [
+     "SG",
+     "PH",
+     "MY",
+     "VN",
+     "BR",
+     "MX"
+    ],
+    "brand": "PETHROOM",
+    "title": "PETHROOM Korean Silicone Massage Brush | 144 Soft Silicone Pins for Cats & Dogs | Loose Hair Brush | Made in Korea",
+    "desc_parts": {
+     "hook": "SILICONE MASSAGE BRUSH — 144 SOFT PINS, KOREAN SILICONE, LIFTS LOOSE HAIR, 51,639 KOREAN REVIEWS, MADE IN KOREA.",
+     "range": "DAILY BRUSHING · SHEDDING SEASON · BATH TIME · MASSAGE — ONE SILICONE MASSAGE BRUSH, MANY WAYS TO USE IT.",
+     "lead": "PETHROOM Silicone Massage Brush is a Korean-made brush with 144 soft silicone pins. Use it on a dry or wet coat to lift loose hair and give your cat or dog a gentle massage. Size 8 × 13.5 × 9 cm. 51,639 Korean reviews at ★4.3.",
+     "benefits": [
+      [
+       "144 soft silicone pins",
+       "Soft pins lift loose hair without scratching the skin."
+      ],
+      [
+       "Korean silicone",
+       "Made in Korea from 100% Korean silicone."
+      ],
+      [
+       "Gentle massage",
+       "The soft pins massage the skin while you brush."
+      ],
+      [
+       "Wet or dry coat",
+       "Use it on a dry coat or during bath time."
+      ],
+      [
+       "51,639 Korean reviews",
+       "★4.3 from 51,639 buyers on the Korean listing."
+      ]
+     ],
+     "multi_use": [
+      "Daily brushing",
+      "Shedding season",
+      "Bath time",
+      "Massage",
+      "Cats & dogs",
+      "Kittens & puppies"
+     ],
+     "also_uses": "PETHROOM Silicone Massage Brush · 144 pins · 8 × 13.5 × 9 cm · made in Korea.",
+     "getting": "1 × PETHROOM Silicone Massage Brush (8 × 13.5 × 9 cm).",
+     "how_to_use": [
+      [
+       "Brush gently",
+       "Brush along the coat with light pressure."
+      ],
+      [
+       "Lift loose hair",
+       "The pins pick up loose hair from the coat."
+      ],
+      [
+       "Rinse clean",
+       "Rinse the brush under water and let it dry."
+      ]
+     ],
+     "when": [
+      "Daily brushing · shedding season · bath time · after walks.",
+      "On the sofa, the grooming table or in the bath."
+     ],
+     "specs": "1 × PETHROOM Silicone Massage Brush · 8 × 13.5 × 9 cm · 144 silicone pins · made in Korea",
+     "care": "Rinse it once before first use. Rinse and air dry, then store in a dry place.",
+     "keywords": [
+      "silicone brush",
+      "dog brush",
+      "cat brush",
+      "pet massage brush",
+      "shedding brush",
+      "loose hair remover",
+      "bath brush",
+      "korean pet brush",
+      "pethroom",
+      "made in korea"
+     ]
+    },
+    "weight_kg": 0.1,
+    "dims_cm": {
+     "w": 14,
+     "l": 10,
+     "h": 6
+    },
+    "package_size_cm": {
+     "length": 10,
+     "width": 14,
+     "height": 6,
+     "note": "ESTIMATE for one boxed brush in a small box — product size 8 × 13.5 × 9 cm."
+    },
+    "target_sgd": 31.9,
+    "target_myr": 96.9,
+    "target_vnd": 659000,
+    "target_php": 1529,
+    "krw_price": 33591,
+    "krw_price_formula": "SG S$31.9 × 1053 = 33591원 (reference; list price per market below)",
+    "prices": {
+     "SG": 31.9,
+     "PH": 1529,
+     "MY": 96.9,
+     "VN": 659000,
+     "BR": 134.9,
+     "MX": 509
+    },
+    "net_krw": {
+     "SG": 5954,
+     "PH": 4983,
+     "MY": 4945,
+     "VN": 4819,
+     "BR": 5184,
+     "MX": 5572
+    },
+    "net_krw_std": {
+     "SG": 5954,
+     "PH": 4983,
+     "MY": 4945,
+     "VN": 4819,
+     "BR": 5184,
+     "MX": 5572
+    },
+    "margin_pct": {
+     "SG": 17.7,
+     "PH": 15.7,
+     "MY": 15.0,
+     "VN": 14.1,
+     "BR": 14.8,
+     "MX": 14.4
+    },
+    "margin_pct_std": {
+     "SG": 17.7,
+     "PH": 15.7,
+     "MY": 15.0,
+     "VN": 14.1,
+     "BR": 14.8,
+     "MX": 14.4
+    },
+    "tier": "main",
+    "bait_discount": {},
+    "bait_discount_pct": {},
+    "bait_scheme": {},
+    "addon_sub_price": {
+     "SG": 29.9,
+     "PH": 1449,
+     "MY": 91.9,
+     "VN": 626000,
+     "BR": 127.9,
+     "MX": 479
+    },
+    "net_krw_std_after_addon5": {
+     "SG": 4277,
+     "PH": 3649,
+     "MY": 3621,
+     "VN": 3532,
+     "BR": 3682,
+     "MX": 3682
+    },
+    "cogs_krw": 18900,
+    "billed_g": 140,
+    "vol_g": 140,
+    "category": "Pet Supplies > Pet Grooming > Hair Care",
+    "category_id": 100929,
+    "parent_sku": "EBT-B94-08-KR-PTR-SMB",
+    "specs": {
+     "product": "PETHROOM Silicone Massage Brush",
+     "size": "8 × 13.5 × 9 cm",
+     "material": "Silicone (Korea)",
+     "pins": "144 soft silicone pins",
+     "pet": "Cats · dogs",
+     "care": "Rinse with water · air dry",
+     "origin": "Made in Korea"
+    },
+    "keywords": [
+     "silicone brush",
+     "dog brush",
+     "cat brush",
+     "pet massage brush",
+     "shedding brush",
+     "loose hair remover",
+     "bath brush",
+     "korean pet brush",
+     "pethroom",
+     "made in korea"
+    ],
+    "sourcing_note": "페스룸 힐링브러쉬 죽은털제거 강아지 고양이 빗 · 18,900원 · 리뷰 51,639 · ★4.3 (2026-12-31)",
+    "notes": "페스룸(PETHROOM) · 144 실리콘 돌기 · 8×13.5×9cm · 국내산 100% 실리콘 표기 · 무게 추정.",
+    "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+    "local_price_evidence": "Korean listing 18,900원, 51,639 reviews, ★4.3; Coupang listing '100% 국내산 실리콘 144개 돌기'; official pethroom.com 24,000원 → 18,900원, size 8 × 13.5 × 9 cm, 144 silicone pins.",
+    "bestseller_rank": "페스룸 힐링브러쉬 죽은털제거 강아지 고양이 빗 · 18,900원 · 리뷰 51,639 · ★4.3 (2026-12-31)",
+    "source_platform": "Naver",
+    "claim_badge": "144 PINS · 51,639 REVIEWS"
+   }
+  }
+ ]
+}

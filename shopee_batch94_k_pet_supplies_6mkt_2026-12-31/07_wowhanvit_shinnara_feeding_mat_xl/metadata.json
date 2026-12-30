@@ -1,0 +1,226 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "WOWHANVIT",
+  "title": "WOWHANVIT Shinnara XL Silicone Feeding Mat 62x48cm | Waterproof Non-Slip Pet Bowl Mat for Dogs & Cats | Made in Korea",
+  "desc_parts": {
+    "hook": "SHINNARA XL FEEDING MAT — 62 × 48 CM, WATERPROOF SILICONE, NON-SLIP, 194 KOREAN REVIEWS, MADE IN KOREA.",
+    "range": "DINING CORNER · UNDER A BOWL STAND · WATER BOWL AREA · WET FOOD MEALS — ONE XL FEEDING MAT, MANY WAYS TO USE IT.",
+    "lead": "WOWHANVIT Shinnara XL Feeding Mat is a Korean-made silicone mat sized 62 × 48 cm. It covers the floor under bowls and a stand, catches spilled water and crumbs, and wipes clean in seconds. Made by a Korean pet-supply maker that produces 100% in Korea. 194 Korean reviews at ★4.87.",
+    "benefits": [
+      [
+        "Extra-large 62 × 48 cm",
+        "Covers the floor under bowls, a stand and the water bowl."
+      ],
+      [
+        "Waterproof silicone",
+        "Keeps spilled water from soaking through to the floor."
+      ],
+      [
+        "Non-slip surface",
+        "Helps the mat stay in place while your pet eats."
+      ],
+      [
+        "Wipes clean",
+        "Wipe with a cloth or rinse with water after meals."
+      ],
+      [
+        "194 Korean reviews",
+        "★4.87 from 194 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Dining corner",
+      "Under a bowl stand",
+      "Water bowl area",
+      "Wet food meals",
+      "Puppy area",
+      "Multi-pet home"
+    ],
+    "also_uses": "WOWHANVIT Shinnara XL Feeding Mat · 62 × 48 cm · silicone · made in Korea.",
+    "getting": "1 × WOWHANVIT Shinnara XL Feeding Mat (62 × 48 cm).",
+    "how_to_use": [
+      [
+        "Unroll and lay flat",
+        "Unroll the mat and let it lie flat for a few hours."
+      ],
+      [
+        "Set the bowls",
+        "Place bowls or a bowl stand on the mat."
+      ],
+      [
+        "Wipe after meals",
+        "Wipe or rinse the mat and dry it flat."
+      ]
+    ],
+    "when": [
+      "Every meal · messy drinkers · wet food days · puppy training.",
+      "In the kitchen or dining corner under your pet's bowls and bowl stand."
+    ],
+    "specs": "1 × WOWHANVIT Shinnara XL Feeding Mat · 62 × 48 cm · silicone · made in Korea",
+    "care": "Unroll and let it lie flat for a few hours before first use. Roll it up and store in a dry place.",
+    "keywords": [
+      "extra large feeding mat",
+      "silicone pet mat",
+      "dog bowl mat",
+      "cat feeding mat",
+      "waterproof pet mat",
+      "non slip feeding mat",
+      "pet dining mat",
+      "korean pet mat",
+      "wowhanvit",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.6,
+  "dims_cm": {
+    "w": 45,
+    "l": 10,
+    "h": 8
+  },
+  "package_size_cm": {
+    "length": 10,
+    "width": 45,
+    "height": 8,
+    "note": "ESTIMATE for one 62 × 48 cm silicone mat rolled in a box — measure before shipping."
+  },
+  "target_sgd": 32.9,
+  "target_myr": 98.9,
+  "target_vnd": 652000,
+  "target_php": 1539,
+  "krw_price": 34644,
+  "krw_price_formula": "SG S$32.9 × 1053 = 34644원 (reference; list price per market below)",
+  "prices": {
+    "SG": 32.9,
+    "PH": 1539,
+    "MY": 98.9,
+    "VN": 652000,
+    "BR": 202.9,
+    "MX": 659
+  },
+  "net_krw": {
+    "SG": 5798,
+    "PH": 4951,
+    "MY": 4966,
+    "VN": 4795,
+    "BR": 5935,
+    "MX": 6164
+  },
+  "net_krw_std": {
+    "SG": 5798,
+    "PH": 4951,
+    "MY": 4966,
+    "VN": 4795,
+    "BR": 5935,
+    "MX": 6164
+  },
+  "margin_pct": {
+    "SG": 16.7,
+    "PH": 15.5,
+    "MY": 14.7,
+    "VN": 14.1,
+    "BR": 11.3,
+    "MX": 12.3
+  },
+  "margin_pct_std": {
+    "SG": 16.7,
+    "PH": 15.5,
+    "MY": 14.7,
+    "VN": 14.1,
+    "BR": 11.3,
+    "MX": 12.3
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 30.9,
+    "PH": 1459,
+    "MY": 93.9,
+    "VN": 619000,
+    "BR": 191.9,
+    "MX": 619
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 4121,
+    "PH": 3618,
+    "MY": 3642,
+    "VN": 3508,
+    "BR": 3574,
+    "MX": 3645
+  },
+  "cogs_krw": 16020,
+  "billed_g": 600,
+  "vol_g": 600,
+  "category": "Pet Supplies > Pet Accessories > Bowls & Feeders",
+  "category_id": "100916",
+  "parent_sku": "EBT-B94-07-KR-WOW-SFMX",
+  "specs": {
+    "product": "WOWHANVIT Shinnara XL Feeding Mat",
+    "size": "62 × 48 cm · 1 pc",
+    "material": "Silicone",
+    "surface": "Non-slip · waterproof",
+    "care": "Wipe clean · dry flat",
+    "use": "Under bowls & stands",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "extra large feeding mat",
+    "silicone pet mat",
+    "dog bowl mat",
+    "cat feeding mat",
+    "waterproof pet mat",
+    "non slip feeding mat",
+    "pet dining mat",
+    "korean pet mat",
+    "wowhanvit",
+    "made in korea"
+  ],
+  "sourcing_note": "와우 국산 강아지 고양이 신나라 식기매트 초대형 미끄럼방지 논슬립 · 16,020원 · 리뷰 194 · ★4.87 (2026-12-31)",
+  "notes": "와우한빛(주) · 공식 '100% 국내생산' · 신나라 실리콘 식기매트 초대형 62×48cm · 무게·치수 추정(실측 필요).",
+  "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 16,020원, 194 reviews, ★4.87, title '국산 … 신나라 식기매트 초대형 미끄럼방지'; maker wowpad.co.kr '전제품 100% 국내생산'; size 62 × 48 cm.",
+  "bestseller_rank": "와우 국산 강아지 고양이 신나라 식기매트 초대형 미끄럼방지 논슬립 · 16,020원 · 리뷰 194 · ★4.87 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "62 × 48 CM · 194 REVIEWS",
+  "index": 7,
+  "folder": "07_wowhanvit_shinnara_feeding_mat_xl",
+  "slug": "wowhanvit_shinnara_feeding_mat_xl",
+  "mode": "living",
+  "description": "SHINNARA XL FEEDING MAT — 62 × 48 CM, WATERPROOF SILICONE, NON-SLIP, 194 KOREAN REVIEWS, MADE IN KOREA.\nDINING CORNER · UNDER A BOWL STAND · WATER BOWL AREA · WET FOOD MEALS — ONE XL FEEDING MAT, MANY WAYS TO USE IT.\nWOWHANVIT Shinnara XL Feeding Mat is a Korean-made silicone mat sized 62 × 48 cm. It covers the floor under bowls and a stand, catches spilled water and crumbs, and wipes clean in seconds. Made by a Korean pet-supply maker that produces 100% in Korea. 194 Korean reviews at ★4.87.\n\nWHY YOU'LL LOVE IT\n· Extra-large 62 × 48 cm — Covers the floor under bowls, a stand and the water bowl.\n· Waterproof silicone — Keeps spilled water from soaking through to the floor.\n· Non-slip surface — Helps the mat stay in place while your pet eats.\n· Wipes clean — Wipe with a cloth or rinse with water after meals.\n· 194 Korean reviews — ★4.87 from 194 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Dining corner\n· Under a bowl stand\n· Water bowl area\n· Wet food meals\n· Puppy area\n· Multi-pet home\n\nWOWHANVIT Shinnara XL Feeding Mat · 62 × 48 cm · silicone · made in Korea.\n\nWHAT YOU GET\n1 × WOWHANVIT Shinnara XL Feeding Mat (62 × 48 cm).\n\nHOW TO USE\n1. Unroll and lay flat — Unroll the mat and let it lie flat for a few hours.\n2. Set the bowls — Place bowls or a bowl stand on the mat.\n3. Wipe after meals — Wipe or rinse the mat and dry it flat.\n\nWHEN IT'S BEST\n· Every meal · messy drinkers · wet food days · puppy training.\n· In the kitchen or dining corner under your pet's bowls and bowl stand.\n\nSIZE & SPECS\n1 × WOWHANVIT Shinnara XL Feeding Mat · 62 × 48 cm · silicone · made in Korea\n\nCARE & CAUTIONS\nUnroll and let it lie flat for a few hours before first use. Roll it up and store in a dry place.\n\nKeywords: extra large feeding mat, silicone pet mat, dog bowl mat, cat feeding mat, waterproof pet mat, non slip feeding mat, pet dining mat, korean pet mat, wowhanvit, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825ae-mxcu07zmmwia2c",
+    "sg-11134201-8259p-mxcu08498tgff8",
+    "sg-11134201-825bd-mxcu080ftlau72",
+    "sg-11134201-825a4-mxcu07ysii3641",
+    "sg-11134201-8258t-mxcu080bop3534",
+    "sg-11134201-82582-mxcu091pmkus55",
+    "sg-11134201-825aq-mxcu0909f6kiae",
+    "sg-11134201-825an-mxcu091c7dhue5",
+    "sg-11134201-8258f-mxcu091w6k9hed"
+  ]
+}

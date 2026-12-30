@@ -1,0 +1,233 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "3651",
+  "title": "3651 Pangpang Korean Catnip Cushion Medium | Catnip Pillow Toy for Cats | Soft Plush Cat Toy 1 pc | Made in Korea",
+  "desc_parts": {
+    "hook": "PANPANG CATNIP CUSHION — CATNIP INSIDE, SOFT PLUSH CUSHION, MEDIUM SIZE, 699 KOREAN REVIEWS, MADE IN KOREA.",
+    "range": "DAILY PLAY · HUG & NAP · SCRATCH & KICK · SOLO PLAY — ONE CATNIP CUSHION, MANY WAYS TO USE IT.",
+    "lead": "3651 Pangpang Catnip Cushion is a Korean-made plush pillow with catnip inside. Cats hug it, bite it and rub their cheeks on it, and many owners say it becomes their cat's favourite companion. Medium size, 1 pc. 699 Korean reviews at ★4.79.",
+    "benefits": [
+      [
+        "Korean-made catnip cushion",
+        "Made in Korea with catnip inside a soft plush cushion."
+      ],
+      [
+        "Catnip inside",
+        "Cats bite, hug and knead the cushion when the catnip scent comes out."
+      ],
+      [
+        "Soft plush cover",
+        "A smooth plush cover that is gentle on paws and faces."
+      ],
+      [
+        "Medium size",
+        "Easy for a cat to hold with its front paws and rest its chin on."
+      ],
+      [
+        "699 Korean reviews",
+        "★4.79 from 699 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Daily play",
+      "Hug & nap",
+      "Scratch & kick",
+      "Solo play",
+      "Multi-cat home",
+      "Gift for cat owners"
+    ],
+    "also_uses": "3651 Pangpang Catnip Cushion · medium · 1 pc · made in Korea.",
+    "getting": "1 × 3651 Pangpang Catnip Cushion (medium size).",
+    "how_to_use": [
+      [
+        "Rub the cushion",
+        "Rub it between your fingers so the catnip scent comes out."
+      ],
+      [
+        "Place it near your cat",
+        "Put it on the floor or in the bed and let your cat explore."
+      ],
+      [
+        "Refresh the scent",
+        "Knead the filling now and then to bring the scent back."
+      ]
+    ],
+    "when": [
+      "Daily play · nap time · quiet evenings · welcome gift for a new cat.",
+      "On the floor, in a cat bed or on the sofa — wherever your cat likes to rest."
+    ],
+    "specs": "1 × 3651 Pangpang Catnip Cushion · medium · plush cover with catnip inside · made in Korea",
+    "care": "Rub it between your fingers to wake the catnip scent. Keep it in a dry place; store in a sealed bag to keep the scent longer.",
+    "keywords": [
+      "catnip cushion",
+      "catnip toy",
+      "cat toy pillow",
+      "catnip pillow",
+      "cat plush toy",
+      "kitten toy",
+      "cat kicker",
+      "cat hug toy",
+      "3651",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.03,
+  "dims_cm": {
+    "w": 12,
+    "l": 9,
+    "h": 4
+  },
+  "package_size_cm": {
+    "length": 9,
+    "width": 12,
+    "height": 4,
+    "note": "ESTIMATE for one cushion in a small mailer — measure before shipping."
+  },
+  "target_sgd": 11.9,
+  "target_myr": 34.9,
+  "target_vnd": 242000,
+  "target_php": 549,
+  "krw_price": 12531,
+  "krw_price_formula": "SG S$11.9 × 1053 = 12531원 (reference; list price per market below)",
+  "prices": {
+    "SG": 11.9,
+    "PH": 549,
+    "MY": 34.9,
+    "VN": 242000,
+    "BR": 49.9,
+    "MX": 219
+  },
+  "net_krw": {
+    "SG": 1581,
+    "PH": 103,
+    "MY": 446,
+    "VN": 363,
+    "BR": 59,
+    "MX": 698
+  },
+  "net_krw_std": {
+    "SG": 4296,
+    "PH": 3628,
+    "MY": 3582,
+    "VN": 3509,
+    "BR": 3524,
+    "MX": 3899
+  },
+  "margin_pct": {
+    "SG": 21.8,
+    "PH": 1.8,
+    "MY": 7.3,
+    "VN": 5.8,
+    "BR": 0.8,
+    "MX": 6.6
+  },
+  "margin_pct_std": {
+    "SG": 34.3,
+    "PH": 31.8,
+    "MY": 30.1,
+    "VN": 27.9,
+    "BR": 27.2,
+    "MX": 23.4
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 6.9,
+    "PH": 279,
+    "MY": 17.9,
+    "VN": 121000,
+    "BR": 27.9,
+    "MX": 139
+  },
+  "bait_discount_pct": {
+    "SG": 42.0,
+    "PH": 49.2,
+    "MY": 48.7,
+    "VN": 50.0,
+    "BR": 44.1,
+    "MX": 36.5
+  },
+  "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 4290,
+  "billed_g": 80,
+  "vol_g": 72,
+  "category": "Pet Supplies > Pet Accessories > Toys > Dog & Cat Toys > Others",
+  "category_id": "101928",
+  "parent_sku": "EBT-B94-01-KR-3651-CNPC",
+  "specs": {
+    "product": "3651 Pangpang Catnip Cushion",
+    "type": "Catnip pillow toy",
+    "size": "Medium · 1 pc",
+    "cover": "Soft plush",
+    "filling": "Catnip blend",
+    "care": "Hand wash · air dry",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "catnip cushion",
+    "catnip toy",
+    "cat toy pillow",
+    "catnip pillow",
+    "cat plush toy",
+    "kitten toy",
+    "cat kicker",
+    "cat hug toy",
+    "3651",
+    "made in korea"
+  ],
+  "sourcing_note": "3651 팡팡 국내산 고양이 캣닢 쿠션 중형 애착인형 · 4,290원 · 리뷰 699 · ★4.79 (2026-12-31)",
+  "notes": "3651 브랜드스토어 국내산 표기 · 캣닢 쿠션 중형 · 1pc · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 4,290원, 699 reviews, ★4.79, title '3651 팡팡 국내산 고양이 캣닢 쿠션 중형'; same brand line 대왕 11,000원 (3,298 reviews).",
+  "bestseller_rank": "3651 팡팡 국내산 고양이 캣닢 쿠션 중형 애착인형 · 4,290원 · 리뷰 699 · ★4.79 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "CATNIP · 699 REVIEWS",
+  "index": 1,
+  "folder": "01_3651_catnip_cushion_medium",
+  "slug": "3651_catnip_cushion_medium",
+  "mode": "living",
+  "description": "PANPANG CATNIP CUSHION — CATNIP INSIDE, SOFT PLUSH CUSHION, MEDIUM SIZE, 699 KOREAN REVIEWS, MADE IN KOREA.\nDAILY PLAY · HUG & NAP · SCRATCH & KICK · SOLO PLAY — ONE CATNIP CUSHION, MANY WAYS TO USE IT.\n3651 Pangpang Catnip Cushion is a Korean-made plush pillow with catnip inside. Cats hug it, bite it and rub their cheeks on it, and many owners say it becomes their cat's favourite companion. Medium size, 1 pc. 699 Korean reviews at ★4.79.\n\nWHY YOU'LL LOVE IT\n· Korean-made catnip cushion — Made in Korea with catnip inside a soft plush cushion.\n· Catnip inside — Cats bite, hug and knead the cushion when the catnip scent comes out.\n· Soft plush cover — A smooth plush cover that is gentle on paws and faces.\n· Medium size — Easy for a cat to hold with its front paws and rest its chin on.\n· 699 Korean reviews — ★4.79 from 699 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Daily play\n· Hug & nap\n· Scratch & kick\n· Solo play\n· Multi-cat home\n· Gift for cat owners\n\n3651 Pangpang Catnip Cushion · medium · 1 pc · made in Korea.\n\nWHAT YOU GET\n1 × 3651 Pangpang Catnip Cushion (medium size).\n\nHOW TO USE\n1. Rub the cushion — Rub it between your fingers so the catnip scent comes out.\n2. Place it near your cat — Put it on the floor or in the bed and let your cat explore.\n3. Refresh the scent — Knead the filling now and then to bring the scent back.\n\nWHEN IT'S BEST\n· Daily play · nap time · quiet evenings · welcome gift for a new cat.\n· On the floor, in a cat bed or on the sofa — wherever your cat likes to rest.\n\nSIZE & SPECS\n1 × 3651 Pangpang Catnip Cushion · medium · plush cover with catnip inside · made in Korea\n\nCARE & CAUTIONS\nRub it between your fingers to wake the catnip scent. Keep it in a dry place; store in a sealed bag to keep the scent longer.\n\nKeywords: catnip cushion, catnip toy, cat toy pillow, catnip pillow, cat plush toy, kitten toy, cat kicker, cat hug toy, 3651, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-82580-mxctzulz2olu1f",
+    "sg-11134201-8259a-mxctzuqmtdkyf3",
+    "sg-11134201-8259i-mxctzumpx4w24f",
+    "sg-11134201-8259k-mxctzump0s9gbc",
+    "sg-11134201-82588-mxctzumg5xcu50",
+    "sg-11134201-8259t-mxctzvnyjxua2f",
+    "sg-11134201-8258m-mxctzvnly9z62c",
+    "sg-11134201-825az-mxctzvp30krj3e",
+    "sg-11134201-825b5-mxctzvqvlamr94"
+  ]
+}

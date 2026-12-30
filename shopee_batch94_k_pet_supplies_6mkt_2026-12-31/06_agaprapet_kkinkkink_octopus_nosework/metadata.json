@@ -1,0 +1,226 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "AGAPRAPET",
+  "title": "AGAPRAPET Korean Silicone Nosework Octopus Toy | Bottle Cap Sniffing Puzzle for Dogs | 1 pc | Made in Korea",
+  "desc_parts": {
+    "hook": "KKINKKINK OCTOPUS — KOREAN SILICONE, SCREWS ONTO A BOTTLE, HIDE KIBBLE INSIDE, 100 KOREAN REVIEWS.",
+    "range": "SNIFF & FIND · INDOOR PLAY · QUIET TIME · SMALL DOGS — ONE NOSEWORK OCTOPUS TOY, MANY WAYS TO USE IT.",
+    "lead": "AGAPRAPET Kkinkkink Octopus is a Korean-made silicone nosework toy. The octopus cap fits a clear plastic bottle you already have — drop kibble into the bottle, screw the cap on and let your dog sniff and tip it out. 100 Korean reviews at ★4.63.",
+    "benefits": [
+      [
+        "Korean silicone",
+        "Made in Korea from soft silicone."
+      ],
+      [
+        "Fits a plastic bottle",
+        "Screws onto a clear plastic bottle you already have at home."
+      ],
+      [
+        "Nosework play",
+        "Hide kibble inside and let your dog sniff and tip the bottle."
+      ],
+      [
+        "Slow, focused play",
+        "Turns a snack into a sniffing game that keeps a dog busy."
+      ],
+      [
+        "100 Korean reviews",
+        "★4.63 from 100 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Sniff & find",
+      "Indoor play",
+      "Quiet time",
+      "Small dogs",
+      "Separation time",
+      "Travel"
+    ],
+    "also_uses": "AGAPRAPET Kkinkkink Octopus · silicone · 1 pc · made in Korea.",
+    "getting": "1 × AGAPRAPET Kkinkkink Octopus silicone cap (bottle not included).",
+    "how_to_use": [
+      [
+        "Find a bottle",
+        "Use a clean clear plastic bottle."
+      ],
+      [
+        "Fill with kibble",
+        "Drop a few pieces of kibble into the bottle."
+      ],
+      [
+        "Screw on the cap",
+        "Screw the octopus onto the bottle and let your dog play."
+      ]
+    ],
+    "when": [
+      "Rainy days · quiet afternoons · while you are busy · travel.",
+      "On the floor at home, in the yard or in a hotel room while travelling."
+    ],
+    "specs": "1 × AGAPRAPET Kkinkkink Octopus silicone cap · 1 pc · made in Korea",
+    "care": "Use a clean bottle and wash the cap before first use. Wash and dry, then store in a drawer.",
+    "keywords": [
+      "nosework toy",
+      "snuffle toy",
+      "silicone dog toy",
+      "snack puzzle",
+      "bottle toy",
+      "sniffing game",
+      "enrichment toy",
+      "korean dog toy",
+      "agaprapet",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.1,
+  "dims_cm": {
+    "w": 12,
+    "l": 12,
+    "h": 5
+  },
+  "package_size_cm": {
+    "length": 12,
+    "width": 12,
+    "height": 5,
+    "note": "ESTIMATE for one silicone cap with a small box — measure before shipping."
+  },
+  "target_sgd": 24.9,
+  "target_myr": 76.9,
+  "target_vnd": 522000,
+  "target_php": 1199,
+  "krw_price": 26220,
+  "krw_price_formula": "SG S$24.9 × 1053 = 26220원 (reference; list price per market below)",
+  "prices": {
+    "SG": 24.9,
+    "PH": 1199,
+    "MY": 76.9,
+    "VN": 522000,
+    "BR": 106.9,
+    "MX": 419
+  },
+  "net_krw": {
+    "SG": 5252,
+    "PH": 4606,
+    "MY": 4797,
+    "VN": 4590,
+    "BR": 4902,
+    "MX": 5513
+  },
+  "net_krw_std": {
+    "SG": 5252,
+    "PH": 4606,
+    "MY": 4797,
+    "VN": 4590,
+    "BR": 4902,
+    "MX": 5513
+  },
+  "margin_pct": {
+    "SG": 20.0,
+    "PH": 18.5,
+    "MY": 18.3,
+    "VN": 16.9,
+    "BR": 17.7,
+    "MX": 17.3
+  },
+  "margin_pct_std": {
+    "SG": 20.0,
+    "PH": 18.5,
+    "MY": 18.3,
+    "VN": 16.9,
+    "BR": 17.7,
+    "MX": 17.3
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 22.9,
+    "PH": 1139,
+    "MY": 72.9,
+    "VN": 495000,
+    "BR": 100.9,
+    "MX": 389
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 3574,
+    "PH": 3605,
+    "MY": 3738,
+    "VN": 3537,
+    "BR": 3614,
+    "MX": 3624
+  },
+  "cogs_krw": 13900,
+  "billed_g": 120,
+  "vol_g": 120,
+  "category": "Pet Supplies > Pet Accessories > Toys > Dog & Cat Toys > Others",
+  "category_id": "101928",
+  "parent_sku": "EBT-B94-06-KR-AGP-KKO",
+  "specs": {
+    "product": "AGAPRAPET Kkinkkink Octopus Nosework Toy",
+    "size": "1 pc · cap only (bottle not included)",
+    "material": "Silicone",
+    "fits": "Clear plastic bottle",
+    "pet": "Dogs",
+    "care": "Wash in warm water",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "nosework toy",
+    "snuffle toy",
+    "silicone dog toy",
+    "snack puzzle",
+    "bottle toy",
+    "sniffing game",
+    "enrichment toy",
+    "korean dog toy",
+    "agaprapet",
+    "made in korea"
+  ],
+  "sourcing_note": "아가프라펫 킁킁문어 국산 실리콘 강아지 노즈워크 장난감 간식놀이 · 13,900원 · 리뷰 100 · ★4.63 (2026-12-31)",
+  "notes": "아가프라펫 · 리스팅명 '국산 실리콘' · 페트병 뚜껑형 노즈워크 · 1pc(병 미포함) · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch94_k_pet_supplies_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 13,900원, 100 reviews, ★4.63, title '아가프라펫 킁킁문어 국산 실리콘'; sibling L-set 15,900원 (139 reviews, ★4.65); marketplace listing '국내생산'.",
+  "bestseller_rank": "아가프라펫 킁킁문어 국산 실리콘 강아지 노즈워크 장난감 간식놀이 · 13,900원 · 리뷰 100 · ★4.63 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "KOREAN SILICONE · 100 REVIEWS",
+  "index": 6,
+  "folder": "06_agaprapet_kkinkkink_octopus_nosework",
+  "slug": "agaprapet_kkinkkink_octopus_nosework",
+  "mode": "living",
+  "description": "KKINKKINK OCTOPUS — KOREAN SILICONE, SCREWS ONTO A BOTTLE, HIDE KIBBLE INSIDE, 100 KOREAN REVIEWS.\nSNIFF & FIND · INDOOR PLAY · QUIET TIME · SMALL DOGS — ONE NOSEWORK OCTOPUS TOY, MANY WAYS TO USE IT.\nAGAPRAPET Kkinkkink Octopus is a Korean-made silicone nosework toy. The octopus cap fits a clear plastic bottle you already have — drop kibble into the bottle, screw the cap on and let your dog sniff and tip it out. 100 Korean reviews at ★4.63.\n\nWHY YOU'LL LOVE IT\n· Korean silicone — Made in Korea from soft silicone.\n· Fits a plastic bottle — Screws onto a clear plastic bottle you already have at home.\n· Nosework play — Hide kibble inside and let your dog sniff and tip the bottle.\n· Slow, focused play — Turns a snack into a sniffing game that keeps a dog busy.\n· 100 Korean reviews — ★4.63 from 100 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Sniff & find\n· Indoor play\n· Quiet time\n· Small dogs\n· Separation time\n· Travel\n\nAGAPRAPET Kkinkkink Octopus · silicone · 1 pc · made in Korea.\n\nWHAT YOU GET\n1 × AGAPRAPET Kkinkkink Octopus silicone cap (bottle not included).\n\nHOW TO USE\n1. Find a bottle — Use a clean clear plastic bottle.\n2. Fill with kibble — Drop a few pieces of kibble into the bottle.\n3. Screw on the cap — Screw the octopus onto the bottle and let your dog play.\n\nWHEN IT'S BEST\n· Rainy days · quiet afternoons · while you are busy · travel.\n· On the floor at home, in the yard or in a hotel room while travelling.\n\nSIZE & SPECS\n1 × AGAPRAPET Kkinkkink Octopus silicone cap · 1 pc · made in Korea\n\nCARE & CAUTIONS\nUse a clean bottle and wash the cap before first use. Wash and dry, then store in a drawer.\n\nKeywords: nosework toy, snuffle toy, silicone dog toy, snack puzzle, bottle toy, sniffing game, enrichment toy, korean dog toy, agaprapet, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825a9-mxcu05qocljsb5",
+    "sg-11134201-82596-mxcu05snwpi764",
+    "sg-11134201-82595-mxcu05qm5w5w6a",
+    "sg-11134201-8258s-mxcu05q51ag060",
+    "sg-11134201-8258s-mxcu05t9vkt2d6",
+    "sg-11134201-8258o-mxcu06xh6qdg1a",
+    "sg-11134201-825bd-mxcu06r0hbfcb0",
+    "sg-11134201-825al-mxcu06ue99ul65",
+    "sg-11134201-82589-mxcu06xdocua78"
+  ]
+}

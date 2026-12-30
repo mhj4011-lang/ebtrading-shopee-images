@@ -1,0 +1,211 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN"
+  ],
+  "brand": "RETURNITY",
+  "title": "RETURNITY Yulmu Skinclean Pack 120g | Job's Tears & Kaolin Wash-Off Pore Pack | Made in Korea",
+  "desc_parts": {
+    "hook": "YULMU SKINCLEAN PACK — JOB'S TEARS 100,000 PPM, KAOLIN 60,000 PPM, 15–30 MIN WASH-OFF, 120 G, 17,533 KOREAN REVIEWS.",
+    "range": "WEEKLY PORE PACK · BUMPY TEXTURE · NOSE & CHIN · OILY T-ZONE — ONE YULMU SKINCLEAN PACK, MANY WAYS TO USE IT.",
+    "lead": "RETURNITY Yulmu Skinclean Pack is a Korean wash-off mask built around job's tears. Finely milled job's tears seed powder (100,000 ppm) and kaolin clay (60,000 ppm) form a thick, creamy paste that grips the bumpy texture around the nose and chin, then rinses away. Use it on the face, neck or body. One 120 g tube, made in Korea. 17,533 Korean reviews at ★4.7.",
+    "benefits": [
+      [
+        "Job's tears 100,000 ppm",
+        "Finely milled yulmu seed powder for a soft, grain-like roll."
+      ],
+      [
+        "Kaolin clay 60,000 ppm",
+        "A white clay that absorbs excess oil as the pack sets."
+      ],
+      [
+        "Bentonite + madecassoside",
+        "A clay-and-cica pair that keeps skin comfortable after washing."
+      ],
+      [
+        "Firm cream-gel paste",
+        "Thick enough to stay on the face without dripping during 15–30 minutes."
+      ],
+      [
+        "17,533 Korean reviews",
+        "★4.7 from 17,533 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Weekly pore pack",
+      "Bumpy texture",
+      "Nose & chin",
+      "Oily t-zone",
+      "Neck & body",
+      "Shower mask step"
+    ],
+    "also_uses": "RETURNITY Yulmu Skinclean Pack · 120 g · job's tears · kaolin · made in Korea.",
+    "getting": "1 × RETURNITY Yulmu Skinclean Pack (120 g tube).",
+    "how_to_use": [
+      [
+        "Cleanse & apply",
+        "After cleansing, squeeze a thick layer over damp skin with the spatula."
+      ],
+      [
+        "Wait 15–30 minutes",
+        "Let the pack sit; it should not dry out completely."
+      ],
+      [
+        "Lift & rinse",
+        "Lift it off with the spatula, roll lightly and rinse with lukewarm water."
+      ]
+    ],
+    "when": [
+      "Once or twice a week · shower nights.",
+      "Face, neck and body — nose, chin and bumpy areas."
+    ],
+    "specs": "1 × RETURNITY Yulmu Skinclean Pack — 120 g tube · made in Korea",
+    "care": "Use after cleansing on damp skin. Close the cap and store in a cool, dry place.",
+    "keywords": [
+      "yulmu pack",
+      "wash off pack",
+      "clay mask",
+      "pore pack",
+      "job's tears",
+      "returnity",
+      "korean face mask",
+      "bumpy skin",
+      "korean skincare",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.17,
+  "dims_cm": {
+    "w": 6,
+    "l": 6,
+    "h": 16
+  },
+  "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 16,
+    "note": "ESTIMATE for one 120 g tube with carton — measure before shipping."
+  },
+  "target_sgd": 27.9,
+  "target_myr": 85.9,
+  "target_vnd": 577000,
+  "target_php": 1339,
+  "krw_price": 29379,
+  "krw_price_formula": "SG S$27.9 × 1053 = 29379원 (reference; list price per market below)",
+  "prices": {
+    "SG": 27.9,
+    "PH": 1339,
+    "MY": 85.9,
+    "VN": 577000
+  },
+  "net_krw": {
+    "SG": 5547,
+    "PH": 4828,
+    "MY": 5011,
+    "VN": 4649
+  },
+  "net_krw_std": {
+    "SG": 5547,
+    "PH": 4828,
+    "MY": 5011,
+    "VN": 4649
+  },
+  "margin_pct": {
+    "SG": 18.9,
+    "PH": 17.3,
+    "MY": 17.1,
+    "VN": 15.5
+  },
+  "margin_pct_std": {
+    "SG": 18.9,
+    "PH": 17.3,
+    "MY": 17.1,
+    "VN": 15.5
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 25.9,
+    "PH": 1269,
+    "MY": 80.9,
+    "VN": 548000
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 3869,
+    "PH": 3661,
+    "MY": 3688,
+    "VN": 3518
+  },
+  "cogs_krw": 15700,
+  "billed_g": 170,
+  "vol_g": 81,
+  "category": "Beauty > Skincare > Face Mask & Packs",
+  "category_id": "100898",
+  "parent_sku": "EBT-B86-07-KR-RETNY-YSCP120",
+  "specs": {
+    "product": "RETURNITY Yulmu Skinclean Pack",
+    "weight": "120 g",
+    "type": "Wash-off pack (mask)",
+    "key_look": "Job's tears 100,000 ppm · kaolin 60,000 ppm",
+    "use": "15–30 min wash-off, weekly",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "yulmu pack",
+    "wash off pack",
+    "clay mask",
+    "pore pack",
+    "job's tears",
+    "returnity",
+    "korean face mask",
+    "bumpy skin",
+    "korean skincare",
+    "made in korea"
+  ],
+  "sourcing_note": "리터니티 율무 스킨클린 팩 120g · 15,700원(정가 34,000원) · 리뷰 17,533 · ★4.71 (2026-12-31)",
+  "notes": "리터니티(RETURNITY) 율무 스킨클린 팩 120g · 제조국 대한민국 · 전성분 23종 확인 — 대마·CBD·수은·하이드로퀴논·스테로이드 0. 캠퍼 표기. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch86_k_cleansing_pore_2026-12-31",
+  "local_price_evidence": "Korean listing 17,533 reviews at ★4.7 (15,700원); brand global store Yulmu Skinclean Mask 120g $19.90–25.90; no Shopee Mall official RETURNITY store found in SG/PH/MY/VN.",
+  "bestseller_rank": "리터니티 율무 스킨클린 팩 모공 120g · 15,700원(정가 34,000원) · 리뷰 17,533 · ★4.71 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "YULMU 100,000 PPM · 120 G",
+  "index": 7,
+  "folder": "07_returnity_yulmu_skinclean_pack_120g",
+  "slug": "returnity_yulmu_skinclean_pack_120g",
+  "mode": "beauty",
+  "dims_cm_source": "5.5×5.5×16 cm → 올림 정수 6×6×16 cm (템플릿 정수 cm 요구)",
+  "description": "YULMU SKINCLEAN PACK — JOB'S TEARS 100,000 PPM, KAOLIN 60,000 PPM, 15–30 MIN WASH-OFF, 120 G, 17,533 KOREAN REVIEWS.\nWEEKLY PORE PACK · BUMPY TEXTURE · NOSE & CHIN · OILY T-ZONE — ONE YULMU SKINCLEAN PACK, MANY WAYS TO USE IT.\nRETURNITY Yulmu Skinclean Pack is a Korean wash-off mask built around job's tears. Finely milled job's tears seed powder (100,000 ppm) and kaolin clay (60,000 ppm) form a thick, creamy paste that grips the bumpy texture around the nose and chin, then rinses away. Use it on the face, neck or body. One 120 g tube, made in Korea. 17,533 Korean reviews at ★4.7.\n\nWHY YOU'LL LOVE IT\n· Job's tears 100,000 ppm — Finely milled yulmu seed powder for a soft, grain-like roll.\n· Kaolin clay 60,000 ppm — A white clay that absorbs excess oil as the pack sets.\n· Bentonite + madecassoside — A clay-and-cica pair that keeps skin comfortable after washing.\n· Firm cream-gel paste — Thick enough to stay on the face without dripping during 15–30 minutes.\n· 17,533 Korean reviews — ★4.7 from 17,533 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Weekly pore pack\n· Bumpy texture\n· Nose & chin\n· Oily t-zone\n· Neck & body\n· Shower mask step\n\nRETURNITY Yulmu Skinclean Pack · 120 g · job's tears · kaolin · made in Korea.\n\nWHAT YOU GET\n1 × RETURNITY Yulmu Skinclean Pack (120 g tube).\n\nHOW TO USE\n1. Cleanse & apply — After cleansing, squeeze a thick layer over damp skin with the spatula.\n2. Wait 15–30 minutes — Let the pack sit; it should not dry out completely.\n3. Lift & rinse — Lift it off with the spatula, roll lightly and rinse with lukewarm water.\n\nWHEN IT'S BEST\n· Once or twice a week · shower nights.\n· Face, neck and body — nose, chin and bumpy areas.\n\nSIZE & SPECS\n1 × RETURNITY Yulmu Skinclean Pack — 120 g tube · made in Korea\n\nCARE & CAUTIONS\nUse after cleansing on damp skin. Close the cap and store in a cool, dry place.\n\nKeywords: yulmu pack, wash off pack, clay mask, pore pack, job's tears, returnity, korean face mask, bumpy skin, korean skincare, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8258m-mxcqifhsxstbbd",
+    "sg-11134201-8257v-mxcqifiam42ha5",
+    "sg-11134201-8258a-mxcqifn9sdfl96",
+    "sg-11134201-82581-mxcqifhh46qo43",
+    "sg-11134201-8259b-mxcqifhhs3z428",
+    "sg-11134201-825ak-mxcqigj04pvma2",
+    "sg-11134201-8259z-mxcqigjowoiefd",
+    "sg-11134201-825b5-mxcqigkymwil2a",
+    "sg-11134201-825an-mxcqign7u1w36f"
+  ]
+}

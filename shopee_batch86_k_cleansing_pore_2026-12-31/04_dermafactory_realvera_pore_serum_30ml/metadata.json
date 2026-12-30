@@ -1,0 +1,215 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN"
+  ],
+  "brand": "DERMAFACTORY",
+  "title": "DERMAFACTORY Real Vera Pore Serum 30ml | Aloe Vera, Niacinamide & 9 Hyaluronic Acids | Pore Serum | Made in Korea",
+  "desc_parts": {
+    "hook": "REAL VERA PORE SERUM — ALOE VERA, NIACINAMIDE, 9 HYALURONIC ACIDS, 30 ML, 9,980 KOREAN REVIEWS.",
+    "range": "DAILY PORE STEP · AFTER TONER · OILY T-ZONE · BEFORE MAKEUP — ONE REAL VERA PORE SERUM, MANY WAYS TO USE IT.",
+    "lead": "DERMAFACTORY Real Vera Pore Serum is a daily pore step that does not feel like one. The formula opens with bifida ferment lysate and aloe vera leaf extract, adds niacinamide and adenosine, and carries nine hyaluronic acid forms for water. It spreads thin, dries down fresh and layers under cream without pilling. One 30 ml pump bottle, made in Korea. 9,980 Korean reviews at ★4.8.",
+    "benefits": [
+      [
+        "Aloe vera leaf extract",
+        "A soothing leaf extract that gives the serum its watery, fresh base."
+      ],
+      [
+        "Niacinamide",
+        "A daily tone-and-pore ingredient that works alongside the humectants."
+      ],
+      [
+        "9 hyaluronic acids",
+        "Nine forms of hyaluronic acid for layered, light hydration."
+      ],
+      [
+        "Adenosine + bifida ferment",
+        "A comfort pair for skin that looks tired or shiny."
+      ],
+      [
+        "9,980 Korean reviews",
+        "★4.8 from 9,980 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Daily pore step",
+      "After toner",
+      "Oily t-zone",
+      "Before makeup",
+      "Before cream",
+      "Summer light layer"
+    ],
+    "also_uses": "DERMAFACTORY Real Vera Pore Serum · 30 ml · aloe vera · made in Korea.",
+    "getting": "1 × DERMAFACTORY Real Vera Pore Serum (30 ml).",
+    "how_to_use": [
+      [
+        "Cleanse and tone",
+        "Start on clean skin after toner."
+      ],
+      [
+        "Spread 2–3 pumps",
+        "Spread thinly over the face and pat gently to absorb."
+      ],
+      [
+        "Layer on the T-zone",
+        "Add a little more on the nose, forehead and chin."
+      ]
+    ],
+    "when": [
+      "Morning and evening after toner · before cream · before sunscreen.",
+      "Face — especially the nose, forehead and chin."
+    ],
+    "specs": "1 × DERMAFACTORY Real Vera Pore Serum — 30 ml pump bottle · made in Korea",
+    "care": "Apply after toner on clean skin. Close the cap and store away from direct sunlight.",
+    "keywords": [
+      "pore serum",
+      "korean pore serum",
+      "aloe serum",
+      "niacinamide serum",
+      "hyaluronic serum",
+      "dermafactory",
+      "oily skin serum",
+      "korean skincare",
+      "t-zone care",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.11,
+  "dims_cm": {
+    "w": 4,
+    "l": 4,
+    "h": 11
+  },
+  "package_size_cm": {
+    "length": 4,
+    "width": 4,
+    "height": 11,
+    "note": "ESTIMATE for one 30 ml pump bottle with carton — measure before shipping."
+  },
+  "target_sgd": 14.9,
+  "target_myr": 45.9,
+  "target_vnd": 316000,
+  "target_php": 719,
+  "krw_price": 15690,
+  "krw_price_formula": "SG S$14.9 × 1053 = 15690원 (reference; list price per market below)",
+  "prices": {
+    "SG": 14.9,
+    "PH": 719,
+    "MY": 45.9,
+    "VN": 316000
+  },
+  "net_krw": {
+    "SG": 734,
+    "PH": 41,
+    "MY": 253,
+    "VN": 39
+  },
+  "net_krw_std": {
+    "SG": 3859,
+    "PH": 3575,
+    "MY": 3573,
+    "VN": 3523
+  },
+  "margin_pct": {
+    "SG": 7.8,
+    "PH": 0.5,
+    "MY": 2.9,
+    "VN": 0.4
+  },
+  "margin_pct_std": {
+    "SG": 24.6,
+    "PH": 23.9,
+    "MY": 22.8,
+    "VN": 21.4
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 8.9,
+    "PH": 419,
+    "MY": 25.9,
+    "VN": 170000
+  },
+  "bait_discount_pct": {
+    "SG": 40.3,
+    "PH": 41.7,
+    "MY": 43.6,
+    "VN": 46.2
+  },
+  "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 6990,
+  "billed_g": 110,
+  "vol_g": 29,
+  "category": "Beauty > Skincare > Facial Serum",
+  "category_id": "100896",
+  "parent_sku": "EBT-B86-04-KR-DERMF-RVPS30",
+  "specs": {
+    "product": "DERMAFACTORY Real Vera Pore Serum",
+    "volume": "30 ml",
+    "type": "Pore serum",
+    "key_look": "Aloe vera · niacinamide · 9 hyaluronic acids",
+    "use": "After toner, morning and evening",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "pore serum",
+    "korean pore serum",
+    "aloe serum",
+    "niacinamide serum",
+    "hyaluronic serum",
+    "dermafactory",
+    "oily skin serum",
+    "korean skincare",
+    "t-zone care",
+    "made in korea"
+  ],
+  "sourcing_note": "더마팩토리 리얼베라 모공세럼 30ml · 6,990원 · 리뷰 9,980 · ★4.84 (2026-12-31)",
+  "notes": "더마팩토리 리얼베라 모공세럼 30ml · 제조국 대한민국 · 전성분 28종 확인 — 대마·CBD·수은·하이드로퀴논·스테로이드 0. 알코올·향료 표기. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch86_k_cleansing_pore_2026-12-31",
+  "local_price_evidence": "Korean listing 9,980 reviews at ★4.8 (6,990원); no Shopee Mall official DERMAFACTORY store found in SG/PH/MY/VN.",
+  "bestseller_rank": "더마팩토리 리얼베라 모공세럼 30ml · 6,990원 · 리뷰 9,980 · ★4.84 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "ALOE VERA · PORE SERUM",
+  "index": 4,
+  "folder": "04_dermafactory_realvera_pore_serum_30ml",
+  "slug": "dermafactory_realvera_pore_serum_30ml",
+  "mode": "beauty",
+  "description": "REAL VERA PORE SERUM — ALOE VERA, NIACINAMIDE, 9 HYALURONIC ACIDS, 30 ML, 9,980 KOREAN REVIEWS.\nDAILY PORE STEP · AFTER TONER · OILY T-ZONE · BEFORE MAKEUP — ONE REAL VERA PORE SERUM, MANY WAYS TO USE IT.\nDERMAFACTORY Real Vera Pore Serum is a daily pore step that does not feel like one. The formula opens with bifida ferment lysate and aloe vera leaf extract, adds niacinamide and adenosine, and carries nine hyaluronic acid forms for water. It spreads thin, dries down fresh and layers under cream without pilling. One 30 ml pump bottle, made in Korea. 9,980 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· Aloe vera leaf extract — A soothing leaf extract that gives the serum its watery, fresh base.\n· Niacinamide — A daily tone-and-pore ingredient that works alongside the humectants.\n· 9 hyaluronic acids — Nine forms of hyaluronic acid for layered, light hydration.\n· Adenosine + bifida ferment — A comfort pair for skin that looks tired or shiny.\n· 9,980 Korean reviews — ★4.8 from 9,980 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Daily pore step\n· After toner\n· Oily t-zone\n· Before makeup\n· Before cream\n· Summer light layer\n\nDERMAFACTORY Real Vera Pore Serum · 30 ml · aloe vera · made in Korea.\n\nWHAT YOU GET\n1 × DERMAFACTORY Real Vera Pore Serum (30 ml).\n\nHOW TO USE\n1. Cleanse and tone — Start on clean skin after toner.\n2. Spread 2–3 pumps — Spread thinly over the face and pat gently to absorb.\n3. Layer on the T-zone — Add a little more on the nose, forehead and chin.\n\nWHEN IT'S BEST\n· Morning and evening after toner · before cream · before sunscreen.\n· Face — especially the nose, forehead and chin.\n\nSIZE & SPECS\n1 × DERMAFACTORY Real Vera Pore Serum — 30 ml pump bottle · made in Korea\n\nCARE & CAUTIONS\nApply after toner on clean skin. Close the cap and store away from direct sunlight.\n\nKeywords: pore serum, korean pore serum, aloe serum, niacinamide serum, hyaluronic serum, dermafactory, oily skin serum, korean skincare, t-zone care, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825bb-mxcqirki0zyb68",
+    "sg-11134201-8258d-mxcqi8z7bj11d2",
+    "sg-11134201-8258m-mxcqi908w7wg43",
+    "sg-11134201-825am-mxcqi8z83mdvaa",
+    "sg-11134201-8257s-mxcqi8zbdm36fd",
+    "sg-11134201-825az-mxcqi9zbsz6g0c",
+    "sg-11134201-825ay-mxcqia08marm6b",
+    "sg-11134201-825a3-mxcqia1bobno3a",
+    "sg-11134201-8258s-mxcqia25zqx08d"
+  ]
+}

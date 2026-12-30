@@ -1,0 +1,215 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN"
+  ],
+  "brand": "SOOBLANC",
+  "title": "SOOBLANC Dreamy Purifying Peeling Gel 150ml | Cellulose Exfoliating Gel for Dead Skin & Blackheads | Made in Korea",
+  "desc_parts": {
+    "hook": "PURIFYING PEELING GEL — CELLULOSE GEL, ALLANTOIN, LOW-IRRITATION TESTED, 150 ML, 98 KOREAN REVIEWS.",
+    "range": "WEEKLY EXFOLIATION · BLACKHEAD CARE · ROUGH CHEEK TEXTURE · NOSE & CHIN — ONE PURIFYING PEELING GEL, MANY WAYS TO USE IT.",
+    "lead": "SOOBLANC Dreamy Purifying Peeling Gel is a gentle exfoliating step for skin that feels rough or has visible blackheads. Instead of hard grains, cellulose gathers dead skin into soft white pills as you roll, then rinses away. Allantoin and coptis root extract sit in the formula for comfort. One 150 ml tube, made in Korea. 98 Korean reviews at ★4.8.",
+    "benefits": [
+      [
+        "Cellulose peeling",
+        "Lifts dead skin into soft white pills as you roll — no scratchy grains."
+      ],
+      [
+        "Allantoin + coptis root",
+        "A comfort pair that keeps the finish soft after exfoliating."
+      ],
+      [
+        "Calcium carbonate",
+        "A fine mineral powder that helps the gel grip rough texture."
+      ],
+      [
+        "Low-irritation tested",
+        "The brand lists a low-irritation test for this formula."
+      ],
+      [
+        "98 Korean reviews",
+        "★4.8 from 98 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Weekly exfoliation",
+      "Blackhead care",
+      "Rough cheek texture",
+      "Nose & chin",
+      "Makeup prep",
+      "Neck & body"
+    ],
+    "also_uses": "SOOBLANC Dreamy Purifying Peeling Gel · 150 ml · made in Korea.",
+    "getting": "1 × SOOBLANC Dreamy Purifying Peeling Gel (150 ml).",
+    "how_to_use": [
+      [
+        "Apply on dry skin",
+        "Take a coin-sized amount on a dry face after cleansing and spread thinly."
+      ],
+      [
+        "Wait & roll",
+        "Leave for about 30 seconds, then roll gently with your fingertips."
+      ],
+      [
+        "Rinse well",
+        "Rinse with lukewarm water and follow with toner and moisturizer."
+      ]
+    ],
+    "when": [
+      "Once or twice a week · shower nights · before a makeup day.",
+      "Face — cheeks, nose, chin and forehead; also the neck."
+    ],
+    "specs": "1 × SOOBLANC Dreamy Purifying Peeling Gel — 150 ml tube · made in Korea",
+    "care": "Use on clean, dry skin after cleansing. Close the cap and store in a cool, dry place.",
+    "keywords": [
+      "peeling gel",
+      "korean peeling gel",
+      "exfoliating gel",
+      "dead skin remover",
+      "blackhead peeling",
+      "sooblanc",
+      "gentle exfoliator",
+      "korean skincare",
+      "face scrub",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.19,
+  "dims_cm": {
+    "w": 5,
+    "l": 5,
+    "h": 17
+  },
+  "package_size_cm": {
+    "length": 5,
+    "width": 5,
+    "height": 17,
+    "note": "ESTIMATE for one 150 ml tube with carton — measure before shipping."
+  },
+  "target_sgd": 23.9,
+  "target_myr": 74.9,
+  "target_vnd": 505000,
+  "target_php": 1159,
+  "krw_price": 25167,
+  "krw_price_formula": "SG S$23.9 × 1053 = 25167원 (reference; list price per market below)",
+  "prices": {
+    "SG": 23.9,
+    "PH": 1159,
+    "MY": 74.9,
+    "VN": 505000
+  },
+  "net_krw": {
+    "SG": 521,
+    "PH": 96,
+    "MY": 256,
+    "VN": 4
+  },
+  "net_krw_std": {
+    "SG": 3824,
+    "PH": 3502,
+    "MY": 3752,
+    "VN": 3527
+  },
+  "margin_pct": {
+    "SG": 3.1,
+    "PH": 0.6,
+    "MY": 1.6,
+    "VN": 0.0
+  },
+  "margin_pct_std": {
+    "SG": 15.2,
+    "PH": 14.5,
+    "MY": 14.7,
+    "VN": 13.4
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 15.9,
+    "PH": 789,
+    "MY": 47.9,
+    "VN": 311000
+  },
+  "bait_discount_pct": {
+    "SG": 33.5,
+    "PH": 31.9,
+    "MY": 36.0,
+    "VN": 38.4
+  },
+  "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 13900,
+  "billed_g": 190,
+  "vol_g": 71,
+  "category": "Beauty > Skincare > Face Scrub & Peel",
+  "category_id": "100897",
+  "parent_sku": "EBT-B86-03-KR-SOOBL-DPPG150",
+  "specs": {
+    "product": "SOOBLANC Dreamy Purifying Peeling Gel",
+    "volume": "150 ml",
+    "type": "Peeling gel",
+    "key_look": "Cellulose · allantoin · coptis root",
+    "use": "Weekly exfoliation step",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "peeling gel",
+    "korean peeling gel",
+    "exfoliating gel",
+    "dead skin remover",
+    "blackhead peeling",
+    "sooblanc",
+    "gentle exfoliator",
+    "korean skincare",
+    "face scrub",
+    "made in korea"
+  ],
+  "sourcing_note": "수블랑 드리미 퓨리파잉 얼굴각질제거 필링젤 150ml · 13,900원 · 리뷰 98 · ★4.8 (2026-12-31)",
+  "notes": "수블랑(SOOBLANC) 드리미 퓨리파잉 필링젤 150ml · 제조국 대한민국 · 전성분 24종 확인 — 대마·CBD·수은·하이드로퀴논·스테로이드 0. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch86_k_cleansing_pore_2026-12-31",
+  "local_price_evidence": "Korean listing 98 reviews at ★4.8 (13,900원); low-irritation test listed; no Shopee Mall official SOOBLANC store found in SG/PH/MY/VN.",
+  "bestseller_rank": "수블랑 드리미 퓨리파잉 얼굴각질제거 필링젤 150ml · 13,900원 · 리뷰 98 · ★4.8 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "CELLULOSE PEELING GEL",
+  "index": 3,
+  "folder": "03_sooblanc_dreamy_purifying_peeling_gel_150ml",
+  "slug": "sooblanc_dreamy_purifying_peeling_gel_150ml",
+  "mode": "beauty",
+  "description": "PURIFYING PEELING GEL — CELLULOSE GEL, ALLANTOIN, LOW-IRRITATION TESTED, 150 ML, 98 KOREAN REVIEWS.\nWEEKLY EXFOLIATION · BLACKHEAD CARE · ROUGH CHEEK TEXTURE · NOSE & CHIN — ONE PURIFYING PEELING GEL, MANY WAYS TO USE IT.\nSOOBLANC Dreamy Purifying Peeling Gel is a gentle exfoliating step for skin that feels rough or has visible blackheads. Instead of hard grains, cellulose gathers dead skin into soft white pills as you roll, then rinses away. Allantoin and coptis root extract sit in the formula for comfort. One 150 ml tube, made in Korea. 98 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· Cellulose peeling — Lifts dead skin into soft white pills as you roll — no scratchy grains.\n· Allantoin + coptis root — A comfort pair that keeps the finish soft after exfoliating.\n· Calcium carbonate — A fine mineral powder that helps the gel grip rough texture.\n· Low-irritation tested — The brand lists a low-irritation test for this formula.\n· 98 Korean reviews — ★4.8 from 98 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Weekly exfoliation\n· Blackhead care\n· Rough cheek texture\n· Nose & chin\n· Makeup prep\n· Neck & body\n\nSOOBLANC Dreamy Purifying Peeling Gel · 150 ml · made in Korea.\n\nWHAT YOU GET\n1 × SOOBLANC Dreamy Purifying Peeling Gel (150 ml).\n\nHOW TO USE\n1. Apply on dry skin — Take a coin-sized amount on a dry face after cleansing and spread thinly.\n2. Wait & roll — Leave for about 30 seconds, then roll gently with your fingertips.\n3. Rinse well — Rinse with lukewarm water and follow with toner and moisturizer.\n\nWHEN IT'S BEST\n· Once or twice a week · shower nights · before a makeup day.\n· Face — cheeks, nose, chin and forehead; also the neck.\n\nSIZE & SPECS\n1 × SOOBLANC Dreamy Purifying Peeling Gel — 150 ml tube · made in Korea\n\nCARE & CAUTIONS\nUse on clean, dry skin after cleansing. Close the cap and store in a cool, dry place.\n\nKeywords: peeling gel, korean peeling gel, exfoliating gel, dead skin remover, blackhead peeling, sooblanc, gentle exfoliator, korean skincare, face scrub, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259u-mxcqiqa41c7yae",
+    "sg-11134201-825a4-mxcqi6wxkxlgbf",
+    "sg-11134201-8259o-mxcqi6rwni8l64",
+    "sg-11134201-8258z-mxcqi6qod62p2f",
+    "sg-11134201-82586-mxcqi6r20sur5b",
+    "sg-11134201-825a9-mxcqi7rrnmdf8c",
+    "sg-11134201-82585-mxcqi7uh4gzlfc",
+    "sg-11134201-825ak-mxcqi7sk972r43",
+    "sg-11134201-8258j-mxcqi7u3wahs9d"
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN"
+  ],
+  "brand": "RBFY",
+  "title": "RBFY One-Step Cleansing Oil 205ml | 7 Plant Oils | Makeup, Sunscreen & Blackhead Sebum Off | Made in Korea",
+  "desc_parts": {
+    "hook": "ONE-STEP CLEANSING OIL — SEVEN PLANT OILS, MELTS MAKEUP, SUNSCREEN AND BLACKHEAD SEBUM, 205 ML, 2,416 KOREAN REVIEWS.",
+    "range": "FIRST CLEANSE · MAKEUP REMOVER · SUNSCREEN OFF · NOSE & T-ZONE SEBUM — ONE ONE-STEP CLEANSING OIL, MANY WAYS TO USE IT.",
+    "lead": "RBFY One-Step Cleansing Oil is for anyone who wants the first cleanse to do more: melting long-wear makeup and sunscreen, loosening sebum around the nose and finishing light. Seven plant oils carry the melt while the blend stays watery and emulsifies fast to a soft milk. One 205 ml pump bottle, made in Korea. 2,416 Korean reviews at ★4.9.",
+    "benefits": [
+      [
+        "Seven plant oils",
+        "Grape seed, green tea seed, jojoba, safflower, oat kernel, sunflower and linseed oils."
+      ],
+      [
+        "Melts makeup & sunscreen",
+        "Dissolves long-wear base, lip colour and sunscreen in one rolling pass."
+      ],
+      [
+        "Emulsifies to milk",
+        "Turns white with a splash of water and rinses without a heavy film."
+      ],
+      [
+        "Blackhead & sebum care",
+        "Roll on the nose, chin and T-zone for a minute to soften packed sebum."
+      ],
+      [
+        "2,416 Korean reviews",
+        "★4.9 from 2,416 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "First cleanse",
+      "Makeup remover",
+      "Sunscreen off",
+      "Nose & t-zone sebum",
+      "Double cleanse step 1",
+      "Daily pm ritual"
+    ],
+    "also_uses": "RBFY One-Step Cleansing Oil · 205 ml · 7 plant oils · made in Korea.",
+    "getting": "1 × RBFY One-Step Cleansing Oil (205 ml).",
+    "how_to_use": [
+      [
+        "Pump on dry hands",
+        "Take 2–3 pumps of oil onto completely dry hands."
+      ],
+      [
+        "Roll over makeup",
+        "Massage over a dry face for about 30 seconds, focusing on the nose and T-zone."
+      ],
+      [
+        "Add water & rinse",
+        "Splash a little water to emulsify to a milk, roll again, then rinse with lukewarm water."
+      ]
+    ],
+    "when": [
+      "Every evening as the first cleanse · shower nights · sunscreen days.",
+      "Dry face and hands — cheeks, lips, eyelids, nose and T-zone."
+    ],
+    "specs": "1 × RBFY One-Step Cleansing Oil — 205 ml pump bottle · made in Korea",
+    "care": "Use on dry skin before water touches the face. Close the pump after use and keep away from direct sunlight.",
+    "keywords": [
+      "cleansing oil",
+      "korean cleansing oil",
+      "one step cleansing oil",
+      "makeup remover",
+      "blackhead oil",
+      "rbfy",
+      "deep cleansing oil",
+      "sunscreen remover",
+      "korean skincare",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.27,
+  "dims_cm": {
+    "w": 7,
+    "l": 7,
+    "h": 17
+  },
+  "package_size_cm": {
+    "length": 7,
+    "width": 7,
+    "height": 17,
+    "note": "ESTIMATE for one 205 ml pump bottle with carton — measure before shipping."
+  },
+  "target_sgd": 32.9,
+  "target_myr": 100.9,
+  "target_vnd": 681000,
+  "target_php": 1579,
+  "krw_price": 34644,
+  "krw_price_formula": "SG S$32.9 × 1053 = 34644원 (reference; list price per market below)",
+  "prices": {
+    "SG": 32.9,
+    "PH": 1579,
+    "MY": 100.9,
+    "VN": 681000
+  },
+  "net_krw": {
+    "SG": 818,
+    "PH": 57,
+    "MY": 86,
+    "VN": 10
+  },
+  "net_krw_std": {
+    "SG": 4298,
+    "PH": 3606,
+    "MY": 3646,
+    "VN": 3533
+  },
+  "margin_pct": {
+    "SG": 3.4,
+    "PH": 0.2,
+    "MY": 0.4,
+    "VN": 0.0
+  },
+  "margin_pct_std": {
+    "SG": 12.4,
+    "PH": 11.0,
+    "MY": 10.6,
+    "VN": 10.0
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 22.9,
+    "PH": 1129,
+    "MY": 67.9,
+    "VN": 443000
+  },
+  "bait_discount_pct": {
+    "SG": 30.4,
+    "PH": 28.5,
+    "MY": 32.7,
+    "VN": 34.9
+  },
+  "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 20300,
+  "billed_g": 270,
+  "vol_g": 120,
+  "category": "Beauty > Skincare > Cleansing Oil",
+  "category_id": "100891",
+  "parent_sku": "EBT-B86-01-KR-RBFY-OSCO205",
+  "specs": {
+    "product": "RBFY One-Step Cleansing Oil",
+    "volume": "205 ml",
+    "type": "Cleansing oil",
+    "key_look": "7 plant oils · emulsifies to milk",
+    "use": "First cleanse · makeup and sunscreen off",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "cleansing oil",
+    "korean cleansing oil",
+    "one step cleansing oil",
+    "makeup remover",
+    "blackhead oil",
+    "rbfy",
+    "deep cleansing oil",
+    "sunscreen remover",
+    "korean skincare",
+    "made in korea"
+  ],
+  "sourcing_note": "리바이포유 원스텝 클렌징오일 205ml · 20,300원(정가 29,000원) · 리뷰 2,416 · ★4.94 (2026-12-31)",
+  "notes": "리바이포유(RBFY) 원스텝 클렌징오일 205ml · 전성분 14종 확인 — 대마·CBD·수은·하이드로퀴논·스테로이드 0. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch86_k_cleansing_pore_2026-12-31",
+  "local_price_evidence": "Korean listing 2,416 reviews at ★4.9 (20,300원, list 29,000원); no Shopee Mall official RBFY store found in SG/PH/MY/VN.",
+  "bestseller_rank": "리바이포유 원스텝 클렌징오일 205ml · 20,300원(정가 29,000원) · 리뷰 2,416 · ★4.94 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "7 PLANT OILS · 205 ML",
+  "index": 1,
+  "folder": "01_rbfy_one_step_cleansing_oil_205ml",
+  "slug": "rbfy_one_step_cleansing_oil_205ml",
+  "mode": "beauty",
+  "dims_cm_source": "6.5×6.5×17 cm → 올림 정수 7×7×17 cm (템플릿 정수 cm 요구)",
+  "description": "ONE-STEP CLEANSING OIL — SEVEN PLANT OILS, MELTS MAKEUP, SUNSCREEN AND BLACKHEAD SEBUM, 205 ML, 2,416 KOREAN REVIEWS.\nFIRST CLEANSE · MAKEUP REMOVER · SUNSCREEN OFF · NOSE & T-ZONE SEBUM — ONE ONE-STEP CLEANSING OIL, MANY WAYS TO USE IT.\nRBFY One-Step Cleansing Oil is for anyone who wants the first cleanse to do more: melting long-wear makeup and sunscreen, loosening sebum around the nose and finishing light. Seven plant oils carry the melt while the blend stays watery and emulsifies fast to a soft milk. One 205 ml pump bottle, made in Korea. 2,416 Korean reviews at ★4.9.\n\nWHY YOU'LL LOVE IT\n· Seven plant oils — Grape seed, green tea seed, jojoba, safflower, oat kernel, sunflower and linseed oils.\n· Melts makeup & sunscreen — Dissolves long-wear base, lip colour and sunscreen in one rolling pass.\n· Emulsifies to milk — Turns white with a splash of water and rinses without a heavy film.\n· Blackhead & sebum care — Roll on the nose, chin and T-zone for a minute to soften packed sebum.\n· 2,416 Korean reviews — ★4.9 from 2,416 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· First cleanse\n· Makeup remover\n· Sunscreen off\n· Nose & t-zone sebum\n· Double cleanse step 1\n· Daily pm ritual\n\nRBFY One-Step Cleansing Oil · 205 ml · 7 plant oils · made in Korea.\n\nWHAT YOU GET\n1 × RBFY One-Step Cleansing Oil (205 ml).\n\nHOW TO USE\n1. Pump on dry hands — Take 2–3 pumps of oil onto completely dry hands.\n2. Roll over makeup — Massage over a dry face for about 30 seconds, focusing on the nose and T-zone.\n3. Add water & rinse — Splash a little water to emulsify to a milk, roll again, then rinse with lukewarm water.\n\nWHEN IT'S BEST\n· Every evening as the first cleanse · shower nights · sunscreen days.\n· Dry face and hands — cheeks, lips, eyelids, nose and T-zone.\n\nSIZE & SPECS\n1 × RBFY One-Step Cleansing Oil — 205 ml pump bottle · made in Korea\n\nCARE & CAUTIONS\nUse on dry skin before water touches the face. Close the pump after use and keep away from direct sunlight.\n\nKeywords: cleansing oil, korean cleansing oil, one step cleansing oil, makeup remover, blackhead oil, rbfy, deep cleansing oil, sunscreen remover, korean skincare, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8258n-mxcqinqyz6zk62",
+    "sg-11134201-825a6-mxcqi2cdn8k989",
+    "sg-11134201-825ai-mxcqi2dsg3yqc3",
+    "sg-11134201-8259y-mxcqi2csz9r256",
+    "sg-11134201-82588-mxcqi2dxegiacd",
+    "sg-11134201-8258g-mxcqi3e204cy59",
+    "sg-11134201-8258n-mxcqi3ef9r0i28",
+    "sg-11134201-82581-mxcqi3g8qry82c",
+    "sg-11134201-8259i-mxcqi3g17od0c8"
+  ]
+}

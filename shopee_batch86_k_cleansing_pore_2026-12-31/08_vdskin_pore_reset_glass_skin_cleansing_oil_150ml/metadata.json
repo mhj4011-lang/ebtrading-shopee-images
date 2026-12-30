@@ -1,0 +1,211 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN"
+  ],
+  "brand": "VDSKIN",
+  "title": "VDSKIN Pore Reset Glass Skin Cleansing Oil 150ml | Plant Oils & Cica Callus Vesicle | Made in Korea",
+  "desc_parts": {
+    "hook": "PORE RESET GLASS SKIN CLEANSING OIL — PLANT OILS, CICA CALLUS VESICLE, 150 ML, 228 KOREAN REVIEWS.",
+    "range": "FIRST CLEANSE · PORE RESET STEP · MAKEUP REMOVER · SUNSCREEN OFF — ONE PORE RESET CLEANSING OIL, MANY WAYS TO USE IT.",
+    "lead": "VDSKIN Pore Reset Glass Skin Cleansing Oil is a cleansing oil for skin that looks dull around the pores. Eight plant oils carry the melt — green tea seed, babassu, grape seed, jojoba, rice bran, apricot, olive and sunflower — while cica callus extracellular vesicle sits in the formula. It rinses without a slippery film and leaves skin soft and glassy. One 150 ml pump bottle, made in Korea. 228 Korean reviews at ★4.8.",
+    "benefits": [
+      [
+        "Eight plant oils",
+        "Green tea seed, babassu, grape seed, jojoba, rice bran, apricot, olive and sunflower oils."
+      ],
+      [
+        "Cica callus vesicle",
+        "Centella callus extracellular vesicle in a light, watery oil."
+      ],
+      [
+        "Emulsifies clean",
+        "Turns to milk with water and rinses without a slippery film."
+      ],
+      [
+        "Pore reset finish",
+        "Leaves skin soft and glassy after the first cleanse."
+      ],
+      [
+        "228 Korean reviews",
+        "★4.8 from 228 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "First cleanse",
+      "Pore reset step",
+      "Makeup remover",
+      "Sunscreen off",
+      "Nose & t-zone",
+      "Pm glass skin ritual"
+    ],
+    "also_uses": "VDSKIN Pore Reset Glass Skin Cleansing Oil · 150 ml · made in Korea.",
+    "getting": "1 × VDSKIN Pore Reset Glass Skin Cleansing Oil (150 ml).",
+    "how_to_use": [
+      [
+        "Pump on dry hands",
+        "Take 2–3 pumps of oil onto completely dry hands."
+      ],
+      [
+        "Roll for 30–60 seconds",
+        "Massage over a dry face, focusing on the nose and T-zone."
+      ],
+      [
+        "Emulsify & rinse",
+        "Add a little water to turn the oil to milk, then rinse well."
+      ]
+    ],
+    "when": [
+      "Every evening as the first cleanse · sunscreen days.",
+      "Dry face — cheeks, lips, nose, chin and T-zone."
+    ],
+    "specs": "1 × VDSKIN Pore Reset Glass Skin Cleansing Oil — 150 ml pump bottle · made in Korea",
+    "care": "Use on dry skin before water touches the face. Close the pump after use and keep away from direct sunlight.",
+    "keywords": [
+      "cleansing oil",
+      "pore cleansing oil",
+      "korean cleansing oil",
+      "glass skin",
+      "plant oil cleanser",
+      "vdskin",
+      "makeup remover",
+      "sunscreen remover",
+      "korean skincare",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.24,
+  "dims_cm": {
+    "w": 6,
+    "l": 6,
+    "h": 17
+  },
+  "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 17,
+    "note": "ESTIMATE for one 150 ml pump bottle with carton — measure before shipping."
+  },
+  "target_sgd": 33.9,
+  "target_myr": 104.9,
+  "target_vnd": 705000,
+  "target_php": 1639,
+  "krw_price": 35697,
+  "krw_price_formula": "SG S$33.9 × 1053 = 35697원 (reference; list price per market below)",
+  "prices": {
+    "SG": 33.9,
+    "PH": 1639,
+    "MY": 104.9,
+    "VN": 705000
+  },
+  "net_krw": {
+    "SG": 5689,
+    "PH": 5093,
+    "MY": 5226,
+    "VN": 4941
+  },
+  "net_krw_std": {
+    "SG": 5689,
+    "PH": 5093,
+    "MY": 5226,
+    "VN": 4941
+  },
+  "margin_pct": {
+    "SG": 15.9,
+    "PH": 14.9,
+    "MY": 14.6,
+    "VN": 13.5
+  },
+  "margin_pct_std": {
+    "SG": 15.9,
+    "PH": 14.9,
+    "MY": 14.6,
+    "VN": 13.5
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 31.9,
+    "PH": 1549,
+    "MY": 98.9,
+    "VN": 669000
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 4012,
+    "PH": 3593,
+    "MY": 3638,
+    "VN": 3537
+  },
+  "cogs_krw": 20000,
+  "billed_g": 240,
+  "vol_g": 74,
+  "category": "Beauty > Skincare > Cleansing Oil",
+  "category_id": "100891",
+  "parent_sku": "EBT-B86-08-KR-VDSKN-PRGSO150",
+  "specs": {
+    "product": "VDSKIN Pore Reset Glass Skin Cleansing Oil",
+    "volume": "150 ml",
+    "type": "Cleansing oil",
+    "key_look": "Plant oils · cica callus extracellular vesicle",
+    "use": "First cleanse · makeup and sunscreen off",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "cleansing oil",
+    "pore cleansing oil",
+    "korean cleansing oil",
+    "glass skin",
+    "plant oil cleanser",
+    "vdskin",
+    "makeup remover",
+    "sunscreen remover",
+    "korean skincare",
+    "made in korea"
+  ],
+  "sourcing_note": "비더스킨 포어 리셋 글래스 스킨 클렌징 오일 150ml · 20,000원 · 리뷰 228 · ★4.83 (2026-12-31)",
+  "notes": "비더스킨(VDSKIN) 포어 리셋 글래스 스킨 클렌징 오일 150ml · 제조국 대한민국(리베코스) · 전성분 25종 확인 — 대마·CBD·수은·하이드로퀴논·스테로이드 0. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch86_k_cleansing_pore_2026-12-31",
+  "local_price_evidence": "Korean listing 228 reviews at ★4.8 (20,000원); no Shopee Mall official VDSKIN store found in SG/PH/MY/VN.",
+  "bestseller_rank": "비더스킨 포어 리셋 글래스 스킨 클렌징 오일 150ml · 20,000원 · 리뷰 228 · ★4.83 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "8 PLANT OILS · 150 ML",
+  "index": 8,
+  "folder": "08_vdskin_pore_reset_glass_skin_cleansing_oil_150ml",
+  "slug": "vdskin_pore_reset_glass_skin_cleansing_oil_150ml",
+  "mode": "beauty",
+  "dims_cm_source": "5.2×5.2×16.5 cm → 올림 정수 6×6×17 cm (템플릿 정수 cm 요구)",
+  "description": "PORE RESET GLASS SKIN CLEANSING OIL — PLANT OILS, CICA CALLUS VESICLE, 150 ML, 228 KOREAN REVIEWS.\nFIRST CLEANSE · PORE RESET STEP · MAKEUP REMOVER · SUNSCREEN OFF — ONE PORE RESET CLEANSING OIL, MANY WAYS TO USE IT.\nVDSKIN Pore Reset Glass Skin Cleansing Oil is a cleansing oil for skin that looks dull around the pores. Eight plant oils carry the melt — green tea seed, babassu, grape seed, jojoba, rice bran, apricot, olive and sunflower — while cica callus extracellular vesicle sits in the formula. It rinses without a slippery film and leaves skin soft and glassy. One 150 ml pump bottle, made in Korea. 228 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· Eight plant oils — Green tea seed, babassu, grape seed, jojoba, rice bran, apricot, olive and sunflower oils.\n· Cica callus vesicle — Centella callus extracellular vesicle in a light, watery oil.\n· Emulsifies clean — Turns to milk with water and rinses without a slippery film.\n· Pore reset finish — Leaves skin soft and glassy after the first cleanse.\n· 228 Korean reviews — ★4.8 from 228 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· First cleanse\n· Pore reset step\n· Makeup remover\n· Sunscreen off\n· Nose & t-zone\n· Pm glass skin ritual\n\nVDSKIN Pore Reset Glass Skin Cleansing Oil · 150 ml · made in Korea.\n\nWHAT YOU GET\n1 × VDSKIN Pore Reset Glass Skin Cleansing Oil (150 ml).\n\nHOW TO USE\n1. Pump on dry hands — Take 2–3 pumps of oil onto completely dry hands.\n2. Roll for 30–60 seconds — Massage over a dry face, focusing on the nose and T-zone.\n3. Emulsify & rinse — Add a little water to turn the oil to milk, then rinse well.\n\nWHEN IT'S BEST\n· Every evening as the first cleanse · sunscreen days.\n· Dry face — cheeks, lips, nose, chin and T-zone.\n\nSIZE & SPECS\n1 × VDSKIN Pore Reset Glass Skin Cleansing Oil — 150 ml pump bottle · made in Korea\n\nCARE & CAUTIONS\nUse on dry skin before water touches the face. Close the pump after use and keep away from direct sunlight.\n\nKeywords: cleansing oil, pore cleansing oil, korean cleansing oil, glass skin, plant oil cleanser, vdskin, makeup remover, sunscreen remover, korean skincare, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825a3-mxcqihotcftje1",
+    "sg-11134201-8259p-mxcqihun3va73b",
+    "sg-11134201-8259v-mxcqihse6n1cde",
+    "sg-11134201-82585-mxcqihnbm68u6a",
+    "sg-11134201-82585-mxcqihnjt72b4e",
+    "sg-11134201-825ad-mxcqiiou31fn34",
+    "sg-11134201-825a4-mxcqiioje5ub3e",
+    "sg-11134201-825ae-mxcqiir09xxzb0",
+    "sg-11134201-8258n-mxcqiiv5brbs29"
+  ]
+}

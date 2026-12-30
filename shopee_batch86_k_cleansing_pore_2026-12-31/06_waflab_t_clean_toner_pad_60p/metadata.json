@@ -1,0 +1,211 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN"
+  ],
+  "brand": "WAFLAB",
+  "title": "WAFLAB T Clean Toner Pad 60 Pads 130ml | LHA, Tea Tree & Cica | Blackhead & Sebum Toner Pad | Made in Korea",
+  "desc_parts": {
+    "hook": "T CLEAN TONER PAD — LHA, 4-TERPINEOL, TEA TREE + CICA + HOUTTUYNIA, 60 PADS, 463 KOREAN REVIEWS.",
+    "range": "DAILY TONER WIPE · NOSE BLACKHEAD PACK · T-ZONE SEBUM · ROUGH TEXTURE — ONE T CLEAN TONER PAD, MANY WAYS TO USE IT.",
+    "lead": "WAFLAB T Clean Toner Pad is a one-step toner pad for skin that gets shiny and rough around the nose. Each pad is soaked in an essence with LHA for surface build-up, 4-terpineol and a tea tree, centella and houttuynia blend, plus allantoin, panthenol, ceramide NP and caffeine. Wipe, smooth, or use it as a short pack. One jar of 60 pads (130 ml), made in Korea. 463 Korean reviews at ★4.85.",
+    "benefits": [
+      [
+        "LHA (capryloyl salicylic acid)",
+        "A gentle acid for the surface build-up that makes pores look dark."
+      ],
+      [
+        "4-terpineol",
+        "A tea-tree component for daily pore and sebum care."
+      ],
+      [
+        "Tea tree + cica + houttuynia",
+        "A green calming blend of three leaf extracts."
+      ],
+      [
+        "Allantoin + panthenol + ceramide NP",
+        "A comfort trio that leaves skin soft after wiping."
+      ],
+      [
+        "463 Korean reviews",
+        "★4.85 from 463 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Daily toner wipe",
+      "Nose blackhead pack",
+      "T-zone sebum",
+      "Rough texture",
+      "Pre-makeup prep",
+      "Chin & forehead"
+    ],
+    "also_uses": "WAFLAB T Clean Toner Pad · 60 pads · 130 ml · made in Korea.",
+    "getting": "1 × WAFLAB T Clean Toner Pad (60 pads · 130 ml).",
+    "how_to_use": [
+      [
+        "Wipe with the embossed side",
+        "After cleansing, gently wipe the nose, chin and T-zone with the textured side."
+      ],
+      [
+        "Smooth with the soft side",
+        "Turn the pad and sweep along the skin to tidy the texture."
+      ],
+      [
+        "Or leave as a pack",
+        "Place a pad on the nose or chin for 3–5 minutes, then remove — no rinse needed."
+      ]
+    ],
+    "when": [
+      "Morning and evening toner step · nose pack before shower · before makeup.",
+      "Face — nose, chin, forehead and T-zone; anywhere skin feels rough."
+    ],
+    "specs": "1 × WAFLAB T Clean Toner Pad — 60 pads · 130 ml jar · made in Korea",
+    "care": "Use after cleansing on clean skin; close the lid after taking a pad. Keep the lid closed and store in a cool place out of direct sunlight.",
+    "keywords": [
+      "toner pad",
+      "blackhead pad",
+      "korean toner pad",
+      "sebum control",
+      "lha pad",
+      "waflab",
+      "t clean pad",
+      "tea tree pad",
+      "korean skincare",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.22,
+  "dims_cm": {
+    "w": 8,
+    "l": 8,
+    "h": 7
+  },
+  "package_size_cm": {
+    "length": 8,
+    "width": 8,
+    "height": 7,
+    "note": "ESTIMATE for one 130 ml pad jar with carton — measure before shipping."
+  },
+  "target_sgd": 33.9,
+  "target_myr": 103.9,
+  "target_vnd": 702000,
+  "target_php": 1629,
+  "krw_price": 35697,
+  "krw_price_formula": "SG S$33.9 × 1053 = 35697원 (reference; list price per market below)",
+  "prices": {
+    "SG": 33.9,
+    "PH": 1629,
+    "MY": 103.9,
+    "VN": 702000
+  },
+  "net_krw": {
+    "SG": 5858,
+    "PH": 5051,
+    "MY": 5109,
+    "VN": 4938
+  },
+  "net_krw_std": {
+    "SG": 5858,
+    "PH": 5051,
+    "MY": 5109,
+    "VN": 4938
+  },
+  "margin_pct": {
+    "SG": 16.4,
+    "PH": 14.9,
+    "MY": 14.4,
+    "VN": 13.5
+  },
+  "margin_pct_std": {
+    "SG": 16.4,
+    "PH": 14.9,
+    "MY": 14.4,
+    "VN": 13.5
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 31.9,
+    "PH": 1539,
+    "MY": 97.9,
+    "VN": 666000
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 4181,
+    "PH": 3551,
+    "MY": 3520,
+    "VN": 3534
+  },
+  "cogs_krw": 20000,
+  "billed_g": 220,
+  "vol_g": 69,
+  "category": "Beauty > Skincare > Toner",
+  "category_id": "100892",
+  "parent_sku": "EBT-B86-06-KR-WAFLAB-TCTP60",
+  "specs": {
+    "product": "WAFLAB T Clean Toner Pad",
+    "pads___volume": "60 pads · 130 ml",
+    "type": "Toner pad",
+    "key_look": "LHA · 4-terpineol · tea tree + cica + houttuynia",
+    "use": "Wipe or leave as a 3–5 min pack",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "toner pad",
+    "blackhead pad",
+    "korean toner pad",
+    "sebum control",
+    "lha pad",
+    "waflab",
+    "t clean pad",
+    "tea tree pad",
+    "korean skincare",
+    "made in korea"
+  ],
+  "sourcing_note": "와프랩 티 청소년 클린 토너 패드 60매 130ml · 20,000원 · 리뷰 463 · ★4.85 (2026-12-31)",
+  "notes": "와프랩(WAFLAB) 티 청소년 클린 토너 패드 60매/130ml · 제조국 대한민국(코스맥스) · 전성분 38종 확인 — 대마·CBD·수은·하이드로퀴논·스테로이드 0. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch86_k_cleansing_pore_2026-12-31",
+  "local_price_evidence": "Korean listing 463 reviews at ★4.85 (20,000원); no Shopee Mall official WAFLAB store found in SG/PH/MY/VN; brand not previously live on our shops.",
+  "bestseller_rank": "와프랩 티 청소년 클린 토너 패드 블랙헤드 개선 확인 티트리 병풀 어성초 함유 60매 · 20,000원 · 리뷰 463 · ★4.85 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "LHA · 60 PADS · 130 ML",
+  "index": 6,
+  "folder": "06_waflab_t_clean_toner_pad_60p",
+  "slug": "waflab_t_clean_toner_pad_60p",
+  "mode": "beauty",
+  "dims_cm_source": "8×8×6.5 cm → 올림 정수 8×8×7 cm (템플릿 정수 cm 요구)",
+  "description": "T CLEAN TONER PAD — LHA, 4-TERPINEOL, TEA TREE + CICA + HOUTTUYNIA, 60 PADS, 463 KOREAN REVIEWS.\nDAILY TONER WIPE · NOSE BLACKHEAD PACK · T-ZONE SEBUM · ROUGH TEXTURE — ONE T CLEAN TONER PAD, MANY WAYS TO USE IT.\nWAFLAB T Clean Toner Pad is a one-step toner pad for skin that gets shiny and rough around the nose. Each pad is soaked in an essence with LHA for surface build-up, 4-terpineol and a tea tree, centella and houttuynia blend, plus allantoin, panthenol, ceramide NP and caffeine. Wipe, smooth, or use it as a short pack. One jar of 60 pads (130 ml), made in Korea. 463 Korean reviews at ★4.85.\n\nWHY YOU'LL LOVE IT\n· LHA (capryloyl salicylic acid) — A gentle acid for the surface build-up that makes pores look dark.\n· 4-terpineol — A tea-tree component for daily pore and sebum care.\n· Tea tree + cica + houttuynia — A green calming blend of three leaf extracts.\n· Allantoin + panthenol + ceramide NP — A comfort trio that leaves skin soft after wiping.\n· 463 Korean reviews — ★4.85 from 463 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Daily toner wipe\n· Nose blackhead pack\n· T-zone sebum\n· Rough texture\n· Pre-makeup prep\n· Chin & forehead\n\nWAFLAB T Clean Toner Pad · 60 pads · 130 ml · made in Korea.\n\nWHAT YOU GET\n1 × WAFLAB T Clean Toner Pad (60 pads · 130 ml).\n\nHOW TO USE\n1. Wipe with the embossed side — After cleansing, gently wipe the nose, chin and T-zone with the textured side.\n2. Smooth with the soft side — Turn the pad and sweep along the skin to tidy the texture.\n3. Or leave as a pack — Place a pad on the nose or chin for 3–5 minutes, then remove — no rinse needed.\n\nWHEN IT'S BEST\n· Morning and evening toner step · nose pack before shower · before makeup.\n· Face — nose, chin, forehead and T-zone; anywhere skin feels rough.\n\nSIZE & SPECS\n1 × WAFLAB T Clean Toner Pad — 60 pads · 130 ml jar · made in Korea\n\nCARE & CAUTIONS\nUse after cleansing on clean skin; close the lid after taking a pad. Keep the lid closed and store in a cool place out of direct sunlight.\n\nKeywords: toner pad, blackhead pad, korean toner pad, sebum control, lha pad, waflab, t clean pad, tea tree pad, korean skincare, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259t-mxcqid6k4l4xed",
+    "sg-11134201-82597-mxcqid5zpzpzb7",
+    "sg-11134201-8258u-mxcqid6pla83a9",
+    "sg-11134201-82586-mxcqid7f3w2b56",
+    "sg-11134201-8259g-mxcqid65ni1ie5",
+    "sg-11134201-82598-mxcqie8a8ro8a8",
+    "sg-11134201-82587-mxcqie9btezaf7",
+    "sg-11134201-8258u-mxcqieftyujacf",
+    "sg-11134201-825aa-mxcqie93l2pv0f"
+  ]
+}

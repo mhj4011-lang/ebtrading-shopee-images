@@ -1,0 +1,1583 @@
+{
+ "spec_version": "publish_spec.v1",
+ "batch": {
+  "id": "shopee_batch91_k_acc_pouch_6mkt_2026-12-31",
+  "out_root": "/workspace/downloads/shopee_batch91_k_acc_pouch_6mkt_2026-12-31",
+  "name_short": "B91 K-Acc Pouch Travel",
+  "default_markets": [
+   "SG",
+   "PH",
+   "MY",
+   "VN",
+   "BR",
+   "MX"
+  ],
+  "logistics": {
+   "BR": [
+    98002
+   ],
+   "MX": [
+    108005
+   ]
+  },
+  "global_image_market": "SG",
+  "brand_name": "NoBrand",
+  "prohibited_allow": [],
+  "upload_workers": 6,
+  "poll_timeout_sec": 300
+ },
+ "products": [
+  {
+   "no": "01",
+   "folder": "01_ons_bandana_big_headband",
+   "slug": "ons_bandana_big_headband",
+   "tier": "bait",
+   "brand": "ONS",
+   "title": "ONS Korean Bandana BIG Headband 1pc | Wide Paisley Cotton Hairband with Twist Front | Unisex | Made in Korea",
+   "description": "BANDANA BIG HEADBAND — PAISLEY COTTON, WIDE TWIST FRONT, 4,697 KOREAN REVIEWS, MADE IN KOREA.\nWASH & SKINCARE · WORKOUT & RUNNING · DAILY HAIR STYLING · BAD HAIR DAY — ONE BANDANA HEADBAND, MANY WAYS TO USE IT.\nONS Bandana BIG Headband is a Korean-made wide hairband in cotton with an all-over paisley bandana print. The twisted front gives the look of a folded scarf, while the wide band keeps hair off the face during washing, workouts or a busy morning. One size, unisex. 4,697 Korean reviews at ★4.83.\n\nWHY YOU'LL LOVE IT\n· Korean cotton band — Made in Korea from soft cotton with a wide band that holds hair back.\n· Paisley bandana print — An all-over paisley pattern in a classic bandana style.\n· Twist front — The folded twist at the front sits like a scarf across the hairline.\n· One size, unisex — Stretch fit for women and men.\n· 4,697 Korean reviews — ★4.83 from 4,697 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Wash & skincare\n· Workout & running\n· Daily hair styling\n· Bad hair day\n· Travel & beach\n· Gift\n\nONS Bandana BIG Headband · 1 pc · cotton · made in Korea.\n\nWHAT YOU GET\n1 × ONS Bandana BIG Headband (1 pc).\n\nHOW TO USE\n1. Place at the hairline — Slide the band onto the head with the twist at the front.\n2. Pull back — Push the band back to cover the hairline and the top of the ears.\n3. Adjust — Tuck loose strands and set the width to your liking.\n\nWHEN IT'S BEST\n· Face wash · skincare routine · workouts · hair styling · travel.\n· Hairline, forehead and behind the ears — at home, the gym or on the beach.\n\nSIZE & SPECS\n1 × ONS Bandana BIG Headband · cotton · paisley print · made in Korea\n\nCARE & CAUTIONS\nHand wash once before first wear. Fold and keep in a drawer away from direct sunlight.\n\nKeywords: bandana headband, hairband, wide headband, paisley headband, korean headband, cloth hairband, sports headband, washing headband, ons, made in korea",
+   "parent_sku": "EBT-B91-01-KR-ONS-BGBH",
+   "category_path": "Fashion Accessories > Hair Accessories > Headbands",
+   "global_category_id": 100145,
+   "attributes": [
+    {
+     "attribute_id": 100022,
+     "attribute_value_list": [
+      {
+       "value_id": 674,
+       "original_value_name": "Unisex"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1149,
+       "original_value_name": "Cotton"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101306,
+     "attribute_value_list": [
+      {
+       "value_id": 11855,
+       "original_value_name": "1"
+      }
+     ]
+    }
+   ],
+   "krw_price": 10425,
+   "prices": {
+    "SG": 9.9,
+    "PH": 469,
+    "MY": 29.9,
+    "VN": 208000,
+    "BR": 44.9,
+    "MX": 199
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.05,
+   "package_size_cm": {
+    "length": 18,
+    "width": 14,
+    "height": 2
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8258g-mxcsnivzbmyr75",
+    "sg-11134201-82583-mxcsnj2orp5f82",
+    "sg-11134201-8258z-mxcsniw0vtoibe",
+    "sg-11134201-82582-mxcsnix5kw0n9c",
+    "sg-11134201-8259q-mxcsniworh9562",
+    "sg-11134201-825b9-mxcsnjxg40m64d",
+    "sg-11134201-825ab-mxcsnjxlqbywdb",
+    "sg-11134201-8259c-mxcsnjxmv2fr04",
+    "sg-11134201-825ax-mxcsnjz1i9zn00"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Băng đô bandana BIG ONS Hàn Quốc 1 cái | Băng đô vải cotton họa tiết paisley, có xoắn trước | Unisex | Sản xuất tại Hàn Quốc",
+     "description": "Băng đô Bandana BIG của ONS — băng đô vải cotton rộng sản xuất tại Hàn Quốc với họa tiết bandana paisley phủ toàn bộ. Phần xoắn ở phía trước tạo dáng như khăn quàng gấp, còn dải băng rộng giữ tóc gọn khi rửa mặt, tập luyện hay mỗi sáng bận rộn. Một cỡ, nam nữ dùng chung. 4.697 đánh giá Hàn Quốc, điểm 4.83.\n\nVÌ SAO ĐÁNG DÙNG\n- Vải cotton Hàn Quốc: mềm, thoáng, làm tại Hàn Quốc.\n- Họa tiết paisley bandana: họa tiết cổ điển phủ đều mặt vải.\n- Xoắn trước: nếp xoắn nằm ngang chân tóc như khăn quàng gấp.\n- Một cỡ, unisex: co giãn vừa cho cả nam và nữ.\n- 4.697 đánh giá Hàn Quốc, điểm 4.83.\n\nCÁCH DÙNG\n1. Đặt băng đô lên chân tóc với nếp xoắn ở phía trước.\n2. Kéo nhẹ ra sau để che chân tóc và đỉnh tai.\n3. Gọn tóc con và chỉnh độ rộng theo ý muốn.\n\nTHÔNG TIN\n- Số lượng: 1 cái / 1 đơn\n- Chất liệu: cotton\n- Họa tiết: paisley bandana\n- Kích cỡ: một cỡ · unisex\n- Bảo quản: giặt tay nước mát, phơi phẳng\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 băng đô. Màu có thể khác đôi chút tùy màn hình. Nên giặt tay.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Faixa de cabelo bandana BIG ONS Coreia 1 peça | Algodão paisley com nó frontal | Unissex | Coreia",
+     "description": "Faixa de cabelo Bandana BIG da ONS — faixa larga de algodão feita na Coreia, com estampa bandana paisley por toda a peça. O nó frontal dá o visual de um lenço dobrado, e a faixa larga prende o cabelo na hora de lavar o rosto, treinar ou em uma manhã corrida. Tamanho único, unissex. 4.697 avaliações coreanas, nota 4.83.\n\nPOR QUE VALE A PENA\n- Algodão coreano: macio, respirável e feito na Coreia.\n- Estampa paisley: padrão bandana clássico em toda a faixa.\n- Nó frontal: a dobra fica na linha do cabelo como um lenço.\n- Tamanho único, unissex: elástica para mulheres e homens.\n- 4.697 avaliações coreanas, nota 4.83.\n\nCOMO USAR\n1. Coloque a faixa com o nó na frente, na linha do cabelo.\n2. Puxe para trás para cobrir a linha do cabelo e a parte de cima das orelhas.\n3. Ajeite as mechas soltas e a largura como preferir.\n\nINFORMAÇÕES\n- Conteúdo: 1 peça por pedido\n- Material: algodão\n- Estampa: bandana paisley\n- Tamanho: único · unissex\n- Cuidado: lavar à mão em água fria, secar na horizontal\n- Origem: Coreia do Sul\n\nATENÇÃO: 1 faixa por pedido. A cor pode variar conforme a tela. Lavar à mão é recomendado.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com rastreamento."
+    },
+    "MX": {
+     "title": "Banda para cabello bandana BIG ONS Corea 1 pieza | Algodón paisley con nudo frontal | Unisex | Corea",
+     "description": "Banda para cabello Bandana BIG de ONS — banda ancha de algodón hecha en Corea con estampado bandana paisley en toda la pieza. El nudo frontal da el look de un pañuelo doblado y la banda ancha sujeta el cabello al lavarse la cara, entrenar o en una mañana ocupada. Talla única, unisex. 4,697 reseñas coreanas, calificación 4.83.\n\nPOR QUÉ VALE LA PENA\n- Algodón coreano: suave, transpirable y hecho en Corea.\n- Estampado paisley: patrón bandana clásico en toda la banda.\n- Nudo frontal: el pliegue queda en la línea del cabello como un pañuelo.\n- Talla única, unisex: elástica para mujeres y hombres.\n- 4,697 reseñas coreanas, calificación 4.83.\n\nCÓMO USAR\n1. Coloca la banda con el nudo al frente, en la línea del cabello.\n2. Deslízala hacia atrás para cubrir la línea del cabello y la parte superior de las orejas.\n3. Acomoda los cabellos sueltos y ajusta el ancho a tu gusto.\n\nINFORMACIÓN\n- Contenido: 1 pieza por pedido\n- Material: algodón\n- Estampado: bandana paisley\n- Talla: única · unisex\n- Cuidado: lavar a mano en agua fría, secar en horizontal\n- Origen: Corea del Sur\n\nAVISO: 1 banda por pedido. El color puede variar según la pantalla. Se recomienda lavar a mano.\n\nProducto coreano original — revisado y empaquetado en Corea, enviado con seguimiento."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "bandana headband",
+    "hairband",
+    "wide headband",
+    "paisley headband",
+    "korean headband",
+    "cloth hairband",
+    "sports headband",
+    "washing headband",
+    "ons",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "ONS Bandana BIG Headband",
+    "material": "Cotton",
+    "pattern": "Paisley bandana print",
+    "fit": "One size · unisex",
+    "style": "Wide band · twist front",
+    "care": "Hand wash · dry flat",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "BANDANA BIG HEADBAND · COTTON · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "PAISLEY COTTON · 4,697 REVIEWS",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "SG": 5.9,
+    "PH": 239,
+    "MY": 15.9,
+    "VN": 104000,
+    "BR": 23.9,
+    "MX": 119
+   },
+   "bait_discount_pct": {
+    "SG": 40.4,
+    "PH": 49.0,
+    "MY": 46.8,
+    "VN": 50.0,
+    "BR": 46.8,
+    "MX": 40.2
+   },
+   "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번",
+    "MX": "1번"
+   }
+  },
+  {
+   "no": "02",
+   "folder": "02_princess_hairnet_auto_clip",
+   "slug": "princess_hairnet_auto_clip",
+   "tier": "bait",
+   "brand": "PRINCESS",
+   "title": "Korean Handmade Hair Net Auto Clip 1pc | Ribbon Hairnet Pin for Buns & Updo, 24 Designs | Made in Korea",
+   "description": "HAIR NET AUTO CLIP — HANDMADE MESH NET, RIBBON BOW, STRONG AUTO CLIP, 24 DESIGNS, 2,324 KOREAN REVIEWS.\nOVERNIGHT BUN · WORK & SCHOOL UPDO · SPECIAL OCCASION · HAIR STYLING — ONE HAIR NET AUTO CLIP, MANY WAYS TO USE IT.\nPRINCESS Handmade Hair Net Auto Clip is a Korean-made hairnet pin for buns and updos. A fine mesh net catches loose strands, a ribbon bow finishes the look, and the strong automatic clip opens and closes with one press. Pick from 24 designs. 2,324 Korean reviews at ★4.86.\n\nWHY YOU'LL LOVE IT\n· Handmade hair net — A fine mesh net hand-finished with a ribbon bow for a neat bun.\n· Strong auto clip — One press opens the clip, and it snaps shut to hold the bun.\n· 24 designs — Choose from 24 colours and ribbon designs.\n· Neat updo hold — Keeps loose hair inside the net for a tidy bun or updo.\n· 2,324 Korean reviews — ★4.86 from 2,324 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Overnight bun\n· Work & school updo\n· Special occasion\n· Hair styling\n· Travel\n· Gift\n\nPRINCESS Handmade Hair Net Auto Clip · 1 pc · 24 designs · made in Korea.\n\nWHAT YOU GET\n1 × PRINCESS Handmade Hair Net Auto Clip (1 pc).\n\nHOW TO USE\n1. Bun — Twist hair into a bun at the back of the head.\n2. Cover — Stretch the net over the bun so all hair sits inside.\n3. Clip — Press the auto clip open and close it at the base of the bun.\n\nWHEN IT'S BEST\n· Work · school · interviews · special occasions · travel.\n· Back of the head for buns, updos and half-up styles.\n\nSIZE & SPECS\n1 × PRINCESS Handmade Hair Net Auto Clip · 1 pc · mesh + ribbon bow · made in Korea\n\nCARE & CAUTIONS\nBrush hair back neatly and make a bun before clipping. Keep flat and dry, away from heat and direct sunlight.\n\nKeywords: hair net, hairnet clip, bun clip, hair net auto clip, ribbon hair pin, korean hairpin, updo clip, hair bun net, princess, made in korea",
+   "parent_sku": "EBT-B91-02-KR-PRN-HNAC",
+   "category_path": "Fashion Accessories > Hair Accessories > Hair Clips & Hair Pins",
+   "global_category_id": 100147,
+   "attributes": [
+    {
+     "attribute_id": 100022,
+     "attribute_value_list": [
+      {
+       "value_id": 652,
+       "original_value_name": "Female"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1168,
+       "original_value_name": "Polyester"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101306,
+     "attribute_value_list": [
+      {
+       "value_id": 11855,
+       "original_value_name": "1"
+      }
+     ]
+    }
+   ],
+   "krw_price": 10425,
+   "prices": {
+    "SG": 9.9,
+    "PH": 469,
+    "MY": 29.9,
+    "VN": 210000,
+    "BR": 45.9,
+    "MX": 209
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.04,
+   "package_size_cm": {
+    "length": 12,
+    "width": 12,
+    "height": 4
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8258u-mxcsnl2vwj6g37",
+    "sg-11134201-8258n-mxcsnl40y8lf93",
+    "sg-11134201-82582-mxcsnl2gq49j76",
+    "sg-11134201-825ai-mxcsnl2aeluab1",
+    "sg-11134201-825ao-mxcsnl2m6rr738",
+    "sg-11134201-8259e-mxcsnm3fvms507",
+    "sg-11134201-82582-mxcsnm4b7me77e",
+    "sg-11134201-825ae-mxcsnm9j319b66",
+    "sg-11134201-825a7-mxcsnm7y1gk3ed"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Kẹp lưới búi tóc tự động PRINCESS thủ công Hàn Quốc 1 cái | Lưới bọc búi tóc kèm nơ, 24 mẫu | Kẹp tự động | Hàn Quốc",
+     "description": "Kẹp lưới búi tóc PRINCESS — phụ kiện làm tại Hàn Quốc cho kiểu búi và tóc búi cao. Lưới mịn bọc gọn sợi tóc con, nơ ruy băng điểm thêm nét gọn gàng, kẹp tự động khỏe mở và đóng chỉ một lần nhấn. Có 24 mẫu để chọn. 2.324 đánh giá Hàn Quốc, điểm 4.86.\n\nVÌ SAO ĐÁNG DÙNG\n- Lưới thủ công: lưới mịn bọc gọn búi tóc, hoàn thiện kèm nơ.\n- Kẹp tự động chắc: nhấn một lần để mở và kẹp chặt vào chân búi.\n- 24 mẫu: chọn màu và kiểu nơ theo ý thích.\n- Giữ búi gọn gàng: tóc con nằm gọn trong lưới.\n- 2.324 đánh giá Hàn Quốc, điểm 4.86.\n\nCÁCH DÙNG\n1. Xoắn tóc thành búi ở sau đầu.\n2. Trùm lưới qua búi sao cho toàn bộ tóc nằm trong lưới.\n3. Nhấn mở kẹp tự động rồi đóng lại ở chân búi.\n\nTHÔNG TIN\n- Số lượng: 1 cái / 1 đơn\n- Kiểu: kẹp lưới búi tóc kèm nơ\n- Mẫu: 24 mẫu\n- Lưới: lưới mịn thủ công\n- Kẹp: kẹp tự động\n- Bảo quản: để khô, cất phẳng\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 kẹp lưới. Tránh nhiệt và nước — ruy băng và lưới có thể hỏng. Cất phẳng trong túi nhỏ.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Prendedor de coque com rede PRINCESS Coreia 1 peça | Rede com laço e clipe automático, 24 modelos | Coreia",
+     "description": "Prendedor de coque com rede PRINCESS — acessório feito na Coreia para coques e penteados presos. A rede fina prende as mechas soltas, o laço de fita dá o acabamento e o clipe automático forte abre e fecha com um toque. Escolha entre 24 modelos. 2.324 avaliações coreanas, nota 4.86.\n\nPOR QUE VALE A PENA\n- Rede artesanal: rede fina finalizada com laço de fita.\n- Clipe automático forte: abre com um toque e prende firme na base do coque.\n- 24 modelos: escolha a cor e o laço que preferir.\n- Coque bem preso: o cabelo solto fica dentro da rede.\n- 2.324 avaliações coreanas, nota 4.86.\n\nCOMO USAR\n1. Torça o cabelo em um coque na parte de trás da cabeça.\n2. Coloque a rede por cima do coque, deixando todo o cabelo dentro.\n3. Aperte o clipe automático para abrir e feche na base do coque.\n\nINFORMAÇÕES\n- Conteúdo: 1 peça por pedido\n- Tipo: clipe com rede e laço\n- Modelos: 24 modelos\n- Rede: rede fina artesanal\n- Clipe: clipe automático\n- Cuidado: manter seco · guardar plano\n- Origem: Coreia do Sul\n\nATENÇÃO: 1 prendedor por pedido. Evite calor e água — fita e rede podem danificar. Guarde plano em uma bolsinha.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com rastreamento."
+    },
+    "MX": {
+     "title": "Pinza para chongo con red PRINCESS Corea 1 pieza | Moño y pinza automática, 24 diseños | Corea",
+     "description": "Pinza para chongo con red PRINCESS — accesorio hecho en Corea para chongos y peinados recogidos. La red fina sujeta los cabellos sueltos, el moño de listón da el acabado y la pinza automática fuerte abre y cierra con un toque. Elige entre 24 diseños. 2,324 reseñas coreanas, calificación 4.86.\n\nPOR QUÉ VALE LA PENA\n- Red hecha a mano: red fina terminada con un moño de listón.\n- Pinza automática fuerte: abre con un toque y cierra firme en la base del chongo.\n- 24 diseños: elige el color y el listón que prefieras.\n- Chongo bien sujeto: el cabello suelto queda dentro de la red.\n- 2,324 reseñas coreanas, calificación 4.86.\n\nCÓMO USAR\n1. Enrolla el cabello en un chongo en la parte de atrás de la cabeza.\n2. Cubre el chongo con la red para que todo el cabello quede dentro.\n3. Presiona la pinza automática para abrirla y ciérrala en la base del chongo.\n\nINFORMACIÓN\n- Contenido: 1 pieza por pedido\n- Tipo: pinza con red y moño\n- Diseños: 24 diseños\n- Red: red fina hecha a mano\n- Pinza: pinza automática\n- Cuidado: mantener seca · guardar plana\n- Origen: Corea del Sur\n\nAVISO: 1 pinza por pedido. Evita el calor y el agua — el listón y la red pueden dañarse. Guárdala plana en una bolsita.\n\nProducto coreano original — revisado y empaquetado en Corea, enviado con seguimiento."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "hair net",
+    "hairnet clip",
+    "bun clip",
+    "hair net auto clip",
+    "ribbon hair pin",
+    "korean hairpin",
+    "updo clip",
+    "hair bun net",
+    "princess",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "PRINCESS Handmade Hair Net Auto Clip",
+    "style": "Ribbon hairnet auto clip",
+    "designs": "24 designs",
+    "net": "Fine handmade mesh",
+    "clip": "Automatic clip",
+    "care": "Keep dry · store flat",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "HAIR NET AUTO CLIP · 24 DESIGNS · 1 PC",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "HANDMADE HAIR NET · AUTO CLIP",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "SG": 5.9,
+    "PH": 239,
+    "MY": 15.9,
+    "VN": 105000,
+    "BR": 24.9,
+    "MX": 129
+   },
+   "bait_discount_pct": {
+    "SG": 40.4,
+    "PH": 49.0,
+    "MY": 46.8,
+    "VN": 50.0,
+    "BR": 45.8,
+    "MX": 38.3
+   },
+   "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번",
+    "MX": "1번"
+   }
+  },
+  {
+   "no": "03",
+   "folder": "03_likedada_tpu_hair_ties_5plus1",
+   "slug": "likedada_tpu_hair_ties_5plus1",
+   "tier": "bait",
+   "brand": "LIKEDADA",
+   "title": "Korean TPU Hair Ties 5+1 Packs | Soft No-Metal Elastic Hair Bands for Fine & Baby Hair | Made in Korea",
+   "description": "TPU HAIR TIES — NO METAL CLASP, SOFT TPU ELASTIC, GENTLE ON FINE HAIR, 5 + 1 PACKS, 579 KOREAN REVIEWS.\nDAILY PONYTAIL · BABY & FINE HAIR · SCHOOL & DAYCARE · BRAIDS & BUNS — ONE TPU HAIR TIES, MANY WAYS TO USE IT.\nLIKEDADA TPU Hair Ties are Korean-made soft elastic hair bands. There is no metal clasp and no glued joint to catch hair, and the TPU stretches gently for fine hair and children. The set comes as 5 + 1 packs for daily use. 579 Korean reviews at ★4.91.\n\nWHY YOU'LL LOVE IT\n· Soft TPU elastic — TPU bands stretch smoothly and return to shape.\n· No metal clasp — No metal clasp and no glued joint to catch or pull hair.\n· Gentle on fine hair — A light hold made for fine hair, baby hair and children.\n· 5 + 1 packs — Five packs plus one extra pack for daily use.\n· 579 Korean reviews — ★4.91 from 579 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Daily ponytail\n· Baby & fine hair\n· School & daycare\n· Braids & buns\n· Workout\n· Travel\n\nLIKEDADA TPU Hair Ties · 5 + 1 packs · TPU · no metal clasp · made in Korea.\n\nWHAT YOU GET\nLIKEDADA TPU Hair Ties — 5 + 1 packs.\n\nHOW TO USE\n1. Gather — Gather hair where you want the tie.\n2. Wrap — Wind the TPU band two or three times.\n3. Remove gently — Stretch the band out slowly — no metal clasp, no snag.\n\nWHEN IT'S BEST\n· Everyday tying · daycare · sports · travel.\n· Ponytails, braids, buns and braided ends — home, school and gym.\n\nSIZE & SPECS\nLIKEDADA TPU Hair Ties · 5 + 1 packs · TPU elastic · no metal clasp · made in Korea\n\nCARE & CAUTIONS\nTake one tie out and stretch it gently before the first use. Keep in a small pouch or jar, away from heat and direct sunlight.\n\nKeywords: hair ties, tpu hair ties, no metal hair tie, soft hair bands, baby hair ties, fine hair ties, korean hair ties, elastic hair bands, likedada, made in korea",
+   "parent_sku": "EBT-B91-03-KR-LKD-TPUT",
+   "category_path": "Fashion Accessories > Hair Accessories > Hair Ties, Ribbons & Scrunchies",
+   "global_category_id": 100146,
+   "attributes": [
+    {
+     "attribute_id": 100022,
+     "attribute_value_list": [
+      {
+       "value_id": 674,
+       "original_value_name": "Unisex"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 5502,
+       "original_value_name": "TPU"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 358,
+       "original_value_name": "Multipack"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 9372,
+   "prices": {
+    "SG": 8.9,
+    "PH": 429,
+    "MY": 27.9,
+    "VN": 192000,
+    "BR": 39.9,
+    "MX": 179
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.06,
+   "package_size_cm": {
+    "length": 14,
+    "width": 10,
+    "height": 3
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8259p-mxcsnnicni8266",
+    "sg-11134201-825bc-mxcsnnck50yba4",
+    "sg-11134201-82581-mxcsnncgs84g15",
+    "sg-11134201-8259u-mxcsnnd0srvd2c",
+    "sg-11134201-82592-mxcsnnik3spk0f",
+    "sg-11134201-825a6-mxcsnoeybsps54",
+    "sg-11134201-8257s-mxcsnoepz76b9b",
+    "sg-11134201-82588-mxcsnog9w2z947",
+    "sg-11134201-825bd-mxcsnojz28szda"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Dây buộc tóc TPU LIKEDADA Hàn Quốc 5+1 | Dây thun mềm không lõi kim loại cho tóc mảnh & tóc em bé | Không đau | Hàn Quốc",
+     "description": "Dây buộc tóc TPU LIKEDADA — dây thun mềm sản xuất tại Hàn Quốc, không có lõi kim loại và không có mối nối keo nên tuột ra nhẹ nhàng, không kéo đau tóc. Bộ gồm 5 + 1 gói. Lực giữ nhẹ phù hợp tóc mảnh, tóc trẻ nhỏ và buộc hằng ngày. 579 đánh giá Hàn Quốc, điểm 4.91.\n\nVÌ SAO ĐÁNG DÙNG\n- TPU mềm: dây co giãn êm và trở lại hình dạng.\n- Không lõi kim loại: không kẹp kim loại, không mối keo, không móc tóc.\n- Nhẹ nhàng cho tóc mảnh: dùng cho tóc mảnh, tóc em bé.\n- 5 + 1 gói: 5 gói kèm 1 gói thêm để dùng hằng ngày.\n- 579 đánh giá Hàn Quốc, điểm 4.91.\n\nCÁCH DÙNG\n1. Gom tóc tại vị trí muốn buộc.\n2. Quấn dây TPU hai đến ba vòng.\n3. Tháo ra nhẹ nhàng — không lõi kim loại nên không kéo đau.\n\nTHÔNG TIN\n- Bộ: 5 + 1 gói\n- Chất liệu: TPU co giãn\n- Lõi kim loại: không\n- Dùng cho: tóc mảnh · trẻ nhỏ · buộc hằng ngày\n- Bảo quản: giặt tay, phơi khô\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Dây buộc là chi tiết nhỏ — để xa tầm tay trẻ nhỏ khi không dùng. Màu có thể khác theo gói.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Elásticos de cabelo TPU LIKEDADA Coreia 5+1 | Macios sem peça metálica para cabelo fino e de bebê | Coreia",
+     "description": "Elásticos de cabelo TPU LIKEDADA — elásticos macios feitos na Coreia, sem peça metálica e sem emenda colada, então saem com um puxão leve e não puxam o cabelo. O conjunto vem em 5 + 1 pacotes. Pressão suave, boa para cabelo fino, de crianças e para o dia a dia. 579 avaliações coreanas, nota 4.91.\n\nPOR QUE VALE A PENA\n- TPU macio: estica com suavidade e volta ao formato.\n- Sem peça metálica: sem metal e sem emenda colada para segurar o cabelo.\n- Para cabelo fino: pressão leve para cabelo fino e de bebê.\n- 5 + 1 pacotes: cinco pacotes e mais um extra para o dia a dia.\n- 579 avaliações coreanas, nota 4.91.\n\nCOMO USAR\n1. Junte o cabelo onde quiser prender.\n2. Enrole o elástico TPU duas ou três vezes.\n3. Solte devagar — sem peça metálica, sem puxar.\n\nINFORMAÇÕES\n- Conjunto: 5 + 1 pacotes\n- Material: TPU elástico\n- Peça metálica: não\n- Uso: cabelo fino · crianças · elásticos do dia a dia\n- Cuidado: lavar à mão · secar ao ar\n- Origem: Coreia do Sul\n\nATENÇÃO: Elásticos são peças pequenas — mantenha longe de bebês e crianças quando não estiverem em uso. A cor pode variar por pacote.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com rastreamento."
+    },
+    "MX": {
+     "title": "Ligas para cabello TPU LIKEDADA Corea 5+1 | Suaves sin pieza metálica para cabello fino | Corea",
+     "description": "Ligas para cabello TPU LIKEDADA — ligas suaves hechas en Corea, sin pieza metálica y sin unión pegada, así que salen con un tirón ligero y no jalan el cabello. El set viene en 5 + 1 paquetes. Sujeción suave para cabello fino, de niños y para el uso diario. 579 reseñas coreanas, calificación 4.91.\n\nPOR QUÉ VALE LA PENA\n- TPU suave: se estira con suavidad y vuelve a su forma.\n- Sin pieza metálica: sin metal y sin unión pegada que jale el cabello.\n- Para cabello fino: sujeción ligera para cabello fino y de bebé.\n- 5 + 1 paquetes: cinco paquetes y uno extra para el día a día.\n- 579 reseñas coreanas, calificación 4.91.\n\nCÓMO USAR\n1. Junta el cabello donde quieras sujetarlo.\n2. Enrolla la liga TPU dos o tres vueltas.\n3. Retírala despacio — sin pieza metálica, sin jalar.\n\nINFORMACIÓN\n- Set: 5 + 1 paquetes\n- Material: TPU elástico\n- Pieza metálica: no\n- Uso: cabello fino · niños · ligas diarias\n- Cuidado: lavar a mano · secar al aire\n- Origen: Corea del Sur\n\nAVISO: Las ligas son piezas pequeñas — mantenlas fuera del alcance de bebés y niños cuando no se usen. El color puede variar por paquete.\n\nProducto coreano original — revisado y empaquetado en Corea, enviado con seguimiento."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "hair ties",
+    "tpu hair ties",
+    "no metal hair tie",
+    "soft hair bands",
+    "baby hair ties",
+    "fine hair ties",
+    "korean hair ties",
+    "elastic hair bands",
+    "likedada",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "LIKEDADA TPU Hair Ties 5+1",
+    "material": "TPU elastic",
+    "clasp": "None — no metal",
+    "set": "5 + 1 packs",
+    "use": "Fine hair · kids · daily ties",
+    "care": "Hand wash · air dry",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "TPU HAIR TIES · NO METAL · 5 + 1",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "TPU · NO METAL · 5 + 1",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "SG": 4.9,
+    "PH": 219,
+    "MY": 14.9,
+    "VN": 96000,
+    "BR": 20.9,
+    "MX": 109
+   },
+   "bait_discount_pct": {
+    "SG": 44.9,
+    "PH": 49.0,
+    "MY": 46.6,
+    "VN": 50.0,
+    "BR": 47.6,
+    "MX": 39.1
+   },
+   "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번(50%상한)",
+    "MX": "1번"
+   }
+  },
+  {
+   "no": "04",
+   "folder": "04_funnymade_123_mesh_pouch_set",
+   "slug": "funnymade_123_mesh_pouch_set",
+   "tier": "bait",
+   "brand": "FUNNYMADE",
+   "title": "FUNNYMADE 123 Mesh Pouch Set 3pcs | S/M/L See-Through Travel & Cosmetic Organizer | Made in Korea",
+   "description": "123 MESH POUCH SET — 3 SIZES S/M/L, SEE-THROUGH MESH, ZIP TOP, 85 KOREAN REVIEWS, MADE IN KOREA.\nLUGGAGE ORGANIZING · COSMETIC POUCH · TOILETRY BAG · GYM & SWIM — ONE MESH POUCH SET, MANY WAYS TO USE IT.\nFUNNYMADE 123 Mesh Pouch Set is a Korean-made set of three zip-top mesh pouches. The small, medium and large sizes sort chargers, toiletries and clothes in one go, and the see-through mesh lets you spot what is inside without opening. Flat and light for luggage, gym bags and totes. 85 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· Three sizes in one set — S 11×7.5 cm, M 18×12.5 cm and L 22×15.5 cm.\n· See-through mesh — Spot what is inside without unzipping the pouch.\n· Zip top — A zip closes each pouch so small items stay in.\n· Flat and light — Slips into a suitcase, gym bag or tote with little space.\n· 85 Korean reviews — ★4.8 from 85 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Luggage organizing\n· Cosmetic pouch\n· Toiletry bag\n· Gym & swim\n· Home storage\n· Cable & charger bag\n\nFUNNYMADE 123 Mesh Pouch Set · S, M, L · mesh · made in Korea.\n\nWHAT YOU GET\n3 × FUNNYMADE 123 Mesh Pouch — 1 S, 1 M, 1 L.\n\nHOW TO USE\n1. Sort — Divide your items into S, M and L groups.\n2. Fill — Drop each group into its pouch and zip the top.\n3. Pack — Stand the pouches in your suitcase, gym bag or tote.\n\nWHEN IT'S BEST\n· Travel packing · gym & swim · bathroom storage · daily bag.\n· Suitcase, gym bag, tote, bathroom shelf and desk drawer.\n\nSIZE & SPECS\n3 × FUNNYMADE 123 Mesh Pouch (S · M · L) · mesh · zip top · made in Korea\n\nCARE & CAUTIONS\nCheck the size list against what you plan to pack. Fold flat and keep in a drawer when not in use.\n\nKeywords: mesh pouch, travel pouch, packing organizer, cosmetic pouch, toiletry bag, mesh bag, luggage organizer, korean pouch, funnymade, made in korea",
+   "parent_sku": "EBT-B91-04-KR-FNM-123M",
+   "category_path": "Travel & Luggage > Travel Accessories > Travel Organizers",
+   "global_category_id": 100325,
+   "attributes": [
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 374,
+       "original_value_name": "Bundle"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1425,
+       "original_value_name": "Mesh"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100224,
+     "attribute_value_list": [
+      {
+       "value_id": 1811,
+       "original_value_name": "Toiletries"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 19902,
+   "prices": {
+    "SG": 18.9,
+    "PH": 899,
+    "MY": 56.9,
+    "VN": 391000,
+    "BR": 83.9,
+    "MX": 329
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.1,
+   "package_size_cm": {
+    "length": 16,
+    "width": 23,
+    "height": 2
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825a3-mxcsnpn0l1qa40",
+    "sg-11134201-8259a-mxcsnprulukh9f",
+    "sg-11134201-8259p-mxcsnpn0th5h9d",
+    "sg-11134201-82597-mxcsnpg4ckqoce",
+    "sg-11134201-825ba-mxcsnpmcz6lcf9",
+    "sg-11134201-825a0-mxcsnqm0voyc4c",
+    "sg-11134201-825b1-mxcsnqowjvvcb6",
+    "sg-11134201-8259p-mxcsnqqx8rvh15",
+    "sg-11134201-8257s-mxcsnqp4ifpf25"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Bộ 3 túi lưới FUNNYMADE 123 Hàn Quốc | Túi lưới S/M/L xếp hành lý & mỹ phẩm | Khóa kéo | Sản xuất tại Hàn Quốc",
+     "description": "Bộ 3 túi lưới FUNNYMADE 123 — bộ ba túi lưới có khóa kéo cỡ nhỏ, vừa và lớn, sản xuất tại Hàn Quốc. Lưới trong nhìn thấy đồ bên trong nên không cần mở túi vẫn tìm nhanh; túi dẹt xếp vừa va li hoặc túi tote. Kích thước 11×7,5 / 18×12,5 / 22×15,5 cm. 85 đánh giá Hàn Quốc, điểm 4.8.\n\nVÌ SAO ĐÁNG DÙNG\n- Ba cỡ trong một bộ: S 11×7,5 cm, M 18×12,5 cm, L 22×15,5 cm.\n- Lưới trong: nhìn thấy đồ mà không cần khóa mở.\n- Khóa kéo: giữ đồ nhỏ không rơi ra.\n- Dẹt và nhẹ: dễ xếp vào va li, túi tập gym hay túi tote.\n- 85 đánh giá Hàn Quốc, điểm 4.8.\n\nCÁCH DÙNG\n1. Chia đồ theo cỡ S, M, L.\n2. Cho đồ vào túi tương ứng và kéo khóa.\n3. Dựng túi vào va li, túi gym hoặc tote.\n\nTHÔNG TIN\n- Bộ: 3 cái — S, M, L\n- Kích thước: 11×7,5 / 18×12,5 / 22×15,5 cm\n- Chất liệu: vải lưới\n- Khóa: khóa kéo\n- Bảo quản: giặt tay, phơi khô\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi bộ 3 túi (1 S, 1 M, 1 L). Lưới không chống nước. Nên giặt tay.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Kit 3 bolsas de malha FUNNYMADE 123 Coreia | Bolsas P/M/G para mala e cosméticos com zíper | Feito na Coreia",
+     "description": "Kit 3 bolsas de malha FUNNYMADE 123 — conjunto de três bolsas com zíper, nos tamanhos pequeno, médio e grande, feitas na Coreia. A malha transparente deixa ver o conteúdo sem abrir a bolsa, e o formato plano cabe na mala ou em uma bolsa. Tamanhos 11×7,5 / 18×12,5 / 22×15,5 cm. 85 avaliações coreanas, nota 4.8.\n\nPOR QUE VALE A PENA\n- Três tamanhos no kit: P 11×7,5 cm, M 18×12,5 cm e G 22×15,5 cm.\n- Malha transparente: veja o conteúdo sem abrir.\n- Zíper: mantém os itens pequenos dentro.\n- Plana e leve: cabe em mala, bolsa de academia ou totbag.\n- 85 avaliações coreanas, nota 4.8.\n\nCOMO USAR\n1. Separe os itens em grupos P, M e G.\n2. Coloque cada grupo na bolsa e feche o zíper.\n3. Arrume as bolsas na mala, na bolsa de academia ou na totbag.\n\nINFORMAÇÕES\n- Conjunto: 3 peças — P, M, G\n- Tamanhos: 11×7,5 / 18×12,5 / 22×15,5 cm\n- Material: malha\n- Fechamento: zíper\n- Cuidado: lavar à mão · secar ao ar\n- Origem: Coreia do Sul\n\nATENÇÃO: Três bolsas por conjunto (1 P, 1 M, 1 G). A malha não é impermeável. Lavar à mão.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com rastreamento."
+    },
+    "MX": {
+     "title": "Set de 3 bolsas de malla FUNNYMADE 123 Corea | Bolsas Ch/Med/Gr para maleta y cosméticos con cierre | Hecho en Corea",
+     "description": "Set de 3 bolsas de malla FUNNYMADE 123 — conjunto de tres bolsas con cierre, en tamaños chico, mediano y grande, hechas en Corea. La malla transparente deja ver el contenido sin abrir la bolsa y el formato plano cabe en la maleta o en un bolso. Tamaños 11×7.5 / 18×12.5 / 22×15.5 cm. 85 reseñas coreanas, calificación 4.8.\n\nPOR QUÉ VALE LA PENA\n- Tres tamaños en un set: Ch 11×7.5 cm, Med 18×12.5 cm y Gr 22×15.5 cm.\n- Malla transparente: ve el contenido sin abrir.\n- Cierre: mantiene los artículos pequeños adentro.\n- Planas y ligeras: caben en maleta, bolsa de gym o totebag.\n- 85 reseñas coreanas, calificación 4.8.\n\nCÓMO USAR\n1. Separa los artículos en grupos Ch, Med y Gr.\n2. Coloca cada grupo en su bolsa y cierra el zíper.\n3. Acomoda las bolsas en la maleta, la bolsa de gym o el totebag.\n\nINFORMACIÓN\n- Set: 3 piezas — Ch, Med, Gr\n- Tamaños: 11×7.5 / 18×12.5 / 22×15.5 cm\n- Material: malla\n- Cierre: zíper\n- Cuidado: lavar a mano · secar al aire\n- Origen: Corea del Sur\n\nAVISO: Tres bolsas por set (1 Ch, 1 Med, 1 Gr). La malla no es impermeable. Se recomienda lavar a mano.\n\nProducto coreano original — revisado y empaquetado en Corea, enviado con seguimiento."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "mesh pouch",
+    "travel pouch",
+    "packing organizer",
+    "cosmetic pouch",
+    "toiletry bag",
+    "mesh bag",
+    "luggage organizer",
+    "korean pouch",
+    "funnymade",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "FUNNYMADE 123 Mesh Pouch Set",
+    "set": "3 pcs — S, M, L",
+    "sizes": "11×7.5 / 18×12.5 / 22×15.5 cm",
+    "material": "Mesh",
+    "closure": "Zip top",
+    "care": "Hand wash · air dry",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "123 MESH POUCH SET · 3 PCS · S/M/L",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "3 SIZES · MESH ZIP",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "SG": 11.9,
+    "PH": 569,
+    "MY": 33.9,
+    "VN": 226000,
+    "BR": 55.9,
+    "MX": 229
+   },
+   "bait_discount_pct": {
+    "SG": 37.0,
+    "PH": 36.7,
+    "MY": 40.4,
+    "VN": 42.2,
+    "BR": 33.4,
+    "MX": 30.4
+   },
+   "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번",
+    "BR": "1번",
+    "MX": "1번"
+   }
+  },
+  {
+   "no": "05",
+   "folder": "05_egarden_traveler_passport_rfid",
+   "slug": "egarden_traveler_passport_rfid",
+   "tier": "main",
+   "brand": "EGARDEN",
+   "title": "EGARDEN Traveler Passport Wallet | RFID Blocking Organizer for 4 Passports & Cards | 70g | Made in Korea",
+   "description": "TRAVELER PASSPORT WALLET — RFID SHIELDING, HOLDS 4 PASSPORTS, CARD & BILL SLOTS, 70 G, 4,151 KOREAN REVIEWS.\nFAMILY PASSPORTS · BOARDING PASS · CARD & CASH · COINS & RECEIPTS — ONE PASSPORT WALLET, MANY WAYS TO USE IT.\nEGARDEN Traveler Passport is a Korean-made travel wallet with an RFID shielding lining. Four passport slots hold the whole family's documents, while card slots, a separate bill compartment, a hidden pocket and a mesh zip pocket keep cards, cash and coins apart. Nylon outer, 15×11×2 cm, 70 g. 4,151 Korean reviews at ★4.85.\n\nWHY YOU'LL LOVE IT\n· RFID shielding lining — RFID shielding fabric lines the wallet to block wireless scanning.\n· Up to 4 passports — Four passport slots keep the family's documents together.\n· Cards & cash — Card slots, a separate bill section and a hidden pocket.\n· Mesh zip pocket — A zipped mesh pocket for coins, SIM cards or receipts.\n· 70 g · slim 15×11×2 cm — Light and slim enough for a bag or a crossbody strap.\n\nMANY WAYS TO USE IT\n· Family passports\n· Boarding pass\n· Card & cash\n· Coins & receipts\n· Daily wallet\n· Gift for travellers\n\nEGARDEN Traveler Passport · nylon · RFID shielding · 70 g · made in Korea.\n\nWHAT YOU GET\n1 × EGARDEN Traveler Passport wallet (70 g · 15 × 11 × 2 cm).\n\nHOW TO USE\n1. Slide in passports — Open the wallet and slip each passport into its slot.\n2. Sort cards & cash — Use the card slots and the separate bill section.\n3. Zip small items — Close coins and receipts in the mesh zip pocket, then zip the wallet.\n\nWHEN IT'S BEST\n· Family trips · flights · hotels · daily carry.\n· Inside a carry-on, tote or crossbody bag while travelling.\n\nSIZE & SPECS\n1 × EGARDEN Traveler Passport wallet · nylon outer · RFID shielding · made in Korea\n\nCARE & CAUTIONS\nCheck the strap or crossbody strap is bought separately if you want to hang it. Close the zip and store in a dry drawer between trips.\n\nKeywords: passport wallet, passport holder, rfid wallet, travel wallet, passport organizer, travel document organizer, family passport case, korean wallet, egarden, made in korea",
+   "parent_sku": "EBT-B91-05-KR-EGD-TRPS",
+   "category_path": "Travel & Luggage > Travel Accessories > Passport Holders & Covers",
+   "global_category_id": 100324,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1165,
+       "original_value_name": "Nylon"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100250,
+     "attribute_value_list": [
+      {
+       "value_id": 785,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 45174,
+   "prices": {
+    "SG": 42.9,
+    "PH": 2069,
+    "MY": 131.9,
+    "VN": 898000,
+    "BR": 171.9,
+    "MX": 649
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {
+    "SG": 39.9,
+    "PH": 1959,
+    "MY": 124.9,
+    "VN": 853000,
+    "BR": 162.9,
+    "MX": 609
+   },
+   "net_krw_std_after_addon5": {
+    "SG": 3901,
+    "PH": 3504,
+    "MY": 3552,
+    "VN": 3514,
+    "BR": 3549,
+    "MX": 3989
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.07,
+   "package_size_cm": {
+    "length": 12,
+    "width": 16,
+    "height": 3
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8257x-mxcsnrt23vha1b",
+    "sg-11134201-8259k-mxcsnrtjgwlwfc",
+    "sg-11134201-825ad-mxcsnrtbqs5u56",
+    "sg-11134201-8257t-mxcsnrsm3yms55",
+    "sg-11134201-825a2-mxcsnrt9abyv70",
+    "sg-11134201-82584-mxcsnsvyk2l2ef",
+    "sg-11134201-82590-mxcsnsud302b6a",
+    "sg-11134201-825at-mxcsnszj083mf3",
+    "sg-11134201-825ai-mxcsnsxbg45xf0"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Ví hộ chiếu EGARDEN Traveler Passport Hàn Quốc | Chặn RFID, đựng 4 hộ chiếu, khe thẻ & tiền | 70g | Sản xuất tại Hàn Quốc",
+     "description": "Ví hộ chiếu EGARDEN Traveler Passport — ví du lịch sản xuất tại Hàn Quốc với lớp lót chặn RFID. Ví đựng tối đa 4 hộ chiếu, có khe thẻ, ngăn tiền riêng, ngăn ẩn và ngăn lưới có khóa kéo. Vải ngoài nylon 100%, lót polyester, kích thước 15×11×2 cm, nặng 70 g. 4.151 đánh giá Hàn Quốc, điểm 4.85.\n\nVÌ SAO ĐÁNG DÙNG\n- Lớp lót chặn RFID: vải chắn sóng giúp ngăn đọc chip không dây của hộ chiếu và thẻ.\n- Tối đa 4 hộ chiếu: giữ giấy tờ cả gia đình trong một ví mỏng.\n- Thẻ & tiền: khe thẻ, ngăn tiền riêng và ngăn ẩn.\n- Ngăn lưới khóa kéo: để tiền xu, SIM hoặc hóa đơn.\n- 70 g · 15×11×2 cm: mỏng nhẹ, dễ bỏ túi hoặc đeo chéo.\n- 4.151 đánh giá Hàn Quốc, điểm 4.85.\n\nCÁCH DÙNG\n1. Mở ví và đặt từng hộ chiếu vào khe.\n2. Dùng khe thẻ và ngăn tiền riêng cho thẻ, tiền giấy.\n3. Cho tiền xu, hóa đơn vào ngăn lưới có khóa rồi kéo khóa ví.\n\nTHÔNG TIN\n- Kích thước: 15 × 11 × 2 cm\n- Trọng lượng: 70 g\n- Chất liệu: vải ngoài nylon 100% · lót polyester\n- Chức năng: vải chắn RFID\n- Bên trong: 4 khe hộ chiếu · khe thẻ · ngăn tiền · ngăn ẩn · ngăn lưới khóa kéo\n- Bảo quản: lau khăn ẩm, phơi khô\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Chống nước nhẹ (nước bắn), không chống ngập. Chặn RFID chỉ ngăn đọc không dây — không chống mất cắp. Dây đeo bán riêng.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Carteira de passaporte EGARDEN Coreia | Bloqueio RFID, 4 passaportes, porta-cartão e cédulas | 70 g | Coreia",
+     "description": "Carteira de passaporte EGARDEN Traveler Passport — carteira de viagem feita na Coreia com forro de bloqueio RFID. Guarda até 4 passaportes, com porta-cartão, espaço separado para cédulas, bolso oculto e bolso de malha com zíper. Exterior em nylon 100%, forro em poliéster, 15×11×2 cm e 70 g. 4.151 avaliações coreanas, nota 4.85.\n\nPOR QUE VALE A PENA\n- Forro com bloqueio RFID: tecido de blindagem que ajuda a bloquear a leitura sem fio do chip do passaporte e dos cartões.\n- Até 4 passaportes: mantém os documentos da família em uma carteira fina.\n- Cartões e dinheiro: porta-cartão, espaço para cédulas e bolso oculto.\n- Bolso de malha com zíper: para moedas, chip de celular ou recibos.\n- 70 g · 15×11×2 cm: leve e fino para bolsa ou alça transversal.\n- 4.151 avaliações coreanas, nota 4.85.\n\nCOMO USAR\n1. Abra a carteira e coloque cada passaporte no seu espaço.\n2. Use os porta-cartões e o espaço separado para cédulas.\n3. Guarde moedas e recibos no bolso de malha, depois feche o zíper.\n\nINFORMAÇÕES\n- Tamanho: 15 × 11 × 2 cm\n- Peso: 70 g\n- Material: exterior nylon 100% · forro poliéster\n- Função: tecido de bloqueio RFID\n- Interior: 4 espaços para passaporte · porta-cartão · espaço para cédulas · bolso oculto · bolso de malha com zíper\n- Cuidado: limpar com pano úmido · secar ao ar\n- Origem: Coreia do Sul\n\nATENÇÃO: Repelente a água para respingos leves, não é impermeável. O bloqueio RFID só impede leitura sem fio — não evita perda ou furto. Alças vendidas à parte.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com rastreamento."
+    },
+    "MX": {
+     "title": "Cartera de pasaporte EGARDEN Corea | Bloqueo RFID, 4 pasaportes, tarjetas | 70 g | Corea",
+     "description": "Cartera de pasaporte EGARDEN Traveler Passport — cartera de viaje hecha en Corea con forro de bloqueo RFID. Guarda hasta 4 pasaportes, con ranuras para tarjetas, compartimento separado para billetes, bolsillo oculto y bolsillo de malla con zíper. Exterior de nylon 100%, forro de poliéster, 15×11×2 cm y 70 g. 4,151 reseñas coreanas, calificación 4.85.\n\nPOR QUÉ VALE LA PENA\n- Forro con bloqueo RFID: tela de blindaje que ayuda a bloquear la lectura inalámbrica del chip del pasaporte y de las tarjetas.\n- Hasta 4 pasaportes: guarda los documentos de la familia en una cartera delgada.\n- Tarjetas y efectivo: ranuras para tarjetas, espacio para billetes y bolsillo oculto.\n- Bolsillo de malla con zíper: para monedas, chip de celular o recibos.\n- 70 g · 15×11×2 cm: ligera y delgada para bolso o correa cruzada.\n- 4,151 reseñas coreanas, calificación 4.85.\n\nCÓMO USAR\n1. Abre la cartera y coloca cada pasaporte en su ranura.\n2. Usa las ranuras para tarjetas y el espacio separado para billetes.\n3. Guarda monedas y recibos en el bolsillo de malla y cierra el zíper.\n\nINFORMACIÓN\n- Tamaño: 15 × 11 × 2 cm\n- Peso: 70 g\n- Material: exterior nylon 100% · forro poliéster\n- Función: tela de bloqueo RFID\n- Interior: 4 ranuras para pasaporte · ranuras para tarjetas · espacio para billetes · bolsillo oculto · bolsillo de malla con zíper\n- Cuidado: limpiar con paño húmedo · secar al aire\n- Origen: Corea del Sur\n\nAVISO: Repelente al agua para salpicaduras leves, no es impermeable. El bloqueo RFID solo evita la lectura inalámbrica — no evita pérdida ni robo. Correas vendidas por separado.\n\nProducto coreano original — revisado y empaquetado en Corea, enviado con seguimiento."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "passport wallet",
+    "passport holder",
+    "rfid wallet",
+    "travel wallet",
+    "passport organizer",
+    "travel document organizer",
+    "family passport case",
+    "korean wallet",
+    "egarden",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "EGARDEN Traveler Passport",
+    "size": "15 × 11 × 2 cm",
+    "weight": "70 g",
+    "material": "Nylon 100% outer · polyester lining",
+    "function": "RFID shielding fabric",
+    "inside": "4 passport slots · card slots · bill pocket · hidden pocket · mesh zip pocket",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "TRAVELER PASSPORT · RFID · 4 PASSPORTS",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "RFID · 4 PASSPORTS · 70 G",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "06",
+   "folder": "06_luto_mini_wallet_lt124",
+   "slug": "luto_mini_wallet_lt124",
+   "tier": "main",
+   "brand": "LUTO",
+   "title": "LUTO Mini Wallet LT124 | Korean Zip Card & Coin Travel Pouch with Detachable Holder | 12×9×2.5cm | Made in Korea",
+   "description": "MINI WALLET LT124 — ZIP CARD & COIN POCKET, INNER DIVIDER, DETACHABLE HOLDER, 92 KOREAN REVIEWS, MADE IN KOREA.\nTRANSIT CARD · CARDS & COINS · EARBUDS POUCH · KEYS & LIP BALM — ONE MINI WALLET, MANY WAYS TO USE IT.\nLUTO Mini Wallet LT124 is a Korean-made zip wallet in nylon, 12×9×2.5 cm. Cards, folded notes and coins all fit in the zip pocket, an inner divider keeps them apart, and the included holder clips the wallet to a bag strap or key ring. Small enough for a pocket or travel pouch. 92 Korean reviews at ★4.82.\n\nWHY YOU'LL LOVE IT\n· Zip card & coin pocket — A zip closure keeps cards, coins and small items inside.\n· Inner divider — An inner pocket keeps cards and coins apart.\n· Detachable holder — A holder clips the wallet to a bag strap or key ring.\n· Palm-sized 12×9×2.5 cm — Small enough for a pocket or a pouch.\n· 92 Korean reviews — ★4.82 from 92 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Transit card\n· Cards & coins\n· Earbuds pouch\n· Keys & lip balm\n· Daily pocket wallet\n· Gift\n\nLUTO Mini Wallet LT124 · nylon · 12 × 9 × 2.5 cm · made in Korea.\n\nWHAT YOU GET\n1 × LUTO Mini Wallet LT124 with detachable holder.\n\nHOW TO USE\n1. Fill — Put cards in the card slot and coins in the zip pocket.\n2. Divide — Use the inner pocket to keep cards and coins apart.\n3. Clip on — Attach the holder to a bag strap or key ring, or carry it loose.\n\nWHEN IT'S BEST\n· Daily carry · travel · transit card · gym and errands.\n· Pocket, tote, backpack strap or key ring.\n\nSIZE & SPECS\n1 × LUTO Mini Wallet LT124 · nylon · 12 × 9 × 2.5 cm · detachable holder · made in Korea\n\nCARE & CAUTIONS\nAttach the holder if you plan to clip the wallet on a bag. Zip it shut and store in a drawer between uses.\n\nKeywords: mini wallet, zip wallet, coin pouch, card wallet, travel wallet, small wallet, earbuds pouch, korean wallet, luto, made in korea",
+   "parent_sku": "EBT-B91-06-KR-LTO-LT124",
+   "category_path": "Women Bags > Wallets > Phone & Key Wallets",
+   "global_category_id": 100340,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1165,
+       "original_value_name": "Nylon"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 28326,
+   "prices": {
+    "SG": 26.9,
+    "PH": 1309,
+    "MY": 83.9,
+    "VN": 567000,
+    "BR": 108.9,
+    "MX": 429
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {
+    "SG": 24.9,
+    "PH": 1239,
+    "MY": 78.9,
+    "VN": 538000,
+    "BR": 102.9,
+    "MX": 399
+   },
+   "net_krw_std_after_addon5": {
+    "SG": 3673,
+    "PH": 3585,
+    "MY": 3695,
+    "VN": 3500,
+    "BR": 3549,
+    "MX": 4006
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.05,
+   "package_size_cm": {
+    "length": 10,
+    "width": 13,
+    "height": 3
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825b3-mxcsntwic5cp44",
+    "sg-11134201-825bc-mxcsnu0rafitae",
+    "sg-11134201-825bd-mxcsnu1dam8kc2",
+    "sg-11134201-825bc-mxcsnu0quxp258",
+    "sg-11134201-82581-mxcsnu2w1czkec",
+    "sg-11134201-825bb-mxcsnuydsq3bdf",
+    "sg-11134201-8258c-mxcsnuwpfpjr91",
+    "sg-11134201-8258n-mxcsnv8w1jb4d6",
+    "sg-11134201-825bb-mxcsnv4d0um934"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Ví mini LUTO LT124 Hàn Quốc | Ví khóa kéo đựng thẻ & tiền xu du lịch, kèm móc tháo rời | 12×9×2,5cm | Sản xuất tại Hàn Quốc",
+     "description": "Ví mini LUTO LT124 — ví khóa kéo nhỏ gọn bằng nylon, sản xuất tại Hàn Quốc, kích thước 12×9×2,5 cm. Ngăn khóa chính đựng thẻ và tiền xu, ngăn trong chia thẻ với tiền xu, móc đi kèm giúp gắn ví vào quai túi hoặc chìa khóa. Vừa túi quần hoặc túi nhỏ khi đi du lịch. 92 đánh giá Hàn Quốc, điểm 4.82.\n\nVÌ SAO ĐÁNG DÙNG\n- Ngăn khóa kéo: giữ thẻ, tiền xu và đồ nhỏ bên trong.\n- Ngăn chia trong: tách thẻ khỏi tiền xu.\n- Móc tháo rời: gắn ví vào quai túi hoặc móc chìa khóa.\n- Cỡ lòng bàn tay 12×9×2,5 cm: vừa túi quần, túi nhỏ.\n- 92 đánh giá Hàn Quốc, điểm 4.82.\n\nCÁCH DÙNG\n1. Cho thẻ vào khe thẻ, tiền xu vào ngăn khóa.\n2. Dùng ngăn trong để tách thẻ và tiền xu.\n3. Gắn móc vào quai túi hoặc chìa khóa, hoặc cầm rời.\n\nTHÔNG TIN\n- Kích thước: 12 × 9 × 2,5 cm\n- Chất liệu: nylon\n- Khóa: khóa kéo\n- Bên trong: khe thẻ · ngăn trong · chỗ tiền xu\n- Phụ kiện: móc kẹp tháo rời\n- Bảo quản: lau khăn ẩm, phơi khô\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 ví. Màu có thể khác tùy màn hình. Tránh vật sắc nhọn.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Mini carteira LUTO LT124 Coreia | Zíper para cartões e moedas com presilha removível | 12×9×2,5 cm | Coreia",
+     "description": "Mini carteira LUTO LT124 — carteira pequena com zíper em nylon, feita na Coreia, medindo 12×9×2,5 cm. O bolso principal com zíper guarda cartões e moedas, o bolso interno separa cartões das moedas e a presilha incluída prende a carteira na alça da bolsa ou nas chaves. Cabe no bolso ou em uma bolsinha de viagem. 92 avaliações coreanas, nota 4.82.\n\nPOR QUE VALE A PENA\n- Bolso com zíper: mantém cartões, moedas e itens pequenos dentro.\n- Divisão interna: separa cartões de moedas.\n- Presilha removível: prende a carteira na alça da bolsa ou no chaveiro.\n- Tamanho de palma 12×9×2,5 cm: cabe no bolso ou em bolsinha.\n- 92 avaliações coreanas, nota 4.82.\n\nCOMO USAR\n1. Coloque os cartões no porta-cartão e as moedas no bolso com zíper.\n2. Use o bolso interno para separar cartões e moedas.\n3. Encaixe a presilha na alça da bolsa ou nas chaves, ou leve solta.\n\nINFORMAÇÕES\n- Tamanho: 12 × 9 × 2,5 cm\n- Material: nylon\n- Fechamento: zíper\n- Interior: porta-cartão · bolso interno · espaço para moedas\n- Acessório: presilha removível\n- Cuidado: limpar com pano úmido · secar ao ar\n- Origem: Coreia do Sul\n\nATENÇÃO: 1 carteira por pedido. A cor pode variar conforme a tela. Mantenha longe de objetos pontiagudos.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com rastreamento."
+    },
+    "MX": {
+     "title": "Mini cartera LUTO LT124 Corea | Zíper para tarjetas y monedas con presilla | 12×9×2.5 cm | Corea",
+     "description": "Mini cartera LUTO LT124 — cartera pequeña con zíper de nylon, hecha en Corea, de 12×9×2.5 cm. El bolsillo principal con zíper guarda tarjetas y monedas, el bolsillo interior separa tarjetas de monedas y la presilla incluida sujeta la cartera a la correa del bolso o a las llaves. Cabe en el bolsillo o en una bolsita de viaje. 92 reseñas coreanas, calificación 4.82.\n\nPOR QUÉ VALE LA PENA\n- Bolsillo con zíper: mantiene tarjetas, monedas y artículos pequeños adentro.\n- Divisor interior: separa tarjetas de monedas.\n- Presilla desmontable: sujeta la cartera a la correa del bolso o al llavero.\n- Tamaño de palma 12×9×2.5 cm: cabe en el bolsillo o en una bolsita.\n- 92 reseñas coreanas, calificación 4.82.\n\nCÓMO USAR\n1. Coloca las tarjetas en la ranura y las monedas en el bolsillo con zíper.\n2. Usa el bolsillo interior para separar tarjetas y monedas.\n3. Encaja la presilla en la correa del bolso o en las llaves, o llévala suelta.\n\nINFORMACIÓN\n- Tamaño: 12 × 9 × 2.5 cm\n- Material: nylon\n- Cierre: zíper\n- Interior: ranura para tarjetas · bolsillo interior · espacio para monedas\n- Accesorio: presilla desmontable\n- Cuidado: limpiar con paño húmedo · secar al aire\n- Origen: Corea del Sur\n\nAVISO: 1 cartera por pedido. El color puede variar según la pantalla. Manténla lejos de objetos punzantes.\n\nProducto coreano original — revisado y empaquetado en Corea, enviado con seguimiento."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "mini wallet",
+    "zip wallet",
+    "coin pouch",
+    "card wallet",
+    "travel wallet",
+    "small wallet",
+    "earbuds pouch",
+    "korean wallet",
+    "luto",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "LUTO Mini Wallet LT124",
+    "size": "12 × 9 × 2.5 cm",
+    "material": "Nylon",
+    "closure": "Zip",
+    "inside": "Card slot · inner pocket · coin space",
+    "holder": "Detachable clip holder",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "MINI WALLET LT124 · 12 × 9 CM · ZIP",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "ZIP CARD & COIN · HOLDER",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "07",
+   "folder": "07_maipassport_mesh_pouch_3set",
+   "slug": "maipassport_mesh_pouch_3set",
+   "tier": "main",
+   "brand": "MAI PASSPORT",
+   "title": "MAI PASSPORT Mesh Pouch 3-Set | Korean Baby Ripstop Nylon Travel Organizer S/M/L with YKK Zip | Made in Korea",
+   "description": "MESH POUCH 3-SET — BABY RIPSTOP NYLON, YKK ZIP, WATER-RESISTANT MESH, SIDE STRAP, S/M/L, 23 KOREAN REVIEWS.\nPACKING CUBES · TOILETRY POUCH · CHARGERS & CABLES · CARD & COINS — ONE MESH POUCH 3-SET, MANY WAYS TO USE IT.\nMAI PASSPORT Mesh Pouch 3-Set is a Korean-made set of three light packing pouches in S, M and L. Baby ripstop nylon and YKK zippers make it sturdy for daily use, the mesh panel shows what is inside, and a side strap lets you hang it inside a bag. Water-resistant for everyday spills. 23 Korean reviews at ★4.91.\n\nWHY YOU'LL LOVE IT\n· Baby ripstop nylon — Lightweight ripstop nylon made for daily packing.\n· YKK zip — A YKK zipper for a smooth, secure close.\n· See-through mesh — The mesh panel shows the contents at a glance.\n· Side strap — A side strap clips or hangs the pouch inside a bag.\n· Water-resistant — Water-resistant fabric for everyday spills and light rain.\n\nMANY WAYS TO USE IT\n· Packing cubes\n· Toiletry pouch\n· Chargers & cables\n· Card & coins\n· Gym & swim\n· Drawer storage\n\nMAI PASSPORT Mesh Pouch 3-Set · S, M, L · baby ripstop nylon · made in Korea.\n\nWHAT YOU GET\n3 × MAI PASSPORT Mesh Pouch — 1 S, 1 M, 1 L.\n\nHOW TO USE\n1. Pick a size — Choose S for small items, M for toiletries, L for clothes.\n2. Pack — Fill the pouch and close the YKK zip.\n3. Hang — Use the side strap to clip or hang the pouch inside your bag.\n\nWHEN IT'S BEST\n· Travel packing · gym & swim · bathroom organizing · daily bag.\n· Suitcase, carry-on, gym bag and drawer.\n\nSIZE & SPECS\n3 × MAI PASSPORT Mesh Pouch (S · M · L) · baby ripstop nylon · YKK zip · made in Korea\n\nCARE & CAUTIONS\nCheck the size of the items you plan to pack. Fold flat and keep dry between trips.\n\nKeywords: mesh pouch, travel pouch set, packing organizer, ykk zipper pouch, toiletry pouch, toiletry bag, gym pouch, korean pouch, mai passport, made in korea",
+   "parent_sku": "EBT-B91-07-KR-MAI-MP3S",
+   "category_path": "Travel & Luggage > Travel Accessories > Travel Organizers",
+   "global_category_id": 100325,
+   "attributes": [
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 374,
+       "original_value_name": "Bundle"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1165,
+       "original_value_name": "Nylon"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100224,
+     "attribute_value_list": [
+      {
+       "value_id": 1811,
+       "original_value_name": "Toiletries"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 37803,
+   "prices": {
+    "SG": 35.9,
+    "PH": 1729,
+    "MY": 109.9,
+    "VN": 743000,
+    "BR": 163.9,
+    "MX": 599
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {
+    "SG": 33.9,
+    "PH": 1639,
+    "MY": 103.9,
+    "VN": 705000,
+    "BR": 154.9,
+    "MX": 569
+   },
+   "net_krw_std_after_addon5": {
+    "SG": 4284,
+    "PH": 3666,
+    "MY": 3545,
+    "VN": 3508,
+    "BR": 3615,
+    "MX": 4017
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.15,
+   "package_size_cm": {
+    "length": 18,
+    "width": 25,
+    "height": 3
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825at-mxcsnwbjfuojef",
+    "sg-11134201-8259y-mxcsnwaisvfb3c",
+    "sg-11134201-8259g-mxcsnwha1i5536",
+    "sg-11134201-82584-mxcsnw6eszdiac",
+    "sg-11134201-825ad-mxcsnwbba9zoc5",
+    "sg-11134201-8258h-mxcsnx8znzsy28",
+    "sg-11134201-8259w-mxcsnxd7943m9a",
+    "sg-11134201-825b1-mxcsnxhxhnv63a",
+    "sg-11134201-825b8-mxcsnxft651gdc"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Bộ 3 túi lưới MAI PASSPORT Hàn Quốc | Túi xếp đồ S/M/L vải nylon baby ripstop, khóa YKK | Chống nước nhẹ | Sản xuất tại Hàn Quốc",
+     "description": "Bộ 3 túi lưới MAI PASSPORT — bộ ba túi xếp đồ nhẹ cỡ S, M, L làm từ nylon baby ripstop với khóa kéo YKK, sản xuất tại Hàn Quốc. Phần lưới nhìn thấy đồ bên trong, vải chống nước nhẹ và dây đeo bên hông giúp treo túi trong cặp. 23 đánh giá Hàn Quốc, điểm 4.91.\n\nVÌ SAO ĐÁNG DÙNG\n- Nylon baby ripstop: nhẹ, bền cho việc xếp đồ hằng ngày.\n- Khóa kéo YKK: kéo êm và đóng chắc.\n- Lưới trong: nhìn thấy đồ chỉ trong một cái nhìn.\n- Dây bên hông: móc hoặc treo túi trong cặp.\n- Chống nước nhẹ: hợp đồ dùng hằng ngày, nước bắn nhẹ.\n- 23 đánh giá Hàn Quốc, điểm 4.91.\n\nCÁCH DÙNG\n1. Chọn cỡ: S cho đồ nhỏ, M cho đồ vệ sinh, L cho quần áo.\n2. Cho đồ vào và kéo khóa YKK.\n3. Dùng dây bên hông để móc hoặc treo túi trong cặp.\n\nTHÔNG TIN\n- Bộ: 3 cái — S, M, L\n- Chất liệu: nylon 100% baby ripstop · lưới\n- Khóa kéo: YKK\n- Tính năng: chống nước nhẹ · dây bên hông\n- Bảo quản: giặt tay, phơi khô\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Chống nước nhẹ, không phải túi khô — không ngâm nước. Tránh cát và xơ vào khóa.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Kit 3 bolsas de malha MAI PASSPORT Coreia | Nylon baby ripstop, zíper YKK, P/M/G | Coreia",
+     "description": "Kit 3 bolsas de malha MAI PASSPORT — conjunto de três bolsas leves de arrumar, P, M e G, em nylon baby ripstop com zíper YKK, feitas na Coreia. A malha deixa ver o conteúdo, o tecido é resistente à água e a alça lateral permite pendurar a bolsa dentro da mala ou da mochila. 23 avaliações coreanas, nota 4.91.\n\nPOR QUE VALE A PENA\n- Nylon baby ripstop: leve e firme para arrumar coisas no dia a dia.\n- Zíper YKK: desliza sem esforço e fecha bem.\n- Malha transparente: veja o conteúdo em um olhar.\n- Alça lateral: encaixe ou pendure a bolsa dentro da mochila.\n- Resistente à água: para respingos e uso diário.\n- 23 avaliações coreanas, nota 4.91.\n\nCOMO USAR\n1. Escolha o tamanho: P para itens pequenos, M para higiene, G para roupas.\n2. Coloque os itens e feche o zíper YKK.\n3. Use a alça lateral para pendurar a bolsa dentro da mochila.\n\nINFORMAÇÕES\n- Conjunto: 3 peças — P, M, G\n- Material: nylon 100% baby ripstop · malha\n- Zíper: YKK\n- Recurso: resistente à água · alça lateral\n- Cuidado: lavar à mão · secar ao ar\n- Origem: Coreia do Sul\n\nATENÇÃO: Resistente à água, não é bolsa estanque — não submergir. Evite areia e fiapos no zíper.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com rastreamento."
+    },
+    "MX": {
+     "title": "Set de 3 bolsas de malla MAI PASSPORT Corea | Nylon baby ripstop, zíper YKK, Ch/Med/Gr | Corea",
+     "description": "Set de 3 bolsas de malla MAI PASSPORT — conjunto de tres bolsas ligeras para empacar, Ch, Med y Gr, de nylon baby ripstop con zíper YKK, hechas en Corea. La malla deja ver el contenido, la tela es resistente al agua y la correa lateral permite colgar la bolsa dentro de la mochila o la maleta. 23 reseñas coreanas, calificación 4.91.\n\nPOR QUÉ VALE LA PENA\n- Nylon baby ripstop: ligero y resistente para empacar todos los días.\n- Zíper YKK: corre suave y cierra bien.\n- Malla transparente: ve el contenido de un vistazo.\n- Correa lateral: engancha o cuelga la bolsa dentro de la mochila.\n- Resistente al agua: para salpicaduras y uso diario.\n- 23 reseñas coreanas, calificación 4.91.\n\nCÓMO USAR\n1. Elige el tamaño: Ch para artículos pequeños, Med para higiene, Gr para ropa.\n2. Coloca los artículos y cierra el zíper YKK.\n3. Usa la correa lateral para colgar la bolsa dentro de la mochila.\n\nINFORMACIÓN\n- Set: 3 piezas — Ch, Med, Gr\n- Material: nylon 100% baby ripstop · malla\n- Zíper: YKK\n- Función: resistente al agua · correa lateral\n- Cuidado: lavar a mano · secar al aire\n- Origen: Corea del Sur\n\nAVISO: Resistente al agua, no es bolsa estanca — no sumergir. Evita arena y pelusa en el zíper.\n\nProducto coreano original — revisado y empaquetado en Corea, enviado con seguimiento."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "mesh pouch",
+    "travel pouch set",
+    "packing organizer",
+    "ykk zipper pouch",
+    "toiletry pouch",
+    "toiletry bag",
+    "gym pouch",
+    "korean pouch",
+    "mai passport",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "MAI PASSPORT Mesh Pouch 3-Set",
+    "set": "3 pcs — S, M, L",
+    "material": "Nylon 100% baby ripstop · mesh",
+    "zipper": "YKK",
+    "feature": "Water-resistant · side strap",
+    "care": "Hand wash · air dry",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "MESH POUCH 3-SET · YKK ZIP · S/M/L",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "BABY RIPSTOP · YKK ZIP",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "08",
+   "folder": "08_funnymade_canvas_book_pouch",
+   "slug": "funnymade_canvas_book_pouch",
+   "tier": "main",
+   "brand": "FUNNYMADE",
+   "title": "FUNNYMADE Canvas Book Pouch | Korean Cotton Zip Sleeve for B5 Books, Diary & Small Tablet 22×16cm | Made in Korea",
+   "description": "CANVAS BOOK POUCH — COTTON CANVAS, 22 × 16 CM, ZIP TOP, INNER POCKET, 151 KOREAN REVIEWS, MADE IN KOREA.\nDIARY & JOURNAL · B5 BOOKS · SMALL TABLET · STATIONERY POUCH — ONE CANVAS BOOK POUCH, MANY WAYS TO USE IT.\nFUNNYMADE Canvas Book Pouch is a Korean-made zip sleeve in cotton canvas, 22×16 cm. A B5 diary or notebook and small tablets up to about 21 cm tall fit inside, an inner pocket holds stickers, cards or loose notes, and the pouch folds flat when empty. Slips into a tote, backpack or suitcase. 151 Korean reviews at ★4.84.\n\nWHY YOU'LL LOVE IT\n· Cotton canvas — A sturdy cotton canvas body with a soft matte finish.\n· 22 × 16 cm · B5 size — Fits B5 notebooks, diaries and small tablets.\n· Zip top — A zip keeps the book and small items inside.\n· Inner pocket — An inner pocket for stickers, cards and loose notes.\n· 151 Korean reviews — ★4.84 from 151 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Diary & journal\n· B5 books\n· Small tablet\n· Stationery pouch\n· Travel journal\n· Gift\n\nFUNNYMADE Canvas Book Pouch · cotton canvas · 22 × 16 cm · made in Korea.\n\nWHAT YOU GET\n1 × FUNNYMADE Canvas Book Pouch (22 × 16 cm).\n\nHOW TO USE\n1. Check the size — Compare your book with the 22 × 16 cm pouch.\n2. Slide in — Put the book in and tuck stickers or cards in the inner pocket.\n3. Zip closed — Close the zip and drop it into your bag.\n\nWHEN IT'S BEST\n· Study · café · travel journal · daily commute.\n· Inside a tote, backpack or suitcase — for books, diaries and small tablets.\n\nSIZE & SPECS\n1 × FUNNYMADE Canvas Book Pouch · cotton canvas · 22 × 16 cm · zip top · made in Korea\n\nCARE & CAUTIONS\nCheck the size of your book against the 22 × 16 cm pouch first. Keep clean and dry; fold flat when not in use.\n\nKeywords: book pouch, book sleeve, canvas pouch, b5 pouch, diary pouch, notebook sleeve, stationery pouch, korean pouch, funnymade, made in korea",
+   "parent_sku": "EBT-B91-08-KR-FNM-CBKP",
+   "category_path": "Stationery > Notebooks & Papers > Book Covers",
+   "global_category_id": 101372,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1129,
+       "original_value_name": "Canvas"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 31485,
+   "prices": {
+    "SG": 29.9,
+    "PH": 1419,
+    "MY": 90.9,
+    "VN": 611000,
+    "BR": 142.9,
+    "MX": 529
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {
+    "SG": 27.9,
+    "PH": 1339,
+    "MY": 85.9,
+    "VN": 580000,
+    "BR": 134.9,
+    "MX": 499
+   },
+   "net_krw_std_after_addon5": {
+    "SG": 4073,
+    "PH": 3529,
+    "MY": 3622,
+    "VN": 3509,
+    "BR": 3585,
+    "MX": 3989
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.12,
+   "package_size_cm": {
+    "length": 20,
+    "width": 25,
+    "height": 3
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8258j-mxcsnyjp7e3905",
+    "sg-11134201-825a4-mxcsnyk0ip7k41",
+    "sg-11134201-825b8-mxcsnykx3mza11",
+    "sg-11134201-825af-mxcsnylmqi2o05",
+    "sg-11134201-825b9-mxcsnykbk9i05e",
+    "sg-11134201-825a9-mxcsnzkz0c2ob8",
+    "sg-11134201-8257t-mxcsnzm22g3k5d",
+    "sg-11134201-8258x-mxcsnzlexhcvd3",
+    "sg-11134201-8257v-mxcsnzt0q0bdfe"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Túi sách vải canvas FUNNYMADE Hàn Quốc | Túi khóa kéo cotton đựng sổ B5, nhật ký & tablet nhỏ 22×16cm | Sản xuất tại Hàn Quốc",
+     "description": "Túi sách canvas FUNNYMADE — túi khóa kéo bằng vải cotton canvas, sản xuất tại Hàn Quốc, kích thước 22×16 cm. Vừa sổ B5 hoặc nhật ký và tablet nhỏ cao khoảng 21 cm, có ngăn trong để nhãn dán, thẻ hoặc giấy ghi chú. Khi trống túi xếp dẹt, dễ bỏ vào tote, ba lô hay va li. 151 đánh giá Hàn Quốc, điểm 4.84.\n\nVÌ SAO ĐÁNG DÙNG\n- Cotton canvas: thân vải cotton dày, bề mặt mờ mềm.\n- 22 × 16 cm · cỡ B5: vừa sổ B5, nhật ký, tablet nhỏ.\n- Khóa kéo: giữ sách và đồ nhỏ bên trong.\n- Ngăn trong: để nhãn dán, thẻ và giấy ghi chú.\n- 151 đánh giá Hàn Quốc, điểm 4.84.\n\nCÁCH DÙNG\n1. Kiểm tra kích thước sách với túi 22 × 16 cm.\n2. Cho sách vào, nhét nhãn dán hoặc thẻ vào ngăn trong.\n3. Kéo khóa và bỏ túi vào cặp.\n\nTHÔNG TIN\n- Kích thước: 22 × 16 cm\n- Chất liệu: cotton canvas\n- Khóa: khóa kéo\n- Ngăn: ngăn trong\n- Bảo quản: lau sạch, phơi khô\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 túi. Đây là túi vải, không phải hộp cứng. Vừa sách cỡ B5 nhất — kiểm tra kích thước trước khi mua.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Bolsa de livro em lona FUNNYMADE Coreia | Zíper de algodão para caderno B5 e tablet 22×16 cm | Coreia",
+     "description": "Bolsa de livro em lona FUNNYMADE — bolsa com zíper em lona de algodão, feita na Coreia, medindo 22×16 cm. Cabe um caderno B5 ou diário e tablets pequenos com cerca de 21 cm de altura, com bolso interno para adesivos, cartões ou anotações. Quando vazia, fica plana e entra em bolsa, mochila ou mala. 151 avaliações coreanas, nota 4.84.\n\nPOR QUE VALE A PENA\n- Lona de algodão: corpo firme com acabamento fosco e macio.\n- 22 × 16 cm · tamanho B5: para cadernos B5, diários e tablets pequenos.\n- Zíper: mantém o livro e itens pequenos dentro.\n- Bolso interno: para adesivos, cartões e notas soltas.\n- 151 avaliações coreanas, nota 4.84.\n\nCOMO USAR\n1. Compare o tamanho do livro com a bolsa de 22 × 16 cm.\n2. Coloque o livro e guarde adesivos ou cartões no bolso interno.\n3. Feche o zíper e coloque a bolsa na mochila.\n\nINFORMAÇÕES\n- Tamanho: 22 × 16 cm\n- Material: lona de algodão\n- Fechamento: zíper\n- Bolso: bolso interno\n- Cuidado: limpar com pano úmido · secar ao ar\n- Origem: Coreia do Sul\n\nATENÇÃO: 1 bolsa por pedido. É uma bolsa de tecido, não uma capa rígida. Serve melhor para livros B5 — confira o tamanho antes de comprar.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com rastreamento."
+    },
+    "MX": {
+     "title": "Funda de libro de lona FUNNYMADE Corea | Zíper de algodón para cuaderno B5 y tablet 22×16 cm | Corea",
+     "description": "Funda de libro de lona FUNNYMADE — funda con zíper de lona de algodón, hecha en Corea, de 22×16 cm. Cabe un cuaderno B5 o diario y tablets chicas de unos 21 cm de alto, con bolsillo interior para calcomanías, tarjetas o notas. Vacía queda plana y entra en bolso, mochila o maleta. 151 reseñas coreanas, calificación 4.84.\n\nPOR QUÉ VALE LA PENA\n- Lona de algodón: cuerpo resistente con acabado mate y suave.\n- 22 × 16 cm · tamaño B5: para cuadernos B5, diarios y tablets chicas.\n- Zíper: mantiene el libro y los artículos pequeños adentro.\n- Bolsillo interior: para calcomanías, tarjetas y notas sueltas.\n- 151 reseñas coreanas, calificación 4.84.\n\nCÓMO USAR\n1. Compara el tamaño de tu libro con la funda de 22 × 16 cm.\n2. Coloca el libro y guarda calcomanías o tarjetas en el bolsillo interior.\n3. Cierra el zíper y mete la funda en la mochila.\n\nINFORMACIÓN\n- Tamaño: 22 × 16 cm\n- Material: lona de algodón\n- Cierre: zíper\n- Bolsillo: bolsillo interior\n- Cuidado: limpiar con paño húmedo · secar al aire\n- Origen: Corea del Sur\n\nAVISO: 1 funda por pedido. Es una funda de tela, no una carcasa rígida. Le queda mejor a libros B5 — revisa el tamaño antes de comprar.\n\nProducto coreano original — revisado y empaquetado en Corea, enviado con seguimiento."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "book pouch",
+    "book sleeve",
+    "canvas pouch",
+    "b5 pouch",
+    "diary pouch",
+    "notebook sleeve",
+    "stationery pouch",
+    "korean pouch",
+    "funnymade",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "FUNNYMADE Canvas Book Pouch",
+    "size": "22 × 16 cm",
+    "material": "Cotton canvas",
+    "closure": "Zip top",
+    "pocket": "Inner pocket",
+    "care": "Spot clean · air dry",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "CANVAS BOOK POUCH · 22 × 16 CM",
+    "photos": [
+     [
+      "hero",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "COTTON CANVAS · 22 × 16 CM",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  }
+ ],
+ "addon_deal": {
+  "name": "EB Addon B91 Pouch 5%",
+  "end_time": 1806332400,
+  "promotion_purchase_limit": 5,
+  "sub_item_limit": 1000000,
+  "main": {
+   "SG": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "PH": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "MY": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "VN": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "BR": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "MX": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ]
+  },
+  "sub": {
+   "SG": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ],
+   "PH": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ],
+   "MY": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ],
+   "VN": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ],
+   "BR": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ],
+   "MX": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ]
+  }
+ },
+ "bait_discount_plan": {
+  "rule": "1번 방식: 정직한 정상가(정상 수수료 순익 +3,500원 선) 등록 + Discount Promotion BEP 할인 + purchase_limit=1 + promotion_stock=15",
+  "name": "EB Bait B91 Acc",
+  "purchase_limit": 1,
+  "item_promotion_stock": 15,
+  "end_time": 1806332400,
+  "note": "batch91: 미끼 4종 × 6마켓 = 24건 모두 1번 방식(BEP 할인율 30.4~50.0%, 50% 상한 이하 — 50% 상한 조정 13건·2번 방식 전환 0건). 할인 90일 순익 전건 양수(+24 ~ +1,833원). 비화장품·비전기·비식품·비의약품(ANVISA/COFEPRIS/FDA 비규제) 헤어악세·파우치·여행소품. VN·BR·MX 현지어 24건."
+ },
+ "shop_categories": {
+  "SG": [
+   {
+    "name": "Travel & Hair Accessories",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08"
+    ]
+   }
+  ],
+  "PH": [
+   {
+    "name": "Travel & Hair Accessories",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08"
+    ]
+   }
+  ],
+  "MY": [
+   {
+    "name": "Travel & Hair Accessories",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08"
+    ]
+   }
+  ],
+  "VN": [
+   {
+    "name": "Travel & Hair Accessories",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08"
+    ]
+   }
+  ],
+  "BR": [
+   {
+    "name": "Travel & Hair Accessories",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08"
+    ]
+   }
+  ],
+  "MX": [
+   {
+    "name": "Travel & Hair Accessories",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08"
+    ]
+   }
+  ]
+ },
+ "browser_check": {
+  "representative_markets": [
+   "SG",
+   "PH"
+  ],
+  "max_representative": 2
+ }
+}

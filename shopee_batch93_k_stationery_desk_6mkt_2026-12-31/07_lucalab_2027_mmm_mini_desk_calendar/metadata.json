@@ -1,0 +1,226 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "LUCALAB",
+  "title": "LUCALAB 2027 MMM Mini Desk Calendar | Korean Spiral Standing Monthly Calendar 100x155mm, 30 Pages | Made in Korea",
+  "desc_parts": {
+    "hook": "2027 MMM MINI DESK CALENDAR — JAN–DEC 2027, 100 × 155 MM, SPIRAL STAND, MEMO SPACE, MADE IN KOREA, 60 KOREAN REVIEWS.",
+    "range": "DESK PLANNING · STUDY SCHEDULE · OFFICE DEADLINES · HABIT TRACKING — ONE 2027 MINI DESK CALENDAR, MANY WAYS TO USE IT.",
+    "lead": "LUCALAB 2027 MMM Mini Desk Calendar is a Korean-made spiral desk calendar for January to December 2027. Each monthly page pairs a bold date grid with a memo section, so you can circle deadlines and jot notes beside the month. At 100 × 155 mm and 30 pages, it fits beside a monitor or on a study desk. 60 Korean reviews at ★4.9.",
+    "benefits": [
+      [
+        "2027 January–December",
+        "All twelve months of 2027 in one slim desk calendar."
+      ],
+      [
+        "Monthly grid + memo space",
+        "A bold date grid with a note area beside each month."
+      ],
+      [
+        "100 × 155 mm mini size",
+        "Small enough to sit beside a monitor or keyboard."
+      ],
+      [
+        "Spiral standing binding",
+        "The spiral binding lets the calendar stand upright on a desk."
+      ],
+      [
+        "60 Korean reviews",
+        "★4.9 from 60 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Desk planning",
+      "Study schedule",
+      "Office deadlines",
+      "Habit tracking",
+      "Desk display",
+      "Gift"
+    ],
+    "also_uses": "LUCALAB 2027 MMM Mini Desk Calendar · 100 × 155 mm · 30 pages · made in Korea.",
+    "getting": "1 × LUCALAB 2027 MMM Mini Desk Calendar (100 × 155 mm · 30 pages).",
+    "how_to_use": [
+      [
+        "Open the stand",
+        "Fold the back page out so the calendar stands on your desk."
+      ],
+      [
+        "Mark the month",
+        "Circle deadlines and write notes in the memo space."
+      ],
+      [
+        "Flip the page",
+        "Turn to the next month on the spiral binding."
+      ]
+    ],
+    "when": [
+      "Daily planning · study schedule · office deadlines · gifting.",
+      "On a desk, study table, bedside table or shop counter."
+    ],
+    "specs": "1 × LUCALAB 2027 MMM Mini Desk Calendar · Jan–Dec 2027 · 100 × 155 mm · made in Korea",
+    "care": "Open the stand and check the month pages are in order for 2027. Keep flat in a drawer after the year ends, or recycle the pages.",
+    "keywords": [
+      "2027 calendar",
+      "desk calendar",
+      "mini calendar",
+      "standing calendar",
+      "monthly calendar",
+      "study calendar",
+      "office calendar",
+      "korean calendar",
+      "lucalab",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.12,
+  "dims_cm": {
+    "w": 16,
+    "l": 10,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 10,
+    "width": 16,
+    "height": 2,
+    "note": "ESTIMATE for one mini desk calendar in a padded mailer — measure before shipping."
+  },
+  "target_sgd": 13.9,
+  "target_myr": 43.9,
+  "target_vnd": 295000,
+  "target_php": 679,
+  "krw_price": 14637,
+  "krw_price_formula": "SG S$13.9 × 1053 = 14637원 (reference; list price per market below)",
+  "prices": {
+    "SG": 13.9,
+    "PH": 679,
+    "MY": 43.9,
+    "VN": 295000,
+    "BR": 65.9,
+    "MX": 279
+  },
+  "net_krw": {
+    "SG": 4406,
+    "PH": 4316,
+    "MY": 4440,
+    "VN": 4117,
+    "BR": 4481,
+    "MX": 5076
+  },
+  "net_krw_std": {
+    "SG": 4406,
+    "PH": 4316,
+    "MY": 4440,
+    "VN": 4117,
+    "BR": 4481,
+    "MX": 5076
+  },
+  "margin_pct": {
+    "SG": 30.1,
+    "PH": 30.6,
+    "MY": 29.7,
+    "VN": 26.8,
+    "BR": 26.2,
+    "MX": 23.9
+  },
+  "margin_pct_std": {
+    "SG": 30.1,
+    "PH": 30.6,
+    "MY": 29.7,
+    "VN": 26.8,
+    "BR": 26.2,
+    "MX": 23.9
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 12.9,
+    "PH": 639,
+    "MY": 40.9,
+    "VN": 280000,
+    "BR": 61.9,
+    "MX": 259
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 3567,
+    "PH": 3649,
+    "MY": 3646,
+    "VN": 3532,
+    "BR": 3623,
+    "MX": 3817
+  },
+  "cogs_krw": 5520,
+  "billed_g": 120,
+  "vol_g": 53,
+  "category": "Stationery > School & Office Equipment > Calendars",
+  "category_id": "101355",
+  "parent_sku": "EBT-B93-07-KR-LCL-2027MMM",
+  "specs": {
+    "product": "LUCALAB 2027 MMM Mini Desk Calendar",
+    "year": "2027 (January–December)",
+    "size": "100 × 155 mm",
+    "pages": "30 pages",
+    "material": "Paper · spiral binding",
+    "style": "Mini desk calendar with memo space",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "2027 calendar",
+    "desk calendar",
+    "mini calendar",
+    "standing calendar",
+    "monthly calendar",
+    "study calendar",
+    "office calendar",
+    "korean calendar",
+    "lucalab",
+    "made in korea"
+  ],
+  "sourcing_note": "루카랩 2027년 MMM 미니 캘린더 탁상달력 · 5,520원 · 리뷰 60 · ★4.9 (2026-12-31)",
+  "notes": "루카랩 · 제조국 한국 · 2027 MMM 미니 탁상 캘린더 100×155mm 30p · 종이 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 5,520원, 60 reviews, ★4.9; 10x10 (텐바이텐) 필수정보: 제조국 한국, 제조자 루카랩, 종이, 100×155 mm; 29CM/Lifebook 100×135 mm 30p.",
+  "bestseller_rank": "루카랩 2027년 MMM 미니 캘린더 탁상달력 · 5,520원 · 리뷰 60 · ★4.9 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "2027 · 100×155 MM · 30 PAGES",
+  "index": 7,
+  "folder": "07_lucalab_2027_mmm_mini_desk_calendar",
+  "slug": "lucalab_2027_mmm_mini_desk_calendar",
+  "mode": "living",
+  "description": "2027 MMM MINI DESK CALENDAR — JAN–DEC 2027, 100 × 155 MM, SPIRAL STAND, MEMO SPACE, MADE IN KOREA, 60 KOREAN REVIEWS.\nDESK PLANNING · STUDY SCHEDULE · OFFICE DEADLINES · HABIT TRACKING — ONE 2027 MINI DESK CALENDAR, MANY WAYS TO USE IT.\nLUCALAB 2027 MMM Mini Desk Calendar is a Korean-made spiral desk calendar for January to December 2027. Each monthly page pairs a bold date grid with a memo section, so you can circle deadlines and jot notes beside the month. At 100 × 155 mm and 30 pages, it fits beside a monitor or on a study desk. 60 Korean reviews at ★4.9.\n\nWHY YOU'LL LOVE IT\n· 2027 January–December — All twelve months of 2027 in one slim desk calendar.\n· Monthly grid + memo space — A bold date grid with a note area beside each month.\n· 100 × 155 mm mini size — Small enough to sit beside a monitor or keyboard.\n· Spiral standing binding — The spiral binding lets the calendar stand upright on a desk.\n· 60 Korean reviews — ★4.9 from 60 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Desk planning\n· Study schedule\n· Office deadlines\n· Habit tracking\n· Desk display\n· Gift\n\nLUCALAB 2027 MMM Mini Desk Calendar · 100 × 155 mm · 30 pages · made in Korea.\n\nWHAT YOU GET\n1 × LUCALAB 2027 MMM Mini Desk Calendar (100 × 155 mm · 30 pages).\n\nHOW TO USE\n1. Open the stand — Fold the back page out so the calendar stands on your desk.\n2. Mark the month — Circle deadlines and write notes in the memo space.\n3. Flip the page — Turn to the next month on the spiral binding.\n\nWHEN IT'S BEST\n· Daily planning · study schedule · office deadlines · gifting.\n· On a desk, study table, bedside table or shop counter.\n\nSIZE & SPECS\n1 × LUCALAB 2027 MMM Mini Desk Calendar · Jan–Dec 2027 · 100 × 155 mm · made in Korea\n\nCARE & CAUTIONS\nOpen the stand and check the month pages are in order for 2027. Keep flat in a drawer after the year ends, or recycle the pages.\n\nKeywords: 2027 calendar, desk calendar, mini calendar, standing calendar, monthly calendar, study calendar, office calendar, korean calendar, lucalab, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8258r-mxctqeqr5na73e",
+    "sg-11134201-825av-mxctqeu020oy65",
+    "sg-11134201-82585-mxctqerfxkb673",
+    "sg-11134201-82596-mxctqeorfvgy27",
+    "sg-11134201-825a0-mxctqepfbj1a4d",
+    "sg-11134201-82588-mxctqfrjehoy83",
+    "sg-11134201-8258r-mxctqfuziq747b",
+    "sg-11134201-82587-mxctqftlf50547",
+    "sg-11134201-825ae-mxctqfy9ih3r7d"
+  ]
+}

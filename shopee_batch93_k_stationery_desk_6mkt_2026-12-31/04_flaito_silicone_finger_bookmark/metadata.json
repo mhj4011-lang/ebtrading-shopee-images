@@ -1,0 +1,233 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "FLAITO",
+  "title": "Korean Silicone Finger Bookmark 1pc | Soft Hand-Shaped Page Marker for Books & Study, 5 Colours | Made in Korea",
+  "desc_parts": {
+    "hook": "SILICONE FINGER BOOKMARK — A SOFT PAGE MARKER THAT HOLDS YOUR PLACE, 5 COLOURS, MADE IN KOREA, 231 KOREAN REVIEWS.",
+    "range": "READING · STUDY & TEXTBOOKS · BOOK CLUB · PLANNER & DIARY — ONE SILICONE FINGER BOOKMARK, MANY WAYS TO USE IT.",
+    "lead": "FLAITO Silicone Finger Bookmark is a Korean-made page marker in soft, flexible silicone. The little hand marks the page and the soft tail slips between the pages so it stays in place. Light enough to carry in any bag, and flexible enough to fit most books. Five colours. 231 Korean reviews at ★4.84.",
+    "benefits": [
+      [
+        "Soft silicone",
+        "Flexible, skin-soft silicone that will not crease or tear."
+      ],
+      [
+        "Hand-shaped marker",
+        "The little hand sits at the top of the page so you find your spot at a glance."
+      ],
+      [
+        "Holds the page",
+        "The soft tail slips between the pages and keeps the marker in place."
+      ],
+      [
+        "5 colours",
+        "Blue, yellow, purple, green and orange."
+      ],
+      [
+        "231 Korean reviews",
+        "★4.84 from 231 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Reading",
+      "Study & textbooks",
+      "Book club",
+      "Planner & diary",
+      "Gift",
+      "Cookbooks"
+    ],
+    "also_uses": "FLAITO Silicone Finger Bookmark · soft silicone · made in Korea.",
+    "getting": "1 × FLAITO Silicone Finger Bookmark.",
+    "how_to_use": [
+      [
+        "Find your page",
+        "Finish reading and keep your place on the last page."
+      ],
+      [
+        "Place the hand",
+        "Set the hand at the top of the page you are on."
+      ],
+      [
+        "Tuck the tail",
+        "Slip the soft tail between the pages — open the book at the hand next time."
+      ]
+    ],
+    "when": [
+      "Reading · studying · book clubs · gifting.",
+      "Inside a book, diary, planner or cookbook."
+    ],
+    "specs": "1 × FLAITO Silicone Finger Bookmark · soft silicone · made in Korea",
+    "care": "Rinse with water before first use. Keep flat in a book or pencil case, away from heat.",
+    "keywords": [
+      "bookmark",
+      "silicone bookmark",
+      "page marker",
+      "book marker",
+      "reading accessory",
+      "cute bookmark",
+      "study bookmark",
+      "korean bookmark",
+      "flaito",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.02,
+  "dims_cm": {
+    "w": 15,
+    "l": 4,
+    "h": 1
+  },
+  "package_size_cm": {
+    "length": 4,
+    "width": 15,
+    "height": 1,
+    "note": "ESTIMATE for one silicone bookmark in a small mailer — measure before shipping."
+  },
+  "target_sgd": 7.9,
+  "target_myr": 22.9,
+  "target_vnd": 169000,
+  "target_php": 369,
+  "krw_price": 8319,
+  "krw_price_formula": "SG S$7.9 × 1053 = 8319원 (reference; list price per market below)",
+  "prices": {
+    "SG": 7.9,
+    "PH": 369,
+    "MY": 22.9,
+    "VN": 169000,
+    "BR": 31.9,
+    "MX": 159
+  },
+  "net_krw": {
+    "SG": 2417,
+    "PH": 1164,
+    "MY": 1532,
+    "VN": 1353,
+    "BR": 1190,
+    "MX": 721
+  },
+  "net_krw_std": {
+    "SG": 3883,
+    "PH": 3504,
+    "MY": 3537,
+    "VN": 3524,
+    "BR": 3649,
+    "MX": 3953
+  },
+  "margin_pct": {
+    "SG": 46.8,
+    "PH": 29.6,
+    "MY": 37.8,
+    "VN": 30.6,
+    "BR": 27.1,
+    "MX": 10.6
+  },
+  "margin_pct_std": {
+    "SG": 46.7,
+    "PH": 45.6,
+    "MY": 45.3,
+    "VN": 40.1,
+    "BR": 44.0,
+    "MX": 32.6
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 4.9,
+    "PH": 189,
+    "MY": 11.9,
+    "VN": 85000,
+    "BR": 16.9,
+    "MX": 89
+  },
+  "bait_discount_pct": {
+    "SG": 38.0,
+    "PH": 48.8,
+    "MY": 48.0,
+    "VN": 49.7,
+    "BR": 47.0,
+    "MX": 44.0
+  },
+  "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번(50%상한)",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 1600,
+  "billed_g": 20,
+  "vol_g": 10,
+  "category": "Stationery > Notebooks & Papers > Bookmarks",
+  "category_id": "101371",
+  "parent_sku": "EBT-B93-04-KR-FLT-SFBM",
+  "specs": {
+    "product": "FLAITO Silicone Finger Bookmark",
+    "material": "Silicone",
+    "quantity": "1 pc",
+    "colours": "Blue · yellow · purple · green · orange",
+    "size": "Fits standard book pages",
+    "care": "Wash with water · air dry",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "bookmark",
+    "silicone bookmark",
+    "page marker",
+    "book marker",
+    "reading accessory",
+    "cute bookmark",
+    "study bookmark",
+    "korean bookmark",
+    "flaito",
+    "made in korea"
+  ],
+  "sourcing_note": "플라이토 실리콘 책갈피 북마크 제작 만들기 · 1,600원 · 리뷰 231 · ★4.84 (2026-12-31)",
+  "notes": "플라이토(지성아이엔씨) · 대한민국 제조 · 실리콘 손가락 북마크 5색 · 1pc · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 1,600원, 231 reviews, ★4.84; W컨셉 / 29CM / LFmall: 제조사 지성아이엔씨, 제조국 대한민국, 소재 실리콘.",
+  "bestseller_rank": "플라이토 실리콘 책갈피 북마크 제작 만들기 · 1,600원 · 리뷰 231 · ★4.84 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "SOFT SILICONE · 5 COLOURS",
+  "index": 4,
+  "folder": "04_flaito_silicone_finger_bookmark",
+  "slug": "flaito_silicone_finger_bookmark",
+  "mode": "living",
+  "description": "SILICONE FINGER BOOKMARK — A SOFT PAGE MARKER THAT HOLDS YOUR PLACE, 5 COLOURS, MADE IN KOREA, 231 KOREAN REVIEWS.\nREADING · STUDY & TEXTBOOKS · BOOK CLUB · PLANNER & DIARY — ONE SILICONE FINGER BOOKMARK, MANY WAYS TO USE IT.\nFLAITO Silicone Finger Bookmark is a Korean-made page marker in soft, flexible silicone. The little hand marks the page and the soft tail slips between the pages so it stays in place. Light enough to carry in any bag, and flexible enough to fit most books. Five colours. 231 Korean reviews at ★4.84.\n\nWHY YOU'LL LOVE IT\n· Soft silicone — Flexible, skin-soft silicone that will not crease or tear.\n· Hand-shaped marker — The little hand sits at the top of the page so you find your spot at a glance.\n· Holds the page — The soft tail slips between the pages and keeps the marker in place.\n· 5 colours — Blue, yellow, purple, green and orange.\n· 231 Korean reviews — ★4.84 from 231 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Reading\n· Study & textbooks\n· Book club\n· Planner & diary\n· Gift\n· Cookbooks\n\nFLAITO Silicone Finger Bookmark · soft silicone · made in Korea.\n\nWHAT YOU GET\n1 × FLAITO Silicone Finger Bookmark.\n\nHOW TO USE\n1. Find your page — Finish reading and keep your place on the last page.\n2. Place the hand — Set the hand at the top of the page you are on.\n3. Tuck the tail — Slip the soft tail between the pages — open the book at the hand next time.\n\nWHEN IT'S BEST\n· Reading · studying · book clubs · gifting.\n· Inside a book, diary, planner or cookbook.\n\nSIZE & SPECS\n1 × FLAITO Silicone Finger Bookmark · soft silicone · made in Korea\n\nCARE & CAUTIONS\nRinse with water before first use. Keep flat in a book or pencil case, away from heat.\n\nKeywords: bookmark, silicone bookmark, page marker, book marker, reading accessory, cute bookmark, study bookmark, korean bookmark, flaito, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825a7-mxctq7z7a61s17",
+    "sg-11134201-8259i-mxctq7zfy044b7",
+    "sg-11134201-8259p-mxctq7yoa3h576",
+    "sg-11134201-82585-mxctq7z4e80vf7",
+    "sg-11134201-82595-mxctq7zh2s5z8e",
+    "sg-11134201-82595-mxctq90xeck5da",
+    "sg-11134201-825b8-mxctq90ota1h75",
+    "sg-11134201-8259e-mxctq914axhu5d",
+    "sg-11134201-8258x-mxctq90nol5j32"
+  ]
+}

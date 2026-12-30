@@ -1,0 +1,227 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "TOBIMEMORY",
+  "title": "TOBIMEMORY Korean Pocket Photo Album 3x5 | 264 Photos, 24 Sheets, White Cover, Slip-Resistant Pockets | Made in Korea",
+  "desc_parts": {
+    "hook": "POCKET PHOTO ALBUM 3×5 — 264 PHOTOS IN 24 SHEETS, SLIP-RESISTANT POCKETS, WHITE COVER, MADE IN KOREA, 5,066 KOREAN REVIEWS.",
+    "range": "FAMILY PHOTOS · INSTAX & 3x5 PRINTS · TRAVEL PHOTOS · BABY ALBUM — ONE POCKET PHOTO ALBUM, MANY WAYS TO USE IT.",
+    "lead": "TOBIMEMORY Korean Pocket Photo Album is a 3x5-inch pocket album made in Korea. The 31.4 × 29.8 cm album has 24 sheets and 132 pockets with a 264-photo capacity, and slip-resistant pockets keep prints in place. The plain white cover looks like a simple book on a shelf. 5,066 Korean reviews at ★4.79.",
+    "benefits": [
+      [
+        "264-photo capacity",
+        "One album holds 264 prints in 3x5-inch pockets."
+      ],
+      [
+        "3x5 inch pockets",
+        "Fits 3x5-inch prints (about 89 × 127 mm)."
+      ],
+      [
+        "24 sheets · 132 pockets",
+        "A slim 24-sheet album with 132 pockets."
+      ],
+      [
+        "Slip-resistant pockets",
+        "The pocket film holds prints so they do not slide out."
+      ],
+      [
+        "5,066 Korean reviews",
+        "★4.79 from 5,066 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Family photos",
+      "Instax & 3x5 prints",
+      "Travel photos",
+      "Baby album",
+      "Idol photocards",
+      "Gift"
+    ],
+    "also_uses": "TOBIMEMORY Pocket Photo Album 3x5 · 264 photos · 24 sheets · made in Korea.",
+    "getting": "1 × TOBIMEMORY Pocket Photo Album 3x5 (264 photos · white cover).",
+    "how_to_use": [
+      [
+        "Open the album",
+        "Lay the album flat on a table."
+      ],
+      [
+        "Slide in a photo",
+        "Push each 3x5-inch print into a pocket from the open edge."
+      ],
+      [
+        "Fill and close",
+        "Fill sheet by sheet, then close the album and press it flat."
+      ]
+    ],
+    "when": [
+      "Family photos · travel prints · instax · baby photos · gifting.",
+      "On a bookshelf, in a drawer or on a coffee table."
+    ],
+    "specs": "1 × TOBIMEMORY Pocket Photo Album 3x5 · 264 photos · white cover · made in Korea",
+    "care": "Check your prints are 3x5 inch (about 89 × 127 mm) before filling. Keep flat on a shelf, away from direct sunlight and damp.",
+    "keywords": [
+      "photo album",
+      "pocket album",
+      "3x5 album",
+      "instax album",
+      "photocard album",
+      "photo book",
+      "family album",
+      "korean album",
+      "tobimemory",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.35,
+  "dims_cm": {
+    "w": 32,
+    "l": 30,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 30,
+    "width": 32,
+    "height": 2,
+    "note": "ESTIMATE for one 264-pocket album in a padded mailer — measure before shipping."
+  },
+  "target_sgd": 23.9,
+  "target_myr": 69.9,
+  "target_vnd": 465000,
+  "target_php": 1079,
+  "krw_price": 25167,
+  "krw_price_formula": "SG S$23.9 × 1053 = 25167원 (reference; list price per market below)",
+  "prices": {
+    "SG": 23.9,
+    "PH": 1079,
+    "MY": 69.9,
+    "VN": 465000,
+    "BR": 130.9,
+    "MX": 469
+  },
+  "net_krw": {
+    "SG": 5876,
+    "PH": 4570,
+    "MY": 4649,
+    "VN": 4452,
+    "BR": 5091,
+    "MX": 5433
+  },
+  "net_krw_std": {
+    "SG": 5876,
+    "PH": 4570,
+    "MY": 4649,
+    "VN": 4452,
+    "BR": 5091,
+    "MX": 5433
+  },
+  "margin_pct": {
+    "SG": 23.3,
+    "PH": 20.4,
+    "MY": 19.5,
+    "VN": 18.4,
+    "BR": 15.0,
+    "MX": 15.2
+  },
+  "margin_pct_std": {
+    "SG": 23.3,
+    "PH": 20.4,
+    "MY": 19.5,
+    "VN": 18.4,
+    "BR": 15.0,
+    "MX": 15.2
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 21.9,
+    "PH": 1019,
+    "MY": 65.9,
+    "VN": 441000,
+    "BR": 123.9,
+    "MX": 439
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 4198,
+    "PH": 3569,
+    "MY": 3590,
+    "VN": 3516,
+    "BR": 3588,
+    "MX": 3543
+  },
+  "cogs_krw": 10500,
+  "billed_g": 350,
+  "vol_g": 312,
+  "category": "Hobbies & Collections > Photo Albums",
+  "category_id": "100743",
+  "parent_sku": "EBT-B93-05-KR-TBM-PA264",
+  "specs": {
+    "product": "TOBIMEMORY Pocket Photo Album 3x5",
+    "size": "31.4 × 29.8 cm",
+    "sheets": "24 sheets · 132 pockets",
+    "capacity": "264 photos (3x5 inch)",
+    "photo_size": "About 89 × 127 mm",
+    "cover": "Plain white · polypropylene",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "photo album",
+    "pocket album",
+    "3x5 album",
+    "instax album",
+    "photocard album",
+    "photo book",
+    "family album",
+    "korean album",
+    "tobimemory",
+    "made in korea"
+  ],
+  "sourcing_note": "국산 포켓앨범 사진 앨범 264매용 무지 3x5 무인양품 호환 포토인생 네컷 포카바인더 · 10,500원 · 리뷰 5,066 · ★4.79 (2026-12-31)",
+  "notes": "토비메모리 · 제조국 국산(서울 노원구) · 3x5 264매 무지 포켓앨범 · 31.4×29.8cm · 24매 132포켓 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 10,500원, 5,066 reviews, ★4.79; G마켓 고시 제조국 국산, 원산지 서울 노원구, 제조자 토비메모리; Enuri 31.4×29.8 cm, 24매, 264칸, 3×5.",
+  "bestseller_rank": "국산 포켓앨범 사진 앨범 264매용 무지 3x5 무인양품 호환 포토인생 네컷 포카바인더 · 10,500원 · 리뷰 5,066 · ★4.79 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "264 PHOTOS · 3×5 INCH",
+  "index": 5,
+  "folder": "05_tobimemory_pocket_album_264_3x5",
+  "slug": "tobimemory_pocket_album_264_3x5",
+  "mode": "living",
+  "dims_cm_source": "29.8×31.4×2 cm → 올림 정수 30×32×2 cm (템플릿 정수 cm 요구)",
+  "description": "POCKET PHOTO ALBUM 3×5 — 264 PHOTOS IN 24 SHEETS, SLIP-RESISTANT POCKETS, WHITE COVER, MADE IN KOREA, 5,066 KOREAN REVIEWS.\nFAMILY PHOTOS · INSTAX & 3x5 PRINTS · TRAVEL PHOTOS · BABY ALBUM — ONE POCKET PHOTO ALBUM, MANY WAYS TO USE IT.\nTOBIMEMORY Korean Pocket Photo Album is a 3x5-inch pocket album made in Korea. The 31.4 × 29.8 cm album has 24 sheets and 132 pockets with a 264-photo capacity, and slip-resistant pockets keep prints in place. The plain white cover looks like a simple book on a shelf. 5,066 Korean reviews at ★4.79.\n\nWHY YOU'LL LOVE IT\n· 264-photo capacity — One album holds 264 prints in 3x5-inch pockets.\n· 3x5 inch pockets — Fits 3x5-inch prints (about 89 × 127 mm).\n· 24 sheets · 132 pockets — A slim 24-sheet album with 132 pockets.\n· Slip-resistant pockets — The pocket film holds prints so they do not slide out.\n· 5,066 Korean reviews — ★4.79 from 5,066 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Family photos\n· Instax & 3x5 prints\n· Travel photos\n· Baby album\n· Idol photocards\n· Gift\n\nTOBIMEMORY Pocket Photo Album 3x5 · 264 photos · 24 sheets · made in Korea.\n\nWHAT YOU GET\n1 × TOBIMEMORY Pocket Photo Album 3x5 (264 photos · white cover).\n\nHOW TO USE\n1. Open the album — Lay the album flat on a table.\n2. Slide in a photo — Push each 3x5-inch print into a pocket from the open edge.\n3. Fill and close — Fill sheet by sheet, then close the album and press it flat.\n\nWHEN IT'S BEST\n· Family photos · travel prints · instax · baby photos · gifting.\n· On a bookshelf, in a drawer or on a coffee table.\n\nSIZE & SPECS\n1 × TOBIMEMORY Pocket Photo Album 3x5 · 264 photos · white cover · made in Korea\n\nCARE & CAUTIONS\nCheck your prints are 3x5 inch (about 89 × 127 mm) before filling. Keep flat on a shelf, away from direct sunlight and damp.\n\nKeywords: photo album, pocket album, 3x5 album, instax album, photocard album, photo book, family album, korean album, tobimemory, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259a-mxctqa4r7j8g58",
+    "sg-11134201-8259f-mxctqa8gm1aq41",
+    "sg-11134201-8259j-mxctqa2d7nkl40",
+    "sg-11134201-825az-mxctqa3gyyojf2",
+    "sg-11134201-8258q-mxctqa8oj85g43",
+    "sg-11134201-82590-mxctqb5f0agw3d",
+    "sg-11134201-8258p-mxctqbbaby8096",
+    "sg-11134201-8258p-mxctqbapm2ot2a",
+    "sg-11134201-82585-mxctqb94hn9v1c"
+  ]
+}

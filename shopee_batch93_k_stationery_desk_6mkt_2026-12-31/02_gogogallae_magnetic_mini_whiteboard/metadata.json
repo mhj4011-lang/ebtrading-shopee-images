@@ -1,0 +1,233 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "GOGOGALLAE",
+  "title": "Korean Magnetic Mini Whiteboard 17x24cm | Dry-Erase Desk Memo Board with Stand & Magnet Back | Made in Korea",
+  "desc_parts": {
+    "hook": "MAGNETIC MINI WHITEBOARD — 17 × 24 CM, STANDS ON A DESK, STICKS TO METAL, MADE IN KOREA, 753 KOREAN REVIEWS.",
+    "range": "DAILY TO-DO LIST · STUDY PLAN · HABIT TRACKER · DESK MEMO — ONE MINI WHITEBOARD, MANY WAYS TO USE IT.",
+    "lead": "GOGOGALLAE Magnetic Mini Whiteboard is a Korean-made dry-erase board for desks and fridges. A fold-out stand holds it upright on a desk, and the magnetic back sticks it to a fridge, locker or cabinet. The 17 × 24 cm surface fits a to-do list, study plan or weekly memo. Round-corner plastic frame. 753 Korean reviews at ★4.77.",
+    "benefits": [
+      [
+        "Magnetic back",
+        "Sticks to a fridge, locker or metal desk drawer."
+      ],
+      [
+        "Fold-out stand",
+        "Opens out to stand on a desk like a mini easel."
+      ],
+      [
+        "17 × 24 cm surface",
+        "Room for a to-do list, study plan or weekly memo."
+      ],
+      [
+        "Round-corner frame",
+        "Smooth plastic edges and a light board for any desk."
+      ],
+      [
+        "753 Korean reviews",
+        "★4.77 from 753 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Daily to-do list",
+      "Study plan",
+      "Habit tracker",
+      "Desk memo",
+      "Fridge note",
+      "Kids' practice"
+    ],
+    "also_uses": "GOGOGALLAE Magnetic Mini Whiteboard · 17 × 24 cm · made in Korea.",
+    "getting": "1 × GOGOGALLAE Magnetic Mini Whiteboard (17 × 24 cm).",
+    "how_to_use": [
+      [
+        "Write your list",
+        "Use a dry-erase marker to write your tasks or plan."
+      ],
+      [
+        "Stand or stick it",
+        "Open the stand on a desk, or stick the magnet back to metal."
+      ],
+      [
+        "Wipe and rewrite",
+        "Erase with a soft cloth and start the next day fresh."
+      ]
+    ],
+    "when": [
+      "Daily planning · study · habit tracking · kitchen notes.",
+      "On a desk, shelf, fridge or metal cabinet."
+    ],
+    "specs": "1 × GOGOGALLAE Magnetic Mini Whiteboard · 17 × 24 cm · plastic frame · made in Korea",
+    "care": "Test your marker on a corner before writing your list. Wipe clean and store flat or on the stand.",
+    "keywords": [
+      "mini whiteboard",
+      "magnetic whiteboard",
+      "desk memo board",
+      "dry erase board",
+      "to do list board",
+      "study planner board",
+      "small whiteboard",
+      "korean whiteboard",
+      "gogogallae",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.18,
+  "dims_cm": {
+    "w": 25,
+    "l": 18,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 18,
+    "width": 25,
+    "height": 2,
+    "note": "ESTIMATE for one mini whiteboard in a padded mailer — measure before shipping."
+  },
+  "target_sgd": 15.9,
+  "target_myr": 47.9,
+  "target_vnd": 324000,
+  "target_php": 739,
+  "krw_price": 16743,
+  "krw_price_formula": "SG S$15.9 × 1053 = 16743원 (reference; list price per market below)",
+  "prices": {
+    "SG": 15.9,
+    "PH": 739,
+    "MY": 47.9,
+    "VN": 324000,
+    "BR": 78.9,
+    "MX": 309
+  },
+  "net_krw": {
+    "SG": 234,
+    "PH": 97,
+    "MY": 168,
+    "VN": 41,
+    "BR": 253,
+    "MX": 222
+  },
+  "net_krw_std": {
+    "SG": 4198,
+    "PH": 3562,
+    "MY": 3677,
+    "VN": 3525,
+    "BR": 3710,
+    "MX": 3757
+  },
+  "margin_pct": {
+    "SG": 2.5,
+    "PH": 1.1,
+    "MY": 1.8,
+    "VN": 0.4,
+    "BR": 1.9,
+    "MX": 1.4
+  },
+  "margin_pct_std": {
+    "SG": 25.1,
+    "PH": 23.2,
+    "MY": 22.5,
+    "VN": 20.9,
+    "BR": 18.1,
+    "MX": 16.0
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 8.9,
+    "PH": 439,
+    "MY": 26.9,
+    "VN": 176000,
+    "BR": 51.9,
+    "MX": 209
+  },
+  "bait_discount_pct": {
+    "SG": 44.0,
+    "PH": 40.6,
+    "MY": 43.8,
+    "VN": 45.7,
+    "BR": 34.2,
+    "MX": 32.4
+  },
+  "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 6900,
+  "billed_g": 180,
+  "vol_g": 150,
+  "category": "Stationery > School & Office Equipment > Writing Boards & Board Stands",
+  "category_id": "101343",
+  "parent_sku": "EBT-B93-02-KR-GGG-MWB1724",
+  "specs": {
+    "product": "GOGOGALLAE Magnetic Mini Whiteboard",
+    "size": "17 × 24 cm",
+    "material": "Plastic frame · magnetic back",
+    "features": "Fold-out stand · round corners",
+    "use": "Dry-erase whiteboard marker",
+    "colour": "May vary by stock",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "mini whiteboard",
+    "magnetic whiteboard",
+    "desk memo board",
+    "dry erase board",
+    "to do list board",
+    "study planner board",
+    "small whiteboard",
+    "korean whiteboard",
+    "gogogallae",
+    "made in korea"
+  ],
+  "sourcing_note": "국산 자석 미니 화이트보드판 하루할일 책상 탁상용 보드 소형 메모 칠판 · 6,900원 · 리뷰 753 · ★4.77 (2026-12-31)",
+  "notes": "고고갈래 · 국산 표기 · 17×24cm 미니 자석 화이트보드 · 스탠드 포함 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 6,900원, 753 reviews, ★4.77, '국산' in the title; size 17 × 24 cm, stand/magnet/round-corner features from the listing.",
+  "bestseller_rank": "국산 자석 미니 화이트보드판 하루할일 책상 탁상용 보드 소형 메모 칠판 · 6,900원 · 리뷰 753 · ★4.77 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "MAGNETIC · STAND · 17×24 CM",
+  "index": 2,
+  "folder": "02_gogogallae_magnetic_mini_whiteboard",
+  "slug": "gogogallae_magnetic_mini_whiteboard",
+  "mode": "living",
+  "description": "MAGNETIC MINI WHITEBOARD — 17 × 24 CM, STANDS ON A DESK, STICKS TO METAL, MADE IN KOREA, 753 KOREAN REVIEWS.\nDAILY TO-DO LIST · STUDY PLAN · HABIT TRACKER · DESK MEMO — ONE MINI WHITEBOARD, MANY WAYS TO USE IT.\nGOGOGALLAE Magnetic Mini Whiteboard is a Korean-made dry-erase board for desks and fridges. A fold-out stand holds it upright on a desk, and the magnetic back sticks it to a fridge, locker or cabinet. The 17 × 24 cm surface fits a to-do list, study plan or weekly memo. Round-corner plastic frame. 753 Korean reviews at ★4.77.\n\nWHY YOU'LL LOVE IT\n· Magnetic back — Sticks to a fridge, locker or metal desk drawer.\n· Fold-out stand — Opens out to stand on a desk like a mini easel.\n· 17 × 24 cm surface — Room for a to-do list, study plan or weekly memo.\n· Round-corner frame — Smooth plastic edges and a light board for any desk.\n· 753 Korean reviews — ★4.77 from 753 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Daily to-do list\n· Study plan\n· Habit tracker\n· Desk memo\n· Fridge note\n· Kids' practice\n\nGOGOGALLAE Magnetic Mini Whiteboard · 17 × 24 cm · made in Korea.\n\nWHAT YOU GET\n1 × GOGOGALLAE Magnetic Mini Whiteboard (17 × 24 cm).\n\nHOW TO USE\n1. Write your list — Use a dry-erase marker to write your tasks or plan.\n2. Stand or stick it — Open the stand on a desk, or stick the magnet back to metal.\n3. Wipe and rewrite — Erase with a soft cloth and start the next day fresh.\n\nWHEN IT'S BEST\n· Daily planning · study · habit tracking · kitchen notes.\n· On a desk, shelf, fridge or metal cabinet.\n\nSIZE & SPECS\n1 × GOGOGALLAE Magnetic Mini Whiteboard · 17 × 24 cm · plastic frame · made in Korea\n\nCARE & CAUTIONS\nTest your marker on a corner before writing your list. Wipe clean and store flat or on the stand.\n\nKeywords: mini whiteboard, magnetic whiteboard, desk memo board, dry erase board, to do list board, study planner board, small whiteboard, korean whiteboard, gogogallae, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-82592-mxctq3l5ui3j00",
+    "sg-11134201-825a0-mxctq3lh5usd60",
+    "sg-11134201-8257v-mxctq3kbyj2t47",
+    "sg-11134201-8259d-mxctq3l3wb9f11",
+    "sg-11134201-8258l-mxctq3kzizo7b7",
+    "sg-11134201-825a9-mxctq4ljcffh58",
+    "sg-11134201-8259u-mxctq4g6frpvd3",
+    "sg-11134201-825b3-mxctq4l0ccv420",
+    "sg-11134201-8258j-mxctq4m9zuv779"
+  ]
+}

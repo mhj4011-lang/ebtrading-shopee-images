@@ -1,0 +1,234 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "MUNHWA",
+  "title": "Korean A4 Clipboard F612-7 | Black PVC Hardboard with Wire Clip & Pen Holder | Holds 120 Sheets | Made in Korea",
+  "desc_parts": {
+    "hook": "A4 HIGH-FREQUENCY CLIPBOARD — PVC HARDBOARD, WIRE CLIP WITH PEN HOLDER, HOLDS 120 SHEETS, MADE IN KOREA.",
+    "range": "OFFICE FORMS · SITE & DELIVERY NOTES · STUDY SHEETS · MENU & SIGN-UP BOARD — ONE A4 CLIPBOARD, MANY WAYS TO USE IT.",
+    "lead": "MUNHWA A4 High-Frequency Clipboard F612-7 is a Korean-made A4 clipboard. A hard board with a PVC cover sits under a metal wire clip, and a pen holder is built into the centre of the clip. It holds up to 120 A4 sheets for forms, checklists or study notes. 209 Korean reviews at ★4.87.",
+    "benefits": [
+      [
+        "A4 size",
+        "Holds A4 forms, checklists and study sheets."
+      ],
+      [
+        "Hard PVC board",
+        "A stiff board gives you a firm surface to write on anywhere."
+      ],
+      [
+        "Wire clip with pen holder",
+        "A metal wire clip at the top and a pen holder in the clip."
+      ],
+      [
+        "Holds 120 sheets",
+        "Clip up to 120 A4 sheets under the wire clip."
+      ],
+      [
+        "209 Korean reviews",
+        "★4.87 from 209 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Office forms",
+      "Site & delivery notes",
+      "Study sheets",
+      "Menu & sign-up board",
+      "Factory checklist",
+      "Interview notes"
+    ],
+    "also_uses": "MUNHWA A4 High-Frequency Clipboard F612-7 · PVC hardboard · wire clip · made in Korea.",
+    "getting": "1 × MUNHWA A4 High-Frequency Clipboard F612-7 (black).",
+    "how_to_use": [
+      [
+        "Clip your sheets",
+        "Lift the wire clip and slide up to 120 A4 sheets under it."
+      ],
+      [
+        "Put your pen",
+        "Clip your pen into the pen holder in the middle of the clip."
+      ],
+      [
+        "Write anywhere",
+        "Hold the board on your arm and write standing or sitting."
+      ]
+    ],
+    "when": [
+      "Office forms · site notes · study sheets · menus · checklists.",
+      "On a desk, at a site, on a delivery round or in a classroom."
+    ],
+    "specs": "1 × MUNHWA A4 High-Frequency Clipboard F612-7 · PVC hardboard · wire clip · made in Korea",
+    "care": "Check that the A4 paper you use fits — the clip takes A4 paper. Keep flat in a drawer or bag so the board does not warp.",
+    "keywords": [
+      "clipboard",
+      "a4 clipboard",
+      "writing board",
+      "copy board",
+      "office clipboard",
+      "clip file",
+      "pen holder clipboard",
+      "korean stationery",
+      "munhwa",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.16,
+  "dims_cm": {
+    "w": 32,
+    "l": 23,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 23,
+    "width": 32,
+    "height": 2,
+    "note": "ESTIMATE for one A4 clipboard in a flat mailer — measure before shipping."
+  },
+  "target_sgd": 9.9,
+  "target_myr": 27.9,
+  "target_vnd": 191000,
+  "target_php": 429,
+  "krw_price": 10425,
+  "krw_price_formula": "SG S$9.9 × 1053 = 10425원 (reference; list price per market below)",
+  "prices": {
+    "SG": 9.9,
+    "PH": 429,
+    "MY": 27.9,
+    "VN": 191000,
+    "BR": 55.9,
+    "MX": 229
+  },
+  "net_krw": {
+    "SG": 3111,
+    "PH": 1716,
+    "MY": 2123,
+    "VN": 1944,
+    "BR": 37,
+    "MX": 703
+  },
+  "net_krw_std": {
+    "SG": 5202,
+    "PH": 4450,
+    "MY": 4428,
+    "VN": 4401,
+    "BR": 4530,
+    "MX": 4534
+  },
+  "margin_pct": {
+    "SG": 50.1,
+    "PH": 37.7,
+    "MY": 41.8,
+    "VN": 38.9,
+    "BR": 0.5,
+    "MX": 6.6
+  },
+  "margin_pct_std": {
+    "SG": 49.9,
+    "PH": 49.9,
+    "MY": 46.5,
+    "VN": 44.3,
+    "BR": 31.2,
+    "MX": 26.0
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 5.9,
+    "PH": 219,
+    "MY": 14.9,
+    "VN": 96000,
+    "BR": 28.9,
+    "MX": 139
+  },
+  "bait_discount_pct": {
+    "SG": 40.4,
+    "PH": 49.0,
+    "MY": 46.6,
+    "VN": 49.7,
+    "BR": 48.3,
+    "MX": 39.3
+  },
+  "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 780,
+  "billed_g": 190,
+  "vol_g": 184,
+  "category": "Stationery > School & Office Equipment > Writing Boards & Board Stands",
+  "category_id": "101343",
+  "parent_sku": "EBT-B93-03-KR-MHW-F6127",
+  "specs": {
+    "product": "MUNHWA A4 High-Frequency Clipboard F612-7",
+    "size": "A4",
+    "material": "PVC hardboard · metal wire clip",
+    "capacity": "Up to 120 sheets",
+    "colour": "Black",
+    "feature": "Wire clip with pen holder",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "clipboard",
+    "a4 clipboard",
+    "writing board",
+    "copy board",
+    "office clipboard",
+    "clip file",
+    "pen holder clipboard",
+    "korean stationery",
+    "munhwa",
+    "made in korea"
+  ],
+  "sourcing_note": "문화산업 문화 A4 고주파 클립보드 상철 F612-7 1개 · 780원 · 리뷰 209 · ★4.87 (2026-12-31)",
+  "notes": "문화산업 · 대한민국 제조 · A4 고주파 클립보드 F612-7 · PVC · 펜꽂이 실용신안 · 120매 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 780원, 209 reviews, ★4.87; Office Depot / Ownerclan: 제조사 문화산업, 원산지 대한민국, A4, 120매, 펜꽂이(실용신안).",
+  "bestseller_rank": "문화산업 문화 A4 고주파 클립보드 상철 F612-7 1개 · 780원 · 리뷰 209 · ★4.87 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "A4 · 120 SHEETS · PEN HOLDER",
+  "index": 3,
+  "folder": "03_munhwa_a4_clipboard_f612",
+  "slug": "munhwa_a4_clipboard_f612",
+  "mode": "tool",
+  "dims_cm_source": "23×32×1.5 cm → 올림 정수 23×32×2 cm (템플릿 정수 cm 요구)",
+  "description": "A4 HIGH-FREQUENCY CLIPBOARD — PVC HARDBOARD, WIRE CLIP WITH PEN HOLDER, HOLDS 120 SHEETS, MADE IN KOREA.\nOFFICE FORMS · SITE & DELIVERY NOTES · STUDY SHEETS · MENU & SIGN-UP BOARD — ONE A4 CLIPBOARD, MANY WAYS TO USE IT.\nMUNHWA A4 High-Frequency Clipboard F612-7 is a Korean-made A4 clipboard. A hard board with a PVC cover sits under a metal wire clip, and a pen holder is built into the centre of the clip. It holds up to 120 A4 sheets for forms, checklists or study notes. 209 Korean reviews at ★4.87.\n\nWHY YOU'LL LOVE IT\n· A4 size — Holds A4 forms, checklists and study sheets.\n· Hard PVC board — A stiff board gives you a firm surface to write on anywhere.\n· Wire clip with pen holder — A metal wire clip at the top and a pen holder in the clip.\n· Holds 120 sheets — Clip up to 120 A4 sheets under the wire clip.\n· 209 Korean reviews — ★4.87 from 209 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Office forms\n· Site & delivery notes\n· Study sheets\n· Menu & sign-up board\n· Factory checklist\n· Interview notes\n\nMUNHWA A4 High-Frequency Clipboard F612-7 · PVC hardboard · wire clip · made in Korea.\n\nWHAT YOU GET\n1 × MUNHWA A4 High-Frequency Clipboard F612-7 (black).\n\nHOW TO USE\n1. Clip your sheets — Lift the wire clip and slide up to 120 A4 sheets under it.\n2. Put your pen — Clip your pen into the pen holder in the middle of the clip.\n3. Write anywhere — Hold the board on your arm and write standing or sitting.\n\nWHEN IT'S BEST\n· Office forms · site notes · study sheets · menus · checklists.\n· On a desk, at a site, on a delivery round or in a classroom.\n\nSIZE & SPECS\n1 × MUNHWA A4 High-Frequency Clipboard F612-7 · PVC hardboard · wire clip · made in Korea\n\nCARE & CAUTIONS\nCheck that the A4 paper you use fits — the clip takes A4 paper. Keep flat in a drawer or bag so the board does not warp.\n\nKeywords: clipboard, a4 clipboard, writing board, copy board, office clipboard, clip file, pen holder clipboard, korean stationery, munhwa, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use — 3 steps, care tips, where to use it (3 photos)",
+    "07": "Dimensions & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-82587-mxctq5u09tzq24",
+    "sg-11134201-8258z-mxctq5ua0zy877",
+    "sg-11134201-825ah-mxctq5u3nztq51",
+    "sg-11134201-825ak-mxctq5oilres31",
+    "sg-11134201-8258i-mxctq5ommhi106",
+    "sg-11134201-8258f-mxctq6qcnrpe35",
+    "sg-11134201-8257w-mxctq6n6x7v9bd",
+    "sg-11134201-8259s-mxctq6vzbmz6e7",
+    "sg-11134201-825ay-mxctq6w2d79zb7"
+  ]
+}

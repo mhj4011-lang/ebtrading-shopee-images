@@ -1,0 +1,226 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "FROM MY FRIENDS",
+  "title": "FROM MY FRIENDS Korean Frame Fabric Book Cover 1pc | Contrast-Border Cloth Book Jacket for A5/B6 Books | Made in Korea",
+  "desc_parts": {
+    "hook": "FRAME FABRIC BOOK COVER — CONTRAST BORDER, REUSABLE CLOTH JACKET, PROTECTS & HIDES THE COVER, MADE IN KOREA, 312 KOREAN REVIEWS.",
+    "range": "DAILY READING · SUBWAY & COMMUTE · BOOK GIFT · DIARY & NOTEBOOK — ONE FABRIC BOOK COVER, MANY WAYS TO USE IT.",
+    "lead": "FROM MY FRIENDS Frame Fabric Book Cover is a Korean-made cloth jacket for books. A contrast border frames the front like a picture frame, and the soft fabric protects the cover from scuffs, fingerprints and dust. It is reusable — slide a new book in when you finish. Standard size fits common trade paperbacks and A5/B6 books. 312 Korean reviews at ★4.88.",
+    "benefits": [
+      [
+        "Cloth book cover",
+        "A soft fabric jacket that protects the cover from scuffs and dust."
+      ],
+      [
+        "Contrast frame border",
+        "A colour-block border frames the front like a picture frame."
+      ],
+      [
+        "Hides the cover",
+        "Read in public without showing the book cover."
+      ],
+      [
+        "Reusable",
+        "Slide it off and cover your next book."
+      ],
+      [
+        "312 Korean reviews",
+        "★4.88 from 312 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Daily reading",
+      "Subway & commute",
+      "Book gift",
+      "Diary & notebook",
+      "Protect cover",
+      "Book club"
+    ],
+    "also_uses": "FROM MY FRIENDS Frame Fabric Book Cover · fabric · standard size · made in Korea.",
+    "getting": "1 × FROM MY FRIENDS Frame Fabric Book Cover (standard size).",
+    "how_to_use": [
+      [
+        "Open the cover",
+        "Lay the book cover flat with the inside facing up."
+      ],
+      [
+        "Slide the book in",
+        "Insert the front cover into the left flap, then the back cover into the right flap."
+      ],
+      [
+        "Close the flaps",
+        "Fold the flaps shut and start reading."
+      ]
+    ],
+    "when": [
+      "Commuting · reading at a cafe · gifting · protecting a favorite book.",
+      "On a book, diary or notebook you carry every day."
+    ],
+    "specs": "1 × FROM MY FRIENDS Frame Fabric Book Cover · fabric · standard size · made in Korea",
+    "care": "Check your book's size against the standard size (A5/B6) before ordering. Keep flat on the book; hand wash and air dry when soiled.",
+    "keywords": [
+      "book cover",
+      "fabric book cover",
+      "cloth book jacket",
+      "book sleeve",
+      "book protector",
+      "reusable book cover",
+      "reading accessory",
+      "korean book cover",
+      "from my friends",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.12,
+  "dims_cm": {
+    "w": 22,
+    "l": 16,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 16,
+    "width": 22,
+    "height": 2,
+    "note": "ESTIMATE for one fabric book cover in a flat mailer — measure before shipping."
+  },
+  "target_sgd": 30.9,
+  "target_myr": 96.9,
+  "target_vnd": 658000,
+  "target_php": 1519,
+  "krw_price": 32538,
+  "krw_price_formula": "SG S$30.9 × 1053 = 32538원 (reference; list price per market below)",
+  "prices": {
+    "SG": 30.9,
+    "PH": 1519,
+    "MY": 96.9,
+    "VN": 658000,
+    "BR": 131.9,
+    "MX": 499
+  },
+  "net_krw": {
+    "SG": 5184,
+    "PH": 4841,
+    "MY": 4992,
+    "VN": 4794,
+    "BR": 5168,
+    "MX": 5452
+  },
+  "net_krw_std": {
+    "SG": 5184,
+    "PH": 4841,
+    "MY": 4992,
+    "VN": 4794,
+    "BR": 5168,
+    "MX": 5452
+  },
+  "margin_pct": {
+    "SG": 15.9,
+    "PH": 15.3,
+    "MY": 15.1,
+    "VN": 14.0,
+    "BR": 15.1,
+    "MX": 14.3
+  },
+  "margin_pct_std": {
+    "SG": 15.9,
+    "PH": 15.3,
+    "MY": 15.1,
+    "VN": 14.0,
+    "BR": 15.1,
+    "MX": 14.3
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 28.9,
+    "PH": 1439,
+    "MY": 91.9,
+    "VN": 625000,
+    "BR": 124.9,
+    "MX": 469
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 3507,
+    "PH": 3507,
+    "MY": 3668,
+    "VN": 3507,
+    "BR": 3665,
+    "MX": 3562
+  },
+  "cogs_krw": 19000,
+  "billed_g": 120,
+  "vol_g": 117,
+  "category": "Stationery > Notebooks & Papers > Book Covers",
+  "category_id": "101372",
+  "parent_sku": "EBT-B93-08-KR-FMF-FBBK",
+  "specs": {
+    "product": "FROM MY FRIENDS Frame Fabric Book Cover",
+    "material": "Fabric (cloth)",
+    "size": "Standard — trade paperbacks / A5–B6",
+    "quantity": "1 pc",
+    "care": "Hand wash · air dry",
+    "style": "Contrast frame border",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "book cover",
+    "fabric book cover",
+    "cloth book jacket",
+    "book sleeve",
+    "book protector",
+    "reusable book cover",
+    "reading accessory",
+    "korean book cover",
+    "from my friends",
+    "made in korea"
+  ],
+  "sourcing_note": "프롬마이프렌즈 프레임 패브릭 북커버 · 19,000원 · 리뷰 312 · ★4.88 (2026-12-31)",
+  "notes": "프롬마이프렌즈(슬로우스티치) · 제조국 대한민국(29CM) · 프레임 패브릭 북커버 A5/B6 일반도서 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 19,000원, 312 reviews, ★4.88; 29CM 제조국 대한민국, 제조자 프롬마이프렌즈; 핫트랙스 19,000원; 자사몰 프레임 북커버 19,000원.",
+  "bestseller_rank": "프롬마이프렌즈 프레임 패브릭 북커버 · 19,000원 · 리뷰 312 · ★4.88 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "FABRIC · FRAME BORDER · 1 PC",
+  "index": 8,
+  "folder": "08_frommyfriends_frame_fabric_book_cover",
+  "slug": "frommyfriends_frame_fabric_book_cover",
+  "mode": "living",
+  "description": "FRAME FABRIC BOOK COVER — CONTRAST BORDER, REUSABLE CLOTH JACKET, PROTECTS & HIDES THE COVER, MADE IN KOREA, 312 KOREAN REVIEWS.\nDAILY READING · SUBWAY & COMMUTE · BOOK GIFT · DIARY & NOTEBOOK — ONE FABRIC BOOK COVER, MANY WAYS TO USE IT.\nFROM MY FRIENDS Frame Fabric Book Cover is a Korean-made cloth jacket for books. A contrast border frames the front like a picture frame, and the soft fabric protects the cover from scuffs, fingerprints and dust. It is reusable — slide a new book in when you finish. Standard size fits common trade paperbacks and A5/B6 books. 312 Korean reviews at ★4.88.\n\nWHY YOU'LL LOVE IT\n· Cloth book cover — A soft fabric jacket that protects the cover from scuffs and dust.\n· Contrast frame border — A colour-block border frames the front like a picture frame.\n· Hides the cover — Read in public without showing the book cover.\n· Reusable — Slide it off and cover your next book.\n· 312 Korean reviews — ★4.88 from 312 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Daily reading\n· Subway & commute\n· Book gift\n· Diary & notebook\n· Protect cover\n· Book club\n\nFROM MY FRIENDS Frame Fabric Book Cover · fabric · standard size · made in Korea.\n\nWHAT YOU GET\n1 × FROM MY FRIENDS Frame Fabric Book Cover (standard size).\n\nHOW TO USE\n1. Open the cover — Lay the book cover flat with the inside facing up.\n2. Slide the book in — Insert the front cover into the left flap, then the back cover into the right flap.\n3. Close the flaps — Fold the flaps shut and start reading.\n\nWHEN IT'S BEST\n· Commuting · reading at a cafe · gifting · protecting a favorite book.\n· On a book, diary or notebook you carry every day.\n\nSIZE & SPECS\n1 × FROM MY FRIENDS Frame Fabric Book Cover · fabric · standard size · made in Korea\n\nCARE & CAUTIONS\nCheck your book's size against the standard size (A5/B6) before ordering. Keep flat on the book; hand wash and air dry when soiled.\n\nKeywords: book cover, fabric book cover, cloth book jacket, book sleeve, book protector, reusable book cover, reading accessory, korean book cover, from my friends, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8257x-mxctqh0k40led3",
+    "sg-11134201-825ax-mxctqh0dy2w0c5",
+    "sg-11134201-8258l-mxctqh00ente55",
+    "sg-11134201-82584-mxctqh04gsg042",
+    "sg-11134201-825bc-mxctqh0l4kyn49",
+    "sg-11134201-82596-mxctqi0eew4g90",
+    "sg-11134201-825b0-mxctqi19h060f2",
+    "sg-11134201-825b2-mxctqi39hyxha6",
+    "sg-11134201-82580-mxctqi2hhf5we2"
+  ]
+}

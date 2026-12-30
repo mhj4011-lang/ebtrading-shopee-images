@@ -1,0 +1,234 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "PANTANO",
+  "title": "PANTANO Korean A4 Photocard Binder Refill 10 Sheets | 9-Pocket 3x3 Clear Pages for A4 Ring Binder | Made in Korea",
+  "desc_parts": {
+    "hook": "A4 9-POCKET PHOTOCARD REFILL — CRYSTAL CLEAR FILM, 10 SHEETS, FITS A4 RING BINDERS, 15,487 KOREAN REVIEWS, MADE IN KOREA.",
+    "range": "PHOTOCARD COLLECTION · K-POP FAN BOOK · TRADING CARDS · IDOL MERCH — ONE PHOTOCARD REFILL SHEETS, MANY WAYS TO USE IT.",
+    "lead": "PANTANO A4 High-Clarity Photocard Refill Sheets are Korean-made binder pages with nine pockets in a 3×3 grid. One pack of 10 sheets adds 90 pockets to an A4 ring binder, and the clear film keeps both sides of every card visible. Fits standard photocards and sleeves up to about 56×87 mm. 15,487 Korean reviews at ★4.91.",
+    "benefits": [
+      [
+        "9 pockets per sheet",
+        "A 3 × 3 grid holds nine standard photocards on each page."
+      ],
+      [
+        "Crystal-clear film",
+        "High-clarity film lets you see both sides of every card."
+      ],
+      [
+        "Fits A4 ring binders",
+        "A4 size with punched holes for standard A4 3-ring binders."
+      ],
+      [
+        "10 sheets per pack",
+        "One pack adds 90 pockets — room for 90 single cards."
+      ],
+      [
+        "15,487 Korean reviews",
+        "★4.91 from 15,487 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Photocard collection",
+      "K-pop fan book",
+      "Trading cards",
+      "Idol merch",
+      "Gift for collectors",
+      "Travel keepsake"
+    ],
+    "also_uses": "PANTANO A4 High-Clarity Photocard Refill Sheets · 9 pockets · 10 sheets · made in Korea.",
+    "getting": "1 pack × 10 refill sheets (9 pockets per sheet).",
+    "how_to_use": [
+      [
+        "Open the rings",
+        "Open your A4 ring binder and align the punched holes."
+      ],
+      [
+        "Clip in the sheet",
+        "Press the sheet onto the rings from the top."
+      ],
+      [
+        "Fill the pockets",
+        "Slide each photocard into a pocket, working from the bottom row up."
+      ]
+    ],
+    "when": [
+      "Photocard collecting · trading cards · K-pop merch storage · gifting.",
+      "In an A4 ring binder on your desk or shelf."
+    ],
+    "specs": "1 pack × PANTANO A4 High-Clarity Photocard Refill Sheets · 9 pockets · 10 sheets · made in Korea",
+    "care": "Check your binder is an A4 3-ring binder before inserting the sheets. Keep flat in the binder or a drawer, away from heat and sunlight.",
+    "keywords": [
+      "photocard binder",
+      "photocard refill",
+      "9 pocket sleeve",
+      "a4 binder pages",
+      "card sleeve",
+      "kpop photocard",
+      "trading card pages",
+      "photocard album",
+      "pantano",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.09,
+  "dims_cm": {
+    "w": 31,
+    "l": 23,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 23,
+    "width": 31,
+    "height": 2,
+    "note": "ESTIMATE for 10 A4 refill sheets in a flat mailer — measure before shipping."
+  },
+  "target_sgd": 10.9,
+  "target_myr": 31.9,
+  "target_vnd": 214000,
+  "target_php": 479,
+  "krw_price": 11478,
+  "krw_price_formula": "SG S$10.9 × 1053 = 11478원 (reference; list price per market below)",
+  "prices": {
+    "SG": 10.9,
+    "PH": 479,
+    "MY": 31.9,
+    "VN": 214000,
+    "BR": 57.9,
+    "MX": 239
+  },
+  "net_krw": {
+    "SG": 1375,
+    "PH": 564,
+    "MY": 1058,
+    "VN": 753,
+    "BR": 138,
+    "MX": 712
+  },
+  "net_krw_std": {
+    "SG": 4304,
+    "PH": 3527,
+    "MY": 3741,
+    "VN": 3535,
+    "BR": 3503,
+    "MX": 3648
+  },
+  "margin_pct": {
+    "SG": 22.1,
+    "PH": 10.9,
+    "MY": 18.4,
+    "VN": 13.5,
+    "BR": 1.5,
+    "MX": 5.9
+  },
+  "margin_pct_std": {
+    "SG": 37.5,
+    "PH": 35.4,
+    "MY": 34.4,
+    "VN": 31.8,
+    "BR": 23.3,
+    "MX": 20.0
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "SG": 5.9,
+    "PH": 249,
+    "MY": 16.9,
+    "VN": 107000,
+    "BR": 34.9,
+    "MX": 159
+  },
+  "bait_discount_pct": {
+    "SG": 45.9,
+    "PH": 48.0,
+    "MY": 47.0,
+    "VN": 50.0,
+    "BR": 39.7,
+    "MX": 33.5
+  },
+  "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 2600,
+  "billed_g": 180,
+  "vol_g": 178,
+  "category": "Hobbies & Collections > Photo Albums",
+  "category_id": "100743",
+  "parent_sku": "EBT-B93-01-KR-PTN-A4R9",
+  "specs": {
+    "product": "PANTANO A4 High-Clarity Photocard Refill Sheets",
+    "size": "A4",
+    "material": "Clear plastic film",
+    "pockets": "9 pockets (3 × 3) per sheet",
+    "pack": "10 sheets",
+    "compat": "A4 3-ring binders · cards up to about 56 × 87 mm",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "photocard binder",
+    "photocard refill",
+    "9 pocket sleeve",
+    "a4 binder pages",
+    "card sleeve",
+    "kpop photocard",
+    "trading card pages",
+    "photocard album",
+    "pantano",
+    "made in korea"
+  ],
+  "sourcing_note": "국산 A4 고투명 포토카드 앨범 포카바인더 9포켓 10매입 · 2,600원 · 리뷰 15,487 · ★4.91 (2026-12-31)",
+  "notes": "판타노 · 국산 표기 · A4 9포켓(3×3) 고투명 속지 10매 · 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch93_k_stationery_desk_6mkt_2026-12-31",
+  "local_price_evidence": "Korean listing 2,600원, 15,487 reviews, ★4.91, '국산' in the title; same brand's 국산 고투명 refill listings across A4/B5.",
+  "bestseller_rank": "국산 A4 고투명 포토카드 앨범 포카바인더 9포켓 10매입 · 2,600원 · 리뷰 15,487 · ★4.91 (2026-12-31)",
+  "source_platform": "Naver",
+  "claim_badge": "9-POCKET · 10 SHEETS",
+  "index": 1,
+  "folder": "01_pantano_a4_photocard_refill_9pocket",
+  "slug": "pantano_a4_photocard_refill_9pocket",
+  "mode": "living",
+  "dims_cm_source": "23×31×1.5 cm → 올림 정수 23×31×2 cm (템플릿 정수 cm 요구)",
+  "description": "A4 9-POCKET PHOTOCARD REFILL — CRYSTAL CLEAR FILM, 10 SHEETS, FITS A4 RING BINDERS, 15,487 KOREAN REVIEWS, MADE IN KOREA.\nPHOTOCARD COLLECTION · K-POP FAN BOOK · TRADING CARDS · IDOL MERCH — ONE PHOTOCARD REFILL SHEETS, MANY WAYS TO USE IT.\nPANTANO A4 High-Clarity Photocard Refill Sheets are Korean-made binder pages with nine pockets in a 3×3 grid. One pack of 10 sheets adds 90 pockets to an A4 ring binder, and the clear film keeps both sides of every card visible. Fits standard photocards and sleeves up to about 56×87 mm. 15,487 Korean reviews at ★4.91.\n\nWHY YOU'LL LOVE IT\n· 9 pockets per sheet — A 3 × 3 grid holds nine standard photocards on each page.\n· Crystal-clear film — High-clarity film lets you see both sides of every card.\n· Fits A4 ring binders — A4 size with punched holes for standard A4 3-ring binders.\n· 10 sheets per pack — One pack adds 90 pockets — room for 90 single cards.\n· 15,487 Korean reviews — ★4.91 from 15,487 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Photocard collection\n· K-pop fan book\n· Trading cards\n· Idol merch\n· Gift for collectors\n· Travel keepsake\n\nPANTANO A4 High-Clarity Photocard Refill Sheets · 9 pockets · 10 sheets · made in Korea.\n\nWHAT YOU GET\n1 pack × 10 refill sheets (9 pockets per sheet).\n\nHOW TO USE\n1. Open the rings — Open your A4 ring binder and align the punched holes.\n2. Clip in the sheet — Press the sheet onto the rings from the top.\n3. Fill the pockets — Slide each photocard into a pocket, working from the bottom row up.\n\nWHEN IT'S BEST\n· Photocard collecting · trading cards · K-pop merch storage · gifting.\n· In an A4 ring binder on your desk or shelf.\n\nSIZE & SPECS\n1 pack × PANTANO A4 High-Clarity Photocard Refill Sheets · 9 pockets · 10 sheets · made in Korea\n\nCARE & CAUTIONS\nCheck your binder is an A4 3-ring binder before inserting the sheets. Keep flat in the binder or a drawer, away from heat and sunlight.\n\nKeywords: photocard binder, photocard refill, 9 pocket sleeve, a4 binder pages, card sleeve, kpop photocard, trading card pages, photocard album, pantano, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use it — 3 steps, care tips, where it fits (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825a7-mxctq1ex1068ad",
+    "sg-11134201-825ah-mxctq1cp1hjmce",
+    "sg-11134201-8258o-mxctq1bm991y8d",
+    "sg-11134201-825b6-mxctq1chicckdd",
+    "sg-11134201-825ay-mxctq1gte0p023",
+    "sg-11134201-8259d-mxctq2dmfqxl0f",
+    "sg-11134201-825ad-mxctq2dk0nq73f",
+    "sg-11134201-82587-mxctq2joe8sk73",
+    "sg-11134201-825au-mxctq2icvd4079"
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "Seoul Select",
+  "title": "Silk Bokjumeoni Hand Pouch 1pc | Korean Handmade Saekdong Drawstring Pouch Bag | Made in Korea",
+  "desc_parts": {
+    "hook": "SILK BOKJUMEONI HAND POUCH — KOREAN HANDMADE SAEKDONG DRAWSTRING POUCH BAG, KNOT + TASSELS, 17 × 2 × 16 CM, MADE IN KOREA.",
+    "range": "HAND POUCH · GIFT POUCH · KEEPSAKE BAG · WEDDING FAVOR — ONE SILK BOKJUMEONI HAND POUCH, MANY WAYS TO USE IT.",
+    "lead": "A bokjumeoni pouch made in silk, with saekdong stripes running from top to bottom. The top gathers shut with a drawstring, tied by hand into a knot with small tassels that hang at the front. It is about 17 × 2 × 16 cm and weighs 40 g, so it can be carried by the cord or placed inside a larger bag as a keepsake.",
+    "benefits": [
+      [
+        "Silk fabric",
+        "Glossy silk with a bright saekdong stripe pattern."
+      ],
+      [
+        "Hand-tied knot and tassels",
+        "A hand knot and small tassels hang from the drawstring."
+      ],
+      [
+        "Drawstring top",
+        "The top gathers closed in soft pleats."
+      ],
+      [
+        "17 × 2 × 16 cm · 40 g",
+        "Light enough to carry by the cord in one hand."
+      ],
+      [
+        "Made in Korea",
+        "Handmade and packed in Korea."
+      ]
+    ],
+    "multi_use": [
+      "Hand pouch",
+      "Gift pouch",
+      "Keepsake bag",
+      "Wedding favor",
+      "Souvenir gift",
+      "Cord carry"
+    ],
+    "also_uses": "Silk Bokjumeoni Hand Pouch · 17 × 2 × 16 cm · 40 g · silk · made in Korea.",
+    "getting": "1 × Silk Bokjumeoni Hand Pouch.",
+    "how_to_use": [
+      [
+        "Open the top",
+        "Pull the drawstring to open the pouch."
+      ],
+      [
+        "Put items in",
+        "Add a small gift, coins or a keepsake."
+      ],
+      [
+        "Pull to close",
+        "Pull the cord tight — the top gathers into pleats."
+      ]
+    ],
+    "when": [
+      "Small gift pouch · souvenir · keepsake · wedding favor.",
+      "A small gift pouch, a keepsake bag, or carried by the cord as a hand pouch."
+    ],
+    "specs": "1 × Silk Bokjumeoni Hand Pouch — 17 × 2 × 16 cm, 40 g · made in Korea",
+    "care": "Pull the drawstring open and put a small item inside. Keep dry; spot clean with a soft cloth. Do not machine wash.",
+    "keywords": [
+      "bokjumeoni pouch",
+      "korean silk pouch",
+      "saekdong pouch",
+      "drawstring pouch korean",
+      "korean souvenir",
+      "hanbok gift pouch",
+      "silk hand pouch",
+      "korean traditional pouch",
+      "korea gift bag",
+      "made in korea pouch"
+    ]
+  },
+  "weight_kg": 0.07,
+  "dims_cm": {
+    "w": 18,
+    "l": 17,
+    "h": 3
+  },
+  "package_size_cm": {
+    "length": 17,
+    "width": 18,
+    "height": 3,
+    "note": "ESTIMATE for one silk pouch in a small box — measure before shipping."
+  },
+  "krw_price": 28326,
+  "krw_price_formula": "기준 마켓 SG 정상가 × 고시환율 환산 = 28326원 (게이트 ① 비율 0.85~2.00 통과)",
+  "prices": {
+    "SG": 26.9,
+    "PH": 1449,
+    "MY": 83.9,
+    "VN": 570000,
+    "BR": 109.9,
+    "MX": 429
+  },
+  "net_krw": {
+    "SG": 5261,
+    "PH": 4822,
+    "MY": 4928,
+    "VN": 4658,
+    "BR": 4962,
+    "MX": 5806
+  },
+  "net_krw_std": {
+    "SG": 5261,
+    "PH": 4822,
+    "MY": 4928,
+    "VN": 4658,
+    "BR": 4962,
+    "MX": 5806
+  },
+  "margin_pct": {
+    "SG": 18.6,
+    "PH": 16.0,
+    "MY": 17.2,
+    "VN": 15.7,
+    "BR": 17.4,
+    "MX": 17.8
+  },
+  "margin_pct_std": {
+    "SG": 18.6,
+    "PH": 16.0,
+    "MY": 17.2,
+    "VN": 15.7,
+    "BR": 17.4,
+    "MX": 17.8
+  },
+  "tier": "main",
+  "code": "C4",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 24.9,
+    "PH": 1369,
+    "MY": 78.9,
+    "VN": 541000,
+    "BR": 103.9,
+    "MX": 399
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 3583,
+    "PH": 3571,
+    "MY": 3605,
+    "VN": 3527,
+    "BR": 3674,
+    "MX": 3916
+  },
+  "cogs_krw": 15990,
+  "billed_g": 70,
+  "category": "Women Bags > Wallets > Coin Holders & Purses",
+  "category_id": "100339",
+  "parent_sku": "EBT-B97-09-KR-SILK-BOKJUMEONI-HAND-POUCH",
+  "specs": {
+    "product": "Silk Bokjumeoni Hand Pouch — 1 pc",
+    "size": "17 × 2 × 16 cm",
+    "weight": "40 g",
+    "material": "Silk, saekdong stripes",
+    "closure": "Drawstring",
+    "trim": "Hand knot + tassels",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "bokjumeoni pouch",
+    "korean silk pouch",
+    "saekdong pouch",
+    "drawstring pouch korean",
+    "korean souvenir",
+    "hanbok gift pouch",
+    "silk hand pouch",
+    "korean traditional pouch",
+    "korea gift bag",
+    "made in korea pouch"
+  ],
+  "sourcing_note": "수공예 색동복주머니 손지갑 · 15,990원 · 40g · 17×2×16cm · 원산지 대한민국 · 2026-12-31",
+  "notes": "비단 소재 + 매듭 + 술 장식. 포장 무게 70g·치수는 추정. 리뷰 중 '주머니로 모이면 내부가 생각보다 작다'는 평 있음 — 사이즈 표기를 상세에 명시.",
+  "sourcing_batch": "shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "local_price_evidence": "박씨상방 실크 복주머니 7,776건 ★4.79(중국산) 등 시장 수요 큼. Amazon SG 복주머니 S$20.44~30.25 · Carousell SG 수제 복주머니 S$25 대비 SG 본품 S$26.9는 앵커 범위 내(상단).",
+  "bestseller_rank": "수공예 색동복주머니 손지갑 · 15,990원 · 40g · 17×2×16cm · 원산지 대한민국 · 2026-12-31",
+  "source_platform": "Korean maker listing",
+  "claim_badge": "SILK · HANDMADE TASSELS",
+  "index": 9,
+  "folder": "09_silk_bokjumeoni_hand_pouch",
+  "slug": "silk_bokjumeoni_hand_pouch",
+  "mode": "bag",
+  "description": "SILK BOKJUMEONI HAND POUCH — KOREAN HANDMADE SAEKDONG DRAWSTRING POUCH BAG, KNOT + TASSELS, 17 × 2 × 16 CM, MADE IN KOREA.\nHAND POUCH · GIFT POUCH · KEEPSAKE BAG · WEDDING FAVOR — ONE SILK BOKJUMEONI HAND POUCH, MANY WAYS TO USE IT.\nA bokjumeoni pouch made in silk, with saekdong stripes running from top to bottom. The top gathers shut with a drawstring, tied by hand into a knot with small tassels that hang at the front. It is about 17 × 2 × 16 cm and weighs 40 g, so it can be carried by the cord or placed inside a larger bag as a keepsake.\n\nWHY YOU'LL LOVE IT\n· Silk fabric — Glossy silk with a bright saekdong stripe pattern.\n· Hand-tied knot and tassels — A hand knot and small tassels hang from the drawstring.\n· Drawstring top — The top gathers closed in soft pleats.\n· 17 × 2 × 16 cm · 40 g — Light enough to carry by the cord in one hand.\n· Made in Korea — Handmade and packed in Korea.\n\nMANY WAYS TO USE IT\n· Hand pouch\n· Gift pouch\n· Keepsake bag\n· Wedding favor\n· Souvenir gift\n· Cord carry\n\nSilk Bokjumeoni Hand Pouch · 17 × 2 × 16 cm · 40 g · silk · made in Korea.\n\nWHAT YOU GET\n1 × Silk Bokjumeoni Hand Pouch.\n\nHOW TO USE\n1. Open the top — Pull the drawstring to open the pouch.\n2. Put items in — Add a small gift, coins or a keepsake.\n3. Pull to close — Pull the cord tight — the top gathers into pleats.\n\nWHEN IT'S BEST\n· Small gift pouch · souvenir · keepsake · wedding favor.\n· A small gift pouch, a keepsake bag, or carried by the cord as a hand pouch.\n\nSIZE & SPECS\n1 × Silk Bokjumeoni Hand Pouch — 17 × 2 × 16 cm, 40 g · made in Korea\n\nCARE & CAUTIONS\nPull the drawstring open and put a small item inside. Keep dry; spot clean with a soft cloth. Do not machine wash.\n\nKeywords: bokjumeoni pouch, korean silk pouch, saekdong pouch, drawstring pouch korean, korean souvenir, hanbok gift pouch, silk hand pouch, korean traditional pouch, korea gift bag, made in korea pouch",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + pockets & details, real product",
+    "05": "Real product & details — 3 photos, stats, where it goes",
+    "06": "How to use & carry — 3 steps, care tips, where it goes (3 photos)",
+    "07": "Size & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to carry it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825bc-mxdrr5r2r85cc5",
+    "sg-11134201-825aq-mxdrr5tz0hkyac",
+    "sg-11134201-825b4-mxdrr5mgaxhveb",
+    "sg-11134201-825an-mxdrr5nkgbvca3",
+    "sg-11134201-8259c-mxdrr5rln3131c",
+    "sg-11134201-825at-mxdrr6nrmp6p0c",
+    "sg-11134201-825b5-mxdrr6nvkkke97",
+    "sg-11134201-825ak-mxdrr6zys6xq0c",
+    "sg-11134201-825ad-mxdrr6uf5xjt5e"
+  ]
+}

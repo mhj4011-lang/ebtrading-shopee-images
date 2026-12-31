@@ -1,0 +1,862 @@
+{
+  "generated_at": "2026-12-31T17:43:29+09:00",
+  "spec": "/workspace/work/b97_build/batch_spec.json",
+  "out_root": "/workspace/downloads/shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "strict": true,
+  "guard_source": "imported from /workspace/work/shopee_mass_upload/build_mass_upload.py",
+  "products": [
+    {
+      "folder": "01_saekdong_hanbok_keyring",
+      "mode": "bag",
+      "seconds": 2.8,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "01_saekdong_hanbok_keyring:02",
+          "where": "p02.headline",
+          "msg": "34->31.0pt width 855/888 :: 'A tiny hanbok dress in saekdong stripes for your keys or bag'"
+        },
+        {
+          "page": "01_saekdong_hanbok_keyring:02",
+          "where": "p02.big",
+          "msg": "36->26.5pt width 321/322 :: 'Saekdong hanbok keyring'"
+        },
+        {
+          "page": "01_saekdong_hanbok_keyring:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 307/322 :: 'A five-colour striped jeogori jacket over a flared skirt in '"
+        },
+        {
+          "page": "01_saekdong_hanbok_keyring:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 293/322 :: 'The hanbok body is 7 cm long without the ring — a compact ch'"
+        },
+        {
+          "page": "01_saekdong_hanbok_keyring:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 311/322 :: 'A round key ring and a clip are both on the chain, so it han'"
+        },
+        {
+          "page": "01_saekdong_hanbok_keyring:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 312/322 :: 'Light enough for every day; sent in one of five colourways a'"
+        },
+        {
+          "page": "01_saekdong_hanbok_keyring:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 309/322 :: 'The chest ribbon carries a short Korean thank-you message — '"
+        },
+        {
+          "page": "01_saekdong_hanbok_keyring:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'Saekdong Hanbok Keyring is one miniature hanbok — a striped '"
+        },
+        {
+          "page": "01_saekdong_hanbok_keyring:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & DETAILS · KOREAN TRADITIONAL HANBOK KEYRING · 1 PC · 7 CM HAN…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 86,
+        "desc_len": 2053,
+        "krw_price": 12531,
+        "category_id": "101396",
+        "dims_cm": {
+          "w": 8,
+          "l": 8,
+          "h": 3
+        },
+        "weight_kg": 0.04,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 299
+    },
+    {
+      "folder": "02_hangul_jagae_keyring",
+      "mode": "bag",
+      "seconds": 1.0,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "02_hangul_jagae_keyring:02",
+          "where": "p02.headline",
+          "msg": "34->26.0pt width 860/888 :: 'Korean consonants inlaid in mother-of-pearl on a small squar'"
+        },
+        {
+          "page": "02_hangul_jagae_keyring:02",
+          "where": "p02.big",
+          "msg": "36->32.5pt width 321/322 :: 'Hangul jagae keyring'"
+        },
+        {
+          "page": "02_hangul_jagae_keyring:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 322/322 :: 'The fourteen Korean consonants are inlaid in colourful mothe'"
+        },
+        {
+          "page": "02_hangul_jagae_keyring:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 317/322 :: 'A Korean-English leaflet explains jagae, the Korean mother-o'"
+        },
+        {
+          "page": "02_hangul_jagae_keyring:03",
+          "where": "p03.headline",
+          "msg": "30->26.0pt width 860/888 :: 'Korean consonants inlaid in mother-of-pearl on a small squar'"
+        },
+        {
+          "page": "02_hangul_jagae_keyring:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=2 end=215/232 :: 'Hangul Jagae Keyring is a rectangular silver keychain with t'"
+        },
+        {
+          "page": "02_hangul_jagae_keyring:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & DETAILS · KOREAN MOTHER-OF-PEARL KEYRING · 1 PC · 2.8 × 7.3 C…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 83,
+        "desc_len": 2068,
+        "krw_price": 14637,
+        "category_id": "101396",
+        "dims_cm": {
+          "w": 4,
+          "l": 9,
+          "h": 2
+        },
+        "weight_kg": 0.05,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 294
+    },
+    {
+      "folder": "03_gat_3d_keyring",
+      "mode": "bag",
+      "seconds": 0.99,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "03_gat_3d_keyring:02",
+          "where": "p02.headline",
+          "msg": "34->31.0pt width 845/888 :: 'A tiny black gat hat with a beaded chain, handmade in Korea.'"
+        },
+        {
+          "page": "03_gat_3d_keyring:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 321/322 :: 'A miniature three-dimensional Korean gat hat with a wide bri'"
+        },
+        {
+          "page": "03_gat_3d_keyring:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.7pt lines=2 end=216/232 :: 'Traditional Gat Hat 3D Keyring is a miniature three-dimensio'"
+        },
+        {
+          "page": "03_gat_3d_keyring:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & DETAILS · KOREAN TRADITIONAL GAT KEYRING · 1 PC · 3D GAT HAT…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 92,
+        "desc_len": 2004,
+        "krw_price": 24114,
+        "category_id": "101396",
+        "dims_cm": {
+          "w": 9,
+          "l": 9,
+          "h": 5
+        },
+        "weight_kg": 0.05,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 292
+    },
+    {
+      "folder": "04_dancheong_keycap_keyring",
+      "mode": "bag",
+      "seconds": 1.02,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "04_dancheong_keycap_keyring:02",
+          "where": "p02.headline",
+          "msg": "34->31.5pt width 888/888 :: 'Four dancheong patterns on a square keycap-style keychain.'"
+        },
+        {
+          "page": "04_dancheong_keycap_keyring:02",
+          "where": "p02.big",
+          "msg": "36->25.5pt width 313/322 :: 'Dancheong keycap keyring'"
+        },
+        {
+          "page": "04_dancheong_keycap_keyring:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 294/322 :: 'Four square blocks, each painted with a traditional Korean d'"
+        },
+        {
+          "page": "04_dancheong_keycap_keyring:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.7pt lines=2 end=216/232 :: 'Dancheong Keycap Keyring is a white rectangular keychain top'"
+        },
+        {
+          "page": "04_dancheong_keycap_keyring:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & DETAILS · KOREAN TRADITIONAL KEYCAP KEYRING · 1 PC · 4 PATTER…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 96,
+        "desc_len": 1981,
+        "krw_price": 14637,
+        "category_id": "101396",
+        "dims_cm": {
+          "w": 5,
+          "l": 9,
+          "h": 2
+        },
+        "weight_kg": 0.04,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 287
+    },
+    {
+      "folder": "05_saekdong_bokjumeoni_keyring",
+      "mode": "bag",
+      "seconds": 1.05,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "05_saekdong_bokjumeoni_keyring:02",
+          "where": "p02.headline",
+          "msg": "34->28.0pt width 885/888 :: 'A tiny saekdong lucky pouch with a drawstring, for your keys'"
+        },
+        {
+          "page": "05_saekdong_bokjumeoni_keyring:02",
+          "where": "p02.big",
+          "msg": "36->22.0pt width 321/322 :: 'Saekdong bokjumeoni keyring'"
+        },
+        {
+          "page": "05_saekdong_bokjumeoni_keyring:03",
+          "where": "p03.headline",
+          "msg": "30->28.0pt width 885/888 :: 'A tiny saekdong lucky pouch with a drawstring, for your keys'"
+        },
+        {
+          "page": "05_saekdong_bokjumeoni_keyring:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'Saekdong Bokjumeoni Keyring is a small Korean bokjumeoni — a'"
+        },
+        {
+          "page": "05_saekdong_bokjumeoni_keyring:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & DETAILS · KOREAN TRADITIONAL POUCH KEYRING · 1 PC · 9 × 2 × 9…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 89,
+        "desc_len": 1997,
+        "krw_price": 18849,
+        "category_id": "101396",
+        "dims_cm": {
+          "w": 9,
+          "l": 9,
+          "h": 2
+        },
+        "weight_kg": 0.03,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 290
+    },
+    {
+      "folder": "06_dancheong_coin_purse_red",
+      "mode": "bag",
+      "seconds": 1.0,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "06_dancheong_coin_purse_red:02",
+          "where": "p02.headline",
+          "msg": "34->25.5pt width 886/888 :: 'A red triangle coin purse with a dancheong flower panel and '"
+        },
+        {
+          "page": "06_dancheong_coin_purse_red:02",
+          "where": "p02.big",
+          "msg": "36->26.0pt width 318/322 :: 'Dancheong coin purse, red'"
+        },
+        {
+          "page": "06_dancheong_coin_purse_red:03",
+          "where": "p03.headline",
+          "msg": "30->25.5pt width 886/888 :: 'A red triangle coin purse with a dancheong flower panel and '"
+        },
+        {
+          "page": "06_dancheong_coin_purse_red:03",
+          "where": "p03.sub",
+          "msg": "14.5->12.5pt lines=2 end=218/232 :: 'Dancheong Coin Purse Red is a small triangular zipper pouch '"
+        },
+        {
+          "page": "06_dancheong_coin_purse_red:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & DETAILS · KOREAN TRADITIONAL COIN PURSE · 1 PC · 8 × 16 CM ·…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 92,
+        "desc_len": 1849,
+        "krw_price": 18849,
+        "category_id": "100339",
+        "dims_cm": {
+          "w": 9,
+          "l": 17,
+          "h": 2
+        },
+        "weight_kg": 0.03,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 284
+    },
+    {
+      "folder": "07_hunminjeongeum_coin_purse_brown",
+      "mode": "bag",
+      "seconds": 1.03,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "07_hunminjeongeum_coin_purse_brown:02",
+          "where": "p02.headline",
+          "msg": "34->27.5pt width 885/888 :: 'A brown triangle coin purse wrapped in Hunminjeongeum text f'"
+        },
+        {
+          "page": "07_hunminjeongeum_coin_purse_brown:02",
+          "where": "p02.big",
+          "msg": "36->24.0pt width 319/322 :: 'Hunminjeongeum coin purse'"
+        },
+        {
+          "page": "07_hunminjeongeum_coin_purse_brown:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 292/322 :: 'Fabric printed with the old Korean alphabet characters runs '"
+        },
+        {
+          "page": "07_hunminjeongeum_coin_purse_brown:03",
+          "where": "p03.headline",
+          "msg": "30->27.5pt width 885/888 :: 'A brown triangle coin purse wrapped in Hunminjeongeum text f'"
+        },
+        {
+          "page": "07_hunminjeongeum_coin_purse_brown:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=2 end=215/232 :: 'Hunminjeongeum Coin Purse Brown is a small triangular zipper'"
+        },
+        {
+          "page": "07_hunminjeongeum_coin_purse_brown:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & DETAILS · KOREAN TRADITIONAL COIN PURSE · 1 PC · 8 × 16 CM ·…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 96,
+        "desc_len": 1893,
+        "krw_price": 19902,
+        "category_id": "100339",
+        "dims_cm": {
+          "w": 9,
+          "l": 17,
+          "h": 2
+        },
+        "weight_kg": 0.03,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 286
+    },
+    {
+      "folder": "08_saekdong_quilted_coin_purse",
+      "mode": "bag",
+      "seconds": 1.07,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "08_saekdong_quilted_coin_purse:02",
+          "where": "p02.headline",
+          "msg": "34->29.0pt width 888/888 :: 'A quilted saekdong coin purse with two zippers, in twelve co'"
+        },
+        {
+          "page": "08_saekdong_quilted_coin_purse:02",
+          "where": "p02.big",
+          "msg": "36->24.5pt width 321/322 :: 'Saekdong quilted coin purse'"
+        },
+        {
+          "page": "08_saekdong_quilted_coin_purse:03",
+          "where": "p03.headline",
+          "msg": "30->29.0pt width 888/888 :: 'A quilted saekdong coin purse with two zippers, in twelve co'"
+        },
+        {
+          "page": "08_saekdong_quilted_coin_purse:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.7pt lines=2 end=216/232 :: 'Saekdong Quilted Coin Purse is a small quilted zip wallet in'"
+        },
+        {
+          "page": "08_saekdong_quilted_coin_purse:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & DETAILS · KOREAN QUILTED COIN PURSE · 1 PC · 13 × 9.5 CM · RE…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 98,
+        "desc_len": 1963,
+        "krw_price": 11478,
+        "category_id": "100339",
+        "dims_cm": {
+          "w": 14,
+          "l": 10,
+          "h": 2
+        },
+        "weight_kg": 0.04,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 286
+    },
+    {
+      "folder": "09_silk_bokjumeoni_hand_pouch",
+      "mode": "bag",
+      "seconds": 1.04,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "09_silk_bokjumeoni_hand_pouch:02",
+          "where": "p02.headline",
+          "msg": "34->28.5pt width 879/888 :: 'A silk saekdong drawstring pouch, finished with knots and ta'"
+        },
+        {
+          "page": "09_silk_bokjumeoni_hand_pouch:02",
+          "where": "p02.big",
+          "msg": "36->24.5pt width 321/322 :: 'Silk bokjumeoni hand pouch'"
+        },
+        {
+          "page": "09_silk_bokjumeoni_hand_pouch:03",
+          "where": "p03.headline",
+          "msg": "30->28.5pt width 879/888 :: 'A silk saekdong drawstring pouch, finished with knots and ta'"
+        },
+        {
+          "page": "09_silk_bokjumeoni_hand_pouch:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'Silk Bokjumeoni Hand Pouch is a handmade drawstring pouch in'"
+        },
+        {
+          "page": "09_silk_bokjumeoni_hand_pouch:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & DETAILS · KOREAN SILK DRAWSTRING POUCH · 1 PC · 17 × 2 × 16 C…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 94,
+        "desc_len": 1895,
+        "krw_price": 28326,
+        "category_id": "100339",
+        "dims_cm": {
+          "w": 18,
+          "l": 17,
+          "h": 3
+        },
+        "weight_kg": 0.07,
+        "shelf_life": "No Expiry",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "PH",
+          "MY",
+          "VN",
+          "BR",
+          "MX"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 288
+    },
+    {
+      "folder": "10_bibigo_chapsal_gimbugak_50g",
+      "mode": "kitchen",
+      "seconds": 1.07,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "10_bibigo_chapsal_gimbugak_50g:02",
+          "where": "p02.headline",
+          "msg": "34->26.0pt width 871/888 :: 'Crispy seaweed and glutinous rice chips, made the traditiona'"
+        },
+        {
+          "page": "10_bibigo_chapsal_gimbugak_50g:02",
+          "where": "p02.big",
+          "msg": "36->29.0pt width 320/322 :: 'Chapsal gimbugak, 50 g'"
+        },
+        {
+          "page": "10_bibigo_chapsal_gimbugak_50g:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 305/322 :: 'Thin, light and crunchy — a Korean snack eaten straight from'"
+        },
+        {
+          "page": "10_bibigo_chapsal_gimbugak_50g:03",
+          "where": "p03.headline",
+          "msg": "30->26.0pt width 871/888 :: 'Crispy seaweed and glutinous rice chips, made the traditiona'"
+        },
+        {
+          "page": "10_bibigo_chapsal_gimbugak_50g:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'Bibigo Chapsal Gimbugak is a Korean gimbugak snack — sheets '"
+        },
+        {
+          "page": "10_bibigo_chapsal_gimbugak_50g:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & DETAILS · KOREAN CRISPY SEAWEED SNACK · 50 G · 1 PACK · REAL…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 92,
+        "desc_len": 1939,
+        "krw_price": 12531,
+        "category_id": "100791",
+        "dims_cm": {
+          "w": 16,
+          "l": 12,
+          "h": 3
+        },
+        "weight_kg": 0.09,
+        "shelf_life": "12 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "MY",
+          "VN"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 290
+    },
+    {
+      "folder": "11_bibigo_spicy_gimbugak_50g",
+      "mode": "kitchen",
+      "seconds": 1.05,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "11_bibigo_spicy_gimbugak_50g:02",
+          "where": "p02.big",
+          "msg": "36->32.5pt width 316/322 :: 'Spicy gimbugak, 50 g'"
+        },
+        {
+          "page": "11_bibigo_spicy_gimbugak_50g:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=2 end=215/232 :: 'Bibigo Spicy Gimbugak is the hot spicy version of the Korean'"
+        },
+        {
+          "page": "11_bibigo_spicy_gimbugak_50g:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & DETAILS · KOREAN CRISPY SEAWEED SNACK · 50 G · 1 PACK · REAL…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 86,
+        "desc_len": 1913,
+        "krw_price": 12531,
+        "category_id": "100791",
+        "dims_cm": {
+          "w": 16,
+          "l": 12,
+          "h": 3
+        },
+        "weight_kg": 0.09,
+        "shelf_life": "12 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "SG",
+          "MY",
+          "VN"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 288
+    },
+    {
+      "folder": "12_bichobi_korea_edition_2box",
+      "mode": "kitchen",
+      "seconds": 1.06,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "12_bichobi_korea_edition_2box:02",
+          "where": "p02.headline",
+          "msg": "34->24.0pt width 882/888 :: 'Two boxes of Bichobi in a Korean hanbok edition — chocolate '"
+        },
+        {
+          "page": "12_bichobi_korea_edition_2box:02",
+          "where": "p02.big",
+          "msg": "36->22.0pt width 313/322 :: 'Bichobi Korea Edition, 2 boxes'"
+        },
+        {
+          "page": "12_bichobi_korea_edition_2box:03",
+          "where": "p03.headline",
+          "msg": "30->24.0pt width 882/888 :: 'Two boxes of Bichobi in a Korean hanbok edition — chocolate '"
+        },
+        {
+          "page": "12_bichobi_korea_edition_2box:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.7pt lines=2 end=216/232 :: 'Orion Bichobi Korea Edition is the Korean hanbok edition of '"
+        },
+        {
+          "page": "12_bichobi_korea_edition_2box:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & DETAILS · KOREAN CHOCOLATE SANDWICH BISCUIT · 2 BOXES · 125 G…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 93,
+        "desc_len": 2024,
+        "krw_price": 17243,
+        "category_id": "100787",
+        "dims_cm": {
+          "w": 24,
+          "l": 17,
+          "h": 6
+        },
+        "weight_kg": 0.33,
+        "shelf_life": "12 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH",
+          "MY",
+          "VN"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 293
+    }
+  ],
+  "warnings": [],
+  "summary": {
+    "products": 12,
+    "elapsed_seconds": 14.53,
+    "overflows": 0,
+    "auto_shrinks": 65,
+    "guard_findings": 0,
+    "comparison_sheet": "/workspace/downloads/shopee_batch97_dongdaemun_souvenirs_2026-12-31/00_comparison_thumbs_vs_sample.jpg"
+  }
+}

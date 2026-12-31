@@ -1,0 +1,222 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "Seoul Select",
+  "title": "Dancheong Coin Purse Red 1pc | Korean Traditional Pattern Zipper Coin Wallet | Made in Korea",
+  "desc_parts": {
+    "hook": "DANCHEONG COIN PURSE RED — KOREAN TRADITIONAL PATTERN TRIANGLE ZIPPER COIN WALLET, HEART ZIP PULL, 8 × 16 CM, MADE IN KOREA.",
+    "range": "COIN PURSE · BAG CHARM · KEYS & COINS · CARD POUCH — ONE DANCHEONG COIN PURSE, MANY WAYS TO USE IT.",
+    "lead": "A small Korean purse with a story in its pattern. The red triangle body is split down the middle by a dancheong flower panel in blue, red, yellow and white. A heart-shaped pull opens the zip, and a metal ring at the other end lets it hang on a bag. At about 8 × 16 cm and 10 g it slips into a pocket or clips to a strap.",
+    "benefits": [
+      [
+        "Dancheong flower panel",
+        "A colourful traditional Korean flower pattern runs down the centre."
+      ],
+      [
+        "Red triangle body",
+        "A compact three-corner shape in deep red."
+      ],
+      [
+        "Heart-shaped zip pull",
+        "A metal heart charm opens the zipper."
+      ],
+      [
+        "Clip ring",
+        "A small metal ring at the other end hangs it from a bag."
+      ],
+      [
+        "8 × 16 cm · 10 g",
+        "Small and light — fits coins, cards or folded notes."
+      ]
+    ],
+    "multi_use": [
+      "Coin purse",
+      "Bag charm",
+      "Keys & coins",
+      "Card pouch",
+      "Gift",
+      "Travel pouch"
+    ],
+    "also_uses": "Dancheong Coin Purse Red · 8 × 16 cm · 10 g · heart zip pull · made in Korea.",
+    "getting": "1 × Dancheong Coin Purse Red.",
+    "how_to_use": [
+      [
+        "Pull the heart",
+        "Hold the heart charm and slide the zip open."
+      ],
+      [
+        "Drop in coins",
+        "Put coins, a key or folded notes inside."
+      ],
+      [
+        "Close and hang",
+        "Zip it shut and clip the ring to a bag strap."
+      ]
+    ],
+    "when": [
+      "Coins and keys · bag charm · small Korean gift.",
+      "Inside a pocket, clipped to a bag strap, or on keys."
+    ],
+    "specs": "1 × Dancheong Coin Purse Red — 8 × 16 cm, 10 g · made in Korea",
+    "care": "Open the zip and put coins or small items inside. Keep dry; wipe with a soft cloth.",
+    "keywords": [
+      "dancheong coin purse",
+      "korean coin purse",
+      "korean traditional wallet",
+      "mini coin pouch",
+      "hanbok purse",
+      "korean souvenir",
+      "korea coin bag",
+      "zipper coin purse",
+      "korean gift",
+      "made in korea purse"
+    ]
+  },
+  "weight_kg": 0.03,
+  "dims_cm": {
+    "w": 9,
+    "l": 17,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 17,
+    "width": 9,
+    "height": 2,
+    "note": "ESTIMATE for one coin purse in a small mailer — measure before shipping."
+  },
+  "krw_price": 18849,
+  "krw_price_formula": "기준 마켓 SG 정상가 × 고시환율 환산 = 18849원 (게이트 ① 비율 0.85~2.00 통과)",
+  "prices": {
+    "SG": 17.9,
+    "PH": 949,
+    "MY": 55.9,
+    "VN": 391000,
+    "BR": 72.9,
+    "MX": 299
+  },
+  "net_krw": {
+    "SG": 4380,
+    "PH": 4296,
+    "MY": 4309,
+    "VN": 4291,
+    "BR": 4558,
+    "MX": 4879
+  },
+  "net_krw_std": {
+    "SG": 4380,
+    "PH": 4296,
+    "MY": 4309,
+    "VN": 4291,
+    "BR": 4558,
+    "MX": 4879
+  },
+  "margin_pct": {
+    "SG": 23.2,
+    "PH": 21.8,
+    "MY": 22.6,
+    "VN": 21.1,
+    "BR": 24.1,
+    "MX": 21.4
+  },
+  "margin_pct_std": {
+    "SG": 23.2,
+    "PH": 21.8,
+    "MY": 22.6,
+    "VN": 21.1,
+    "BR": 24.1,
+    "MX": 21.4
+  },
+  "tier": "main",
+  "code": "C1",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 16.9,
+    "PH": 899,
+    "MY": 52.9,
+    "VN": 371000,
+    "BR": 68.9,
+    "MX": 279
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 3541,
+    "PH": 3515,
+    "MY": 3515,
+    "VN": 3511,
+    "BR": 3699,
+    "MX": 3620
+  },
+  "cogs_krw": 9491,
+  "billed_g": 30,
+  "category": "Women Bags > Wallets > Coin Holders & Purses",
+  "category_id": "100339",
+  "parent_sku": "EBT-B97-06-KR-DANCHEONG-COIN-PURSE-RED",
+  "specs": {
+    "product": "Dancheong Coin Purse Red — 1 pc",
+    "size": "About 8 × 16 cm",
+    "weight": "About 10 g",
+    "colour": "Red with dancheong flower panel",
+    "closure": "Zipper with heart-shaped pull",
+    "hardware": "Small metal ring",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "dancheong coin purse",
+    "korean coin purse",
+    "korean traditional wallet",
+    "mini coin pouch",
+    "hanbok purse",
+    "korean souvenir",
+    "korea coin bag",
+    "zipper coin purse",
+    "korean gift",
+    "made in korea purse"
+  ],
+  "sourcing_note": "전통단청 동전지갑(적색) · 9,491원 · 약 10g · 가로 약 8cm × 세로 약 16cm · 원산지 대한민국 · 2026-12-31",
+  "notes": "붉은 삼각형 지갑 + 단청 꽃무늬 원단 패널 + 하트 모양 지퍼 손잡이 + 반대편 금속 고리. 포장 무게 30g·치수는 추정.",
+  "sourcing_batch": "shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "local_price_evidence": "동종 '색동 단청 미니 카드지갑' 65건 ★4.98 · '단청 카드 동전 지갑' 20건 ★4.9. Amazon SG 복주머니/행운주머니 S$20.4~30.3 대비 SG 본품 S$17.9 범위 내.",
+  "bestseller_rank": "전통단청 동전지갑(적색) · 9,491원 · 10g · 8×16cm · 원산지 대한민국 · 2026-12-31",
+  "source_platform": "Korean maker listing",
+  "claim_badge": "DANCHEONG · 8 × 16 CM",
+  "index": 6,
+  "folder": "06_dancheong_coin_purse_red",
+  "slug": "dancheong_coin_purse_red",
+  "mode": "bag",
+  "description": "DANCHEONG COIN PURSE RED — KOREAN TRADITIONAL PATTERN TRIANGLE ZIPPER COIN WALLET, HEART ZIP PULL, 8 × 16 CM, MADE IN KOREA.\nCOIN PURSE · BAG CHARM · KEYS & COINS · CARD POUCH — ONE DANCHEONG COIN PURSE, MANY WAYS TO USE IT.\nA small Korean purse with a story in its pattern. The red triangle body is split down the middle by a dancheong flower panel in blue, red, yellow and white. A heart-shaped pull opens the zip, and a metal ring at the other end lets it hang on a bag. At about 8 × 16 cm and 10 g it slips into a pocket or clips to a strap.\n\nWHY YOU'LL LOVE IT\n· Dancheong flower panel — A colourful traditional Korean flower pattern runs down the centre.\n· Red triangle body — A compact three-corner shape in deep red.\n· Heart-shaped zip pull — A metal heart charm opens the zipper.\n· Clip ring — A small metal ring at the other end hangs it from a bag.\n· 8 × 16 cm · 10 g — Small and light — fits coins, cards or folded notes.\n\nMANY WAYS TO USE IT\n· Coin purse\n· Bag charm\n· Keys & coins\n· Card pouch\n· Gift\n· Travel pouch\n\nDancheong Coin Purse Red · 8 × 16 cm · 10 g · heart zip pull · made in Korea.\n\nWHAT YOU GET\n1 × Dancheong Coin Purse Red.\n\nHOW TO USE\n1. Pull the heart — Hold the heart charm and slide the zip open.\n2. Drop in coins — Put coins, a key or folded notes inside.\n3. Close and hang — Zip it shut and clip the ring to a bag strap.\n\nWHEN IT'S BEST\n· Coins and keys · bag charm · small Korean gift.\n· Inside a pocket, clipped to a bag strap, or on keys.\n\nSIZE & SPECS\n1 × Dancheong Coin Purse Red — 8 × 16 cm, 10 g · made in Korea\n\nCARE & CAUTIONS\nOpen the zip and put coins or small items inside. Keep dry; wipe with a soft cloth.\n\nKeywords: dancheong coin purse, korean coin purse, korean traditional wallet, mini coin pouch, hanbok purse, korean souvenir, korea coin bag, zipper coin purse, korean gift, made in korea purse",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + pockets & details, real product",
+    "05": "Real product & details — 3 photos, stats, where it goes",
+    "06": "How to use & carry — 3 steps, care tips, where it goes (3 photos)",
+    "07": "Size & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to carry it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8258n-mxdrqyv1rxnjfa",
+    "sg-11134201-825ba-mxdrqyw0189ib7",
+    "sg-11134201-825a1-mxdrqyvkxmh0ca",
+    "sg-11134201-8258t-mxdrqywp4h0e6c",
+    "sg-11134201-825ax-mxdrqywnk8pp02",
+    "sg-11134201-8257z-mxdrqzwlaq6r23",
+    "sg-11134201-825ad-mxdrqzxxvhmo3f",
+    "sg-11134201-8258k-mxdrqzye81lk76",
+    "sg-11134201-8259q-mxdrqzyvcowj97"
+  ]
+}

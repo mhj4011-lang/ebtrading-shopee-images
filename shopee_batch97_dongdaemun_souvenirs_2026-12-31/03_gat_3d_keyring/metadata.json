@@ -1,0 +1,222 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "Seoul Select",
+  "title": "Traditional Gat Hat 3D Keyring 1pc | Handmade Korean Gat Hat Beaded Keychain | Made in Korea",
+  "desc_parts": {
+    "hook": "TRADITIONAL GAT HAT 3D KEYRING — HANDMADE MINIATURE GAT HAT WITH BEADED CHAIN, GOLD-TONE CLASP, MADE IN KOREA.",
+    "range": "BAG CHARM · POUCH CHARM · KEY RING · SOUVENIR GIFT — ONE GAT 3D KEYRING, MANY WAYS TO USE IT.",
+    "lead": "The gat is the black wide-brimmed hat of the Joseon period, and this keyring shrinks it into a palm-size charm. A chain of small beads hangs from both sides of the brim, and a gold-tone clasp sits on top of the crown. Every piece is handmade, so the shape is slightly different one by one, and each arrives on a printed card.",
+    "benefits": [
+      [
+        "3D gat hat",
+        "A miniature three-dimensional Korean gat hat with a wide brim and a tall crown."
+      ],
+      [
+        "Beaded chain",
+        "A strand of small beads hangs from the brim like a chin strap."
+      ],
+      [
+        "Gold-tone clasp",
+        "A gold-tone clip at the top attaches to bags, pouches or keys."
+      ],
+      [
+        "Handmade",
+        "Each gat is cast and finished by hand, one at a time."
+      ],
+      [
+        "Printed card",
+        "Arrives mounted on an illustrated card, ready to give."
+      ]
+    ],
+    "multi_use": [
+      "Bag charm",
+      "Pouch charm",
+      "Key ring",
+      "Souvenir gift",
+      "Backpack",
+      "Card gift"
+    ],
+    "also_uses": "Traditional Gat Hat 3D Keyring · handmade · beaded chain · gold-tone clasp · made in Korea.",
+    "getting": "1 × Traditional Gat Hat 3D Keyring on a printed card.",
+    "how_to_use": [
+      [
+        "Open the clasp",
+        "Press the gold-tone clip at the top of the gat."
+      ],
+      [
+        "Clip it on",
+        "Fasten it to a bag strap, zipper pull or key ring."
+      ],
+      [
+        "Let it hang",
+        "Hang the hat upright so the beaded chain falls from the brim."
+      ]
+    ],
+    "when": [
+      "Everyday bag · Korean souvenir · small gift for visitors.",
+      "Bag straps, pouches, backpacks, zipper pulls and keys."
+    ],
+    "specs": "1 × Traditional Gat Hat 3D Keyring — handmade · card packaging · made in Korea",
+    "care": "Unpack and clip it to a bag or keys with the gold-tone clasp. Keep dry; wipe the beads and clasp with a soft cloth.",
+    "keywords": [
+      "gat keyring",
+      "korean traditional keyring",
+      "gat hat keychain",
+      "handmade korean keyring",
+      "beaded keychain korea",
+      "korean souvenir",
+      "korea gift keyring",
+      "hanbok keyring",
+      "korean lucky charm",
+      "made in korea keychain"
+    ]
+  },
+  "weight_kg": 0.05,
+  "dims_cm": {
+    "w": 9,
+    "l": 9,
+    "h": 5
+  },
+  "package_size_cm": {
+    "length": 9,
+    "width": 9,
+    "height": 5,
+    "note": "ESTIMATE for one gat keyring on a card in a small box — measure before shipping."
+  },
+  "krw_price": 24114,
+  "krw_price_formula": "기준 마켓 SG 정상가 × 고시환율 환산 = 24114원 (게이트 ① 비율 0.85~2.00 통과)",
+  "prices": {
+    "SG": 22.9,
+    "PH": 1159,
+    "MY": 69.9,
+    "VN": 475000,
+    "BR": 89.9,
+    "MX": 349
+  },
+  "net_krw": {
+    "SG": 5464,
+    "PH": 4470,
+    "MY": 4759,
+    "VN": 4458,
+    "BR": 4578,
+    "MX": 4919
+  },
+  "net_krw_std": {
+    "SG": 5464,
+    "PH": 4470,
+    "MY": 4759,
+    "VN": 4458,
+    "BR": 4578,
+    "MX": 4919
+  },
+  "margin_pct": {
+    "SG": 22.7,
+    "PH": 18.5,
+    "MY": 20.0,
+    "VN": 18.0,
+    "BR": 19.6,
+    "MX": 18.5
+  },
+  "margin_pct_std": {
+    "SG": 22.7,
+    "PH": 18.5,
+    "MY": 20.0,
+    "VN": 18.0,
+    "BR": 19.6,
+    "MX": 18.5
+  },
+  "tier": "main",
+  "code": "B3",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 20.9,
+    "PH": 1099,
+    "MY": 65.9,
+    "VN": 451000,
+    "BR": 84.9,
+    "MX": 329
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 3787,
+    "PH": 3532,
+    "MY": 3700,
+    "VN": 3522,
+    "BR": 3505,
+    "MX": 3660
+  },
+  "cogs_krw": 12600,
+  "billed_g": 50,
+  "category": "Hobbies & Collections > Souvenirs > Keychains",
+  "category_id": "101396",
+  "parent_sku": "EBT-B97-03-KR-GAT-3D-KEYRING",
+  "specs": {
+    "product": "Traditional Gat Hat 3D Keyring — 1 pc",
+    "design": "Miniature Korean gat hat, 3D",
+    "trim": "Beaded chain + gold-tone clasp",
+    "finish": "Handmade",
+    "packaging": "Printed card",
+    "weight": "Estimated 40 g product — measure before shipping",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "gat keyring",
+    "korean traditional keyring",
+    "gat hat keychain",
+    "handmade korean keyring",
+    "beaded keychain korea",
+    "korean souvenir",
+    "korea gift keyring",
+    "hanbok keyring",
+    "korean lucky charm",
+    "made in korea keychain"
+  ],
+  "sourcing_note": "전통 입체 갓키링 핸드메이드 · 도매 12,600원 (+택배 3,000원 별도) · 국산 · 당일출고(0.3일) · 재고 1,997 · 2026-12-31",
+  "notes": "도매꾹 배송비 3,000원은 이번 원가(12,600원)에 미포함 — 리서치 calc97 기준과 동일. 실제 발주 때 배송비가 붙으면 순익이 3,000원 줄어드니 묶음발주·실원가 확인 필요. 무게 40g 추정(제조사 미표기).",
+  "sourcing_batch": "shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "local_price_evidence": "Lazada SG 갓/자개 키링 S$15.14~30.30 · 해외몰 갓 키링 $18.60/$32.99 · eBay $34.99 · 번장 글로벌 한복 노리개 키링 $29.01 대비 SG 본품 S$22.9는 앵커 범위 내.",
+  "bestseller_rank": "전통 입체 갓키링 핸드메이드 · 도매 12,600원 · 국산 · 당일출고 · 재고 1,997 · 2026-12-31",
+  "source_platform": "Korean maker listing",
+  "claim_badge": "HANDMADE 3D GAT",
+  "index": 3,
+  "folder": "03_gat_3d_keyring",
+  "slug": "gat_3d_keyring",
+  "mode": "bag",
+  "description": "TRADITIONAL GAT HAT 3D KEYRING — HANDMADE MINIATURE GAT HAT WITH BEADED CHAIN, GOLD-TONE CLASP, MADE IN KOREA.\nBAG CHARM · POUCH CHARM · KEY RING · SOUVENIR GIFT — ONE GAT 3D KEYRING, MANY WAYS TO USE IT.\nThe gat is the black wide-brimmed hat of the Joseon period, and this keyring shrinks it into a palm-size charm. A chain of small beads hangs from both sides of the brim, and a gold-tone clasp sits on top of the crown. Every piece is handmade, so the shape is slightly different one by one, and each arrives on a printed card.\n\nWHY YOU'LL LOVE IT\n· 3D gat hat — A miniature three-dimensional Korean gat hat with a wide brim and a tall crown.\n· Beaded chain — A strand of small beads hangs from the brim like a chin strap.\n· Gold-tone clasp — A gold-tone clip at the top attaches to bags, pouches or keys.\n· Handmade — Each gat is cast and finished by hand, one at a time.\n· Printed card — Arrives mounted on an illustrated card, ready to give.\n\nMANY WAYS TO USE IT\n· Bag charm\n· Pouch charm\n· Key ring\n· Souvenir gift\n· Backpack\n· Card gift\n\nTraditional Gat Hat 3D Keyring · handmade · beaded chain · gold-tone clasp · made in Korea.\n\nWHAT YOU GET\n1 × Traditional Gat Hat 3D Keyring on a printed card.\n\nHOW TO USE\n1. Open the clasp — Press the gold-tone clip at the top of the gat.\n2. Clip it on — Fasten it to a bag strap, zipper pull or key ring.\n3. Let it hang — Hang the hat upright so the beaded chain falls from the brim.\n\nWHEN IT'S BEST\n· Everyday bag · Korean souvenir · small gift for visitors.\n· Bag straps, pouches, backpacks, zipper pulls and keys.\n\nSIZE & SPECS\n1 × Traditional Gat Hat 3D Keyring — handmade · card packaging · made in Korea\n\nCARE & CAUTIONS\nUnpack and clip it to a bag or keys with the gold-tone clasp. Keep dry; wipe the beads and clasp with a soft cloth.\n\nKeywords: gat keyring, korean traditional keyring, gat hat keychain, handmade korean keyring, beaded keychain korea, korean souvenir, korea gift keyring, hanbok keyring, korean lucky charm, made in korea keychain",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + pockets & details, real product",
+    "05": "Real product & details — 3 photos, stats, where it goes",
+    "06": "How to use & carry — 3 steps, care tips, where it goes (3 photos)",
+    "07": "Size & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to carry it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-82596-mxdrqrwhapduf0",
+    "sg-11134201-825a5-mxdrqrweajo7d4",
+    "sg-11134201-825b3-mxdrqrun1l3nd4",
+    "sg-11134201-8258m-mxdrqrv0mgao9b",
+    "sg-11134201-8258u-mxdrqs1mwqgy97",
+    "sg-11134201-825a8-mxdrqsxrrkm51b",
+    "sg-11134201-8259y-mxdrqsy1iqlc66",
+    "sg-11134201-82591-mxdrqsx19ukk4b",
+    "sg-11134201-82591-mxdrqsyr2ske60"
+  ]
+}

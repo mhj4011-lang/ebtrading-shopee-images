@@ -1,0 +1,229 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "Seoul Select",
+  "title": "Hangul Jagae Keyring 1pc | Korean Mother-of-Pearl Alphabet Keychain | Made in Korea",
+  "desc_parts": {
+    "hook": "HANGUL JAGAE KEYRING — KOREAN CONSONANTS INLAID IN MOTHER-OF-PEARL, 2.8 × 7.3 CM, 30 G, SILVER RING, MADE IN KOREA.",
+    "range": "KEY RING · BAG CHARM · GIFT FOR LEARNERS · POUCH CHARM — ONE JAGAE HANGUL KEYRING, MANY WAYS TO USE IT.",
+    "lead": "A keychain that carries the Korean alphabet. The fourteen consonants are inlaid in iridescent mother-of-pearl on one face of a small rectangle, framed in silver metal and hung from a round key ring. The back is plain metal, so the jagae letters stand out from one side only. It comes with a Korean-English guide to jagae craft.",
+    "benefits": [
+      [
+        "Hangul in jagae",
+        "The fourteen Korean consonants are inlaid in colourful mother-of-pearl."
+      ],
+      [
+        "2.8 × 7.3 cm",
+        "A palm-sized rectangle that fits a keychain or a bag zipper."
+      ],
+      [
+        "30 g",
+        "Solid enough to feel at hand, light enough to carry every day."
+      ],
+      [
+        "One-side inlay",
+        "Jagae is set on one face; the back is plain silver metal."
+      ],
+      [
+        "Craft leaflet included",
+        "A Korean-English leaflet explains jagae, the Korean mother-of-pearl craft."
+      ]
+    ],
+    "multi_use": [
+      "Key ring",
+      "Bag charm",
+      "Gift for learners",
+      "Pouch charm",
+      "Bookmark clip",
+      "Souvenir gift"
+    ],
+    "also_uses": "Hangul Jagae Keyring · 2.8 × 7.3 cm · 30 g · mother-of-pearl inlay · made in Korea.",
+    "getting": "1 × Hangul Jagae Keyring · jagae craft leaflet included.",
+    "how_to_use": [
+      [
+        "Find the ring",
+        "Turn the keychain over to find the round ring and lobster claw."
+      ],
+      [
+        "Attach it",
+        "Slip keys on the round ring, or clip it to a bag or pouch zipper."
+      ],
+      [
+        "Keep it dry",
+        "Wipe with a soft cloth; avoid soaking it in water."
+      ]
+    ],
+    "when": [
+      "Everyday keys · a gift for Korean learners · a Korean souvenir.",
+      "Keys, a bag zipper pull, a pouch or a backpack."
+    ],
+    "specs": "1 × Hangul Jagae Keyring — 2.8 × 7.3 cm, 30 g · jagae leaflet included · made in Korea",
+    "care": "Unpack and attach with the ring or clasp. Keep dry; wipe with a soft cloth. Avoid dropping it on hard floors.",
+    "keywords": [
+      "hangul keyring",
+      "jagae keyring",
+      "korean mother of pearl keychain",
+      "korean consonant keychain",
+      "korean alphabet keyring",
+      "korean souvenir",
+      "jagae keychain",
+      "korea keyring",
+      "korean gift",
+      "made in korea keyring"
+    ]
+  },
+  "weight_kg": 0.05,
+  "dims_cm": {
+    "w": 4,
+    "l": 9,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 9,
+    "width": 4,
+    "height": 2,
+    "note": "ESTIMATE for one keyring in a small mailer — measure before shipping."
+  },
+  "krw_price": 14637,
+  "krw_price_formula": "기준 마켓 SG 정상가 × 고시환율 환산 = 14637원 (게이트 ① 비율 0.85~2.00 통과)",
+  "prices": {
+    "SG": 13.9,
+    "PH": 739,
+    "MY": 44.9,
+    "VN": 307000,
+    "BR": 58.9,
+    "MX": 239
+  },
+  "net_krw": {
+    "SG": 186,
+    "PH": 171,
+    "MY": 13,
+    "VN": 19,
+    "BR": 215,
+    "MX": 665
+  },
+  "net_krw_std": {
+    "SG": 3526,
+    "PH": 3514,
+    "MY": 3750,
+    "VN": 3516,
+    "BR": 3535,
+    "MX": 3602
+  },
+  "margin_pct": {
+    "SG": 2.2,
+    "PH": 1.9,
+    "MY": 0.2,
+    "VN": 0.2,
+    "BR": 2.3,
+    "MX": 5.5
+  },
+  "margin_pct_std": {
+    "SG": 24.1,
+    "PH": 22.9,
+    "MY": 24.5,
+    "VN": 22.0,
+    "BR": 23.1,
+    "MX": 19.8
+  },
+  "tier": "bait",
+  "code": "B2",
+  "bait_discount": {
+    "SG": 7.9,
+    "PH": 429,
+    "MY": 23.9,
+    "VN": 163000,
+    "BR": 35.9,
+    "MX": 159
+  },
+  "bait_discount_pct": {
+    "SG": 43.2,
+    "PH": 41.9,
+    "MY": 46.8,
+    "VN": 46.9,
+    "BR": 39.0,
+    "MX": 33.5
+  },
+  "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 6990,
+  "billed_g": 50,
+  "category": "Hobbies & Collections > Souvenirs > Keychains",
+  "category_id": "101396",
+  "parent_sku": "EBT-B97-02-KR-HANGUL-JAGAE-KEYRING",
+  "specs": {
+    "product": "Hangul Jagae Keyring — 1 pc",
+    "body_size": "2.8 × 7.3 cm",
+    "weight": "30 g",
+    "letters": "14 Korean consonants",
+    "inlay": "Mother-of-pearl (jagae), one face",
+    "hardware": "Silver-tone round ring + clasp",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "hangul keyring",
+    "jagae keyring",
+    "korean mother of pearl keychain",
+    "korean consonant keychain",
+    "korean alphabet keyring",
+    "korean souvenir",
+    "jagae keychain",
+    "korea keyring",
+    "korean gift",
+    "made in korea keyring"
+  ],
+  "sourcing_note": "한글 자음 사각 자개 키링(열쇠고리) · 6,990원 · 30g · 2.8×7.3cm · 원산지 대한민국 · 한쪽 면 자개 장식 · 한영 설명서 동봉 · 2026-12-31",
+  "notes": "시조문·송학·용·매화나비 등 동일가 변형 있음(이번 게시는 한글 자음 버전). 자개는 한쪽 면만 장식. 포장 무게 50g·치수는 추정.",
+  "sourcing_batch": "shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "local_price_evidence": "동일 가격대(6,990원) 자개 키링 4종(시조문·송학·용·매화나비) 확인. Lazada SG 한국발송 전통키링 S$11.91~30.30 범위 내. 한국 동종 '단청 품은 한글 키링' 68건 ★4.94 · '국중박 단청 키캡키링' 256건 ★4.91.",
+  "bestseller_rank": "한글 자음 사각 자개 키링 · 6,990원 · 30g · 2.8×7.3cm · 원산지 대한민국 · 한영 설명서 동봉 · 2026-12-31",
+  "source_platform": "Korean maker listing",
+  "claim_badge": "MOTHER-OF-PEARL",
+  "index": 2,
+  "folder": "02_hangul_jagae_keyring",
+  "slug": "hangul_jagae_keyring",
+  "mode": "bag",
+  "description": "HANGUL JAGAE KEYRING — KOREAN CONSONANTS INLAID IN MOTHER-OF-PEARL, 2.8 × 7.3 CM, 30 G, SILVER RING, MADE IN KOREA.\nKEY RING · BAG CHARM · GIFT FOR LEARNERS · POUCH CHARM — ONE JAGAE HANGUL KEYRING, MANY WAYS TO USE IT.\nA keychain that carries the Korean alphabet. The fourteen consonants are inlaid in iridescent mother-of-pearl on one face of a small rectangle, framed in silver metal and hung from a round key ring. The back is plain metal, so the jagae letters stand out from one side only. It comes with a Korean-English guide to jagae craft.\n\nWHY YOU'LL LOVE IT\n· Hangul in jagae — The fourteen Korean consonants are inlaid in colourful mother-of-pearl.\n· 2.8 × 7.3 cm — A palm-sized rectangle that fits a keychain or a bag zipper.\n· 30 g — Solid enough to feel at hand, light enough to carry every day.\n· One-side inlay — Jagae is set on one face; the back is plain silver metal.\n· Craft leaflet included — A Korean-English leaflet explains jagae, the Korean mother-of-pearl craft.\n\nMANY WAYS TO USE IT\n· Key ring\n· Bag charm\n· Gift for learners\n· Pouch charm\n· Bookmark clip\n· Souvenir gift\n\nHangul Jagae Keyring · 2.8 × 7.3 cm · 30 g · mother-of-pearl inlay · made in Korea.\n\nWHAT YOU GET\n1 × Hangul Jagae Keyring · jagae craft leaflet included.\n\nHOW TO USE\n1. Find the ring — Turn the keychain over to find the round ring and lobster claw.\n2. Attach it — Slip keys on the round ring, or clip it to a bag or pouch zipper.\n3. Keep it dry — Wipe with a soft cloth; avoid soaking it in water.\n\nWHEN IT'S BEST\n· Everyday keys · a gift for Korean learners · a Korean souvenir.\n· Keys, a bag zipper pull, a pouch or a backpack.\n\nSIZE & SPECS\n1 × Hangul Jagae Keyring — 2.8 × 7.3 cm, 30 g · jagae leaflet included · made in Korea\n\nCARE & CAUTIONS\nUnpack and attach with the ring or clasp. Keep dry; wipe with a soft cloth. Avoid dropping it on hard floors.\n\nKeywords: hangul keyring, jagae keyring, korean mother of pearl keychain, korean consonant keychain, korean alphabet keyring, korean souvenir, jagae keychain, korea keyring, korean gift, made in korea keyring",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + pockets & details, real product",
+    "05": "Real product & details — 3 photos, stats, where it goes",
+    "06": "How to use & carry — 3 steps, care tips, where it goes (3 photos)",
+    "07": "Size & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to carry it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259a-mxdrqpq9c3z20e",
+    "sg-11134201-825ai-mxdrqpl6f1nic7",
+    "sg-11134201-825am-mxdrqplw8xlf2f",
+    "sg-11134201-82590-mxdrqpgzt1j755",
+    "sg-11134201-8258n-mxdrqpkwmiota1",
+    "sg-11134201-825at-mxdrqqk04cgn5b",
+    "sg-11134201-8259g-mxdrqqmc4jku12",
+    "sg-11134201-8259g-mxdrqqnh21b357",
+    "sg-11134201-8259g-mxdrqqtphnur06"
+  ]
+}

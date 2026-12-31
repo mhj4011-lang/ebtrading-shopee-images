@@ -1,0 +1,202 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "12 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "MY",
+    "VN"
+  ],
+  "brand": "Bibigo",
+  "title": "Bibigo Spicy Gimbugak 50g | Korean Crispy Seaweed Rice Snack Hot Spicy | Made in Korea",
+  "desc_parts": {
+    "hook": "BIBIGO SPICY GIMBUGAK — KOREAN CRISPY SEAWEED RICE CHIP SNACK, HOT SPICY, 50 G, 62 KOREAN REVIEWS, MADE IN KOREA.",
+    "range": "SNACK · RICE TOPPING · NOODLE TOPPING · BEER SNACK — ONE SPICY GIMBUGAK, MANY WAYS TO USE IT.",
+    "lead": "For anyone who likes a little heat with their crunch. Bibigo Spicy Gimbugak uses the same seaweed-and-glutinous-rice gimbugak as the original, seasoned hot spicy with red pepper. Each 50 g pouch is ready to eat straight from the pack, or crumbled over rice and noodles. 62 Korean reviews at ★4.71.",
+    "benefits": [
+      [
+        "Hot spicy seasoning",
+        "A red pepper kick on the classic seaweed and rice gimbugak."
+      ],
+      [
+        "Glutinous rice + seaweed",
+        "Seaweed sheets coated in glutinous rice batter and fried crisp."
+      ],
+      [
+        "50 g pouch",
+        "A light snack to share or carry — resealable pouch."
+      ],
+      [
+        "62 Korean reviews",
+        "★4.71 from 62 buyers on the Korean brand listing."
+      ],
+      [
+        "Eat it or crumble it",
+        "Straight from the pouch, or as a crispy topping over rice."
+      ]
+    ],
+    "multi_use": [
+      "Snack",
+      "Rice topping",
+      "Noodle topping",
+      "Beer snack",
+      "Lunch box",
+      "Spicy lover"
+    ],
+    "also_uses": "Bibigo Spicy Gimbugak · 50 g · hot spicy · crispy seaweed rice snack · made in Korea.",
+    "getting": "1 × Bibigo Spicy Gimbugak 50 g pouch.",
+    "how_to_use": [
+      [
+        "Open the pouch",
+        "Tear or unzip the top of the 50 g pack."
+      ],
+      [
+        "Eat it straight",
+        "Take a piece and enjoy the spicy crunch."
+      ],
+      [
+        "Or crumble it",
+        "Break it over rice, noodles or soup to spread the heat."
+      ]
+    ],
+    "when": [
+      "Snack time · rice or noodle topping · beer snack · lunch box.",
+      "At home, at the office, in a lunch box or with drinks."
+    ],
+    "specs": "1 × Bibigo Spicy Gimbugak — 50 g pouch · made in Korea",
+    "care": "Open the pouch and eat straight away, or crumble over rice. Keep sealed in a cool, dry place away from sunlight. Zip after opening.",
+    "keywords": [
+      "spicy gimbugak",
+      "korean seaweed snack",
+      "bibigo snack",
+      "crispy seaweed spicy",
+      "korean rice snack",
+      "seaweed chip",
+      "korean snack",
+      "korean spicy snack",
+      "korean food",
+      "made in korea snack"
+    ]
+  },
+  "weight_kg": 0.09,
+  "dims_cm": {
+    "w": 16,
+    "l": 12,
+    "h": 3
+  },
+  "package_size_cm": {
+    "length": 12,
+    "width": 16,
+    "height": 3,
+    "note": "ESTIMATE for one 50 g pouch in a small mailer — measure before shipping."
+  },
+  "krw_price": 12531,
+  "krw_price_formula": "기준 마켓 SG 정상가 × 고시환율 환산 = 12531원 (게이트 ① 비율 0.85~2.00 통과)",
+  "prices": {
+    "SG": 11.9,
+    "MY": 37.9,
+    "VN": 261000
+  },
+  "net_krw": {
+    "SG": 823,
+    "MY": 381,
+    "VN": 153
+  },
+  "net_krw_std": {
+    "SG": 3538,
+    "MY": 3629,
+    "VN": 3520
+  },
+  "margin_pct": {
+    "SG": 11.3,
+    "MY": 5.6,
+    "VN": 2.2
+  },
+  "margin_pct_std": {
+    "SG": 28.2,
+    "MY": 28.1,
+    "VN": 25.9
+  },
+  "tier": "bait",
+  "code": "A2",
+  "bait_discount": {
+    "SG": 6.9,
+    "MY": 19.9,
+    "VN": 131000
+  },
+  "bait_discount_pct": {
+    "SG": 42.0,
+    "MY": 47.5,
+    "VN": 49.8
+  },
+  "bait_scheme": {
+    "SG": "1번",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 4963,
+  "billed_g": 90,
+  "category": "Food & Beverages > Snacks > Seaweed",
+  "category_id": "100791",
+  "parent_sku": "EBT-B97-11-KR-BIBIGO-SPICY-GIMBUGAK-50G",
+  "specs": {
+    "product": "Bibigo Spicy Gimbugak — 50 g",
+    "weight": "50 g",
+    "type": "Crispy seaweed rice snack (gimbugak)",
+    "flavour": "Hot spicy",
+    "packaging": "Resealable pouch",
+    "storage": "Cool, dry place away from sunlight",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "spicy gimbugak",
+    "korean seaweed snack",
+    "bibigo snack",
+    "crispy seaweed spicy",
+    "korean rice snack",
+    "seaweed chip",
+    "korean snack",
+    "korean spicy snack",
+    "korean food",
+    "made in korea snack"
+  ],
+  "sourcing_note": "CJ제일제당 비비고 매운 김부각 50g · 4,963원 · 50g · ★4.71(리뷰 62) / ★4.81(리뷰 16) · 2026-12-31",
+  "notes": "CJ 비비고 매운 김부각(빨간 포장). PH 에는 CJ 공식몰(Shopee Mall) 존재로 제외(SG·MY·VN만). 포장 무게 90g(50g+포장 40g 추정)·치수는 추정. 유통기한 12개월 가정 — 실물 확인 필요.",
+  "sourcing_batch": "shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "local_price_evidence": "SG Lazada Bibigo 새우맛 50g S$21.78(한국발송) 0.55배. 저가 김부각(S$4.4~4.5) 대비 2.6배 — 미끼 BEP S$6.9가 저가 앵커 1.5배 이내. 매운맛 62건 ★4.71(16건 ★4.81).",
+  "bestseller_rank": "CJ제일제당 비비고 매운 김부각 50g · 4,963원 · ★4.71(리뷰 62) / ★4.81(16) · 2026-12-31",
+  "source_platform": "Korean brand listing",
+  "claim_badge": "HOT SPICY · 50 G",
+  "index": 11,
+  "folder": "11_bibigo_spicy_gimbugak_50g",
+  "slug": "bibigo_spicy_gimbugak_50g",
+  "mode": "kitchen",
+  "description": "BIBIGO SPICY GIMBUGAK — KOREAN CRISPY SEAWEED RICE CHIP SNACK, HOT SPICY, 50 G, 62 KOREAN REVIEWS, MADE IN KOREA.\nSNACK · RICE TOPPING · NOODLE TOPPING · BEER SNACK — ONE SPICY GIMBUGAK, MANY WAYS TO USE IT.\nFor anyone who likes a little heat with their crunch. Bibigo Spicy Gimbugak uses the same seaweed-and-glutinous-rice gimbugak as the original, seasoned hot spicy with red pepper. Each 50 g pouch is ready to eat straight from the pack, or crumbled over rice and noodles. 62 Korean reviews at ★4.71.\n\nWHY YOU'LL LOVE IT\n· Hot spicy seasoning — A red pepper kick on the classic seaweed and rice gimbugak.\n· Glutinous rice + seaweed — Seaweed sheets coated in glutinous rice batter and fried crisp.\n· 50 g pouch — A light snack to share or carry — resealable pouch.\n· 62 Korean reviews — ★4.71 from 62 buyers on the Korean brand listing.\n· Eat it or crumble it — Straight from the pouch, or as a crispy topping over rice.\n\nMANY WAYS TO USE IT\n· Snack\n· Rice topping\n· Noodle topping\n· Beer snack\n· Lunch box\n· Spicy lover\n\nBibigo Spicy Gimbugak · 50 g · hot spicy · crispy seaweed rice snack · made in Korea.\n\nWHAT YOU GET\n1 × Bibigo Spicy Gimbugak 50 g pouch.\n\nHOW TO USE\n1. Open the pouch — Tear or unzip the top of the 50 g pack.\n2. Eat it straight — Take a piece and enjoy the spicy crunch.\n3. Or crumble it — Break it over rice, noodles or soup to spread the heat.\n\nWHEN IT'S BEST\n· Snack time · rice or noodle topping · beer snack · lunch box.\n· At home, at the office, in a lunch box or with drinks.\n\nSIZE & SPECS\n1 × Bibigo Spicy Gimbugak — 50 g pouch · made in Korea\n\nCARE & CAUTIONS\nOpen the pouch and eat straight away, or crumble over rice. Keep sealed in a cool, dry place away from sunlight. Zip after opening.\n\nKeywords: spicy gimbugak, korean seaweed snack, bibigo snack, crispy seaweed spicy, korean rice snack, seaweed chip, korean snack, korean spicy snack, korean food, made in korea snack",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use — 3 steps, care tips, when you'll use it (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825b7-mxdrraq282df28",
+    "sg-11134201-8259k-mxdrrariuwwl25",
+    "sg-11134201-825bb-mxdrraljim8226",
+    "sg-11134201-8259r-mxdrralrwmbl11",
+    "sg-11134201-8258c-mxdrral9iz9v90",
+    "sg-11134201-82588-mxdrrbnbmck56c",
+    "sg-11134201-825b3-mxdrrbnsy29wff",
+    "sg-11134201-825ah-mxdrrbt55e6r1c",
+    "sg-11134201-8259j-mxdrrbtpzhg633"
+  ]
+}

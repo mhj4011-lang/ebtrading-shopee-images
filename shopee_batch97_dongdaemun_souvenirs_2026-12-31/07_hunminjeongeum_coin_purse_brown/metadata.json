@@ -1,0 +1,222 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "Seoul Select",
+  "title": "Hunminjeongeum Coin Purse Brown 1pc | Korean Traditional Text Zipper Coin Wallet | Made in Korea",
+  "desc_parts": {
+    "hook": "HUNMINJEONGEUM COIN PURSE BROWN — KOREAN TRADITIONAL TEXT TRIANGLE ZIPPER COIN WALLET, HEART RING, 8 × 16 CM, MADE IN KOREA.",
+    "range": "COIN PURSE · BAG CHARM · KEYS & COINS · CARD POUCH — ONE HUNMINJEONGEUM COIN PURSE, MANY WAYS TO USE IT.",
+    "lead": "Hunminjeongeum is the name of the Korean alphabet text, and this purse prints its old characters across a fabric panel. The brown triangle body is split down the middle by the text panel, a red zip opens the pouch, and a heart-shaped metal ring at the tip clips to a bag. At 8 × 16 cm and 10 g it is small enough for coins, keys or folded notes.",
+    "benefits": [
+      [
+        "Hunminjeongeum text panel",
+        "Fabric printed with the old Korean alphabet characters runs down the centre."
+      ],
+      [
+        "Brown triangle body",
+        "A compact three-corner purse in warm brown."
+      ],
+      [
+        "Red zip",
+        "A red zipper runs along the edge."
+      ],
+      [
+        "Heart-shaped metal ring",
+        "A heart charm at the tip clips to a bag."
+      ],
+      [
+        "8 × 16 cm · 10 g",
+        "Small and light — for coins, keys or folded notes."
+      ]
+    ],
+    "multi_use": [
+      "Coin purse",
+      "Bag charm",
+      "Keys & coins",
+      "Card pouch",
+      "Gift",
+      "Travel pouch"
+    ],
+    "also_uses": "Hunminjeongeum Coin Purse Brown · 8 × 16 cm · 10 g · heart ring · made in Korea.",
+    "getting": "1 × Hunminjeongeum Coin Purse Brown.",
+    "how_to_use": [
+      [
+        "Pull the ring",
+        "Hold the heart ring and slide the zip open."
+      ],
+      [
+        "Drop in coins",
+        "Put coins, a key or folded notes inside."
+      ],
+      [
+        "Close and clip",
+        "Zip it shut and clip the heart ring to a bag."
+      ]
+    ],
+    "when": [
+      "Coins and keys · bag charm · small Korean gift.",
+      "Inside a pocket, clipped to a bag strap, or on keys."
+    ],
+    "specs": "1 × Hunminjeongeum Coin Purse Brown — 8 × 16 cm, 10 g · made in Korea",
+    "care": "Open the zip and put coins or small items inside. Keep dry; wipe with a soft cloth.",
+    "keywords": [
+      "hunminjeongeum coin purse",
+      "korean coin purse",
+      "korean traditional wallet",
+      "mini coin pouch",
+      "hanbok purse",
+      "korean souvenir",
+      "korea coin bag",
+      "zipper coin purse",
+      "korean gift",
+      "made in korea purse"
+    ]
+  },
+  "weight_kg": 0.03,
+  "dims_cm": {
+    "w": 9,
+    "l": 17,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 17,
+    "width": 9,
+    "height": 2,
+    "note": "ESTIMATE for one coin purse in a small mailer — measure before shipping."
+  },
+  "krw_price": 19902,
+  "krw_price_formula": "기준 마켓 SG 정상가 × 고시환율 환산 = 19902원 (게이트 ① 비율 0.85~2.00 통과)",
+  "prices": {
+    "SG": 18.9,
+    "PH": 989,
+    "MY": 57.9,
+    "VN": 405000,
+    "BR": 74.9,
+    "MX": 309
+  },
+  "net_krw": {
+    "SG": 4719,
+    "PH": 4423,
+    "MY": 4339,
+    "VN": 4338,
+    "BR": 4488,
+    "MX": 5010
+  },
+  "net_krw_std": {
+    "SG": 4719,
+    "PH": 4423,
+    "MY": 4339,
+    "VN": 4338,
+    "BR": 4488,
+    "MX": 5010
+  },
+  "margin_pct": {
+    "SG": 23.7,
+    "PH": 21.5,
+    "MY": 22.0,
+    "VN": 20.6,
+    "BR": 23.1,
+    "MX": 21.3
+  },
+  "margin_pct_std": {
+    "SG": 23.7,
+    "PH": 21.5,
+    "MY": 22.0,
+    "VN": 20.6,
+    "BR": 23.1,
+    "MX": 21.3
+  },
+  "tier": "main",
+  "code": "C2",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 17.9,
+    "PH": 939,
+    "MY": 54.9,
+    "VN": 384000,
+    "BR": 70.9,
+    "MX": 289
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 3881,
+    "PH": 3641,
+    "MY": 3545,
+    "VN": 3519,
+    "BR": 3630,
+    "MX": 3750
+  },
+  "cogs_krw": 9990,
+  "billed_g": 30,
+  "category": "Women Bags > Wallets > Coin Holders & Purses",
+  "category_id": "100339",
+  "parent_sku": "EBT-B97-07-KR-HUNMINJEONGEUM-COIN-PURSE-BROWN",
+  "specs": {
+    "product": "Hunminjeongeum Coin Purse Brown — 1 pc",
+    "size": "8 × 16 cm",
+    "weight": "10 g",
+    "colour": "Brown body, red zip",
+    "pattern": "Hunminjeongeum text fabric panel",
+    "hardware": "Heart-shaped metal ring",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "hunminjeongeum coin purse",
+    "korean coin purse",
+    "korean traditional wallet",
+    "mini coin pouch",
+    "hanbok purse",
+    "korean souvenir",
+    "korea coin bag",
+    "zipper coin purse",
+    "korean gift",
+    "made in korea purse"
+  ],
+  "sourcing_note": "훈민정음 동전지갑(갈색) · 9,990원 · 10g · 8×16cm · 원산지 대한민국 · 2026-12-31",
+  "notes": "훈민정음 문양 원단 패널 + 갈색 가죽 + 빨간 지퍼 + 금속 하트 고리. 포장 무게 30g·치수는 추정.",
+  "sourcing_batch": "shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "local_price_evidence": "동종 '훈민정음 동전지갑' 5건 · '훈민정음 벚꽃 동전지갑' 3건(니치). Amazon SG 주머니류 S$20.4~30.3 대비 SG 본품 S$18.9 범위 내.",
+  "bestseller_rank": "훈민정음 동전지갑(갈색) · 9,990원 · 10g · 8×16cm · 원산지 대한민국 · 2026-12-31",
+  "source_platform": "Korean maker listing",
+  "claim_badge": "HUNMINJEONGEUM TEXT",
+  "index": 7,
+  "folder": "07_hunminjeongeum_coin_purse_brown",
+  "slug": "hunminjeongeum_coin_purse_brown",
+  "mode": "bag",
+  "description": "HUNMINJEONGEUM COIN PURSE BROWN — KOREAN TRADITIONAL TEXT TRIANGLE ZIPPER COIN WALLET, HEART RING, 8 × 16 CM, MADE IN KOREA.\nCOIN PURSE · BAG CHARM · KEYS & COINS · CARD POUCH — ONE HUNMINJEONGEUM COIN PURSE, MANY WAYS TO USE IT.\nHunminjeongeum is the name of the Korean alphabet text, and this purse prints its old characters across a fabric panel. The brown triangle body is split down the middle by the text panel, a red zip opens the pouch, and a heart-shaped metal ring at the tip clips to a bag. At 8 × 16 cm and 10 g it is small enough for coins, keys or folded notes.\n\nWHY YOU'LL LOVE IT\n· Hunminjeongeum text panel — Fabric printed with the old Korean alphabet characters runs down the centre.\n· Brown triangle body — A compact three-corner purse in warm brown.\n· Red zip — A red zipper runs along the edge.\n· Heart-shaped metal ring — A heart charm at the tip clips to a bag.\n· 8 × 16 cm · 10 g — Small and light — for coins, keys or folded notes.\n\nMANY WAYS TO USE IT\n· Coin purse\n· Bag charm\n· Keys & coins\n· Card pouch\n· Gift\n· Travel pouch\n\nHunminjeongeum Coin Purse Brown · 8 × 16 cm · 10 g · heart ring · made in Korea.\n\nWHAT YOU GET\n1 × Hunminjeongeum Coin Purse Brown.\n\nHOW TO USE\n1. Pull the ring — Hold the heart ring and slide the zip open.\n2. Drop in coins — Put coins, a key or folded notes inside.\n3. Close and clip — Zip it shut and clip the heart ring to a bag.\n\nWHEN IT'S BEST\n· Coins and keys · bag charm · small Korean gift.\n· Inside a pocket, clipped to a bag strap, or on keys.\n\nSIZE & SPECS\n1 × Hunminjeongeum Coin Purse Brown — 8 × 16 cm, 10 g · made in Korea\n\nCARE & CAUTIONS\nOpen the zip and put coins or small items inside. Keep dry; wipe with a soft cloth.\n\nKeywords: hunminjeongeum coin purse, korean coin purse, korean traditional wallet, mini coin pouch, hanbok purse, korean souvenir, korea coin bag, zipper coin purse, korean gift, made in korea purse",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + pockets & details, real product",
+    "05": "Real product & details — 3 photos, stats, where it goes",
+    "06": "How to use & carry — 3 steps, care tips, where it goes (3 photos)",
+    "07": "Size & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to carry it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-82581-mxdrr12p1nuoa5",
+    "sg-11134201-825ay-mxdrr12u2v4w81",
+    "sg-11134201-825b3-mxdrr13prg9q9b",
+    "sg-11134201-8258t-mxdrr1396gw228",
+    "sg-11134201-8258h-mxdrr15ssnwh9c",
+    "sg-11134201-825ai-mxdrr23o2yovd9",
+    "sg-11134201-8258w-mxdrr25ogm5467",
+    "sg-11134201-82598-mxdrr269c3z2cb",
+    "sg-11134201-82590-mxdrr24v4cnm98"
+  ]
+}

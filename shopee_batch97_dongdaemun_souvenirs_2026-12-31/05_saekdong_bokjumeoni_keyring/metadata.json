@@ -1,0 +1,222 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "Seoul Select",
+  "title": "Saekdong Bokjumeoni Keyring 1pc | Korean Traditional Lucky Pouch Keychain | Made in Korea",
+  "desc_parts": {
+    "hook": "SAEKDONG BOKJUMEONI KEYRING — KOREAN LUCKY DRAWSTRING POUCH IN SAEKDONG STRIPES, 9 × 2 × 9 CM, 10 G, MADE IN KOREA.",
+    "range": "BAG CHARM · BACKPACK CHARM · KEY RING · POUCH CHARM — ONE BOKJUMEONI KEYRING, MANY WAYS TO USE IT.",
+    "lead": "Bokjumeoni is the Korean lucky pouch that holds wishes for good fortune, and this keyring shrinks it into a 9 × 2 × 9 cm charm. Bright saekdong stripes run around the pouch, a violet drawstring closes the top with round knots at both ends, and a gold-tone ring joins it to a short violet cord. Light at 10 g, it hangs happily from a bag or a keychain.",
+    "benefits": [
+      [
+        "Bokjumeoni luck pouch",
+        "A Korean lucky pouch motif — a small wish for good fortune."
+      ],
+      [
+        "Saekdong stripes",
+        "Bright five-colour stripes run around the pouch in glossy fabric."
+      ],
+      [
+        "Gold-tone ring",
+        "A gold-tone ring joins the pouch to a short violet cord."
+      ],
+      [
+        "9 × 2 × 9 cm · 10 g",
+        "A compact pouch that weighs just 10 g on a bag or keychain."
+      ],
+      [
+        "Drawstring with knots",
+        "The violet drawstring closes the top and ends in two round knots."
+      ]
+    ],
+    "multi_use": [
+      "Bag charm",
+      "Backpack charm",
+      "Key ring",
+      "Pouch charm",
+      "Souvenir gift",
+      "Lucky charm"
+    ],
+    "also_uses": "Saekdong Bokjumeoni Keyring · 9 × 2 × 9 cm · 10 g · gold-tone ring · made in Korea.",
+    "getting": "1 × Saekdong Bokjumeoni Keyring.",
+    "how_to_use": [
+      [
+        "Open the ring",
+        "Press the gold-tone ring at the top."
+      ],
+      [
+        "Attach it",
+        "Clip it to a bag strap, backpack loop or key ring."
+      ],
+      [
+        "Hang and carry",
+        "Let the pouch hang outside the bag so the stripes show."
+      ]
+    ],
+    "when": [
+      "Everyday bag · lucky charm · small gift for visitors.",
+      "Backpacks, tote bags, key rings and pouches."
+    ],
+    "specs": "1 × Saekdong Bokjumeoni Keyring — 9 × 2 × 9 cm, 10 g · made in Korea",
+    "care": "Unpack and attach it with the gold-tone ring. Keep dry; spot clean with a damp cloth. Avoid washing in a machine.",
+    "keywords": [
+      "bokjumeoni keyring",
+      "korean lucky pouch",
+      "korean keychain",
+      "saekdong keyring",
+      "korean traditional keyring",
+      "lucky charm korean",
+      "korean souvenir",
+      "korea bag charm",
+      "hanbok keyring",
+      "made in korea keyring"
+    ]
+  },
+  "weight_kg": 0.03,
+  "dims_cm": {
+    "w": 9,
+    "l": 9,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 9,
+    "width": 9,
+    "height": 2,
+    "note": "ESTIMATE for one pouch keyring in a small mailer — measure before shipping."
+  },
+  "krw_price": 18849,
+  "krw_price_formula": "기준 마켓 SG 정상가 × 고시환율 환산 = 18849원 (게이트 ① 비율 0.85~2.00 통과)",
+  "prices": {
+    "SG": 17.9,
+    "PH": 919,
+    "MY": 54.9,
+    "VN": 377000,
+    "BR": 69.9,
+    "MX": 299
+  },
+  "net_krw": {
+    "SG": 4881,
+    "PH": 4328,
+    "MY": 4545,
+    "VN": 4246,
+    "BR": 4415,
+    "MX": 5380
+  },
+  "net_krw_std": {
+    "SG": 4881,
+    "PH": 4328,
+    "MY": 4545,
+    "VN": 4246,
+    "BR": 4415,
+    "MX": 5380
+  },
+  "margin_pct": {
+    "SG": 25.9,
+    "PH": 22.6,
+    "MY": 24.3,
+    "VN": 21.7,
+    "BR": 24.3,
+    "MX": 23.6
+  },
+  "margin_pct_std": {
+    "SG": 25.9,
+    "PH": 22.6,
+    "MY": 24.3,
+    "VN": 21.7,
+    "BR": 24.3,
+    "MX": 23.6
+  },
+  "tier": "main",
+  "code": "B5",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "SG": 16.9,
+    "PH": 869,
+    "MY": 51.9,
+    "VN": 358000,
+    "BR": 65.9,
+    "MX": 279
+  },
+  "net_krw_std_after_addon5": {
+    "SG": 4042,
+    "PH": 3547,
+    "MY": 3751,
+    "VN": 3505,
+    "BR": 3556,
+    "MX": 4121
+  },
+  "cogs_krw": 8990,
+  "billed_g": 30,
+  "category": "Hobbies & Collections > Souvenirs > Keychains",
+  "category_id": "101396",
+  "parent_sku": "EBT-B97-05-KR-SAEKDONG-BOKJUMEONI-KEYRING",
+  "specs": {
+    "product": "Saekdong Bokjumeoni Keyring — 1 pc",
+    "size": "9 × 2 × 9 cm",
+    "weight": "10 g",
+    "fabric": "Saekdong striped fabric",
+    "hardware": "Gold-tone ring + violet cord",
+    "closure": "Drawstring with round knots",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "bokjumeoni keyring",
+    "korean lucky pouch",
+    "korean keychain",
+    "saekdong keyring",
+    "korean traditional keyring",
+    "lucky charm korean",
+    "korean souvenir",
+    "korea bag charm",
+    "hanbok keyring",
+    "made in korea keyring"
+  ],
+  "sourcing_note": "색동 복주머니 키링 · 8,990원 · 10g · 9×2×9cm · 원산지 대한민국 · 2026-12-31",
+  "notes": "금빛 고리 + 보랏빛 짧은 끈 + 자줏빛 조임끈(양 끝 둥근 매듭). 포장 무게 30g·치수는 추정.",
+  "sourcing_batch": "shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "local_price_evidence": "Amazon SG 복주머니 S$20.44~30.25 · Carousell SG 수제 복주머니 S$25 대비 SG 본품 S$17.9는 하단~범위 내. 동종 '소복소복 복주머니 키링' 747건 ★4.8.",
+  "bestseller_rank": "색동 복주머니 키링 · 8,990원 · 10g · 9×2×9cm · 원산지 대한민국 · 2026-12-31",
+  "source_platform": "Korean maker listing",
+  "claim_badge": "LUCKY POUCH · 10 G",
+  "index": 5,
+  "folder": "05_saekdong_bokjumeoni_keyring",
+  "slug": "saekdong_bokjumeoni_keyring",
+  "mode": "bag",
+  "description": "SAEKDONG BOKJUMEONI KEYRING — KOREAN LUCKY DRAWSTRING POUCH IN SAEKDONG STRIPES, 9 × 2 × 9 CM, 10 G, MADE IN KOREA.\nBAG CHARM · BACKPACK CHARM · KEY RING · POUCH CHARM — ONE BOKJUMEONI KEYRING, MANY WAYS TO USE IT.\nBokjumeoni is the Korean lucky pouch that holds wishes for good fortune, and this keyring shrinks it into a 9 × 2 × 9 cm charm. Bright saekdong stripes run around the pouch, a violet drawstring closes the top with round knots at both ends, and a gold-tone ring joins it to a short violet cord. Light at 10 g, it hangs happily from a bag or a keychain.\n\nWHY YOU'LL LOVE IT\n· Bokjumeoni luck pouch — A Korean lucky pouch motif — a small wish for good fortune.\n· Saekdong stripes — Bright five-colour stripes run around the pouch in glossy fabric.\n· Gold-tone ring — A gold-tone ring joins the pouch to a short violet cord.\n· 9 × 2 × 9 cm · 10 g — A compact pouch that weighs just 10 g on a bag or keychain.\n· Drawstring with knots — The violet drawstring closes the top and ends in two round knots.\n\nMANY WAYS TO USE IT\n· Bag charm\n· Backpack charm\n· Key ring\n· Pouch charm\n· Souvenir gift\n· Lucky charm\n\nSaekdong Bokjumeoni Keyring · 9 × 2 × 9 cm · 10 g · gold-tone ring · made in Korea.\n\nWHAT YOU GET\n1 × Saekdong Bokjumeoni Keyring.\n\nHOW TO USE\n1. Open the ring — Press the gold-tone ring at the top.\n2. Attach it — Clip it to a bag strap, backpack loop or key ring.\n3. Hang and carry — Let the pouch hang outside the bag so the stripes show.\n\nWHEN IT'S BEST\n· Everyday bag · lucky charm · small gift for visitors.\n· Backpacks, tote bags, key rings and pouches.\n\nSIZE & SPECS\n1 × Saekdong Bokjumeoni Keyring — 9 × 2 × 9 cm, 10 g · made in Korea\n\nCARE & CAUTIONS\nUnpack and attach it with the gold-tone ring. Keep dry; spot clean with a damp cloth. Avoid washing in a machine.\n\nKeywords: bokjumeoni keyring, korean lucky pouch, korean keychain, saekdong keyring, korean traditional keyring, lucky charm korean, korean souvenir, korea bag charm, hanbok keyring, made in korea keyring",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + pockets & details, real product",
+    "05": "Real product & details — 3 photos, stats, where it goes",
+    "06": "How to use & carry — 3 steps, care tips, where it goes (3 photos)",
+    "07": "Size & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to carry it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8257w-mxdrqwjls9i0d1",
+    "sg-11134201-825as-mxdrqwqd2cd47a",
+    "sg-11134201-8259r-mxdrqwlim4ua93",
+    "sg-11134201-82581-mxdrqwky3a5b29",
+    "sg-11134201-825b1-mxdrqwl3wkr96a",
+    "sg-11134201-8259l-mxdrqxk8rke958",
+    "sg-11134201-82588-mxdrqxsrhl3pe3",
+    "sg-11134201-8258s-mxdrqxt8t98y8d",
+    "sg-11134201-82599-mxdrqxp4b3the8"
+  ]
+}

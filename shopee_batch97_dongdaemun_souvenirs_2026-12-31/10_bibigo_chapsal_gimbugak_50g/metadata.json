@@ -1,0 +1,202 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "12 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "MY",
+    "VN"
+  ],
+  "brand": "Bibigo",
+  "title": "Bibigo Chapsal Gimbugak 50g | Korean Crispy Seaweed Rice Chip Snack Original | Made in Korea",
+  "desc_parts": {
+    "hook": "BIBIGO CHAPSAL GIMBUGAK — KOREAN CRISPY SEAWEED RICE CHIP SNACK, GLUTINOUS RICE + SEAWEED, 50 G, 395 KOREAN REVIEWS, MADE IN KOREA.",
+    "range": "SNACK · RICE TOPPING · NOODLE TOPPING · KIDS SNACK — ONE CHAPSAL GIMBUGAK, MANY WAYS TO USE IT.",
+    "lead": "Gimbugak is the Korean snack of seaweed sheets coated in glutinous rice batter and fried until crisp. Bibigo Chapsal Gimbugak comes in a 50 g pouch at 70 kcal, with the savoury taste of seaweed and the crunch of rice. Eat it as it is, or break it over rice and noodles for a topping. 395 Korean reviews at ★4.83.",
+    "benefits": [
+      [
+        "Glutinous rice + seaweed",
+        "Seaweed sheets coated in a glutinous rice batter, fried crisp."
+      ],
+      [
+        "Crispy gimbugak texture",
+        "Thin, light and crunchy — a Korean snack eaten straight from the pack."
+      ],
+      [
+        "50 g · 70 kcal",
+        "One pouch is a light snack to share or carry."
+      ],
+      [
+        "395 Korean reviews",
+        "★4.83 from 395 buyers on the Korean brand listing."
+      ],
+      [
+        "Resealable pouch",
+        "Zip the pouch shut to keep the rest crisp."
+      ]
+    ],
+    "multi_use": [
+      "Snack",
+      "Rice topping",
+      "Noodle topping",
+      "Kids snack",
+      "Beer snack",
+      "Gift pack"
+    ],
+    "also_uses": "Bibigo Chapsal Gimbugak · 50 g · 70 kcal · crispy seaweed rice snack · made in Korea.",
+    "getting": "1 × Bibigo Chapsal Gimbugak 50 g pouch.",
+    "how_to_use": [
+      [
+        "Open the pouch",
+        "Tear or unzip the top of the 50 g pack."
+      ],
+      [
+        "Eat it straight",
+        "Take a piece and enjoy the crunch as a snack."
+      ],
+      [
+        "Or crumble it",
+        "Break it over rice, noodles or soup as a crispy topping."
+      ]
+    ],
+    "when": [
+      "Snack time · rice or noodle topping · kids' snack · beer snack.",
+      "At home, at the office, in a lunch box or with drinks."
+    ],
+    "specs": "1 × Bibigo Chapsal Gimbugak — 50 g pouch · made in Korea",
+    "care": "Open the pouch and eat straight away, or crumble over rice. Keep sealed in a cool, dry place away from sunlight. Zip after opening.",
+    "keywords": [
+      "gimbugak",
+      "korean seaweed snack",
+      "bibigo snack",
+      "crispy seaweed",
+      "korean rice snack",
+      "seaweed chip",
+      "korean snack",
+      "chapsal gimbugak",
+      "korean food",
+      "made in korea snack"
+    ]
+  },
+  "weight_kg": 0.09,
+  "dims_cm": {
+    "w": 16,
+    "l": 12,
+    "h": 3
+  },
+  "package_size_cm": {
+    "length": 12,
+    "width": 16,
+    "height": 3,
+    "note": "ESTIMATE for one 50 g pouch in a small mailer — measure before shipping."
+  },
+  "krw_price": 12531,
+  "krw_price_formula": "기준 마켓 SG 정상가 × 고시환율 환산 = 12531원 (게이트 ① 비율 0.85~2.00 통과)",
+  "prices": {
+    "SG": 11.9,
+    "MY": 37.9,
+    "VN": 261000
+  },
+  "net_krw": {
+    "SG": 823,
+    "MY": 381,
+    "VN": 153
+  },
+  "net_krw_std": {
+    "SG": 3538,
+    "MY": 3629,
+    "VN": 3520
+  },
+  "margin_pct": {
+    "SG": 11.3,
+    "MY": 5.6,
+    "VN": 2.2
+  },
+  "margin_pct_std": {
+    "SG": 28.2,
+    "MY": 28.1,
+    "VN": 25.9
+  },
+  "tier": "bait",
+  "code": "A1",
+  "bait_discount": {
+    "SG": 6.9,
+    "MY": 19.9,
+    "VN": 131000
+  },
+  "bait_discount_pct": {
+    "SG": 42.0,
+    "MY": 47.5,
+    "VN": 49.8
+  },
+  "bait_scheme": {
+    "SG": "1번",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 4963,
+  "billed_g": 90,
+  "category": "Food & Beverages > Snacks > Seaweed",
+  "category_id": "100791",
+  "parent_sku": "EBT-B97-10-KR-BIBIGO-CHAPSAL-GIMBUGAK-50G",
+  "specs": {
+    "product": "Bibigo Chapsal Gimbugak — 50 g",
+    "weight": "50 g (70 kcal)",
+    "type": "Crispy seaweed rice snack (gimbugak)",
+    "flavour": "Original — glutinous rice",
+    "packaging": "Resealable pouch",
+    "storage": "Cool, dry place away from sunlight",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "gimbugak",
+    "korean seaweed snack",
+    "bibigo snack",
+    "crispy seaweed",
+    "korean rice snack",
+    "seaweed chip",
+    "korean snack",
+    "chapsal gimbugak",
+    "korean food",
+    "made in korea snack"
+  ],
+  "sourcing_note": "CJ제일제당 비비고 찹쌀 김부각 50g · 4,963원 · 50g(70kcal) · ★4.83(리뷰 395) · 도매꾹 3개 14,800원·5개 22,200원 · 2026-12-31",
+  "notes": "CJ 비비고 찹쌀 김부각(초록 포장). PH 에는 CJ 공식몰(Shopee Mall) 존재로 제외(SG·MY·VN만). 원재료 표기: 찹쌀 3%, 김 2.9%. 포장 무게 90g(50g+포장 40g 추정)·치수는 추정. 유통기한 12개월 가정 — 실물 확인 필요.",
+  "sourcing_batch": "shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "local_price_evidence": "SG Lazada Bibigo 새우맛 50g S$21.78(한국발송) 대비 SG 본품 S$11.9는 0.55배. 저가 김부각(S$4.4~4.5) 대비 2.6배 — 미끼 BEP S$6.9가 저가 앵커의 1.5배 이내. PH 딜라이트 50g ₱499~523 등.",
+  "bestseller_rank": "CJ제일제당 비비고 찹쌀 김부각 50g · 4,963원 · ★4.83(리뷰 395) · 3개 13,980원(4,660/개) · 2026-12-31",
+  "source_platform": "Korean brand listing",
+  "claim_badge": "50 G · 395 REVIEWS",
+  "index": 10,
+  "folder": "10_bibigo_chapsal_gimbugak_50g",
+  "slug": "bibigo_chapsal_gimbugak_50g",
+  "mode": "kitchen",
+  "description": "BIBIGO CHAPSAL GIMBUGAK — KOREAN CRISPY SEAWEED RICE CHIP SNACK, GLUTINOUS RICE + SEAWEED, 50 G, 395 KOREAN REVIEWS, MADE IN KOREA.\nSNACK · RICE TOPPING · NOODLE TOPPING · KIDS SNACK — ONE CHAPSAL GIMBUGAK, MANY WAYS TO USE IT.\nGimbugak is the Korean snack of seaweed sheets coated in glutinous rice batter and fried until crisp. Bibigo Chapsal Gimbugak comes in a 50 g pouch at 70 kcal, with the savoury taste of seaweed and the crunch of rice. Eat it as it is, or break it over rice and noodles for a topping. 395 Korean reviews at ★4.83.\n\nWHY YOU'LL LOVE IT\n· Glutinous rice + seaweed — Seaweed sheets coated in a glutinous rice batter, fried crisp.\n· Crispy gimbugak texture — Thin, light and crunchy — a Korean snack eaten straight from the pack.\n· 50 g · 70 kcal — One pouch is a light snack to share or carry.\n· 395 Korean reviews — ★4.83 from 395 buyers on the Korean brand listing.\n· Resealable pouch — Zip the pouch shut to keep the rest crisp.\n\nMANY WAYS TO USE IT\n· Snack\n· Rice topping\n· Noodle topping\n· Kids snack\n· Beer snack\n· Gift pack\n\nBibigo Chapsal Gimbugak · 50 g · 70 kcal · crispy seaweed rice snack · made in Korea.\n\nWHAT YOU GET\n1 × Bibigo Chapsal Gimbugak 50 g pouch.\n\nHOW TO USE\n1. Open the pouch — Tear or unzip the top of the 50 g pack.\n2. Eat it straight — Take a piece and enjoy the crunch as a snack.\n3. Or crumble it — Break it over rice, noodles or soup as a crispy topping.\n\nWHEN IT'S BEST\n· Snack time · rice or noodle topping · kids' snack · beer snack.\n· At home, at the office, in a lunch box or with drinks.\n\nSIZE & SPECS\n1 × Bibigo Chapsal Gimbugak — 50 g pouch · made in Korea\n\nCARE & CAUTIONS\nOpen the pouch and eat straight away, or crumble over rice. Keep sealed in a cool, dry place away from sunlight. Zip after opening.\n\nKeywords: gimbugak, korean seaweed snack, bibigo snack, crispy seaweed, korean rice snack, seaweed chip, korean snack, chapsal gimbugak, korean food, made in korea snack",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use — 3 steps, care tips, when you'll use it (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259l-mxdrr89hfv2rd1",
+    "sg-11134201-8259f-mxdrr895i2vz76",
+    "sg-11134201-8257u-mxdrr8dv8d8z94",
+    "sg-11134201-8258b-mxdrr846ww0le6",
+    "sg-11134201-8258z-mxdrr8afw6jd2a",
+    "sg-11134201-82582-mxdrr94qrthwa0",
+    "sg-11134201-825ah-mxdrr9auhfrs4c",
+    "sg-11134201-825a3-mxdrr9i3k35v2b",
+    "sg-11134201-825ak-mxdrr9jbao7pe3"
+  ]
+}

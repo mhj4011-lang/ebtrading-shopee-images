@@ -1,0 +1,198 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "12 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH",
+    "MY",
+    "VN"
+  ],
+  "brand": "Orion Bichobi",
+  "title": "Orion Bichobi Korea Edition 2 Boxes 250g | Korean Chocolate Sandwich Biscuits | Made in Korea",
+  "desc_parts": {
+    "hook": "ORION BICHOBI KOREA EDITION — CHOCOLATE SANDWICH BISCUITS IN A KOREAN HANBOK BOX, 125 G × 2 BOXES (250 G), 5 PACKS PER BOX, MADE IN KOREA.",
+    "range": "SNACK · GIFT BOX · KOREA SOUVENIR · TEA TIME — ONE BICHOBI KOREA EDITION 2 BOXES, MANY WAYS TO USE IT.",
+    "lead": "Bichobi is one of Korea's best-known chocolate sandwich biscuits — two crisp biscuits around a chocolate filling. This Korea Edition box is decorated with hanbok figures, tassels and Korean patterns, and each 125 g box holds five small packs. This bundle brings two boxes — 250 g in total — so there is plenty to share or keep in the cupboard.",
+    "benefits": [
+      [
+        "Chocolate sandwich biscuit",
+        "A crisp biscuit with a chocolate filling in the middle."
+      ],
+      [
+        "Korea Edition hanbok box",
+        "The box art shows hanbok figures, tassels and Korean patterns."
+      ],
+      [
+        "125 g × 2 boxes",
+        "Two boxes, 250 g in total — 5 small packs per box."
+      ],
+      [
+        "Share or store",
+        "Ten small packs in all — easy to share or keep sealed."
+      ],
+      [
+        "Made in Korea",
+        "Made and packed in Korea."
+      ]
+    ],
+    "multi_use": [
+      "Snack",
+      "Gift box",
+      "Korea souvenir",
+      "Tea time",
+      "Share pack",
+      "Lunch box"
+    ],
+    "also_uses": "Orion Bichobi Korea Edition · 125 g × 2 boxes · 250 g · chocolate sandwich biscuits · made in Korea.",
+    "getting": "2 × Orion Bichobi Korea Edition 125 g boxes (250 g in total).",
+    "how_to_use": [
+      [
+        "Open a box",
+        "Lift the lid of the Korea Edition box."
+      ],
+      [
+        "Take a small pack",
+        "Each box holds five small packs of biscuits."
+      ],
+      [
+        "Enjoy",
+        "Eat with tea, coffee or milk — or share the second box."
+      ]
+    ],
+    "when": [
+      "Tea time · sharing · Korean souvenir · small gift.",
+      "At home, in a lunch box, at tea time, or as a Korean souvenir."
+    ],
+    "specs": "2 × Orion Bichobi Korea Edition — 125 g per box (5 packs per box), 250 g in total · made in Korea",
+    "care": "Open a box and take out one of the five small packs. Keep sealed in a cool, dry place away from sunlight. Close the box after opening.",
+    "keywords": [
+      "bichobi",
+      "orion biscuit",
+      "korean chocolate biscuit",
+      "korea edition",
+      "hanbok box",
+      "korean snack",
+      "chocolate sandwich biscuit",
+      "korean souvenir",
+      "korean food",
+      "made in korea snack"
+    ]
+  },
+  "weight_kg": 0.33,
+  "dims_cm": {
+    "w": 24,
+    "l": 17,
+    "h": 6
+  },
+  "package_size_cm": {
+    "length": 17,
+    "width": 24,
+    "height": 6,
+    "note": "ESTIMATE for two 125 g boxes in a small box — measure before shipping."
+  },
+  "krw_price": 17243,
+  "krw_price_formula": "기준 마켓 PH 정상가 × 고시환율 환산 = 17243원 (게이트 ① 비율 0.85~2.00 통과)",
+  "prices": {
+    "PH": 829,
+    "MY": 50.9,
+    "VN": 334000
+  },
+  "net_krw": {
+    "PH": 4384,
+    "MY": 4486,
+    "VN": 4177
+  },
+  "net_krw_std": {
+    "PH": 4384,
+    "MY": 4486,
+    "VN": 4177
+  },
+  "margin_pct": {
+    "PH": 25.4,
+    "MY": 25.8,
+    "VN": 24.0
+  },
+  "margin_pct_std": {
+    "PH": 25.4,
+    "MY": 25.8,
+    "VN": 24.0
+  },
+  "tier": "main",
+  "code": "D1",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "PH": 779,
+    "MY": 47.9,
+    "VN": 317000
+  },
+  "net_krw_std_after_addon5": {
+    "PH": 3602,
+    "MY": 3692,
+    "VN": 3514
+  },
+  "cogs_krw": 5780,
+  "billed_g": 330,
+  "category": "Food & Beverages > Snacks > Biscuits, Cookies & Wafers",
+  "category_id": "100787",
+  "parent_sku": "EBT-B97-12-KR-ORION-BICHOBI-KOREA-EDITION-2BOX",
+  "specs": {
+    "product": "Orion Bichobi Korea Edition — 125 g × 2 boxes",
+    "weight": "125 g per box · 250 g total",
+    "contents": "Chocolate sandwich biscuits — 5 small packs per box",
+    "edition": "Korea Edition (hanbok box art)",
+    "allergens": "Wheat, milk, soybean, hazelnut — check the box label",
+    "storage": "Cool, dry place away from sunlight",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "bichobi",
+    "orion biscuit",
+    "korean chocolate biscuit",
+    "korea edition",
+    "hanbok box",
+    "korean snack",
+    "chocolate sandwich biscuit",
+    "korean souvenir",
+    "korean food",
+    "made in korea snack"
+  ],
+  "sourcing_note": "오리온 비쵸비 대한민국(한복 코리아에디션) 125g 2박스 · 원가 5,780원(2×2,890 기준) · ★4.88(리뷰 17) · 일반 비쵸비 18,798건 ★4.93 · 2026-12-31",
+  "notes": "원가 5,780원은 롯데마트 온라인 2,890원×2 기준(재고 변동) — 리셀러 실시세는 5,900~6,205원/개(2개 묶음 12,410원). 단가가 5,900원으로 오르면 PH 본품 829→약 949원·MY 50.9→약 58.9·VN 334,000→약 385,000 수준으로 재산출 필요. SG 미게시(오리온 공식몰 존재). 포장 무게 330g(125g×2+포장 55g)·치수는 추정. 알레르겐: 밀·우유·대두·헤이즐넛(1.8%).",
+  "sourcing_batch": "shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "local_price_evidence": "PH Lazada Bichobi 125g ₱239(한국산) · SG Sol Mart S$4.90 대비: 미끼(BEP) PH ₱339·MY RM19.9·VN ₫140,000 ≈ 앵커 1.08~1.2배. 본품 2박스 번들 PH ₱829는 앵커(₱239×2=₱478)의 1.73배 — 박스당 ₱415(1.73배)로 다소 높음 ⚠️ 경쟁력 주의.",
+  "bestseller_rank": "오리온 비쵸비 대한민국(한복 코리아에디션) 125g · 2박스 12,410원(6,205/개)~5,900원 · ★4.88(리뷰 17) · 일반 비쵸비 18,798건 ★4.93 · 2026-12-31",
+  "source_platform": "Korean retail listing",
+  "claim_badge": "2 BOXES · 250 G",
+  "index": 12,
+  "folder": "12_bichobi_korea_edition_2box",
+  "slug": "bichobi_korea_edition_2box",
+  "mode": "kitchen",
+  "description": "ORION BICHOBI KOREA EDITION — CHOCOLATE SANDWICH BISCUITS IN A KOREAN HANBOK BOX, 125 G × 2 BOXES (250 G), 5 PACKS PER BOX, MADE IN KOREA.\nSNACK · GIFT BOX · KOREA SOUVENIR · TEA TIME — ONE BICHOBI KOREA EDITION 2 BOXES, MANY WAYS TO USE IT.\nBichobi is one of Korea's best-known chocolate sandwich biscuits — two crisp biscuits around a chocolate filling. This Korea Edition box is decorated with hanbok figures, tassels and Korean patterns, and each 125 g box holds five small packs. This bundle brings two boxes — 250 g in total — so there is plenty to share or keep in the cupboard.\n\nWHY YOU'LL LOVE IT\n· Chocolate sandwich biscuit — A crisp biscuit with a chocolate filling in the middle.\n· Korea Edition hanbok box — The box art shows hanbok figures, tassels and Korean patterns.\n· 125 g × 2 boxes — Two boxes, 250 g in total — 5 small packs per box.\n· Share or store — Ten small packs in all — easy to share or keep sealed.\n· Made in Korea — Made and packed in Korea.\n\nMANY WAYS TO USE IT\n· Snack\n· Gift box\n· Korea souvenir\n· Tea time\n· Share pack\n· Lunch box\n\nOrion Bichobi Korea Edition · 125 g × 2 boxes · 250 g · chocolate sandwich biscuits · made in Korea.\n\nWHAT YOU GET\n2 × Orion Bichobi Korea Edition 125 g boxes (250 g in total).\n\nHOW TO USE\n1. Open a box — Lift the lid of the Korea Edition box.\n2. Take a small pack — Each box holds five small packs of biscuits.\n3. Enjoy — Eat with tea, coffee or milk — or share the second box.\n\nWHEN IT'S BEST\n· Tea time · sharing · Korean souvenir · small gift.\n· At home, in a lunch box, at tea time, or as a Korean souvenir.\n\nSIZE & SPECS\n2 × Orion Bichobi Korea Edition — 125 g per box (5 packs per box), 250 g in total · made in Korea\n\nCARE & CAUTIONS\nOpen a box and take out one of the five small packs. Keep sealed in a cool, dry place away from sunlight. Close the box after opening.\n\nKeywords: bichobi, orion biscuit, korean chocolate biscuit, korea edition, hanbok box, korean snack, chocolate sandwich biscuit, korean souvenir, korean food, made in korea snack",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + good to know, real product",
+    "05": "Real product & details — 3 photos, stats, where to use it",
+    "06": "How to use — 3 steps, care tips, when you'll use it (3 photos)",
+    "07": "Dimensions & care specs — table, before first use, care & storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825al-mxdrrd09qdjtad",
+    "sg-11134201-8258f-mxdrrd1ny80l07",
+    "sg-11134201-8259s-mxdrrcv39hj548",
+    "sg-11134201-8259b-mxdrrcv3m68m66",
+    "sg-11134201-8258k-mxdrrcuitfyu5f",
+    "sg-11134201-825ap-mxdrrdz38nia40",
+    "sg-11134201-8258q-mxdrrdwndcm1e6",
+    "sg-11134201-8258w-mxdrre83hd6pe3",
+    "sg-11134201-825b9-mxdrre34uuxq9f"
+  ]
+}

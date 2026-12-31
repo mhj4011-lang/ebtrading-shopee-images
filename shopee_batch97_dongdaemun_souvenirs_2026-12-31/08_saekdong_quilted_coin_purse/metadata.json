@@ -1,0 +1,229 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "Seoul Select",
+  "title": "Saekdong Quilted Coin Purse 1pc | Korean Patchwork Quilted Mini Wallet, 12 Colours | Made in Korea",
+  "desc_parts": {
+    "hook": "SAEKDONG QUILTED COIN PURSE — KOREAN PATCHWORK QUILTED MINI WALLET, 2 ZIPPERS, 13 × 9.5 CM, 20 G, 12 COLOURS, MADE IN KOREA.",
+    "range": "COIN PURSE · CARD WALLET · KEYS & COINS · GIFT — ONE SAEKDONG QUILTED COIN PURSE, MANY WAYS TO USE IT.",
+    "lead": "A small quilted wallet in Korean saekdong colours. The front is quilted fabric with a band of colour blocks across the top; the front zip opens a card pocket and the top zip opens the main pocket for coins and folded notes. At 13 × 9.5 cm and 20 g it fits in a palm or a pocket, and it comes in twelve colours sent at random.",
+    "benefits": [
+      [
+        "Saekdong patchwork",
+        "A band of colour blocks echoes the Korean saekdong palette."
+      ],
+      [
+        "Quilted fabric",
+        "A soft quilted finish that feels padded in the hand."
+      ],
+      [
+        "Two zippers",
+        "Front zip for cards, top zip for coins and folded notes."
+      ],
+      [
+        "13 × 9.5 cm · 20 g",
+        "A palm-size wallet, light enough for a pocket."
+      ],
+      [
+        "12 colours · 105 reviews",
+        "Twelve colours sent at random; ★4.9 from 105 Korean reviews."
+      ]
+    ],
+    "multi_use": [
+      "Coin purse",
+      "Card wallet",
+      "Keys & coins",
+      "Gift",
+      "Travel pouch",
+      "Bag organizer"
+    ],
+    "also_uses": "Saekdong Quilted Coin Purse · 13 × 9.5 cm · 20 g · 2 zippers · 12 colours · made in Korea.",
+    "getting": "1 × Saekdong Quilted Coin Purse (one colour sent at random).",
+    "how_to_use": [
+      [
+        "Front zip for cards",
+        "Open the front zip and slot in cards."
+      ],
+      [
+        "Top zip for coins",
+        "Use the top zip for coins and folded notes."
+      ],
+      [
+        "Zip and go",
+        "Close both zips and drop it in a pocket or bag."
+      ]
+    ],
+    "when": [
+      "Coins and cards · everyday wallet · small gift.",
+      "Pockets, small bags, handbags and backpacks."
+    ],
+    "specs": "1 × Saekdong Quilted Coin Purse — 13 × 9.5 cm, 20 g · made in Korea",
+    "care": "Unpack and put cards in the front pocket and coins in the top pocket. Keep dry; spot clean with a damp cloth.",
+    "keywords": [
+      "saekdong coin purse",
+      "korean quilted wallet",
+      "mini coin pouch",
+      "korean traditional wallet",
+      "colorful coin purse",
+      "patchwork wallet",
+      "hanbok purse",
+      "korean souvenir",
+      "zip coin purse",
+      "made in korea wallet"
+    ]
+  },
+  "weight_kg": 0.04,
+  "dims_cm": {
+    "w": 14,
+    "l": 10,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 10,
+    "width": 14,
+    "height": 2,
+    "note": "ESTIMATE for one coin purse in a small mailer — measure before shipping."
+  },
+  "krw_price": 11478,
+  "krw_price_formula": "기준 마켓 SG 정상가 × 고시환율 환산 = 11478원 (게이트 ① 비율 0.85~2.00 통과)",
+  "prices": {
+    "SG": 10.9,
+    "PH": 549,
+    "MY": 32.9,
+    "VN": 230000,
+    "BR": 43.9,
+    "MX": 199
+  },
+  "net_krw": {
+    "SG": 1080,
+    "PH": 300,
+    "MY": 700,
+    "VN": 523,
+    "BR": 99,
+    "MX": 617
+  },
+  "net_krw_std": {
+    "SG": 4010,
+    "PH": 3544,
+    "MY": 3647,
+    "VN": 3513,
+    "BR": 3575,
+    "MX": 4082
+  },
+  "margin_pct": {
+    "SG": 17.4,
+    "PH": 5.2,
+    "MY": 12.1,
+    "VN": 8.7,
+    "BR": 1.7,
+    "MX": 6.8
+  },
+  "margin_pct_std": {
+    "SG": 34.9,
+    "PH": 31.0,
+    "MY": 32.5,
+    "VN": 29.4,
+    "BR": 31.4,
+    "MX": 26.9
+  },
+  "tier": "bait",
+  "code": "C3",
+  "bait_discount": {
+    "SG": 5.9,
+    "PH": 279,
+    "MY": 16.9,
+    "VN": 115000,
+    "BR": 22.9,
+    "MX": 119
+  },
+  "bait_discount_pct": {
+    "SG": 45.9,
+    "PH": 49.2,
+    "MY": 48.6,
+    "VN": 50.0,
+    "BR": 47.8,
+    "MX": 40.2
+  },
+  "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 3990,
+  "billed_g": 40,
+  "category": "Women Bags > Wallets > Coin Holders & Purses",
+  "category_id": "100339",
+  "parent_sku": "EBT-B97-08-KR-SAEKDONG-QUILTED-COIN-PURSE",
+  "specs": {
+    "product": "Saekdong Quilted Coin Purse — 1 pc",
+    "size": "13 × 9.5 cm",
+    "weight": "20 g",
+    "colours": "12 colourways — sent at random",
+    "pockets": "Front zip (cards) + top zip (coins)",
+    "material": "Quilted fabric",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "saekdong coin purse",
+    "korean quilted wallet",
+    "mini coin pouch",
+    "korean traditional wallet",
+    "colorful coin purse",
+    "patchwork wallet",
+    "hanbok purse",
+    "korean souvenir",
+    "zip coin purse",
+    "made in korea wallet"
+  ],
+  "sourcing_note": "동전담은 색동누비지갑 12색 · 3,990원 · 20g · 13×9.5cm · 원산지 대한민국 · ★4.9(리뷰 105) · 2026-12-31",
+  "notes": "12색 중 랜덤 발송. 앞 지퍼=카드, 위 지퍼=동전·접은 지폐. 포장 무게 40g·치수는 추정. 이 라인 최다 리뷰(105건 ★4.9) — 미끼 최적.",
+  "sourcing_batch": "shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "local_price_evidence": "동종 '색동 단청 미니 카드지갑' 65건 ★4.98 대비 리뷰 105건 ★4.9. Lazada SG·Amazon SG 복주머니/동전지갑 S$20.4~30.3 대비 SG 할인가 S$5.9~정상 S$10.9는 앵커 하단 이하.",
+  "bestseller_rank": "동전담은 색동누비지갑 12색 · 3,990원 · 20g · 13×9.5cm · 원산지 대한민국 · ★4.9(리뷰 105) · 2026-12-31",
+  "source_platform": "Korean maker listing",
+  "claim_badge": "2 ZIPPERS · 12 COLOURS",
+  "index": 8,
+  "folder": "08_saekdong_quilted_coin_purse",
+  "slug": "saekdong_quilted_coin_purse",
+  "mode": "bag",
+  "description": "SAEKDONG QUILTED COIN PURSE — KOREAN PATCHWORK QUILTED MINI WALLET, 2 ZIPPERS, 13 × 9.5 CM, 20 G, 12 COLOURS, MADE IN KOREA.\nCOIN PURSE · CARD WALLET · KEYS & COINS · GIFT — ONE SAEKDONG QUILTED COIN PURSE, MANY WAYS TO USE IT.\nA small quilted wallet in Korean saekdong colours. The front is quilted fabric with a band of colour blocks across the top; the front zip opens a card pocket and the top zip opens the main pocket for coins and folded notes. At 13 × 9.5 cm and 20 g it fits in a palm or a pocket, and it comes in twelve colours sent at random.\n\nWHY YOU'LL LOVE IT\n· Saekdong patchwork — A band of colour blocks echoes the Korean saekdong palette.\n· Quilted fabric — A soft quilted finish that feels padded in the hand.\n· Two zippers — Front zip for cards, top zip for coins and folded notes.\n· 13 × 9.5 cm · 20 g — A palm-size wallet, light enough for a pocket.\n· 12 colours · 105 reviews — Twelve colours sent at random; ★4.9 from 105 Korean reviews.\n\nMANY WAYS TO USE IT\n· Coin purse\n· Card wallet\n· Keys & coins\n· Gift\n· Travel pouch\n· Bag organizer\n\nSaekdong Quilted Coin Purse · 13 × 9.5 cm · 20 g · 2 zippers · 12 colours · made in Korea.\n\nWHAT YOU GET\n1 × Saekdong Quilted Coin Purse (one colour sent at random).\n\nHOW TO USE\n1. Front zip for cards — Open the front zip and slot in cards.\n2. Top zip for coins — Use the top zip for coins and folded notes.\n3. Zip and go — Close both zips and drop it in a pocket or bag.\n\nWHEN IT'S BEST\n· Coins and cards · everyday wallet · small gift.\n· Pockets, small bags, handbags and backpacks.\n\nSIZE & SPECS\n1 × Saekdong Quilted Coin Purse — 13 × 9.5 cm, 20 g · made in Korea\n\nCARE & CAUTIONS\nUnpack and put cards in the front pocket and coins in the top pocket. Keep dry; spot clean with a damp cloth.\n\nKeywords: saekdong coin purse, korean quilted wallet, mini coin pouch, korean traditional wallet, colorful coin purse, patchwork wallet, hanbok purse, korean souvenir, zip coin purse, made in korea wallet",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + pockets & details, real product",
+    "05": "Real product & details — 3 photos, stats, where it goes",
+    "06": "How to use & carry — 3 steps, care tips, where it goes (3 photos)",
+    "07": "Size & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to carry it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259j-mxdrr3gbmbrs91",
+    "sg-11134201-8258o-mxdrr3g0glcu31",
+    "sg-11134201-8258t-mxdrr3ab6nml15",
+    "sg-11134201-825ab-mxdrr39tz76ne2",
+    "sg-11134201-8258g-mxdrr38qc26w73",
+    "sg-11134201-825ar-mxdrr49igs1t9f",
+    "sg-11134201-8258o-mxdrr4d00xzree",
+    "sg-11134201-82582-mxdrr4jfvi1ka2",
+    "sg-11134201-82581-mxdrr4hsakuq44"
+  ]
+}

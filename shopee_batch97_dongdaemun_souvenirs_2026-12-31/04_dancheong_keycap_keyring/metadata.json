@@ -1,0 +1,229 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "Seoul Select",
+  "title": "Dancheong Keycap Keyring 1pc | Korean Traditional Pattern Square Keycap Keychain | Made in Korea",
+  "desc_parts": {
+    "hook": "DANCHEONG KEYCAP KEYRING — FOUR KOREAN TRADITIONAL PATTERN BLOCKS ON A SQUARE KEYCAP KEYCHAIN, METAL RING, MADE IN KOREA.",
+    "range": "BAG CHARM · POUCH CHARM · KEY RING · ZIPPER PULL — ONE DANCHEONG KEYCAP KEYRING, MANY WAYS TO USE IT.",
+    "lead": "Dancheong is the traditional Korean painting of palaces and temples, and this keyring turns it into a small keyboard-keycap shape. Four square blocks stack down the white body, each with its own dancheong pattern in red, blue, green and gold. A metal ring and lobster clasp sit at the top so it hangs flat from a bag, a pouch or a key ring.",
+    "benefits": [
+      [
+        "Dancheong patterns",
+        "Four square blocks, each painted with a traditional Korean dancheong motif."
+      ],
+      [
+        "Keycap shape",
+        "A white rectangle styled like a keyboard keycap — flat and light."
+      ],
+      [
+        "Four colours",
+        "Red, blue, green and gold patterns repeat from block to block."
+      ],
+      [
+        "Metal ring + clasp",
+        "A silver-tone ring and lobster clasp attach at the top."
+      ],
+      [
+        "Made in Korea",
+        "A small Korean souvenir made and packed in Korea."
+      ]
+    ],
+    "multi_use": [
+      "Bag charm",
+      "Pouch charm",
+      "Key ring",
+      "Zipper pull",
+      "Souvenir gift",
+      "Backpack"
+    ],
+    "also_uses": "Dancheong Keycap Keyring · 4 pattern blocks · metal ring + clasp · made in Korea.",
+    "getting": "1 × Dancheong Keycap Keyring.",
+    "how_to_use": [
+      [
+        "Open the clasp",
+        "Press the lobster clasp at the top of the keycap."
+      ],
+      [
+        "Clip it on",
+        "Fasten it to a bag strap, zipper pull or key ring."
+      ],
+      [
+        "Hang flat",
+        "Let the flat keycap body rest against the bag or pouch."
+      ]
+    ],
+    "when": [
+      "Everyday bag · Korean souvenir · small gift for visitors.",
+      "Bag straps, zipper pulls, pouches, backpacks and keys."
+    ],
+    "specs": "1 × Dancheong Keycap Keyring — 4 pattern blocks · metal ring + clasp · made in Korea",
+    "care": "Unpack and clip it to a bag or keys with the lobster clasp. Keep dry; wipe with a soft cloth.",
+    "keywords": [
+      "dancheong keyring",
+      "keycap keyring",
+      "korean traditional keyring",
+      "korean keychain",
+      "hanbok keyring",
+      "korean souvenir",
+      "korea keycap charm",
+      "dancheong keychain",
+      "korean gift",
+      "made in korea keyring"
+    ]
+  },
+  "weight_kg": 0.04,
+  "dims_cm": {
+    "w": 5,
+    "l": 9,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 9,
+    "width": 5,
+    "height": 2,
+    "note": "ESTIMATE for one keycap keyring in a small mailer — measure before shipping."
+  },
+  "krw_price": 14637,
+  "krw_price_formula": "기준 마켓 SG 정상가 × 고시환율 환산 = 14637원 (게이트 ① 비율 0.85~2.00 통과)",
+  "prices": {
+    "SG": 13.9,
+    "PH": 739,
+    "MY": 43.9,
+    "VN": 307000,
+    "BR": 57.9,
+    "MX": 239
+  },
+  "net_krw": {
+    "SG": 176,
+    "PH": 161,
+    "MY": 77,
+    "VN": 9,
+    "BR": 205,
+    "MX": 655
+  },
+  "net_krw_std": {
+    "SG": 3516,
+    "PH": 3504,
+    "MY": 3549,
+    "VN": 3506,
+    "BR": 3570,
+    "MX": 3592
+  },
+  "margin_pct": {
+    "SG": 2.1,
+    "PH": 1.8,
+    "MY": 0.9,
+    "VN": 0.1,
+    "BR": 2.3,
+    "MX": 5.4
+  },
+  "margin_pct_std": {
+    "SG": 24.0,
+    "PH": 22.8,
+    "MY": 23.7,
+    "VN": 22.0,
+    "BR": 23.7,
+    "MX": 19.7
+  },
+  "tier": "bait",
+  "code": "B4",
+  "bait_discount": {
+    "SG": 7.9,
+    "PH": 429,
+    "MY": 23.9,
+    "VN": 163000,
+    "BR": 34.9,
+    "MX": 159
+  },
+  "bait_discount_pct": {
+    "SG": 43.2,
+    "PH": 41.9,
+    "MY": 45.6,
+    "VN": 46.9,
+    "BR": 39.7,
+    "MX": 33.5
+  },
+  "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 7000,
+  "billed_g": 40,
+  "category": "Hobbies & Collections > Souvenirs > Keychains",
+  "category_id": "101396",
+  "parent_sku": "EBT-B97-04-KR-DANCHEONG-KEYCAP-KEYRING",
+  "specs": {
+    "product": "Dancheong Keycap Keyring — 1 pc",
+    "design": "4 dancheong pattern blocks",
+    "shape": "Square keycap style, white body",
+    "hardware": "Metal ring + lobster clasp",
+    "weight": "Estimated 30 g product — measure before shipping",
+    "packaging": "Small mailer",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "dancheong keyring",
+    "keycap keyring",
+    "korean traditional keyring",
+    "korean keychain",
+    "hanbok keyring",
+    "korean souvenir",
+    "korea keycap charm",
+    "dancheong keychain",
+    "korean gift",
+    "made in korea keyring"
+  ],
+  "sourcing_note": "트라이코지 단청문양 네모 키캡 키링 단품 · 도매 7,000원 · 무료배송 · 국산 · 당일출고 · 재고 3,589 · 2026-12-31",
+  "notes": "국산·무료배송. 제조사 미표기로 무게 30g 추정. 상세 이미지 1컷뿐이어서 썸네일·상세는 같은 실사 크롭 사용. 같은 셀러 민화·청자백자·한국 전통문양 키캡 키링 7,000원 변형 있음.",
+  "sourcing_batch": "shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "local_price_evidence": "Shopee SG 'Gat Hat Keycap Keyring'(한국발송·Made in Korea) 판매 중 — 동일 포지션. 동종 국중박 단청 키캡키링 리뷰 256건 ★4.91 · Lazada SG 한국발송 전통키링 S$11.91~30.30 하단~중단.",
+  "bestseller_rank": "단청문양 네모 키캡 키링 · 도매 7,000원 · 무료배송 · 국산 · 당일출고 · 재고 3,589 · 2026-12-31",
+  "source_platform": "Korean maker listing",
+  "claim_badge": "4 DANCHEONG BLOCKS",
+  "index": 4,
+  "folder": "04_dancheong_keycap_keyring",
+  "slug": "dancheong_keycap_keyring",
+  "mode": "bag",
+  "description": "DANCHEONG KEYCAP KEYRING — FOUR KOREAN TRADITIONAL PATTERN BLOCKS ON A SQUARE KEYCAP KEYCHAIN, METAL RING, MADE IN KOREA.\nBAG CHARM · POUCH CHARM · KEY RING · ZIPPER PULL — ONE DANCHEONG KEYCAP KEYRING, MANY WAYS TO USE IT.\nDancheong is the traditional Korean painting of palaces and temples, and this keyring turns it into a small keyboard-keycap shape. Four square blocks stack down the white body, each with its own dancheong pattern in red, blue, green and gold. A metal ring and lobster clasp sit at the top so it hangs flat from a bag, a pouch or a key ring.\n\nWHY YOU'LL LOVE IT\n· Dancheong patterns — Four square blocks, each painted with a traditional Korean dancheong motif.\n· Keycap shape — A white rectangle styled like a keyboard keycap — flat and light.\n· Four colours — Red, blue, green and gold patterns repeat from block to block.\n· Metal ring + clasp — A silver-tone ring and lobster clasp attach at the top.\n· Made in Korea — A small Korean souvenir made and packed in Korea.\n\nMANY WAYS TO USE IT\n· Bag charm\n· Pouch charm\n· Key ring\n· Zipper pull\n· Souvenir gift\n· Backpack\n\nDancheong Keycap Keyring · 4 pattern blocks · metal ring + clasp · made in Korea.\n\nWHAT YOU GET\n1 × Dancheong Keycap Keyring.\n\nHOW TO USE\n1. Open the clasp — Press the lobster clasp at the top of the keycap.\n2. Clip it on — Fasten it to a bag strap, zipper pull or key ring.\n3. Hang flat — Let the flat keycap body rest against the bag or pouch.\n\nWHEN IT'S BEST\n· Everyday bag · Korean souvenir · small gift for visitors.\n· Bag straps, zipper pulls, pouches, backpacks and keys.\n\nSIZE & SPECS\n1 × Dancheong Keycap Keyring — 4 pattern blocks · metal ring + clasp · made in Korea\n\nCARE & CAUTIONS\nUnpack and clip it to a bag or keys with the lobster clasp. Keep dry; wipe with a soft cloth.\n\nKeywords: dancheong keyring, keycap keyring, korean traditional keyring, korean keychain, hanbok keyring, korean souvenir, korea keycap charm, dancheong keychain, korean gift, made in korea keyring",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + pockets & details, real product",
+    "05": "Real product & details — 3 photos, stats, where it goes",
+    "06": "How to use & carry — 3 steps, care tips, where it goes (3 photos)",
+    "07": "Size & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to carry it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259q-mxdrqu7bbjsx7f",
+    "sg-11134201-825a8-mxdrqu5b4ys66c",
+    "sg-11134201-825a0-mxdrqu6war6m65",
+    "sg-11134201-82586-mxdrqtzl75eb0e",
+    "sg-11134201-8259g-mxdrqu6w9cm634",
+    "sg-11134201-825a8-mxdrqv70bcie60",
+    "sg-11134201-825b6-mxdrqv7b5ue577",
+    "sg-11134201-825az-mxdrqveatxcpbc",
+    "sg-11134201-82588-mxdrqv91jy0w0d"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "No Expiry",
+  "origin": "Korea",
+  "target_markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+  ],
+  "brand": "Seoul Select",
+  "title": "Saekdong Hanbok Keyring 1pc | Traditional Korean Hanbok Dress Keychain | Made in Korea",
+  "desc_parts": {
+    "hook": "SAEKDONG HANBOK KEYRING — HANBOK JACKET & SKIRT IN SAEKDONG STRIPES, 7 CM, 20 G, RING + CLIP, MADE IN KOREA.",
+    "range": "BAG CHARM · KEY RING · POUCH CHARM · SOUVENIR GIFT — ONE HANBOK KEYRING, MANY WAYS TO USE IT.",
+    "lead": "A small Korean souvenir you can actually use every day. The saekdong-striped jeogori jacket and flared skirt form one miniature hanbok, 7 cm long and 20 g, hanging from a silver round ring with a clip on the same chain. The ribbon on the chest carries a short Korean thank-you message. Five colourways are sent at random.",
+    "benefits": [
+      [
+        "Saekdong stripes",
+        "A five-colour striped jeogori jacket over a flared skirt in one miniature hanbok."
+      ],
+      [
+        "7 cm hanbok",
+        "The hanbok body is 7 cm long without the ring — a compact charm for keys or a bag."
+      ],
+      [
+        "Round ring + clip",
+        "A round key ring and a clip are both on the chain, so it hangs on keys or a strap."
+      ],
+      [
+        "20 g · five colours",
+        "Light enough for every day; sent in one of five colourways at random."
+      ],
+      [
+        "Korean thank-you ribbon",
+        "The chest ribbon carries a short Korean thank-you message — a ready-made small gift."
+      ]
+    ],
+    "multi_use": [
+      "Bag charm",
+      "Key ring",
+      "Pouch charm",
+      "Souvenir gift",
+      "Backpack",
+      "Lanyard"
+    ],
+    "also_uses": "Saekdong Hanbok Keyring · 7 cm · 20 g · ring + clip · made in Korea.",
+    "getting": "1 × Saekdong Hanbok Keyring (one colour sent at random).",
+    "how_to_use": [
+      [
+        "Clip it on",
+        "Open the clip and fasten it to a bag strap, zipper pull or lanyard."
+      ],
+      [
+        "Or use the ring",
+        "Slip your keys onto the round ring instead."
+      ],
+      [
+        "Hang and go",
+        "Let the hanbok lie flat against the bag or keys."
+      ]
+    ],
+    "when": [
+      "Everyday keys · bag charm · small souvenir gift.",
+      "Keys, bag straps, zipper pulls, pouches, backpacks and lanyards."
+    ],
+    "specs": "1 × Saekdong Hanbok Keyring — 7 cm hanbok, 20 g, ring + clip · made in Korea",
+    "care": "Unpack and clip it to keys, a bag or a pouch. Keep dry; wipe the metal ring with a soft cloth.",
+    "keywords": [
+      "hanbok keyring",
+      "korean keychain",
+      "saekdong keyring",
+      "korean traditional keyring",
+      "hanbok charm",
+      "korean souvenir gift",
+      "bag charm korean",
+      "korea keychain",
+      "hanbok gift",
+      "made in korea keyring"
+    ]
+  },
+  "weight_kg": 0.04,
+  "dims_cm": {
+    "w": 8,
+    "l": 8,
+    "h": 3
+  },
+  "package_size_cm": {
+    "length": 8,
+    "width": 8,
+    "height": 3,
+    "note": "ESTIMATE for one hanbok keyring in a small mailer — measure before shipping."
+  },
+  "krw_price": 12531,
+  "krw_price_formula": "기준 마켓 SG 정상가 × 고시환율 환산 = 12531원 (게이트 ① 비율 0.85~2.00 통과)",
+  "prices": {
+    "SG": 11.9,
+    "PH": 619,
+    "MY": 36.9,
+    "VN": 256000,
+    "BR": 48.9,
+    "MX": 209
+  },
+  "net_krw": {
+    "SG": 1133,
+    "PH": 66,
+    "MY": 382,
+    "VN": 199,
+    "BR": 138,
+    "MX": 379
+  },
+  "net_krw_std": {
+    "SG": 3848,
+    "PH": 3638,
+    "MY": 3706,
+    "VN": 3527,
+    "BR": 3648,
+    "MX": 3712
+  },
+  "margin_pct": {
+    "SG": 15.6,
+    "PH": 1.0,
+    "MY": 5.9,
+    "VN": 3.0,
+    "BR": 2.0,
+    "MX": 3.9
+  },
+  "margin_pct_std": {
+    "SG": 30.7,
+    "PH": 28.3,
+    "MY": 29.5,
+    "VN": 26.5,
+    "BR": 28.7,
+    "MX": 23.3
+  },
+  "tier": "bait",
+  "code": "B1",
+  "bait_discount": {
+    "SG": 6.9,
+    "PH": 319,
+    "MY": 18.9,
+    "VN": 128000,
+    "BR": 26.9,
+    "MX": 129
+  },
+  "bait_discount_pct": {
+    "SG": 42.0,
+    "PH": 48.5,
+    "MY": 48.8,
+    "VN": 50.0,
+    "BR": 45.0,
+    "MX": 38.3
+  },
+  "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번",
+    "MX": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 4990,
+  "billed_g": 40,
+  "category": "Hobbies & Collections > Souvenirs > Keychains",
+  "category_id": "101396",
+  "parent_sku": "EBT-B97-01-KR-SAEKDONG-HANBOK-KEYRING",
+  "specs": {
+    "product": "Saekdong Hanbok Keyring — 1 pc",
+    "hanbok_size": "7 cm (ring not included)",
+    "weight": "20 g",
+    "colours": "5 colourways — sent at random",
+    "hardware": "Round key ring + clip",
+    "material": "Fabric hanbok, metal ring and clip",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "hanbok keyring",
+    "korean keychain",
+    "saekdong keyring",
+    "korean traditional keyring",
+    "hanbok charm",
+    "korean souvenir gift",
+    "bag charm korean",
+    "korea keychain",
+    "hanbok gift",
+    "made in korea keyring"
+  ],
+  "sourcing_note": "색동 한복 키링(열쇠고리) 1개 · 4,990원 · 20g · 한복 7cm(고리 제외) · 원산지 대한민국 · ★4.7(리뷰 9) · 둥근고리+집게고리 · 5색 랜덤 · 2026-12-31",
+  "notes": "색상 랜덤 발송. 한복 몸체 7cm(고리 제외) · 20g은 제조사 페이지 표기. 포장 무게 40g·치수는 추정. 가슴 리본에 '감사합니다' 문구가 새겨져 있음(제품 자체 인쇄).",
+  "sourcing_batch": "shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "local_price_evidence": "SG Lazada 한국발송 전통 키링 S$11.91~30.30(전통 매듭 키링 $14.44·자개 갓 DIY $21.22 등) 대비 최저 구간 이하. 중국산 'Korean style' 키링 $1.48~3.73과는 가격전 안 함 — 한국 전통·Made in Korea 포지션.",
+  "bestseller_rank": "색동 한복 키링(열쇠고리) 1개 · 4,990원 · ★4.7(리뷰 9) · 원산지 대한민국 · 20g · 7cm (2026-12-31)",
+  "source_platform": "Korean maker listing",
+  "claim_badge": "7 CM · 20 G",
+  "index": 1,
+  "folder": "01_saekdong_hanbok_keyring",
+  "slug": "saekdong_hanbok_keyring",
+  "mode": "bag",
+  "description": "SAEKDONG HANBOK KEYRING — HANBOK JACKET & SKIRT IN SAEKDONG STRIPES, 7 CM, 20 G, RING + CLIP, MADE IN KOREA.\nBAG CHARM · KEY RING · POUCH CHARM · SOUVENIR GIFT — ONE HANBOK KEYRING, MANY WAYS TO USE IT.\nA small Korean souvenir you can actually use every day. The saekdong-striped jeogori jacket and flared skirt form one miniature hanbok, 7 cm long and 20 g, hanging from a silver round ring with a clip on the same chain. The ribbon on the chest carries a short Korean thank-you message. Five colourways are sent at random.\n\nWHY YOU'LL LOVE IT\n· Saekdong stripes — A five-colour striped jeogori jacket over a flared skirt in one miniature hanbok.\n· 7 cm hanbok — The hanbok body is 7 cm long without the ring — a compact charm for keys or a bag.\n· Round ring + clip — A round key ring and a clip are both on the chain, so it hangs on keys or a strap.\n· 20 g · five colours — Light enough for every day; sent in one of five colourways at random.\n· Korean thank-you ribbon — The chest ribbon carries a short Korean thank-you message — a ready-made small gift.\n\nMANY WAYS TO USE IT\n· Bag charm\n· Key ring\n· Pouch charm\n· Souvenir gift\n· Backpack\n· Lanyard\n\nSaekdong Hanbok Keyring · 7 cm · 20 g · ring + clip · made in Korea.\n\nWHAT YOU GET\n1 × Saekdong Hanbok Keyring (one colour sent at random).\n\nHOW TO USE\n1. Clip it on — Open the clip and fasten it to a bag strap, zipper pull or lanyard.\n2. Or use the ring — Slip your keys onto the round ring instead.\n3. Hang and go — Let the hanbok lie flat against the bag or keys.\n\nWHEN IT'S BEST\n· Everyday keys · bag charm · small souvenir gift.\n· Keys, bag straps, zipper pulls, pouches, backpacks and lanyards.\n\nSIZE & SPECS\n1 × Saekdong Hanbok Keyring — 7 cm hanbok, 20 g, ring + clip · made in Korea\n\nCARE & CAUTIONS\nUnpack and clip it to keys, a bag or a pouch. Keep dry; wipe the metal ring with a soft cloth.\n\nKeywords: hanbok keyring, korean keychain, saekdong keyring, korean traditional keyring, hanbok charm, korean souvenir gift, bag charm korean, korea keychain, hanbok gift, made in korea keyring",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Material & build — 4 blocks + pockets & details, real product",
+    "05": "Real product & details — 3 photos, stats, where it goes",
+    "06": "How to use & carry — 3 steps, care tips, where it goes (3 photos)",
+    "07": "Size & care specs — table, before you use, care & storage, what you get",
+    "08": "Many ways to carry it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825ah-mxdrqnh6y9slb7",
+    "sg-11134201-825aj-mxdrqngqrc43ee",
+    "sg-11134201-8258s-mxdrqnba3twf66",
+    "sg-11134201-825ao-mxdrqnak03z41b",
+    "sg-11134201-8257u-mxdrqnafr02m04",
+    "sg-11134201-825a6-mxdrqocf5g5w78",
+    "sg-11134201-825a7-mxdrqockhvyv85",
+    "sg-11134201-825bd-mxdrqoj0b1g2df",
+    "sg-11134201-82588-mxdrqoi1xhjz60"
+  ]
+}

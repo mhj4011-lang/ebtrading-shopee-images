@@ -1,0 +1,17 @@
+spec: publish_spec · downloads/shopee_batch97_dongdaemun_souvenirs_2026-12-31/publish_spec.json  (batch shopee_batch97_dongdaemun_souvenirs_2026-12-31)
+사전 하드 게이트 결과: PASS — FAIL 0 · WARN 0
+  [PASS] ① 가격/환율
+  [PASS] ② Add-on 마진
+  [PASS] ③ Add-on 역할
+  [PASS] ④ MOQ/금지품목
+  [PASS] ⑤ 이미지 가드
+  [PASS] ⑥ 카테고리 검증
+  [PASS] ⑦ 화장품 PH 단독
+[DRY-RUN] 게시 계획 (API 호출·큐 저장 없음)
+  제품 12종 · 게시 예정 63 SKU  SG 11 · PH 10 · MY 12 · VN 12 · BR 9 · MX 9
+  Global 생성 12건 · Publish task 63건
+  이미지: 글로벌(SG) shopee_image_ids 9장×12종 재사용 · PH 재사용 0장/업로드 필요 90장 · MY 재사용 0장/업로드 필요 108장 · VN 재사용 0장/업로드 필요 108장 · BR 재사용 0장/업로드 필요 81장 · MX 재사용 0장/업로드 필요 81장
+  마켓 이미지 교체 52 SKU · 샵 카테고리 그룹 6개
+  Add-on 'EB Addon B97 Souvenir 5%': SG Main 6·Sub 5 / PH Main 4·Sub 6 / MY Main 6·Sub 6 / VN Main 6·Sub 6 / BR Main 4·Sub 5 / MX Main 4·Sub 5
+  현지어 1차 반영: VN 12건 · BR 9건 · MX 9건 → 재검증 큐 30건 등록 예정 (now + 15분)
+[DRY-RUN] 완료 — 라이브 API 호출 0회, 상태/큐 파일 변경 없음

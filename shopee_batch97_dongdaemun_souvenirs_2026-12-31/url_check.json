@@ -1,0 +1,876 @@
+{
+ "checked_at": "2026-12-31T17:50:03",
+ "commit": "16208d2",
+ "path": "shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+ "total": 108,
+ "http_200": 108,
+ "http_200_main": 108,
+ "http_200_sha": 108,
+ "bad": [],
+ "urls": [
+  {
+   "folder": "01_saekdong_hanbok_keyring",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_saekdong_hanbok_keyring",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_saekdong_hanbok_keyring",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_saekdong_hanbok_keyring",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_saekdong_hanbok_keyring",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_saekdong_hanbok_keyring",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_saekdong_hanbok_keyring",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_saekdong_hanbok_keyring",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_saekdong_hanbok_keyring",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/01_saekdong_hanbok_keyring/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_hangul_jagae_keyring",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_hangul_jagae_keyring",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_hangul_jagae_keyring",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_hangul_jagae_keyring",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_hangul_jagae_keyring",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_hangul_jagae_keyring",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_hangul_jagae_keyring",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_hangul_jagae_keyring",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_hangul_jagae_keyring",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/02_hangul_jagae_keyring/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_gat_3d_keyring",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_gat_3d_keyring",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_gat_3d_keyring",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_gat_3d_keyring",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_gat_3d_keyring",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_gat_3d_keyring",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_gat_3d_keyring",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_gat_3d_keyring",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_gat_3d_keyring",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/03_gat_3d_keyring/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_dancheong_keycap_keyring",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_dancheong_keycap_keyring",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_dancheong_keycap_keyring",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_dancheong_keycap_keyring",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_dancheong_keycap_keyring",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_dancheong_keycap_keyring",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_dancheong_keycap_keyring",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_dancheong_keycap_keyring",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_dancheong_keycap_keyring",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/04_dancheong_keycap_keyring/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_saekdong_bokjumeoni_keyring",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_saekdong_bokjumeoni_keyring",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_saekdong_bokjumeoni_keyring",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_saekdong_bokjumeoni_keyring",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_saekdong_bokjumeoni_keyring",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_saekdong_bokjumeoni_keyring",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_saekdong_bokjumeoni_keyring",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_saekdong_bokjumeoni_keyring",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_saekdong_bokjumeoni_keyring",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/05_saekdong_bokjumeoni_keyring/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_dancheong_coin_purse_red",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_dancheong_coin_purse_red",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_dancheong_coin_purse_red",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_dancheong_coin_purse_red",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_dancheong_coin_purse_red",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_dancheong_coin_purse_red",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_dancheong_coin_purse_red",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_dancheong_coin_purse_red",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_dancheong_coin_purse_red",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/06_dancheong_coin_purse_red/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_hunminjeongeum_coin_purse_brown",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_hunminjeongeum_coin_purse_brown",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_hunminjeongeum_coin_purse_brown",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_hunminjeongeum_coin_purse_brown",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_hunminjeongeum_coin_purse_brown",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_hunminjeongeum_coin_purse_brown",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_hunminjeongeum_coin_purse_brown",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_hunminjeongeum_coin_purse_brown",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_hunminjeongeum_coin_purse_brown",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/07_hunminjeongeum_coin_purse_brown/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_saekdong_quilted_coin_purse",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_saekdong_quilted_coin_purse",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_saekdong_quilted_coin_purse",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_saekdong_quilted_coin_purse",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_saekdong_quilted_coin_purse",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_saekdong_quilted_coin_purse",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_saekdong_quilted_coin_purse",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_saekdong_quilted_coin_purse",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_saekdong_quilted_coin_purse",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/08_saekdong_quilted_coin_purse/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "09_silk_bokjumeoni_hand_pouch",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "09_silk_bokjumeoni_hand_pouch",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "09_silk_bokjumeoni_hand_pouch",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "09_silk_bokjumeoni_hand_pouch",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "09_silk_bokjumeoni_hand_pouch",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "09_silk_bokjumeoni_hand_pouch",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "09_silk_bokjumeoni_hand_pouch",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "09_silk_bokjumeoni_hand_pouch",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "09_silk_bokjumeoni_hand_pouch",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/09_silk_bokjumeoni_hand_pouch/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "10_bibigo_chapsal_gimbugak_50g",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "10_bibigo_chapsal_gimbugak_50g",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "10_bibigo_chapsal_gimbugak_50g",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "10_bibigo_chapsal_gimbugak_50g",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "10_bibigo_chapsal_gimbugak_50g",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "10_bibigo_chapsal_gimbugak_50g",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "10_bibigo_chapsal_gimbugak_50g",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "10_bibigo_chapsal_gimbugak_50g",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "10_bibigo_chapsal_gimbugak_50g",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/10_bibigo_chapsal_gimbugak_50g/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "11_bibigo_spicy_gimbugak_50g",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "11_bibigo_spicy_gimbugak_50g",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "11_bibigo_spicy_gimbugak_50g",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "11_bibigo_spicy_gimbugak_50g",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "11_bibigo_spicy_gimbugak_50g",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "11_bibigo_spicy_gimbugak_50g",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "11_bibigo_spicy_gimbugak_50g",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "11_bibigo_spicy_gimbugak_50g",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "11_bibigo_spicy_gimbugak_50g",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/11_bibigo_spicy_gimbugak_50g/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "12_bichobi_korea_edition_2box",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "12_bichobi_korea_edition_2box",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "12_bichobi_korea_edition_2box",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "12_bichobi_korea_edition_2box",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "12_bichobi_korea_edition_2box",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "12_bichobi_korea_edition_2box",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "12_bichobi_korea_edition_2box",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "12_bichobi_korea_edition_2box",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "12_bichobi_korea_edition_2box",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/16208d2/shopee_batch97_dongdaemun_souvenirs_2026-12-31/12_bichobi_korea_edition_2box/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  }
+ ]
+}

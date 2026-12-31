@@ -1,0 +1,2275 @@
+{
+ "spec_version": "publish_spec.v1",
+ "batch": {
+  "id": "shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "out_root": "/workspace/downloads/shopee_batch97_dongdaemun_souvenirs_2026-12-31",
+  "name_short": "B97 Dongdaemun Souvenirs",
+  "default_markets": [
+   "SG",
+   "PH",
+   "MY",
+   "VN",
+   "BR",
+   "MX"
+  ],
+  "logistics": {
+   "BR": [
+    98002
+   ],
+   "MX": [
+    108005
+   ]
+  },
+  "global_image_market": "SG",
+  "brand_name": "NoBrand",
+  "prohibited_allow": [],
+  "upload_workers": 6,
+  "poll_timeout_sec": 300
+ },
+ "products": [
+  {
+   "no": "01",
+   "code": "B1",
+   "folder": "01_saekdong_hanbok_keyring",
+   "slug": "saekdong_hanbok_keyring",
+   "tier": "bait",
+   "brand": "Seoul Select",
+   "title": "Saekdong Hanbok Keyring 1pc | Traditional Korean Hanbok Dress Keychain | Made in Korea",
+   "description": "SAEKDONG HANBOK KEYRING — HANBOK JACKET & SKIRT IN SAEKDONG STRIPES, 7 CM, 20 G, RING + CLIP, MADE IN KOREA.\nBAG CHARM · KEY RING · POUCH CHARM · SOUVENIR GIFT — ONE HANBOK KEYRING, MANY WAYS TO USE IT.\nA small Korean souvenir you can actually use every day. The saekdong-striped jeogori jacket and flared skirt form one miniature hanbok, 7 cm long and 20 g, hanging from a silver round ring with a clip on the same chain. The ribbon on the chest carries a short Korean thank-you message. Five colourways are sent at random.\n\nWHY YOU'LL LOVE IT\n· Saekdong stripes — A five-colour striped jeogori jacket over a flared skirt in one miniature hanbok.\n· 7 cm hanbok — The hanbok body is 7 cm long without the ring — a compact charm for keys or a bag.\n· Round ring + clip — A round key ring and a clip are both on the chain, so it hangs on keys or a strap.\n· 20 g · five colours — Light enough for every day; sent in one of five colourways at random.\n· Korean thank-you ribbon — The chest ribbon carries a short Korean thank-you message — a ready-made small gift.\n\nMANY WAYS TO USE IT\n· Bag charm\n· Key ring\n· Pouch charm\n· Souvenir gift\n· Backpack\n· Lanyard\n\nSaekdong Hanbok Keyring · 7 cm · 20 g · ring + clip · made in Korea.\n\nWHAT YOU GET\n1 × Saekdong Hanbok Keyring (one colour sent at random).\n\nHOW TO USE\n1. Clip it on — Open the clip and fasten it to a bag strap, zipper pull or lanyard.\n2. Or use the ring — Slip your keys onto the round ring instead.\n3. Hang and go — Let the hanbok lie flat against the bag or keys.\n\nWHEN IT'S BEST\n· Everyday keys · bag charm · small souvenir gift.\n· Keys, bag straps, zipper pulls, pouches, backpacks and lanyards.\n\nSIZE & SPECS\n1 × Saekdong Hanbok Keyring — 7 cm hanbok, 20 g, ring + clip · made in Korea\n\nCARE & CAUTIONS\nUnpack and clip it to keys, a bag or a pouch. Keep dry; wipe the metal ring with a soft cloth.\n\nKeywords: hanbok keyring, korean keychain, saekdong keyring, korean traditional keyring, hanbok charm, korean souvenir gift, bag charm korean, korea keychain, hanbok gift, made in korea keyring",
+   "parent_sku": "EBT-B97-01-KR-SAEKDONG-HANBOK-KEYRING",
+   "category_path": "Hobbies & Collections > Souvenirs > Keychains",
+   "global_category_id": 101396,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1209,
+       "original_value_name": "Fabric"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 12531,
+   "prices": {
+    "SG": 11.9,
+    "PH": 619,
+    "MY": 36.9,
+    "VN": 256000,
+    "BR": 48.9,
+    "MX": 209
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.04,
+   "package_size_cm": {
+    "length": 8,
+    "width": 8,
+    "height": 3
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825ah-mxdrqnh6y9slb7",
+    "sg-11134201-825aj-mxdrqngqrc43ee",
+    "sg-11134201-8258s-mxdrqnba3twf66",
+    "sg-11134201-825ao-mxdrqnak03z41b",
+    "sg-11134201-8257u-mxdrqnafr02m04",
+    "sg-11134201-825a6-mxdrqocf5g5w78",
+    "sg-11134201-825a7-mxdrqockhvyv85",
+    "sg-11134201-825bd-mxdrqoj0b1g2df",
+    "sg-11134201-82588-mxdrqoi1xhjz60"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Móc khóa Hanbok Saekdong Hàn Quốc 1 cái | Móc khóa hình áo Hanbok truyền thống | Sản xuất tại Hàn Quốc",
+     "description": "Móc khóa Hanbok Saekdong — một chiếc Hanbok tí hon gồm áo jeogori sọc saekdong và chân váy xòe, treo trên một vòng khóa kim loại kèm móc cài. Phần Hanbok dài 7 cm (không tính vòng), nặng 20 g, có 5 màu saekdong gửi ngẫu nhiên. 1 cái. Sản xuất tại Hàn Quốc.\n\nVÌ SAO ĐÁNG DÙNG\n- Sọc saekdong: năm màu trên áo jeogori và chân váy xòe.\n- Hanbok 7 cm: nhỏ gọn để treo chìa khóa, túi hay dây đeo.\n- Vòng tròn + móc cài: cùng một dây, treo được lên chìa khóa hoặc quai túi.\n- 20 g, 5 màu: nhẹ để mang hằng ngày; màu gửi ngẫu nhiên.\n- Dải ruy băng cảm ơn: ruy băng trước ngực in lời cảm ơn tiếng Hàn.\n\nCÁCH DÙNG\n1. Mở móc cài và gắn vào quai túi, khóa kéo hoặc dây đeo.\n2. Hoặc xỏ chìa khóa vào vòng tròn.\n3. Để Hanbok nằm áp vào túi hoặc chìa khóa.\n\nTHÔNG TIN\n- Số lượng: 1 cái / 1 đơn\n- Kích thước Hanbok: 7 cm (không tính vòng)\n- Trọng lượng: 20 g\n- Màu: 5 màu — gửi ngẫu nhiên\n- Phụ kiện: vòng khóa tròn + móc cài\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 móc khóa. Màu gửi ngẫu nhiên. Tránh nước. Chi tiết nhỏ — không dành cho trẻ dưới 3 tuổi.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Chaveiro Hanbok Saekdong Coreia 1 pc | Chaveiro de Hanbok tradicional coreana | Coreia",
+     "description": "Chaveiro Hanbok Saekdong — um Hanbok em miniatura: jaqueta jeogori listrada em saekdong sobre a saia rodada, pendurado em um anel metálico com clipe. O Hanbok mede 7 cm sem o anel, pesa 20 g e vem em 5 cores saekdong enviadas aleatoriamente. 1 pc. Feito na Coreia.\n\nPOR QUE VALE A PENA\n- Listras saekdong: cinco cores na jaqueta jeogori e na saia rodada.\n- Hanbok de 7 cm: compacto para chaves, bolsa ou alça.\n- Anel redondo + clipe: os dois na mesma corrente.\n- 20 g e 5 cores: leve para o dia a dia; cor enviada aleatoriamente.\n- Fita de agradecimento: a fita no peito traz uma mensagem de agradecimento em coreano.\n\nCOMO USAR\n1. Abra o clipe e prenda na alça da bolsa, no zíper ou na corrente.\n2. Ou coloque as chaves no anel redondo.\n3. Deixe o Hanbok encostado na bolsa ou nas chaves.\n\nINFORMAÇÕES\n- Conteúdo: 1 pc por pedido\n- Tamanho do Hanbok: 7 cm (sem o anel)\n- Peso: 20 g\n- Cores: 5 cores — envio aleatório\n- Ferragem: anel redondo + clipe\n- Origem: Coreia\n\nOBSERVAÇÃO: Um chaveiro por pedido. Cores enviadas aleatoriamente. Evite água. Peças pequenas — não para crianças menores de 3 anos.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com código de rastreio."
+    },
+    "MX": {
+     "title": "Llavero Hanbok Saekdong Corea 1 pieza | Llavero de Hanbok tradicional coreana | Corea",
+     "description": "Llavero Hanbok Saekdong — un Hanbok en miniatura: chaqueta jeogori a rayas saekdong sobre falda acampanada, colgado de un anillo metálico con pinza. El Hanbok mide 7 cm sin el anillo, pesa 20 g y viene en 5 colores saekdong enviados al azar. 1 pieza. Hecho en Corea.\n\nPOR QUÉ VALE LA PENA\n- Rayas saekdong: cinco colores en la chaqueta jeogori y la falda acampanada.\n- Hanbok de 7 cm: compacto para llaves, bolsa o correa.\n- Anillo redondo + pinza: los dos en la misma cadena.\n- 20 g y 5 colores: ligero para el día a día; color enviado al azar.\n- Listón de agradecimiento: el listón del pecho lleva un mensaje de agradecimiento en coreano.\n\nCÓMO USAR\n1. Abre la pinza y sujétalo a la correa de la bolsa, al cierre o al llavero.\n2. O pon las llaves en el anillo redondo.\n3. Deja que el Hanbok cuelgue pegado a la bolsa o a las llaves.\n\nINFORMACIÓN\n- Contenido: 1 pieza por pedido\n- Tamaño del Hanbok: 7 cm (sin el anillo)\n- Peso: 20 g\n- Colores: 5 colores — envío al azar\n- Herraje: anillo redondo + pinza\n- Origen: Corea\n\nNOTA: Un llavero por pedido. Colores enviados al azar. Evita el agua. Piezas pequeñas — no apto para niños menores de 3 años.\n\nProducto coreano original — revisado y empacado en Corea, enviado con número de rastreo."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "hanbok keyring",
+    "korean keychain",
+    "saekdong keyring",
+    "korean traditional keyring",
+    "hanbok charm",
+    "korean souvenir gift",
+    "bag charm korean",
+    "korea keychain",
+    "hanbok gift",
+    "made in korea keyring"
+   ],
+   "specs": {
+    "product": "Saekdong Hanbok Keyring — 1 pc",
+    "hanbok_size": "7 cm (ring not included)",
+    "weight": "20 g",
+    "colours": "5 colourways — sent at random",
+    "hardware": "Round key ring + clip",
+    "material": "Fabric hanbok, metal ring and clip",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "HANBOK KEYRING · 7 CM · RING + CLIP",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "7 CM · 20 G",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "SG": 6.9,
+    "PH": 319,
+    "MY": 18.9,
+    "VN": 128000,
+    "BR": 26.9,
+    "MX": 129
+   },
+   "bait_discount_pct": {
+    "SG": 42.0,
+    "PH": 48.5,
+    "MY": 48.8,
+    "VN": 50.0,
+    "BR": 45.0,
+    "MX": 38.3
+   },
+   "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번",
+    "MX": "1번"
+   }
+  },
+  {
+   "no": "02",
+   "code": "B2",
+   "folder": "02_hangul_jagae_keyring",
+   "slug": "hangul_jagae_keyring",
+   "tier": "bait",
+   "brand": "Seoul Select",
+   "title": "Hangul Jagae Keyring 1pc | Korean Mother-of-Pearl Alphabet Keychain | Made in Korea",
+   "description": "HANGUL JAGAE KEYRING — KOREAN CONSONANTS INLAID IN MOTHER-OF-PEARL, 2.8 × 7.3 CM, 30 G, SILVER RING, MADE IN KOREA.\nKEY RING · BAG CHARM · GIFT FOR LEARNERS · POUCH CHARM — ONE JAGAE HANGUL KEYRING, MANY WAYS TO USE IT.\nA keychain that carries the Korean alphabet. The fourteen consonants are inlaid in iridescent mother-of-pearl on one face of a small rectangle, framed in silver metal and hung from a round key ring. The back is plain metal, so the jagae letters stand out from one side only. It comes with a Korean-English guide to jagae craft.\n\nWHY YOU'LL LOVE IT\n· Hangul in jagae — The fourteen Korean consonants are inlaid in colourful mother-of-pearl.\n· 2.8 × 7.3 cm — A palm-sized rectangle that fits a keychain or a bag zipper.\n· 30 g — Solid enough to feel at hand, light enough to carry every day.\n· One-side inlay — Jagae is set on one face; the back is plain silver metal.\n· Craft leaflet included — A Korean-English leaflet explains jagae, the Korean mother-of-pearl craft.\n\nMANY WAYS TO USE IT\n· Key ring\n· Bag charm\n· Gift for learners\n· Pouch charm\n· Bookmark clip\n· Souvenir gift\n\nHangul Jagae Keyring · 2.8 × 7.3 cm · 30 g · mother-of-pearl inlay · made in Korea.\n\nWHAT YOU GET\n1 × Hangul Jagae Keyring · jagae craft leaflet included.\n\nHOW TO USE\n1. Find the ring — Turn the keychain over to find the round ring and lobster claw.\n2. Attach it — Slip keys on the round ring, or clip it to a bag or pouch zipper.\n3. Keep it dry — Wipe with a soft cloth; avoid soaking it in water.\n\nWHEN IT'S BEST\n· Everyday keys · a gift for Korean learners · a Korean souvenir.\n· Keys, a bag zipper pull, a pouch or a backpack.\n\nSIZE & SPECS\n1 × Hangul Jagae Keyring — 2.8 × 7.3 cm, 30 g · jagae leaflet included · made in Korea\n\nCARE & CAUTIONS\nUnpack and attach with the ring or clasp. Keep dry; wipe with a soft cloth. Avoid dropping it on hard floors.\n\nKeywords: hangul keyring, jagae keyring, korean mother of pearl keychain, korean consonant keychain, korean alphabet keyring, korean souvenir, jagae keychain, korea keyring, korean gift, made in korea keyring",
+   "parent_sku": "EBT-B97-02-KR-HANGUL-JAGAE-KEYRING",
+   "category_path": "Hobbies & Collections > Souvenirs > Keychains",
+   "global_category_id": 101396,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 14637,
+   "prices": {
+    "SG": 13.9,
+    "PH": 739,
+    "MY": 44.9,
+    "VN": 307000,
+    "BR": 58.9,
+    "MX": 239
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.05,
+   "package_size_cm": {
+    "length": 9,
+    "width": 4,
+    "height": 2
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8259a-mxdrqpq9c3z20e",
+    "sg-11134201-825ai-mxdrqpl6f1nic7",
+    "sg-11134201-825am-mxdrqplw8xlf2f",
+    "sg-11134201-82590-mxdrqpgzt1j755",
+    "sg-11134201-8258n-mxdrqpkwmiota1",
+    "sg-11134201-825at-mxdrqqk04cgn5b",
+    "sg-11134201-8259g-mxdrqqmc4jku12",
+    "sg-11134201-8259g-mxdrqqnh21b357",
+    "sg-11134201-8259g-mxdrqqtphnur06"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Móc khóa Hangul khảm xà cừ Hàn Quốc 1 cái | Móc khóa chữ cái tiếng Hàn khảm xà cừ | Sản xuất tại Hàn Quốc",
+     "description": "Móc khóa Hangul khảm xà cừ — một mặt hình chữ nhật khắc 14 phụ âm tiếng Hàn bằng xà cừ (jagae) nhiều màu, khung kim loại bạc và vòng khóa tròn. Kích thước 2.8 × 7.3 cm, nặng 30 g, kèm tờ giới thiệu nghề khảm xà cừ Hàn–Anh. 1 cái. Sản xuất tại Hàn Quốc.\n\nVÌ SAO ĐÁNG DÙNG\n- Chữ Hangul khảm xà cừ: 14 phụ âm tiếng Hàn khảm xà cừ nhiều màu.\n- 2.8 × 7.3 cm: vừa lòng bàn tay, treo chìa khóa hay khóa kéo túi.\n- 30 g: chắc tay mà vẫn nhẹ mang theo hằng ngày.\n- Khảm một mặt: xà cừ ở một mặt, mặt còn lại là kim loại trơn.\n- Kèm tờ giới thiệu: tờ Hàn–Anh giải thích nghề khảm xà cừ Hàn Quốc.\n\nCÁCH DÙNG\n1. Tìm vòng khóa tròn và móc cài ở phía trên.\n2. Xỏ chìa khóa vào vòng tròn, hoặc gắn vào khóa kéo túi.\n3. Lau bằng khăn mềm; tránh ngâm nước.\n\nTHÔNG TIN\n- Số lượng: 1 cái / 1 đơn\n- Kích thước thân: 2.8 × 7.3 cm\n- Trọng lượng: 30 g\n- Chữ: 14 phụ âm tiếng Hàn\n- Chất liệu mặt: khảm xà cừ một mặt\n- Phụ kiện: vòng khóa bạc + móc cài\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 móc khóa. Xà cừ chỉ khảm một mặt. Tránh nước, lau bằng khăn mềm.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Chaveiro Hangul com madrepérola Coreia 1 pc | Chaveiro com letras coreanas em madrepérola | Coreia",
+     "description": "Chaveiro Hangul com madrepérola — um retângulo com as 14 consoantes coreanas incrustadas em madrepérola (jagae) colorida em uma face, moldura metálica prateada e anel redondo. Mede 2,8 × 7,3 cm, pesa 30 g e vem com um folheto coreano–inglês sobre a arte jagae. 1 pc. Feito na Coreia.\n\nPOR QUE VALE A PENA\n- Hangul em madrepérola: as 14 consoantes coreanas incrustadas em madrepérola colorida.\n- 2,8 × 7,3 cm: cabe na palma da mão, para chaves ou zíper da bolsa.\n- 30 g: firme na mão e leve para levar todos os dias.\n- Incrustação em uma face: madrepérola de um lado, metal liso do outro.\n- Folheto incluso: explica a arte jagae em coreano e inglês.\n\nCOMO USAR\n1. Encontre o anel redondo e o clipe no topo.\n2. Coloque as chaves no anel ou prenda no zíper da bolsa.\n3. Limpe com um pano macio; evite molhar.\n\nINFORMAÇÕES\n- Conteúdo: 1 pc por pedido\n- Tamanho do corpo: 2,8 × 7,3 cm\n- Peso: 30 g\n- Letras: 14 consoantes coreanas\n- Face: madrepérola em uma face\n- Ferragem: anel prateado + clipe\n- Origem: Coreia\n\nOBSERVAÇÃO: Um chaveiro por pedido. Madrepérola apenas em uma face. Evite água e limpe com pano macio.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com código de rastreio."
+    },
+    "MX": {
+     "title": "Llavero Hangul con nácar Corea 1 pieza | Llavero de letras coreanas en nácar | Corea",
+     "description": "Llavero Hangul con nácar — un rectángulo con las 14 consonantes coreanas incrustadas en nácar (jagae) de colores en una cara, marco metálico plateado y anillo redondo. Mide 2.8 × 7.3 cm, pesa 30 g y viene con un folleto coreano–inglés sobre el arte jagae. 1 pieza. Hecho en Corea.\n\nPOR QUÉ VALE LA PENA\n- Hangul en nácar: las 14 consonantes coreanas incrustadas en nácar de colores.\n- 2.8 × 7.3 cm: cabe en la palma, para llaves o el cierre de una bolsa.\n- 30 g: firme en la mano y ligero para llevar todos los días.\n- Incrustación en una cara: nácar de un lado, metal liso del otro.\n- Folleto incluido: explica el arte jagae en coreano e inglés.\n\nCÓMO USAR\n1. Encuentra el anillo redondo y la pinza en la parte superior.\n2. Pon las llaves en el anillo o sujétalo al cierre de la bolsa.\n3. Límpialo con un paño suave; evita mojarlo.\n\nINFORMACIÓN\n- Contenido: 1 pieza por pedido\n- Tamaño del cuerpo: 2.8 × 7.3 cm\n- Peso: 30 g\n- Letras: 14 consonantes coreanas\n- Cara: nácar en una cara\n- Herraje: anillo plateado + pinza\n- Origen: Corea\n\nNOTA: Un llavero por pedido. El nácar está solo en una cara. Evita el agua y limpia con un paño suave.\n\nProducto coreano original — revisado y empacado en Corea, enviado con número de rastreo."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "hangul keyring",
+    "jagae keyring",
+    "korean mother of pearl keychain",
+    "korean consonant keychain",
+    "korean alphabet keyring",
+    "korean souvenir",
+    "jagae keychain",
+    "korea keyring",
+    "korean gift",
+    "made in korea keyring"
+   ],
+   "specs": {
+    "product": "Hangul Jagae Keyring — 1 pc",
+    "body_size": "2.8 × 7.3 cm",
+    "weight": "30 g",
+    "letters": "14 Korean consonants",
+    "inlay": "Mother-of-pearl (jagae), one face",
+    "hardware": "Silver-tone round ring + clasp",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "HANGUL JAGAE KEYRING · 2.8 × 7.3 CM · 30 G",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "MOTHER-OF-PEARL",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "SG": 7.9,
+    "PH": 429,
+    "MY": 23.9,
+    "VN": 163000,
+    "BR": 35.9,
+    "MX": 159
+   },
+   "bait_discount_pct": {
+    "SG": 43.2,
+    "PH": 41.9,
+    "MY": 46.8,
+    "VN": 46.9,
+    "BR": 39.0,
+    "MX": 33.5
+   },
+   "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번",
+    "BR": "1번",
+    "MX": "1번"
+   }
+  },
+  {
+   "no": "03",
+   "code": "B3",
+   "folder": "03_gat_3d_keyring",
+   "slug": "gat_3d_keyring",
+   "tier": "main",
+   "brand": "Seoul Select",
+   "title": "Traditional Gat Hat 3D Keyring 1pc | Handmade Korean Gat Hat Beaded Keychain | Made in Korea",
+   "description": "TRADITIONAL GAT HAT 3D KEYRING — HANDMADE MINIATURE GAT HAT WITH BEADED CHAIN, GOLD-TONE CLASP, MADE IN KOREA.\nBAG CHARM · POUCH CHARM · KEY RING · SOUVENIR GIFT — ONE GAT 3D KEYRING, MANY WAYS TO USE IT.\nThe gat is the black wide-brimmed hat of the Joseon period, and this keyring shrinks it into a palm-size charm. A chain of small beads hangs from both sides of the brim, and a gold-tone clasp sits on top of the crown. Every piece is handmade, so the shape is slightly different one by one, and each arrives on a printed card.\n\nWHY YOU'LL LOVE IT\n· 3D gat hat — A miniature three-dimensional Korean gat hat with a wide brim and a tall crown.\n· Beaded chain — A strand of small beads hangs from the brim like a chin strap.\n· Gold-tone clasp — A gold-tone clip at the top attaches to bags, pouches or keys.\n· Handmade — Each gat is cast and finished by hand, one at a time.\n· Printed card — Arrives mounted on an illustrated card, ready to give.\n\nMANY WAYS TO USE IT\n· Bag charm\n· Pouch charm\n· Key ring\n· Souvenir gift\n· Backpack\n· Card gift\n\nTraditional Gat Hat 3D Keyring · handmade · beaded chain · gold-tone clasp · made in Korea.\n\nWHAT YOU GET\n1 × Traditional Gat Hat 3D Keyring on a printed card.\n\nHOW TO USE\n1. Open the clasp — Press the gold-tone clip at the top of the gat.\n2. Clip it on — Fasten it to a bag strap, zipper pull or key ring.\n3. Let it hang — Hang the hat upright so the beaded chain falls from the brim.\n\nWHEN IT'S BEST\n· Everyday bag · Korean souvenir · small gift for visitors.\n· Bag straps, pouches, backpacks, zipper pulls and keys.\n\nSIZE & SPECS\n1 × Traditional Gat Hat 3D Keyring — handmade · card packaging · made in Korea\n\nCARE & CAUTIONS\nUnpack and clip it to a bag or keys with the gold-tone clasp. Keep dry; wipe the beads and clasp with a soft cloth.\n\nKeywords: gat keyring, korean traditional keyring, gat hat keychain, handmade korean keyring, beaded keychain korea, korean souvenir, korea gift keyring, hanbok keyring, korean lucky charm, made in korea keychain",
+   "parent_sku": "EBT-B97-03-KR-GAT-3D-KEYRING",
+   "category_path": "Hobbies & Collections > Souvenirs > Keychains",
+   "global_category_id": 101396,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 24114,
+   "prices": {
+    "SG": 22.9,
+    "PH": 1159,
+    "MY": 69.9,
+    "VN": 475000,
+    "BR": 89.9,
+    "MX": 349
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {
+    "SG": 20.9,
+    "PH": 1099,
+    "MY": 65.9,
+    "VN": 451000,
+    "BR": 84.9,
+    "MX": 329
+   },
+   "net_krw_std_after_addon5": {
+    "SG": 3787,
+    "PH": 3532,
+    "MY": 3700,
+    "VN": 3522,
+    "BR": 3505,
+    "MX": 3660
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.05,
+   "package_size_cm": {
+    "length": 9,
+    "width": 9,
+    "height": 5
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-82596-mxdrqrwhapduf0",
+    "sg-11134201-825a5-mxdrqrweajo7d4",
+    "sg-11134201-825b3-mxdrqrun1l3nd4",
+    "sg-11134201-8258m-mxdrqrv0mgao9b",
+    "sg-11134201-8258u-mxdrqs1mwqgy97",
+    "sg-11134201-825a8-mxdrqsxrrkm51b",
+    "sg-11134201-8259y-mxdrqsy1iqlc66",
+    "sg-11134201-82591-mxdrqsx19ukk4b",
+    "sg-11134201-82591-mxdrqsyr2ske60"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Móc khóa nón Gat 3D truyền thống Hàn Quốc 1 cái | Móc khóa nón Gat thủ công kèm chuỗi hạt | Sản xuất tại Hàn Quốc",
+     "description": "Móc khóa nón Gat 3D truyền thống — nón Gat Hàn Quốc thu nhỏ dạng khối 3D, vành rộng đỉnh cao, có chuỗi hạt nhỏ rủ từ vành và móc kim loại màu vàng trên đỉnh. Mỗi chiếc làm thủ công và được gắn trên thẻ in hình. 1 cái. Sản xuất tại Hàn Quốc.\n\nVÌ SAO ĐÁNG DÙNG\n- Nón Gat 3D: nón Gat truyền thống Hàn Quốc thu nhỏ thành khối 3D.\n- Chuỗi hạt: chuỗi hạt nhỏ rủ từ vành như quai nón.\n- Móc áo vàng: móc kim loại màu vàng gắn túi, ví hoặc chìa khóa.\n- Làm thủ công: từng chiếc được làm và hoàn thiện bằng tay.\n- Kèm thẻ in: gắn trên thẻ in hình, sẵn sàng làm quà tặng.\n\nCÁCH DÙNG\n1. Mở móc kim loại màu vàng trên đỉnh nón.\n2. Gắn vào quai túi, khóa kéo hoặc vòng chìa khóa.\n3. Để nón treo thẳng cho chuỗi hạt rủ xuống.\n\nTHÔNG TIN\n- Số lượng: 1 cái / 1 đơn\n- Thiết kế: nón Gat Hàn Quốc 3D\n- Trang trí: chuỗi hạt + móc màu vàng\n- Hoàn thiện: thủ công\n- Đóng gói: thẻ in hình\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 móc khóa. Hàng thủ công — hình dạng và màu hạt có thể khác nhẹ. Tránh nước. Chi tiết nhỏ — không dành cho trẻ dưới 3 tuổi.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Chaveiro Chapéu Gat 3D Coreia 1 pc | Chaveiro artesanal de chapéu Gat com corrente de contas | Coreia",
+     "description": "Chaveiro Chapéu Gat 3D — um gat coreano em miniatura, em relevo 3D, com aba larga e copa alta, corrente de contas pequenas caindo da aba e clipe metálico dourado no topo. Cada peça é feita à mão e vem presa em um cartão ilustrado. 1 pc. Feito na Coreia.\n\nPOR QUE VALE A PENA\n- Chapéu Gat 3D: chapéu gat tradicional coreano em miniatura, em 3D.\n- Corrente de contas: fio de contas pequenas cai da aba como uma alça.\n- Clipe dourado: clipe metálico dourado no topo para bolsas, estojos ou chaves.\n- Feito à mão: cada peça é moldada e acabada à mão.\n- Cartão ilustrado: chega preso em um cartão, pronto para presentear.\n\nCOMO USAR\n1. Abra o clipe dourado no topo do chapéu.\n2. Prenda na alça da bolsa, no zíper ou no chaveiro.\n3. Deixe o chapéu pendurado para a corrente de contas cair da aba.\n\nINFORMAÇÕES\n- Conteúdo: 1 pc por pedido\n- Design: chapéu gat coreano 3D\n- Detalhe: corrente de contas + clipe dourado\n- Acabamento: feito à mão\n- Embalagem: cartão ilustrado\n- Origem: Coreia\n\nOBSERVAÇÃO: Um chaveiro por pedido. Feito à mão — pequenas diferenças de forma e cor das contas são normais. Evite água. Peças pequenas — não para crianças menores de 3 anos.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com código de rastreio."
+    },
+    "MX": {
+     "title": "Llavero Sombrero Gat 3D Corea 1 pieza | Llavero artesanal de sombrero Gat con cadena de cuentas | Corea",
+     "description": "Llavero Sombrero Gat 3D — un gat coreano en miniatura en relieve 3D, con ala ancha y copa alta, cadena de cuentas pequeñas que cae del ala y pinza metálica dorada en la punta. Cada pieza se hace a mano y llega montada en una tarjeta ilustrada. 1 pieza. Hecho en Corea.\n\nPOR QUÉ VALE LA PENA\n- Sombrero Gat 3D: sombrero gat tradicional coreano en miniatura, en 3D.\n- Cadena de cuentas: hilo de cuentas pequeñas cae del ala como una correa.\n- Pinza dorada: pinza metálica dorada en la punta para bolsas, estuches o llaves.\n- Hecho a mano: cada pieza se moldea y termina a mano.\n- Tarjeta ilustrada: llega en una tarjeta, lista para regalar.\n\nCÓMO USAR\n1. Abre la pinza dorada en la punta del sombrero.\n2. Sujétalo a la correa de la bolsa, al cierre o al llavero.\n3. Deja que el sombrero cuelgue para que la cadena de cuentas caiga del ala.\n\nINFORMACIÓN\n- Contenido: 1 pieza por pedido\n- Diseño: sombrero gat coreano 3D\n- Detalle: cadena de cuentas + pinza dorada\n- Acabado: hecho a mano\n- Empaque: tarjeta ilustrada\n- Origen: Corea\n\nNOTA: Un llavero por pedido. Hecho a mano — pequeñas diferencias de forma y color de las cuentas son normales. Evita el agua. Piezas pequeñas — no apto para niños menores de 3 años.\n\nProducto coreano original — revisado y empacado en Corea, enviado con número de rastreo."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "gat keyring",
+    "korean traditional keyring",
+    "gat hat keychain",
+    "handmade korean keyring",
+    "beaded keychain korea",
+    "korean souvenir",
+    "korea gift keyring",
+    "hanbok keyring",
+    "korean lucky charm",
+    "made in korea keychain"
+   ],
+   "specs": {
+    "product": "Traditional Gat Hat 3D Keyring — 1 pc",
+    "design": "Miniature Korean gat hat, 3D",
+    "trim": "Beaded chain + gold-tone clasp",
+    "finish": "Handmade",
+    "packaging": "Printed card",
+    "weight": "Estimated 40 g product — measure before shipping",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "GAT HAT 3D KEYRING · HANDMADE · BEADED CHAIN",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "HANDMADE 3D GAT",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "04",
+   "code": "B4",
+   "folder": "04_dancheong_keycap_keyring",
+   "slug": "dancheong_keycap_keyring",
+   "tier": "bait",
+   "brand": "Seoul Select",
+   "title": "Dancheong Keycap Keyring 1pc | Korean Traditional Pattern Square Keycap Keychain | Made in Korea",
+   "description": "DANCHEONG KEYCAP KEYRING — FOUR KOREAN TRADITIONAL PATTERN BLOCKS ON A SQUARE KEYCAP KEYCHAIN, METAL RING, MADE IN KOREA.\nBAG CHARM · POUCH CHARM · KEY RING · ZIPPER PULL — ONE DANCHEONG KEYCAP KEYRING, MANY WAYS TO USE IT.\nDancheong is the traditional Korean painting of palaces and temples, and this keyring turns it into a small keyboard-keycap shape. Four square blocks stack down the white body, each with its own dancheong pattern in red, blue, green and gold. A metal ring and lobster clasp sit at the top so it hangs flat from a bag, a pouch or a key ring.\n\nWHY YOU'LL LOVE IT\n· Dancheong patterns — Four square blocks, each painted with a traditional Korean dancheong motif.\n· Keycap shape — A white rectangle styled like a keyboard keycap — flat and light.\n· Four colours — Red, blue, green and gold patterns repeat from block to block.\n· Metal ring + clasp — A silver-tone ring and lobster clasp attach at the top.\n· Made in Korea — A small Korean souvenir made and packed in Korea.\n\nMANY WAYS TO USE IT\n· Bag charm\n· Pouch charm\n· Key ring\n· Zipper pull\n· Souvenir gift\n· Backpack\n\nDancheong Keycap Keyring · 4 pattern blocks · metal ring + clasp · made in Korea.\n\nWHAT YOU GET\n1 × Dancheong Keycap Keyring.\n\nHOW TO USE\n1. Open the clasp — Press the lobster clasp at the top of the keycap.\n2. Clip it on — Fasten it to a bag strap, zipper pull or key ring.\n3. Hang flat — Let the flat keycap body rest against the bag or pouch.\n\nWHEN IT'S BEST\n· Everyday bag · Korean souvenir · small gift for visitors.\n· Bag straps, zipper pulls, pouches, backpacks and keys.\n\nSIZE & SPECS\n1 × Dancheong Keycap Keyring — 4 pattern blocks · metal ring + clasp · made in Korea\n\nCARE & CAUTIONS\nUnpack and clip it to a bag or keys with the lobster clasp. Keep dry; wipe with a soft cloth.\n\nKeywords: dancheong keyring, keycap keyring, korean traditional keyring, korean keychain, hanbok keyring, korean souvenir, korea keycap charm, dancheong keychain, korean gift, made in korea keyring",
+   "parent_sku": "EBT-B97-04-KR-DANCHEONG-KEYCAP-KEYRING",
+   "category_path": "Hobbies & Collections > Souvenirs > Keychains",
+   "global_category_id": 101396,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 14637,
+   "prices": {
+    "SG": 13.9,
+    "PH": 739,
+    "MY": 43.9,
+    "VN": 307000,
+    "BR": 57.9,
+    "MX": 239
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.04,
+   "package_size_cm": {
+    "length": 9,
+    "width": 5,
+    "height": 2
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8259q-mxdrqu7bbjsx7f",
+    "sg-11134201-825a8-mxdrqu5b4ys66c",
+    "sg-11134201-825a0-mxdrqu6war6m65",
+    "sg-11134201-82586-mxdrqtzl75eb0e",
+    "sg-11134201-8259g-mxdrqu6w9cm634",
+    "sg-11134201-825a8-mxdrqv70bcie60",
+    "sg-11134201-825b6-mxdrqv7b5ue577",
+    "sg-11134201-825az-mxdrqveatxcpbc",
+    "sg-11134201-82588-mxdrqv91jy0w0d"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Móc khóa keycap Dancheong Hàn Quốc 1 cái | Móc khóa hình bàn phím họa tiết Dancheong truyền thống | Sản xuất tại Hàn Quốc",
+     "description": "Móc khóa keycap Dancheong — thân trắng hình chữ nhật xếp 4 ô vuông, mỗi ô mang một họa tiết Dancheong Hàn Quốc với màu đỏ, xanh dương, xanh lá và vàng. Phía trên có vòng kim loại và móc cài, dáng như phím bàn phím và treo phẳng trên túi, ví hoặc chìa khóa. 1 cái. Sản xuất tại Hàn Quốc.\n\nVÌ SAO ĐÁNG DÙNG\n- Họa tiết Dancheong: 4 ô vuông, mỗi ô một họa tiết truyền thống Hàn Quốc.\n- Dáng keycap: thân trắng hình chữ nhật như một phím bàn phím, phẳng và nhẹ.\n- 4 màu: đỏ, xanh dương, xanh lá và vàng lặp lại từng ô.\n- Vòng + móc cài kim loại: vòng và móc cài màu bạc gắn ở phía trên.\n- Sản xuất tại Hàn Quốc.\n\nCÁCH DÙNG\n1. Mở móc cài ở phía trên keycap.\n2. Gắn vào quai túi, khóa kéo hoặc vòng chìa khóa.\n3. Để keycap nằm phẳng áp vào túi.\n\nTHÔNG TIN\n- Số lượng: 1 cái / 1 đơn\n- Thiết kế: 4 ô họa tiết Dancheong\n- Hình dạng: dáng keycap vuông, thân trắng\n- Phụ kiện: vòng + móc cài kim loại\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 móc khóa. Tránh nước. Chi tiết nhỏ — không dành cho trẻ dưới 3 tuổi.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Chaveiro Keycap Dancheong Coreia 1 pc | Chaveiro formato tecla com padrão Dancheong | Coreia",
+     "description": "Chaveiro Keycap Dancheong — corpo retangular branco com quatro blocos quadrados, cada um com um padrão Dancheong coreano em vermelho, azul, verde e dourado. Anel e clipe metálico no topo; formato de tecla de teclado, que fica plano na bolsa, no estojo ou nas chaves. 1 pc. Feito na Coreia.\n\nPOR QUE VALE A PENA\n- Padrões Dancheong: quatro blocos, cada um com um motivo tradicional coreano.\n- Formato keycap: corpo branco retangular como uma tecla — plano e leve.\n- Quatro cores: vermelho, azul, verde e dourado repetidos bloco a bloco.\n- Anel + clipe metálico: anel e clipe prateados no topo.\n- Feito na Coreia.\n\nCOMO USAR\n1. Abra o clipe no topo do keycap.\n2. Prenda na alça da bolsa, no zíper ou no chaveiro.\n3. Deixe o corpo plano encostado na bolsa.\n\nINFORMAÇÕES\n- Conteúdo: 1 pc por pedido\n- Design: 4 blocos com padrão Dancheong\n- Formato: keycap quadrado, corpo branco\n- Ferragem: anel + clipe metálico\n- Origem: Coreia\n\nOBSERVAÇÃO: Um chaveiro por pedido. Evite água. Peças pequenas — não para crianças menores de 3 anos.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com código de rastreio."
+    },
+    "MX": {
+     "title": "Llavero Keycap Dancheong Corea 1 pieza | Llavero tipo tecla con patrón Dancheong | Corea",
+     "description": "Llavero Keycap Dancheong — cuerpo rectangular blanco con cuatro bloques cuadrados, cada uno con un patrón Dancheong coreano en rojo, azul, verde y dorado. Anillo y pinza metálica en la punta; forma de tecla de teclado, que queda plano en la bolsa, el estuche o las llaves. 1 pieza. Hecho en Corea.\n\nPOR QUÉ VALE LA PENA\n- Patrones Dancheong: cuatro bloques, cada uno con un motivo tradicional coreano.\n- Forma keycap: cuerpo blanco rectangular como una tecla — plano y ligero.\n- Cuatro colores: rojo, azul, verde y dorado repetidos bloque a bloque.\n- Anillo + pinza metálica: anillo y pinza plateados en la punta.\n- Hecho en Corea.\n\nCÓMO USAR\n1. Abre la pinza en la punta del keycap.\n2. Sujétalo a la correa de la bolsa, al cierre o al llavero.\n3. Deja que el cuerpo plano quede pegado a la bolsa.\n\nINFORMACIÓN\n- Contenido: 1 pieza por pedido\n- Diseño: 4 bloques con patrón Dancheong\n- Forma: keycap cuadrado, cuerpo blanco\n- Herraje: anillo + pinza metálica\n- Origen: Corea\n\nNOTA: Un llavero por pedido. Evita el agua. Piezas pequeñas — no apto para niños menores de 3 años.\n\nProducto coreano original — revisado y empacado en Corea, enviado con número de rastreo."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "dancheong keyring",
+    "keycap keyring",
+    "korean traditional keyring",
+    "korean keychain",
+    "hanbok keyring",
+    "korean souvenir",
+    "korea keycap charm",
+    "dancheong keychain",
+    "korean gift",
+    "made in korea keyring"
+   ],
+   "specs": {
+    "product": "Dancheong Keycap Keyring — 1 pc",
+    "design": "4 dancheong pattern blocks",
+    "shape": "Square keycap style, white body",
+    "hardware": "Metal ring + lobster clasp",
+    "weight": "Estimated 30 g product — measure before shipping",
+    "packaging": "Small mailer",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "DANCHEONG KEYCAP KEYRING · 4 BLOCKS",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "4 DANCHEONG BLOCKS",
+    "fact_style": "green"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "SG": 7.9,
+    "PH": 429,
+    "MY": 23.9,
+    "VN": 163000,
+    "BR": 34.9,
+    "MX": 159
+   },
+   "bait_discount_pct": {
+    "SG": 43.2,
+    "PH": 41.9,
+    "MY": 45.6,
+    "VN": 46.9,
+    "BR": 39.7,
+    "MX": 33.5
+   },
+   "bait_scheme": {
+    "SG": "1번",
+    "PH": "1번",
+    "MY": "1번",
+    "VN": "1번",
+    "BR": "1번",
+    "MX": "1번"
+   }
+  },
+  {
+   "no": "05",
+   "code": "B5",
+   "folder": "05_saekdong_bokjumeoni_keyring",
+   "slug": "saekdong_bokjumeoni_keyring",
+   "tier": "main",
+   "brand": "Seoul Select",
+   "title": "Saekdong Bokjumeoni Keyring 1pc | Korean Traditional Lucky Pouch Keychain | Made in Korea",
+   "description": "SAEKDONG BOKJUMEONI KEYRING — KOREAN LUCKY DRAWSTRING POUCH IN SAEKDONG STRIPES, 9 × 2 × 9 CM, 10 G, MADE IN KOREA.\nBAG CHARM · BACKPACK CHARM · KEY RING · POUCH CHARM — ONE BOKJUMEONI KEYRING, MANY WAYS TO USE IT.\nBokjumeoni is the Korean lucky pouch that holds wishes for good fortune, and this keyring shrinks it into a 9 × 2 × 9 cm charm. Bright saekdong stripes run around the pouch, a violet drawstring closes the top with round knots at both ends, and a gold-tone ring joins it to a short violet cord. Light at 10 g, it hangs happily from a bag or a keychain.\n\nWHY YOU'LL LOVE IT\n· Bokjumeoni luck pouch — A Korean lucky pouch motif — a small wish for good fortune.\n· Saekdong stripes — Bright five-colour stripes run around the pouch in glossy fabric.\n· Gold-tone ring — A gold-tone ring joins the pouch to a short violet cord.\n· 9 × 2 × 9 cm · 10 g — A compact pouch that weighs just 10 g on a bag or keychain.\n· Drawstring with knots — The violet drawstring closes the top and ends in two round knots.\n\nMANY WAYS TO USE IT\n· Bag charm\n· Backpack charm\n· Key ring\n· Pouch charm\n· Souvenir gift\n· Lucky charm\n\nSaekdong Bokjumeoni Keyring · 9 × 2 × 9 cm · 10 g · gold-tone ring · made in Korea.\n\nWHAT YOU GET\n1 × Saekdong Bokjumeoni Keyring.\n\nHOW TO USE\n1. Open the ring — Press the gold-tone ring at the top.\n2. Attach it — Clip it to a bag strap, backpack loop or key ring.\n3. Hang and carry — Let the pouch hang outside the bag so the stripes show.\n\nWHEN IT'S BEST\n· Everyday bag · lucky charm · small gift for visitors.\n· Backpacks, tote bags, key rings and pouches.\n\nSIZE & SPECS\n1 × Saekdong Bokjumeoni Keyring — 9 × 2 × 9 cm, 10 g · made in Korea\n\nCARE & CAUTIONS\nUnpack and attach it with the gold-tone ring. Keep dry; spot clean with a damp cloth. Avoid washing in a machine.\n\nKeywords: bokjumeoni keyring, korean lucky pouch, korean keychain, saekdong keyring, korean traditional keyring, lucky charm korean, korean souvenir, korea bag charm, hanbok keyring, made in korea keyring",
+   "parent_sku": "EBT-B97-05-KR-SAEKDONG-BOKJUMEONI-KEYRING",
+   "category_path": "Hobbies & Collections > Souvenirs > Keychains",
+   "global_category_id": 101396,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100134,
+     "attribute_value_list": [
+      {
+       "value_id": 1209,
+       "original_value_name": "Fabric"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 18849,
+   "prices": {
+    "SG": 17.9,
+    "PH": 919,
+    "MY": 54.9,
+    "VN": 377000,
+    "BR": 69.9,
+    "MX": 299
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {
+    "SG": 16.9,
+    "PH": 869,
+    "MY": 51.9,
+    "VN": 358000,
+    "BR": 65.9,
+    "MX": 279
+   },
+   "net_krw_std_after_addon5": {
+    "SG": 4042,
+    "PH": 3547,
+    "MY": 3751,
+    "VN": 3505,
+    "BR": 3556,
+    "MX": 4121
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.03,
+   "package_size_cm": {
+    "length": 9,
+    "width": 9,
+    "height": 2
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8257w-mxdrqwjls9i0d1",
+    "sg-11134201-825as-mxdrqwqd2cd47a",
+    "sg-11134201-8259r-mxdrqwlim4ua93",
+    "sg-11134201-82581-mxdrqwky3a5b29",
+    "sg-11134201-825b1-mxdrqwl3wkr96a",
+    "sg-11134201-8259l-mxdrqxk8rke958",
+    "sg-11134201-82588-mxdrqxsrhl3pe3",
+    "sg-11134201-8258s-mxdrqxt8t98y8d",
+    "sg-11134201-82599-mxdrqxp4b3the8"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Móc khóa túi may mắn Bokjumeoni Saekdong Hàn Quốc 1 cái | Móc khóa túi rút truyền thống Hàn Quốc | Sản xuất tại Hàn Quốc",
+     "description": "Móc khóa túi may mắn Bokjumeoni Saekdong — túi rút Bokjumeoni Hàn Quốc thu nhỏ với sọc saekdong rực rỡ, gắn vòng kim loại màu vàng và dây tím ngắn. Kích thước 9 × 2 × 9 cm, nặng 10 g, dây rút thắt nút tròn ở hai đầu. Treo lên túi xách hoặc chìa khóa. 1 cái. Sản xuất tại Hàn Quốc.\n\nVÌ SAO ĐÁNG DÙNG\n- Túi may mắn Bokjumeoni: biểu tượng may mắn của Hàn Quốc.\n- Sọc saekdong: năm màu rực rỡ chạy quanh túi.\n- Vòng màu vàng: vòng kim loại màu vàng nối với dây tím ngắn.\n- 9 × 2 × 9 cm · 10 g: nhỏ và nhẹ, treo trên túi hay chìa khóa.\n- Dây rút: dây tím thắt hai nút tròn ở hai đầu.\n\nCÁCH DÙNG\n1. Mở vòng kim loại màu vàng trên đỉnh túi.\n2. Gắn vào quai balo, túi xách hoặc vòng chìa khóa.\n3. Để túi rủ ra ngoài cho thấy sọc màu.\n\nTHÔNG TIN\n- Số lượng: 1 cái / 1 đơn\n- Kích thước: 9 × 2 × 9 cm\n- Trọng lượng: 10 g\n- Chất liệu: vải sọc saekdong\n- Phụ kiện: vòng màu vàng + dây tím\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 móc khóa. Tránh nước, lau bằng khăn ẩm. Chi tiết nhỏ — không dành cho trẻ dưới 3 tuổi.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Chaveiro Bolsinha da Sorte Bokjumeoni Saekdong Coreia 1 pc | Chaveiro bolsinha tradicional coreana | Coreia",
+     "description": "Chaveiro Bolsinha da Sorte Bokjumeoni Saekdong — uma bokjumeoni coreana em miniatura, a bolsinha da sorte, com listras saekdong vivas, anel metálico dourado e cordão violeta curto. Mede 9 × 2 × 9 cm, pesa 10 g, com cordão de ajuste e nós redondos nas pontas. Pendure na bolsa ou nas chaves. 1 pc. Feito na Coreia.\n\nPOR QUE VALE A PENA\n- Bolsinha da sorte: motivo bokjumeoni, símbolo de boa sorte na Coreia.\n- Listras saekdong: cinco cores vivas ao redor da bolsinha.\n- Anel dourado: anel metálico dourado com cordão violeta curto.\n- 9 × 2 × 9 cm · 10 g: pequena e leve para bolsa ou chaves.\n- Cordão com nós: o cordão violeta fecha com dois nós redondos.\n\nCOMO USAR\n1. Abra o anel metálico dourado no topo.\n2. Prenda na alça da mochila, na bolsa ou no chaveiro.\n3. Deixe a bolsinha para fora para mostrar as listras.\n\nINFORMAÇÕES\n- Conteúdo: 1 pc por pedido\n- Tamanho: 9 × 2 × 9 cm\n- Peso: 10 g\n- Material: tecido listrado saekdong\n- Ferragem: anel dourado + cordão violeta\n- Origem: Coreia\n\nOBSERVAÇÃO: Um chaveiro por pedido. Evite água; limpe com pano úmido. Peças pequenas — não para crianças menores de 3 anos.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com código de rastreio."
+    },
+    "MX": {
+     "title": "Llavero Bolsita de la Suerte Bokjumeoni Saekdong Corea 1 pieza | Llavero bolsita tradicional coreana | Corea",
+     "description": "Llavero Bolsita de la Suerte Bokjumeoni Saekdong — una bokjumeoni coreana en miniatura, la bolsita de la suerte, con rayas saekdong vivas, anillo metálico dorado y cordón morado corto. Mide 9 × 2 × 9 cm, pesa 10 g, con cordón de ajuste y nudos redondos en las puntas. Cuélgalo en la bolsa o en las llaves. 1 pieza. Hecho en Corea.\n\nPOR QUÉ VALE LA PENA\n- Bolsita de la suerte: motivo bokjumeoni, símbolo de buena suerte en Corea.\n- Rayas saekdong: cinco colores vivos alrededor de la bolsita.\n- Anillo dorado: anillo metálico dorado con cordón morado corto.\n- 9 × 2 × 9 cm · 10 g: pequeña y ligera para bolsa o llaves.\n- Cordón con nudos: el cordón morado cierra con dos nudos redondos.\n\nCÓMO USAR\n1. Abre el anillo metálico dorado en la punta.\n2. Sujétalo a la correa de la mochila, la bolsa o el llavero.\n3. Deja la bolsita hacia afuera para mostrar las rayas.\n\nINFORMACIÓN\n- Contenido: 1 pieza por pedido\n- Tamaño: 9 × 2 × 9 cm\n- Peso: 10 g\n- Material: tela a rayas saekdong\n- Herraje: anillo dorado + cordón morado\n- Origen: Corea\n\nNOTA: Un llavero por pedido. Evita el agua; limpia con un paño húmedo. Piezas pequeñas — no apto para niños menores de 3 años.\n\nProducto coreano original — revisado y empacado en Corea, enviado con número de rastreo."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "bokjumeoni keyring",
+    "korean lucky pouch",
+    "korean keychain",
+    "saekdong keyring",
+    "korean traditional keyring",
+    "lucky charm korean",
+    "korean souvenir",
+    "korea bag charm",
+    "hanbok keyring",
+    "made in korea keyring"
+   ],
+   "specs": {
+    "product": "Saekdong Bokjumeoni Keyring — 1 pc",
+    "size": "9 × 2 × 9 cm",
+    "weight": "10 g",
+    "fabric": "Saekdong striped fabric",
+    "hardware": "Gold-tone ring + violet cord",
+    "closure": "Drawstring with round knots",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "SAEKDONG BOKJUMEONI KEYRING · 9 CM · 10 G",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "LUCKY POUCH · 10 G",
+    "fact_style": "purple"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "06",
+   "code": "C1",
+   "folder": "06_dancheong_coin_purse_red",
+   "slug": "dancheong_coin_purse_red",
+   "tier": "main",
+   "brand": "Seoul Select",
+   "title": "Dancheong Coin Purse Red 1pc | Korean Traditional Pattern Zipper Coin Wallet | Made in Korea",
+   "description": "DANCHEONG COIN PURSE RED — KOREAN TRADITIONAL PATTERN TRIANGLE ZIPPER COIN WALLET, HEART ZIP PULL, 8 × 16 CM, MADE IN KOREA.\nCOIN PURSE · BAG CHARM · KEYS & COINS · CARD POUCH — ONE DANCHEONG COIN PURSE, MANY WAYS TO USE IT.\nA small Korean purse with a story in its pattern. The red triangle body is split down the middle by a dancheong flower panel in blue, red, yellow and white. A heart-shaped pull opens the zip, and a metal ring at the other end lets it hang on a bag. At about 8 × 16 cm and 10 g it slips into a pocket or clips to a strap.\n\nWHY YOU'LL LOVE IT\n· Dancheong flower panel — A colourful traditional Korean flower pattern runs down the centre.\n· Red triangle body — A compact three-corner shape in deep red.\n· Heart-shaped zip pull — A metal heart charm opens the zipper.\n· Clip ring — A small metal ring at the other end hangs it from a bag.\n· 8 × 16 cm · 10 g — Small and light — fits coins, cards or folded notes.\n\nMANY WAYS TO USE IT\n· Coin purse\n· Bag charm\n· Keys & coins\n· Card pouch\n· Gift\n· Travel pouch\n\nDancheong Coin Purse Red · 8 × 16 cm · 10 g · heart zip pull · made in Korea.\n\nWHAT YOU GET\n1 × Dancheong Coin Purse Red.\n\nHOW TO USE\n1. Pull the heart — Hold the heart charm and slide the zip open.\n2. Drop in coins — Put coins, a key or folded notes inside.\n3. Close and hang — Zip it shut and clip the ring to a bag strap.\n\nWHEN IT'S BEST\n· Coins and keys · bag charm · small Korean gift.\n· Inside a pocket, clipped to a bag strap, or on keys.\n\nSIZE & SPECS\n1 × Dancheong Coin Purse Red — 8 × 16 cm, 10 g · made in Korea\n\nCARE & CAUTIONS\nOpen the zip and put coins or small items inside. Keep dry; wipe with a soft cloth.\n\nKeywords: dancheong coin purse, korean coin purse, korean traditional wallet, mini coin pouch, hanbok purse, korean souvenir, korea coin bag, zipper coin purse, korean gift, made in korea purse",
+   "parent_sku": "EBT-B97-06-KR-DANCHEONG-COIN-PURSE-RED",
+   "category_path": "Women Bags > Wallets > Coin Holders & Purses",
+   "global_category_id": 100339,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100228,
+     "attribute_value_list": [
+      {
+       "value_id": 1848,
+       "original_value_name": "Zipper"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 18849,
+   "prices": {
+    "SG": 17.9,
+    "PH": 949,
+    "MY": 55.9,
+    "VN": 391000,
+    "BR": 72.9,
+    "MX": 299
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {
+    "SG": 16.9,
+    "PH": 899,
+    "MY": 52.9,
+    "VN": 371000,
+    "BR": 68.9,
+    "MX": 279
+   },
+   "net_krw_std_after_addon5": {
+    "SG": 3541,
+    "PH": 3515,
+    "MY": 3515,
+    "VN": 3511,
+    "BR": 3699,
+    "MX": 3620
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.03,
+   "package_size_cm": {
+    "length": 17,
+    "width": 9,
+    "height": 2
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8258n-mxdrqyv1rxnjfa",
+    "sg-11134201-825ba-mxdrqyw0189ib7",
+    "sg-11134201-825a1-mxdrqyvkxmh0ca",
+    "sg-11134201-8258t-mxdrqywp4h0e6c",
+    "sg-11134201-825ax-mxdrqywnk8pp02",
+    "sg-11134201-8257z-mxdrqzwlaq6r23",
+    "sg-11134201-825ad-mxdrqzxxvhmo3f",
+    "sg-11134201-8258k-mxdrqzye81lk76",
+    "sg-11134201-8259q-mxdrqzyvcowj97"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Ví xu Dancheong đỏ Hàn Quốc 1 cái | Ví kéo hình tam giác họa tiết Dancheong truyền thống | Sản xuất tại Hàn Quốc",
+     "description": "Ví xu Dancheong đỏ — ví kéo hình tam giác màu đỏ với dải họa tiết hoa Dancheong nhiều màu ở giữa. Khóa kéo có núm hình trái tim, đầu còn lại có vòng kim loại nhỏ để gắn lên túi. Kích thước khoảng 8 × 16 cm, nặng khoảng 10 g. 1 cái. Sản xuất tại Hàn Quốc.\n\nVÌ SAO ĐÁNG DÙNG\n- Dải hoa Dancheong: họa tiết hoa truyền thống Hàn Quốc chạy dọc giữa ví.\n- Thân tam giác đỏ: dáng ba góc gọn trong lòng bàn tay.\n- Núm khóa hình trái tim: charm trái tim bằng kim loại để kéo khóa.\n- Vòng cài: vòng kim loại nhỏ ở đầu kia để treo lên túi.\n- 8 × 16 cm · 10 g: đựng tiền xu, thẻ hoặc tiền gấp gọn.\n\nCÁCH DÙNG\n1. Cầm núm trái tim và kéo khóa mở.\n2. Cho tiền xu, chìa khóa nhỏ hoặc tiền gấp vào trong.\n3. Kéo khóa lại và cài vòng kim loại lên quai túi.\n\nTHÔNG TIN\n- Số lượng: 1 cái / 1 đơn\n- Kích thước: khoảng 8 × 16 cm\n- Trọng lượng: khoảng 10 g\n- Màu: đỏ, dải Dancheong\n- Khóa: khóa kéo núm trái tim\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 ví. Tránh nước. Chi tiết nhỏ — không dành cho trẻ dưới 3 tuổi.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Moedeiro Dancheong Vermelho Coreia 1 pc | Moedeiro em zíper formato triângulo com padrão Dancheong | Coreia",
+     "description": "Moedeiro Dancheong Vermelho — moedeiro em zíper formato triângulo, vermelho, com faixa de padrão floral Dancheong colorido no centro. O puxador do zíper tem formato de coração e há uma argola metálica na outra ponta para prender na bolsa. Mede cerca de 8 × 16 cm e pesa cerca de 10 g. 1 pc. Feito na Coreia.\n\nPOR QUE VALE A PENA\n- Faixa floral Dancheong: padrão tradicional coreano no centro do moedeiro.\n- Corpo triângulo vermelho: formato de três cantos, compacto.\n- Puxador de coração: pingente metálico em forma de coração no zíper.\n- Argola de clipe: pequena argola metálica na outra ponta.\n- 8 × 16 cm · 10 g: moedas, chaves ou notas dobradas.\n\nCOMO USAR\n1. Puxe o pingente de coração para abrir o zíper.\n2. Coloque moedas, uma chave pequena ou notas dobradas.\n3. Feche o zíper e prenda a argola na alça da bolsa.\n\nINFORMAÇÕES\n- Conteúdo: 1 pc por pedido\n- Tamanho: cerca de 8 × 16 cm\n- Peso: cerca de 10 g\n- Cor: vermelho com faixa Dancheong\n- Fecho: zíper com puxador de coração\n- Origem: Coreia\n\nOBSERVAÇÃO: Um moedeiro por pedido. Evite água. Peças pequenas — não para crianças menores de 3 anos.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com código de rastreio."
+    },
+    "MX": {
+     "title": "Monedero Dancheong Rojo Corea 1 pieza | Monedero con cierre triangular y patrón Dancheong | Corea",
+     "description": "Monedero Dancheong Rojo — monedero con cierre triangular, rojo, con una franja de patrón floral Dancheong de colores al centro. El tirador del cierre tiene forma de corazón y hay una argolla metálica en la otra punta para colgarlo de la bolsa. Mide unos 8 × 16 cm y pesa unos 10 g. 1 pieza. Hecho en Corea.\n\nPOR QUÉ VALE LA PENA\n- Franja floral Dancheong: patrón tradicional coreano al centro del monedero.\n- Cuerpo triángulo rojo: forma de tres esquinas, compacto.\n- Tirador de corazón: dije metálico en forma de corazón en el cierre.\n- Argolla de pinza: pequeña argolla metálica en la otra punta.\n- 8 × 16 cm · 10 g: monedas, llaves o billetes doblados.\n\nCÓMO USAR\n1. Jala el dije de corazón para abrir el cierre.\n2. Pon monedas, una llave pequeña o billetes doblados.\n3. Cierra el cierre y sujeta la argolla a la correa de la bolsa.\n\nINFORMACIÓN\n- Contenido: 1 pieza por pedido\n- Tamaño: unos 8 × 16 cm\n- Peso: unos 10 g\n- Color: rojo con franja Dancheong\n- Cierre: cierre con tirador de corazón\n- Origen: Corea\n\nNOTA: Un monedero por pedido. Evita el agua. Piezas pequeñas — no apto para niños menores de 3 años.\n\nProducto coreano original — revisado y empacado en Corea, enviado con número de rastreo."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "dancheong coin purse",
+    "korean coin purse",
+    "korean traditional wallet",
+    "mini coin pouch",
+    "hanbok purse",
+    "korean souvenir",
+    "korea coin bag",
+    "zipper coin purse",
+    "korean gift",
+    "made in korea purse"
+   ],
+   "specs": {
+    "product": "Dancheong Coin Purse Red — 1 pc",
+    "size": "About 8 × 16 cm",
+    "weight": "About 10 g",
+    "colour": "Red with dancheong flower panel",
+    "closure": "Zipper with heart-shaped pull",
+    "hardware": "Small metal ring",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "DANCHEONG COIN PURSE · 8 × 16 CM · RED",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "hw",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "DANCHEONG · 8 × 16 CM",
+    "fact_style": "red"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "07",
+   "code": "C2",
+   "folder": "07_hunminjeongeum_coin_purse_brown",
+   "slug": "hunminjeongeum_coin_purse_brown",
+   "tier": "main",
+   "brand": "Seoul Select",
+   "title": "Hunminjeongeum Coin Purse Brown 1pc | Korean Traditional Text Zipper Coin Wallet | Made in Korea",
+   "description": "HUNMINJEONGEUM COIN PURSE BROWN — KOREAN TRADITIONAL TEXT TRIANGLE ZIPPER COIN WALLET, HEART RING, 8 × 16 CM, MADE IN KOREA.\nCOIN PURSE · BAG CHARM · KEYS & COINS · CARD POUCH — ONE HUNMINJEONGEUM COIN PURSE, MANY WAYS TO USE IT.\nHunminjeongeum is the name of the Korean alphabet text, and this purse prints its old characters across a fabric panel. The brown triangle body is split down the middle by the text panel, a red zip opens the pouch, and a heart-shaped metal ring at the tip clips to a bag. At 8 × 16 cm and 10 g it is small enough for coins, keys or folded notes.\n\nWHY YOU'LL LOVE IT\n· Hunminjeongeum text panel — Fabric printed with the old Korean alphabet characters runs down the centre.\n· Brown triangle body — A compact three-corner purse in warm brown.\n· Red zip — A red zipper runs along the edge.\n· Heart-shaped metal ring — A heart charm at the tip clips to a bag.\n· 8 × 16 cm · 10 g — Small and light — for coins, keys or folded notes.\n\nMANY WAYS TO USE IT\n· Coin purse\n· Bag charm\n· Keys & coins\n· Card pouch\n· Gift\n· Travel pouch\n\nHunminjeongeum Coin Purse Brown · 8 × 16 cm · 10 g · heart ring · made in Korea.\n\nWHAT YOU GET\n1 × Hunminjeongeum Coin Purse Brown.\n\nHOW TO USE\n1. Pull the ring — Hold the heart ring and slide the zip open.\n2. Drop in coins — Put coins, a key or folded notes inside.\n3. Close and clip — Zip it shut and clip the heart ring to a bag.\n\nWHEN IT'S BEST\n· Coins and keys · bag charm · small Korean gift.\n· Inside a pocket, clipped to a bag strap, or on keys.\n\nSIZE & SPECS\n1 × Hunminjeongeum Coin Purse Brown — 8 × 16 cm, 10 g · made in Korea\n\nCARE & CAUTIONS\nOpen the zip and put coins or small items inside. Keep dry; wipe with a soft cloth.\n\nKeywords: hunminjeongeum coin purse, korean coin purse, korean traditional wallet, mini coin pouch, hanbok purse, korean souvenir, korea coin bag, zipper coin purse, korean gift, made in korea purse",
+   "parent_sku": "EBT-B97-07-KR-HUNMINJEONGEUM-COIN-PURSE-BROWN",
+   "category_path": "Women Bags > Wallets > Coin Holders & Purses",
+   "global_category_id": 100339,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100228,
+     "attribute_value_list": [
+      {
+       "value_id": 1848,
+       "original_value_name": "Zipper"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 19902,
+   "prices": {
+    "SG": 18.9,
+    "PH": 989,
+    "MY": 57.9,
+    "VN": 405000,
+    "BR": 74.9,
+    "MX": 309
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {
+    "SG": 17.9,
+    "PH": 939,
+    "MY": 54.9,
+    "VN": 384000,
+    "BR": 70.9,
+    "MX": 289
+   },
+   "net_krw_std_after_addon5": {
+    "SG": 3881,
+    "PH": 3641,
+    "MY": 3545,
+    "VN": 3519,
+    "BR": 3630,
+    "MX": 3750
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.03,
+   "package_size_cm": {
+    "length": 17,
+    "width": 9,
+    "height": 2
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-82581-mxdrr12p1nuoa5",
+    "sg-11134201-825ay-mxdrr12u2v4w81",
+    "sg-11134201-825b3-mxdrr13prg9q9b",
+    "sg-11134201-8258t-mxdrr1396gw228",
+    "sg-11134201-8258h-mxdrr15ssnwh9c",
+    "sg-11134201-825ai-mxdrr23o2yovd9",
+    "sg-11134201-8258w-mxdrr25ogm5467",
+    "sg-11134201-82598-mxdrr269c3z2cb",
+    "sg-11134201-82590-mxdrr24v4cnm98"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Ví xu Hunminjeongeum nâu Hàn Quốc 1 cái | Ví kéo hình tam giác vải chữ Hunminjeongeum | Sản xuất tại Hàn Quốc",
+     "description": "Ví xu Hunminjeongeum nâu — ví kéo tam giác màu nâu với dải vải in chữ Hunminjeongeum chạy dọc giữa. Khóa kéo màu đỏ và vòng kim loại hình trái tim ở đầu ví. Kích thước 8 × 16 cm, nặng 10 g. Gắn lên túi hoặc đựng tiền xu. 1 cái. Sản xuất tại Hàn Quốc.\n\nVÌ SAO ĐÁNG DÙNG\n- Dải chữ Hunminjeongeum: vải in chữ cái tiếng Hàn cổ chạy dọc giữa ví.\n- Thân tam giác nâu: dáng ba góc gọn, màu nâu ấm.\n- Khóa kéo đỏ: khóa kéo màu đỏ chạy dọc mép ví.\n- Vòng hình trái tim: charm trái tim bằng kim loại gắn lên túi được.\n- 8 × 16 cm · 10 g: nhỏ và nhẹ.\n\nCÁCH DÙNG\n1. Cầm vòng trái tim và kéo khóa mở.\n2. Cho tiền xu, chìa khóa nhỏ hoặc tiền gấp vào trong.\n3. Kéo khóa lại và cài vòng trái tim lên quai túi.\n\nTHÔNG TIN\n- Số lượng: 1 cái / 1 đơn\n- Kích thước: 8 × 16 cm\n- Trọng lượng: 10 g\n- Màu: thân nâu, khóa kéo đỏ\n- Họa tiết: vải chữ Hunminjeongeum\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 ví. Tránh nước. Chi tiết nhỏ — không dành cho trẻ dưới 3 tuổi.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Moedeiro Hunminjeongeum Marrom Coreia 1 pc | Moedeiro em zíper formato triângulo com tecido Hunminjeongeum | Coreia",
+     "description": "Moedeiro Hunminjeongeum Marrom — moedeiro em zíper formato triângulo, marrom, com uma faixa de tecido estampado com os caracteres do texto Hunminjeongeum no centro. Zíper vermelho e argola metálica em forma de coração na ponta. Mede 8 × 16 cm e pesa 10 g. 1 pc. Feito na Coreia.\n\nPOR QUE VALE A PENA\n- Faixa de texto Hunminjeongeum: tecido com os caracteres antigos coreanos no centro.\n- Corpo triângulo marrom: formato de três cantos, tom marrom quente.\n- Zíper vermelho: zíper vermelho ao longo da borda.\n- Argola em coração: pingente metálico em forma de coração.\n- 8 × 16 cm · 10 g: pequeno e leve.\n\nCOMO USAR\n1. Segure a argola de coração e abra o zíper.\n2. Coloque moedas, uma chave pequena ou notas dobradas.\n3. Feche o zíper e prenda a argola na alça da bolsa.\n\nINFORMAÇÕES\n- Conteúdo: 1 pc por pedido\n- Tamanho: 8 × 16 cm\n- Peso: 10 g\n- Cor: corpo marrom, zíper vermelho\n- Padrão: tecido com texto Hunminjeongeum\n- Origem: Coreia\n\nOBSERVAÇÃO: Um moedeiro por pedido. Evite água. Peças pequenas — não para crianças menores de 3 anos.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com código de rastreio."
+    },
+    "MX": {
+     "title": "Monedero Hunminjeongeum Café Corea 1 pieza | Monedero con cierre triangular y tela Hunminjeongeum | Corea",
+     "description": "Monedero Hunminjeongeum Café — monedero con cierre triangular, café, con una franja de tela impresa con los caracteres del texto Hunminjeongeum al centro. Cierre rojo y argolla metálica en forma de corazón en la punta. Mide 8 × 16 cm y pesa 10 g. 1 pieza. Hecho en Corea.\n\nPOR QUÉ VALE LA PENA\n- Franja de texto Hunminjeongeum: tela con caracteres coreanos antiguos al centro.\n- Cuerpo triángulo café: forma de tres esquinas, tono café cálido.\n- Cierre rojo: cierre rojo a lo largo del borde.\n- Argolla de corazón: dije metálico en forma de corazón.\n- 8 × 16 cm · 10 g: pequeño y ligero.\n\nCÓMO USAR\n1. Sostén la argolla de corazón y abre el cierre.\n2. Pon monedas, una llave pequeña o billetes doblados.\n3. Cierra el cierre y sujeta la argolla a la correa de la bolsa.\n\nINFORMACIÓN\n- Contenido: 1 pieza por pedido\n- Tamaño: 8 × 16 cm\n- Peso: 10 g\n- Color: cuerpo café, cierre rojo\n- Patrón: tela con texto Hunminjeongeum\n- Origen: Corea\n\nNOTA: Un monedero por pedido. Evita el agua. Piezas pequeñas — no apto para niños menores de 3 años.\n\nProducto coreano original — revisado y empacado en Corea, enviado con número de rastreo."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "hunminjeongeum coin purse",
+    "korean coin purse",
+    "korean traditional wallet",
+    "mini coin pouch",
+    "hanbok purse",
+    "korean souvenir",
+    "korea coin bag",
+    "zipper coin purse",
+    "korean gift",
+    "made in korea purse"
+   ],
+   "specs": {
+    "product": "Hunminjeongeum Coin Purse Brown — 1 pc",
+    "size": "8 × 16 cm",
+    "weight": "10 g",
+    "colour": "Brown body, red zip",
+    "pattern": "Hunminjeongeum text fabric panel",
+    "hardware": "Heart-shaped metal ring",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "HUNMINJEONGEUM COIN PURSE · 8 × 16 CM",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "HUNMINJEONGEUM TEXT",
+    "fact_style": "brown"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "08",
+   "code": "C3",
+   "folder": "08_saekdong_quilted_coin_purse",
+   "slug": "saekdong_quilted_coin_purse",
+   "tier": "bait",
+   "brand": "Seoul Select",
+   "title": "Saekdong Quilted Coin Purse 1pc | Korean Patchwork Quilted Mini Wallet, 12 Colours | Made in Korea",
+   "description": "SAEKDONG QUILTED COIN PURSE — KOREAN PATCHWORK QUILTED MINI WALLET, 2 ZIPPERS, 13 × 9.5 CM, 20 G, 12 COLOURS, MADE IN KOREA.\nCOIN PURSE · CARD WALLET · KEYS & COINS · GIFT — ONE SAEKDONG QUILTED COIN PURSE, MANY WAYS TO USE IT.\nA small quilted wallet in Korean saekdong colours. The front is quilted fabric with a band of colour blocks across the top; the front zip opens a card pocket and the top zip opens the main pocket for coins and folded notes. At 13 × 9.5 cm and 20 g it fits in a palm or a pocket, and it comes in twelve colours sent at random.\n\nWHY YOU'LL LOVE IT\n· Saekdong patchwork — A band of colour blocks echoes the Korean saekdong palette.\n· Quilted fabric — A soft quilted finish that feels padded in the hand.\n· Two zippers — Front zip for cards, top zip for coins and folded notes.\n· 13 × 9.5 cm · 20 g — A palm-size wallet, light enough for a pocket.\n· 12 colours · 105 reviews — Twelve colours sent at random; ★4.9 from 105 Korean reviews.\n\nMANY WAYS TO USE IT\n· Coin purse\n· Card wallet\n· Keys & coins\n· Gift\n· Travel pouch\n· Bag organizer\n\nSaekdong Quilted Coin Purse · 13 × 9.5 cm · 20 g · 2 zippers · 12 colours · made in Korea.\n\nWHAT YOU GET\n1 × Saekdong Quilted Coin Purse (one colour sent at random).\n\nHOW TO USE\n1. Front zip for cards — Open the front zip and slot in cards.\n2. Top zip for coins — Use the top zip for coins and folded notes.\n3. Zip and go — Close both zips and drop it in a pocket or bag.\n\nWHEN IT'S BEST\n· Coins and cards · everyday wallet · small gift.\n· Pockets, small bags, handbags and backpacks.\n\nSIZE & SPECS\n1 × Saekdong Quilted Coin Purse — 13 × 9.5 cm, 20 g · made in Korea\n\nCARE & CAUTIONS\nUnpack and put cards in the front pocket and coins in the top pocket. Keep dry; spot clean with a damp cloth.\n\nKeywords: saekdong coin purse, korean quilted wallet, mini coin pouch, korean traditional wallet, colorful coin purse, patchwork wallet, hanbok purse, korean souvenir, zip coin purse, made in korea wallet",
+   "parent_sku": "EBT-B97-08-KR-SAEKDONG-QUILTED-COIN-PURSE",
+   "category_path": "Women Bags > Wallets > Coin Holders & Purses",
+   "global_category_id": 100339,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100228,
+     "attribute_value_list": [
+      {
+       "value_id": 1848,
+       "original_value_name": "Zipper"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 11478,
+   "prices": {
+    "SG": 10.9,
+    "PH": 549,
+    "MY": 32.9,
+    "VN": 230000,
+    "BR": 43.9,
+    "MX": 199
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.04,
+   "package_size_cm": {
+    "length": 10,
+    "width": 14,
+    "height": 2
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8259j-mxdrr3gbmbrs91",
+    "sg-11134201-8258o-mxdrr3g0glcu31",
+    "sg-11134201-8258t-mxdrr3ab6nml15",
+    "sg-11134201-825ab-mxdrr39tz76ne2",
+    "sg-11134201-8258g-mxdrr38qc26w73",
+    "sg-11134201-825ar-mxdrr49igs1t9f",
+    "sg-11134201-8258o-mxdrr4d00xzree",
+    "sg-11134201-82582-mxdrr4jfvi1ka2",
+    "sg-11134201-82581-mxdrr4hsakuq44"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Ví xu chần bông Saekdong Hàn Quốc 1 cái | Ví mini chần bông 2 khóa kéo, 12 màu | Sản xuất tại Hàn Quốc",
+     "description": "Ví xu chần bông Saekdong — ví kéo nhỏ chần bông với dải màu saekdong ở phía trên. Hai khóa kéo làm hai việc: khóa trước đựng thẻ, khóa trên đựng tiền xu và tiền gấp. Kích thước 13 × 9.5 cm, nặng 20 g, có 12 màu gửi ngẫu nhiên. 1 cái. Sản xuất tại Hàn Quốc.\n\nVÌ SAO ĐÁNG DÙNG\n- Ghép màu Saekdong: dải ô màu theo bảng màu saekdong Hàn Quốc.\n- Vải chần bông: bề mặt chần mềm, cầm chắc tay.\n- Hai khóa kéo: khóa trước cho thẻ, khóa trên cho tiền xu và tiền gấp.\n- 13 × 9.5 cm · 20 g: ví lòng bàn tay, nhẹ bỏ túi.\n- 12 màu · 105 đánh giá: ★4.9 từ 105 đánh giá Hàn Quốc.\n\nCÁCH DÙNG\n1. Khóa trước: mở và xếp thẻ vào.\n2. Khóa trên: cho tiền xu và tiền gấp vào.\n3. Kéo cả hai khóa lại, bỏ vào túi hoặc balo.\n\nTHÔNG TIN\n- Số lượng: 1 cái / 1 đơn\n- Kích thước: 13 × 9.5 cm\n- Trọng lượng: 20 g\n- Màu: 12 màu — gửi ngẫu nhiên\n- Ngăn: khóa trước (thẻ) + khóa trên (tiền xu)\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 ví. Màu gửi ngẫu nhiên. Chỉ lau bằng khăn ẩm, không giặt máy.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Moedeiro Acolchoado Saekdong Coreia 1 pc | Carteira mini acolchoada com 2 zíperes, 12 cores | Coreia",
+     "description": "Moedeiro Acolchoado Saekdong — carteira pequena com zíper e tecido acolchoado, com faixa de blocos de cor saekdong no topo. Dois zíperes fazem dois trabalhos: o zíper da frente guarda cartões e o zíper de cima guarda moedas e notas dobradas. Mede 13 × 9,5 cm, pesa 20 g e vem em 12 cores enviadas aleatoriamente. 1 pc. Feito na Coreia.\n\nPOR QUE VALE A PENA\n- Patchwork saekdong: faixa de blocos de cor no topo.\n- Tecido acolchoado: acabamento macio, sensação de algodão na mão.\n- Dois zíperes: frente para cartões, cima para moedas e notas.\n- 13 × 9,5 cm · 20 g: carteira do tamanho da palma, leve no bolso.\n- 12 cores · 105 avaliações: ★4.9 de 105 avaliações coreanas.\n\nCOMO USAR\n1. Zíper da frente: abra e coloque os cartões.\n2. Zíper de cima: moedas e notas dobradas.\n3. Feche os dois zíperes e guarde no bolso ou na bolsa.\n\nINFORMAÇÕES\n- Conteúdo: 1 pc por pedido\n- Tamanho: 13 × 9,5 cm\n- Peso: 20 g\n- Cores: 12 cores — envio aleatório\n- Bolsos: zíper da frente (cartões) + zíper de cima (moedas)\n- Origem: Coreia\n\nOBSERVAÇÃO: Um moedeiro por pedido. Cores enviadas aleatoriamente. Limpe apenas com pano úmido; não lave na máquina.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com código de rastreio."
+    },
+    "MX": {
+     "title": "Monedero Acolchado Saekdong Corea 1 pieza | Cartera mini acolchada con 2 cierres, 12 colores | Corea",
+     "description": "Monedero Acolchado Saekdong — cartera pequeña con cierre y tela acolchada, con una franja de bloques de color saekdong en la parte superior. Dos cierres hacen dos trabajos: el de enfrente guarda tarjetas y el de arriba guarda monedas y billetes doblados. Mide 13 × 9.5 cm, pesa 20 g y viene en 12 colores enviados al azar. 1 pieza. Hecho en Corea.\n\nPOR QUÉ VALE LA PENA\n- Patchwork saekdong: franja de bloques de color en la parte superior.\n- Tela acolchada: acabado suave, sensación acolchada en la mano.\n- Dos cierres: enfrente para tarjetas, arriba para monedas y billetes.\n- 13 × 9.5 cm · 20 g: cartera del tamaño de la palma, ligera en el bolsillo.\n- 12 colores · 105 reseñas: ★4.9 de 105 reseñas coreanas.\n\nCÓMO USAR\n1. Cierre de enfrente: abre y coloca tarjetas.\n2. Cierre de arriba: monedas y billetes doblados.\n3. Cierra los dos y guárdalo en el bolsillo o la bolsa.\n\nINFORMACIÓN\n- Contenido: 1 pieza por pedido\n- Tamaño: 13 × 9.5 cm\n- Peso: 20 g\n- Colores: 12 colores — envío al azar\n- Bolsillos: cierre de enfrente (tarjetas) + cierre de arriba (monedas)\n- Origen: Corea\n\nNOTA: Un monedero por pedido. Colores enviados al azar. Limpia solo con paño húmedo; no lavar en máquina.\n\nProducto coreano original — revisado y empacado en Corea, enviado con número de rastreo."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "saekdong coin purse",
+    "korean quilted wallet",
+    "mini coin pouch",
+    "korean traditional wallet",
+    "colorful coin purse",
+    "patchwork wallet",
+    "hanbok purse",
+    "korean souvenir",
+    "zip coin purse",
+    "made in korea wallet"
+   ],
+   "specs": {
+    "product": "Saekdong Quilted Coin Purse — 1 pc",
+    "size": "13 × 9.5 cm",
+    "weight": "20 g",
+    "colours": "12 colourways — sent at random",
+    "pockets": "Front zip (cards) + top zip (coins)",
+    "material": "Quilted fabric",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "SAEKDONG QUILTED COIN PURSE · 13 × 9.5 CM · 2 ZIPS",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "2 ZIPPERS · 12 COLOURS",
+    "fact_style": "red"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "SG": 5.9,
+    "PH": 279,
+    "MY": 16.9,
+    "VN": 115000,
+    "BR": 22.9,
+    "MX": 119
+   },
+   "bait_discount_pct": {
+    "SG": 45.9,
+    "PH": 49.2,
+    "MY": 48.6,
+    "VN": 50.0,
+    "BR": 47.8,
+    "MX": 40.2
+   },
+   "bait_scheme": {
+    "SG": "1번(50%상한)",
+    "PH": "1번(50%상한)",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)",
+    "BR": "1번",
+    "MX": "1번"
+   }
+  },
+  {
+   "no": "09",
+   "code": "C4",
+   "folder": "09_silk_bokjumeoni_hand_pouch",
+   "slug": "silk_bokjumeoni_hand_pouch",
+   "tier": "main",
+   "brand": "Seoul Select",
+   "title": "Silk Bokjumeoni Hand Pouch 1pc | Korean Handmade Saekdong Drawstring Pouch Bag | Made in Korea",
+   "description": "SILK BOKJUMEONI HAND POUCH — KOREAN HANDMADE SAEKDONG DRAWSTRING POUCH BAG, KNOT + TASSELS, 17 × 2 × 16 CM, MADE IN KOREA.\nHAND POUCH · GIFT POUCH · KEEPSAKE BAG · WEDDING FAVOR — ONE SILK BOKJUMEONI HAND POUCH, MANY WAYS TO USE IT.\nA bokjumeoni pouch made in silk, with saekdong stripes running from top to bottom. The top gathers shut with a drawstring, tied by hand into a knot with small tassels that hang at the front. It is about 17 × 2 × 16 cm and weighs 40 g, so it can be carried by the cord or placed inside a larger bag as a keepsake.\n\nWHY YOU'LL LOVE IT\n· Silk fabric — Glossy silk with a bright saekdong stripe pattern.\n· Hand-tied knot and tassels — A hand knot and small tassels hang from the drawstring.\n· Drawstring top — The top gathers closed in soft pleats.\n· 17 × 2 × 16 cm · 40 g — Light enough to carry by the cord in one hand.\n· Made in Korea — Handmade and packed in Korea.\n\nMANY WAYS TO USE IT\n· Hand pouch\n· Gift pouch\n· Keepsake bag\n· Wedding favor\n· Souvenir gift\n· Cord carry\n\nSilk Bokjumeoni Hand Pouch · 17 × 2 × 16 cm · 40 g · silk · made in Korea.\n\nWHAT YOU GET\n1 × Silk Bokjumeoni Hand Pouch.\n\nHOW TO USE\n1. Open the top — Pull the drawstring to open the pouch.\n2. Put items in — Add a small gift, coins or a keepsake.\n3. Pull to close — Pull the cord tight — the top gathers into pleats.\n\nWHEN IT'S BEST\n· Small gift pouch · souvenir · keepsake · wedding favor.\n· A small gift pouch, a keepsake bag, or carried by the cord as a hand pouch.\n\nSIZE & SPECS\n1 × Silk Bokjumeoni Hand Pouch — 17 × 2 × 16 cm, 40 g · made in Korea\n\nCARE & CAUTIONS\nPull the drawstring open and put a small item inside. Keep dry; spot clean with a soft cloth. Do not machine wash.\n\nKeywords: bokjumeoni pouch, korean silk pouch, saekdong pouch, drawstring pouch korean, korean souvenir, hanbok gift pouch, silk hand pouch, korean traditional pouch, korea gift bag, made in korea pouch",
+   "parent_sku": "EBT-B97-09-KR-SILK-BOKJUMEONI-HAND-POUCH",
+   "category_path": "Women Bags > Wallets > Coin Holders & Purses",
+   "global_category_id": 100339,
+   "attributes": [
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100131,
+     "attribute_value_list": [
+      {
+       "value_id": 1128,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 28326,
+   "prices": {
+    "SG": 26.9,
+    "PH": 1449,
+    "MY": 83.9,
+    "VN": 570000,
+    "BR": 109.9,
+    "MX": 429
+   },
+   "markets": [
+    "SG",
+    "PH",
+    "MY",
+    "VN",
+    "BR",
+    "MX"
+   ],
+   "addon_sub_price": {
+    "SG": 24.9,
+    "PH": 1369,
+    "MY": 78.9,
+    "VN": 541000,
+    "BR": 103.9,
+    "MX": 399
+   },
+   "net_krw_std_after_addon5": {
+    "SG": 3583,
+    "PH": 3571,
+    "MY": 3605,
+    "VN": 3527,
+    "BR": 3674,
+    "MX": 3916
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.07,
+   "package_size_cm": {
+    "length": 17,
+    "width": 18,
+    "height": 3
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825bc-mxdrr5r2r85cc5",
+    "sg-11134201-825aq-mxdrr5tz0hkyac",
+    "sg-11134201-825b4-mxdrr5mgaxhveb",
+    "sg-11134201-825an-mxdrr5nkgbvca3",
+    "sg-11134201-8259c-mxdrr5rln3131c",
+    "sg-11134201-825at-mxdrr6nrmp6p0c",
+    "sg-11134201-825b5-mxdrr6nvkkke97",
+    "sg-11134201-825ak-mxdrr6zys6xq0c",
+    "sg-11134201-825ad-mxdrr6uf5xjt5e"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Túi cầm tay lụa Bokjumeoni Hàn Quốc 1 cái | Túi rút lụa Saekdong thủ công | Sản xuất tại Hàn Quốc",
+     "description": "Túi cầm tay lụa Bokjumeoni — túi rút làm thủ công bằng lụa bóng với sọc saekdong Hàn Quốc. Dây rút thắt nút thủ công kèm tua nhỏ hứng từ phía trước, miệng túi xếp nếp mềm khi kéo chặt. Kích thước 17 × 2 × 16 cm, nặng 40 g. 1 cái. Sản xuất tại Hàn Quốc.\n\nVÌ SAO ĐÁNG DÙNG\n- Vải lụa: lụa bóng với sọc saekdong rực rỡ.\n- Nút và tua thủ công: nút thắt tay và tua nhỏ hứng trên dây rút.\n- Miệng túi rút: miệng túi xếp nếp mềm khi kéo dây.\n- 17 × 2 × 16 cm · 40 g: nhẹ, cầm bằng dây một tay.\n- Sản xuất tại Hàn Quốc.\n\nCÁCH DÙNG\n1. Kéo dây rút để mở miệng túi.\n2. Cho món quà nhỏ, tiền xu hoặc kỷ vật vào trong.\n3. Kéo dây rút chặt — miệng túi xếp nếp lại.\n\nTHÔNG TIN\n- Số lượng: 1 cái / 1 đơn\n- Kích thước: 17 × 2 × 16 cm\n- Trọng lượng: 40 g\n- Chất liệu: lụa, sọc saekdong\n- Khóa: dây rút\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 túi. Tránh nước, chỉ lau bằng khăn mềm. Chi tiết nhỏ — không dành cho trẻ dưới 3 tuổi.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    },
+    "BR": {
+     "title": "Bolsa de Mão de Seda Bokjumeoni Coreia 1 pc | Bolsa de fio saekdong artesanal coreana | Coreia",
+     "description": "Bolsa de Mão de Seda Bokjumeoni — bolsa de fio feita à mão em seda brilhante, com listras saekdong coreanas. O cordão é amarrado à mão com um nó e pequenas borlas penduradas na frente, e a boca da bolsa fecha em pregas macias. Mede 17 × 2 × 16 cm e pesa 40 g. 1 pc. Feita na Coreia.\n\nPOR QUE VALE A PENA\n- Tecido de seda: seda brilhante com listras saekdong vivas.\n- Nó e borlas à mão: nó feito à mão e pequenas borlas no cordão.\n- Boca com cordão: a boca fecha em pregas macias ao puxar o fio.\n- 17 × 2 × 16 cm · 40 g: leve, dá para carregar pelo cordão.\n- Feita na Coreia.\n\nCOMO USAR\n1. Puxe o cordão para abrir a boca da bolsa.\n2. Coloque um presente pequeno, moedas ou uma lembrança.\n3. Puxe o cordão — a boca se fecha em pregas.\n\nINFORMAÇÕES\n- Conteúdo: 1 pc por pedido\n- Tamanho: 17 × 2 × 16 cm\n- Peso: 40 g\n- Material: seda, listras saekdong\n- Fecho: cordão\n- Origem: Coreia\n\nOBSERVAÇÃO: Uma bolsa por pedido. Evite água; limpe apenas com pano macio. Peças pequenas — não para crianças menores de 3 anos.\n\nProduto coreano original — conferido e embalado na Coreia, enviado com código de rastreio."
+    },
+    "MX": {
+     "title": "Bolsa de Mano de Seda Bokjumeoni Corea 1 pieza | Bolsa de cordón saekdong artesanal | Corea",
+     "description": "Bolsa de Mano de Seda Bokjumeoni — bolsa de cordón hecha a mano en seda brillante, con rayas saekdong coreanas. El cordón va atado a mano con un nudo y pequeñas borlas colgando al frente, y la boca se cierra en pliegues suaves. Mide 17 × 2 × 16 cm y pesa 40 g. 1 pieza. Hecha en Corea.\n\nPOR QUÉ VALE LA PENA\n- Tela de seda: seda brillante con rayas saekdong vivas.\n- Nudo y borlas a mano: nudo hecho a mano y pequeñas borlas en el cordón.\n- Boca con cordón: cierra en pliegues suaves al jalar el hilo.\n- 17 × 2 × 16 cm · 40 g: ligera, se lleva por el cordón.\n- Hecha en Corea.\n\nCÓMO USAR\n1. Jala el cordón para abrir la boca de la bolsa.\n2. Pon un regalo pequeño, monedas o un recuerdo.\n3. Jala el cordón — la boca se cierra en pliegues.\n\nINFORMACIÓN\n- Contenido: 1 pieza por pedido\n- Tamaño: 17 × 2 × 16 cm\n- Peso: 40 g\n- Material: seda, rayas saekdong\n- Cierre: cordón\n- Origen: Corea\n\nNOTA: Una bolsa por pedido. Evita el agua; limpia solo con paño suave. Piezas pequeñas — no apto para niños menores de 3 años.\n\nProducto coreano original — revisado y empacado en Corea, enviado con número de rastreo."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "bokjumeoni pouch",
+    "korean silk pouch",
+    "saekdong pouch",
+    "drawstring pouch korean",
+    "korean souvenir",
+    "hanbok gift pouch",
+    "silk hand pouch",
+    "korean traditional pouch",
+    "korea gift bag",
+    "made in korea pouch"
+   ],
+   "specs": {
+    "product": "Silk Bokjumeoni Hand Pouch — 1 pc",
+    "size": "17 × 2 × 16 cm",
+    "weight": "40 g",
+    "material": "Silk, saekdong stripes",
+    "closure": "Drawstring",
+    "trim": "Hand knot + tassels",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "SILK BOKJUMEONI HAND POUCH · 17 × 16 CM",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "SILK · HANDMADE TASSELS",
+    "fact_style": "red"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "10",
+   "code": "A1",
+   "folder": "10_bibigo_chapsal_gimbugak_50g",
+   "slug": "bibigo_chapsal_gimbugak_50g",
+   "tier": "bait",
+   "brand": "Bibigo",
+   "title": "Bibigo Chapsal Gimbugak 50g | Korean Crispy Seaweed Rice Chip Snack Original | Made in Korea",
+   "description": "BIBIGO CHAPSAL GIMBUGAK — KOREAN CRISPY SEAWEED RICE CHIP SNACK, GLUTINOUS RICE + SEAWEED, 50 G, 395 KOREAN REVIEWS, MADE IN KOREA.\nSNACK · RICE TOPPING · NOODLE TOPPING · KIDS SNACK — ONE CHAPSAL GIMBUGAK, MANY WAYS TO USE IT.\nGimbugak is the Korean snack of seaweed sheets coated in glutinous rice batter and fried until crisp. Bibigo Chapsal Gimbugak comes in a 50 g pouch at 70 kcal, with the savoury taste of seaweed and the crunch of rice. Eat it as it is, or break it over rice and noodles for a topping. 395 Korean reviews at ★4.83.\n\nWHY YOU'LL LOVE IT\n· Glutinous rice + seaweed — Seaweed sheets coated in a glutinous rice batter, fried crisp.\n· Crispy gimbugak texture — Thin, light and crunchy — a Korean snack eaten straight from the pack.\n· 50 g · 70 kcal — One pouch is a light snack to share or carry.\n· 395 Korean reviews — ★4.83 from 395 buyers on the Korean brand listing.\n· Resealable pouch — Zip the pouch shut to keep the rest crisp.\n\nMANY WAYS TO USE IT\n· Snack\n· Rice topping\n· Noodle topping\n· Kids snack\n· Beer snack\n· Gift pack\n\nBibigo Chapsal Gimbugak · 50 g · 70 kcal · crispy seaweed rice snack · made in Korea.\n\nWHAT YOU GET\n1 × Bibigo Chapsal Gimbugak 50 g pouch.\n\nHOW TO USE\n1. Open the pouch — Tear or unzip the top of the 50 g pack.\n2. Eat it straight — Take a piece and enjoy the crunch as a snack.\n3. Or crumble it — Break it over rice, noodles or soup as a crispy topping.\n\nWHEN IT'S BEST\n· Snack time · rice or noodle topping · kids' snack · beer snack.\n· At home, at the office, in a lunch box or with drinks.\n\nSIZE & SPECS\n1 × Bibigo Chapsal Gimbugak — 50 g pouch · made in Korea\n\nCARE & CAUTIONS\nOpen the pouch and eat straight away, or crumble over rice. Keep sealed in a cool, dry place away from sunlight. Zip after opening.\n\nKeywords: gimbugak, korean seaweed snack, bibigo snack, crispy seaweed, korean rice snack, seaweed chip, korean snack, chapsal gimbugak, korean food, made in korea snack",
+   "parent_sku": "EBT-B97-10-KR-BIBIGO-CHAPSAL-GIMBUGAK-50G",
+   "category_path": "Food & Beverages > Snacks > Seaweed",
+   "global_category_id": 100791,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 593,
+       "original_value_name": "12 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100061,
+     "attribute_value_list": [
+      {
+       "value_id": 0,
+       "original_value_name": "1830096000"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100095,
+     "attribute_value_list": [
+      {
+       "value_id": 556,
+       "original_value_name": "50g"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100017,
+     "attribute_value_list": [
+      {
+       "value_id": 12347,
+       "original_value_name": "Bag"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100253,
+     "attribute_value_list": [
+      {
+       "value_id": 257,
+       "original_value_name": "Traditional"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101050,
+     "attribute_value_list": [
+      {
+       "value_id": 6231,
+       "original_value_name": "Normal"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101306,
+     "attribute_value_list": [
+      {
+       "value_id": 11855,
+       "original_value_name": "1"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101410,
+     "attribute_value_list": [
+      {
+       "value_id": 12936,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 12531,
+   "prices": {
+    "SG": 11.9,
+    "MY": 37.9,
+    "VN": 261000
+   },
+   "markets": [
+    "SG",
+    "MY",
+    "VN"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.09,
+   "package_size_cm": {
+    "length": 12,
+    "width": 16,
+    "height": 3
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8259l-mxdrr89hfv2rd1",
+    "sg-11134201-8259f-mxdrr895i2vz76",
+    "sg-11134201-8257u-mxdrr8dv8d8z94",
+    "sg-11134201-8258b-mxdrr846ww0le6",
+    "sg-11134201-8258z-mxdrr8afw6jd2a",
+    "sg-11134201-82582-mxdrr94qrthwa0",
+    "sg-11134201-825ah-mxdrr9auhfrs4c",
+    "sg-11134201-825a3-mxdrr9i3k35v2b",
+    "sg-11134201-825ak-mxdrr9jbao7pe3"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Gimbugak gạo nếp Bibigo 50g | Snack rong biển giòn Hàn Quốc vị nguyên bản | Sản xuất tại Hàn Quốc",
+     "description": "Gimbugak gạo nếp Bibigo — món gimbugak Hàn Quốc: lá rong biển phủ bột gạo nếp rồi chiên giòn. Mỗi gói 50 g (70 kcal) gồm những miếng giòn nhẹ, vị rong biển và gạo thơm. Gói có khóa kéo, ăn liền không cần chế biến. Sản xuất tại Hàn Quốc. 395 đánh giá Hàn Quốc, ★4.83.\n\nVÌ SAO ĐÁNG DÙNG\n- Gạo nếp + rong biển: lá rong biển phủ bột gạo nếp, chiên giòn.\n- Giòn tan kiểu gimbugak: mỏng, nhẹ và giòn — ăn liền từ gói.\n- 50 g · 70 kcal: một gói là bữa ăn vặt nhẹ.\n- 395 đánh giá Hàn Quốc: ★4.83 từ 395 người mua.\n- Gói khóa kéo: kéo kín sau khi mở để giữ độ giòn.\n\nCÁCH DÙNG\n1. Mở gói 50 g.\n2. Ăn ngay như snack.\n3. Hoặc bóp vụn rắc lên cơm, mì để thêm lớp giòn.\n\nTHÔNG TIN\n- Số lượng: 1 gói 50 g\n- Khối lượng: 50 g (70 kcal)\n- Loại: snack rong biển gạo nếp (gimbugak)\n- Hương vị: nguyên bản — gạo nếp\n- Đóng gói: túi có khóa kéo\n- Bảo quản: nơi khô ráo, tránh nắng\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 gói 50 g. Xem nhãn dị ứng trên bao bì trước khi mua. Kéo kín gói sau khi mở.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "gimbugak",
+    "korean seaweed snack",
+    "bibigo snack",
+    "crispy seaweed",
+    "korean rice snack",
+    "seaweed chip",
+    "korean snack",
+    "chapsal gimbugak",
+    "korean food",
+    "made in korea snack"
+   ],
+   "specs": {
+    "product": "Bibigo Chapsal Gimbugak — 50 g",
+    "weight": "50 g (70 kcal)",
+    "type": "Crispy seaweed rice snack (gimbugak)",
+    "flavour": "Original — glutinous rice",
+    "packaging": "Resealable pouch",
+    "storage": "Cool, dry place away from sunlight",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "BIBIGO CHAPSAL GIMBUGAK · 50 G · 70 KCAL",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "50 G · 395 REVIEWS",
+    "fact_style": "green"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "SG": 6.9,
+    "MY": 19.9,
+    "VN": 131000
+   },
+   "bait_discount_pct": {
+    "SG": 42.0,
+    "MY": 47.5,
+    "VN": 49.8
+   },
+   "bait_scheme": {
+    "SG": "1번",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)"
+   }
+  },
+  {
+   "no": "11",
+   "code": "A2",
+   "folder": "11_bibigo_spicy_gimbugak_50g",
+   "slug": "bibigo_spicy_gimbugak_50g",
+   "tier": "bait",
+   "brand": "Bibigo",
+   "title": "Bibigo Spicy Gimbugak 50g | Korean Crispy Seaweed Rice Snack Hot Spicy | Made in Korea",
+   "description": "BIBIGO SPICY GIMBUGAK — KOREAN CRISPY SEAWEED RICE CHIP SNACK, HOT SPICY, 50 G, 62 KOREAN REVIEWS, MADE IN KOREA.\nSNACK · RICE TOPPING · NOODLE TOPPING · BEER SNACK — ONE SPICY GIMBUGAK, MANY WAYS TO USE IT.\nFor anyone who likes a little heat with their crunch. Bibigo Spicy Gimbugak uses the same seaweed-and-glutinous-rice gimbugak as the original, seasoned hot spicy with red pepper. Each 50 g pouch is ready to eat straight from the pack, or crumbled over rice and noodles. 62 Korean reviews at ★4.71.\n\nWHY YOU'LL LOVE IT\n· Hot spicy seasoning — A red pepper kick on the classic seaweed and rice gimbugak.\n· Glutinous rice + seaweed — Seaweed sheets coated in glutinous rice batter and fried crisp.\n· 50 g pouch — A light snack to share or carry — resealable pouch.\n· 62 Korean reviews — ★4.71 from 62 buyers on the Korean brand listing.\n· Eat it or crumble it — Straight from the pouch, or as a crispy topping over rice.\n\nMANY WAYS TO USE IT\n· Snack\n· Rice topping\n· Noodle topping\n· Beer snack\n· Lunch box\n· Spicy lover\n\nBibigo Spicy Gimbugak · 50 g · hot spicy · crispy seaweed rice snack · made in Korea.\n\nWHAT YOU GET\n1 × Bibigo Spicy Gimbugak 50 g pouch.\n\nHOW TO USE\n1. Open the pouch — Tear or unzip the top of the 50 g pack.\n2. Eat it straight — Take a piece and enjoy the spicy crunch.\n3. Or crumble it — Break it over rice, noodles or soup to spread the heat.\n\nWHEN IT'S BEST\n· Snack time · rice or noodle topping · beer snack · lunch box.\n· At home, at the office, in a lunch box or with drinks.\n\nSIZE & SPECS\n1 × Bibigo Spicy Gimbugak — 50 g pouch · made in Korea\n\nCARE & CAUTIONS\nOpen the pouch and eat straight away, or crumble over rice. Keep sealed in a cool, dry place away from sunlight. Zip after opening.\n\nKeywords: spicy gimbugak, korean seaweed snack, bibigo snack, crispy seaweed spicy, korean rice snack, seaweed chip, korean snack, korean spicy snack, korean food, made in korea snack",
+   "parent_sku": "EBT-B97-11-KR-BIBIGO-SPICY-GIMBUGAK-50G",
+   "category_path": "Food & Beverages > Snacks > Seaweed",
+   "global_category_id": 100791,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 593,
+       "original_value_name": "12 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100061,
+     "attribute_value_list": [
+      {
+       "value_id": 0,
+       "original_value_name": "1830096000"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100095,
+     "attribute_value_list": [
+      {
+       "value_id": 556,
+       "original_value_name": "50g"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100017,
+     "attribute_value_list": [
+      {
+       "value_id": 12347,
+       "original_value_name": "Bag"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100253,
+     "attribute_value_list": [
+      {
+       "value_id": 257,
+       "original_value_name": "Traditional"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101050,
+     "attribute_value_list": [
+      {
+       "value_id": 6231,
+       "original_value_name": "Normal"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101306,
+     "attribute_value_list": [
+      {
+       "value_id": 11855,
+       "original_value_name": "1"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101410,
+     "attribute_value_list": [
+      {
+       "value_id": 12936,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 12531,
+   "prices": {
+    "SG": 11.9,
+    "MY": 37.9,
+    "VN": 261000
+   },
+   "markets": [
+    "SG",
+    "MY",
+    "VN"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.09,
+   "package_size_cm": {
+    "length": 12,
+    "width": 16,
+    "height": 3
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825b7-mxdrraq282df28",
+    "sg-11134201-8259k-mxdrrariuwwl25",
+    "sg-11134201-825bb-mxdrraljim8226",
+    "sg-11134201-8259r-mxdrralrwmbl11",
+    "sg-11134201-8258c-mxdrral9iz9v90",
+    "sg-11134201-82588-mxdrrbnbmck56c",
+    "sg-11134201-825b3-mxdrrbnsy29wff",
+    "sg-11134201-825ah-mxdrrbt55e6r1c",
+    "sg-11134201-8259j-mxdrrbtpzhg633"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Gimbugak cay Bibigo 50g | Snack rong biển giòn Hàn Quốc vị cay | Sản xuất tại Hàn Quốc",
+     "description": "Gimbugak cay Bibigo — phiên bản cay của món gimbugak Hàn Quốc: lá rong biển phủ bột gạo nếp chiên giòn, ướp vị ớt đỏ cay. Mỗi gói 50 g giòn nhẹ, ăn liền hoặc bóp vụn rắc lên cơm, mì. Sản xuất tại Hàn Quốc. 62 đánh giá Hàn Quốc, ★4.71.\n\nVÌ SAO ĐÁNG DÙNG\n- Vị cay: ớt đỏ phủ trên món gimbugak truyền thống.\n- Gạo nếp + rong biển: lá rong biển phủ bột gạo nếp, chiên giòn.\n- Gói 50 g: túi có khóa kéo, chia sẻ hay mang theo.\n- 62 đánh giá Hàn Quốc: ★4.71 từ 62 người mua.\n- Ăn liền hoặc bóp vụn: rắc lên cơm, mì thành lớp giòn cay.\n\nCÁCH DÙNG\n1. Mở gói 50 g.\n2. Ăn ngay để cảm nhận độ giòn cay.\n3. Hoặc bóp vụn rắc lên cơm, mì, canh.\n\nTHÔNG TIN\n- Số lượng: 1 gói 50 g\n- Khối lượng: 50 g\n- Loại: snack rong biển gạo nếp (gimbugak)\n- Hương vị: cay\n- Đóng gói: túi có khóa kéo\n- Bảo quản: nơi khô ráo, tránh nắng\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 1 gói 50 g. Xem nhãn dị ứng trên bao bì trước khi mua. Kéo kín gói sau khi mở.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "spicy gimbugak",
+    "korean seaweed snack",
+    "bibigo snack",
+    "crispy seaweed spicy",
+    "korean rice snack",
+    "seaweed chip",
+    "korean snack",
+    "korean spicy snack",
+    "korean food",
+    "made in korea snack"
+   ],
+   "specs": {
+    "product": "Bibigo Spicy Gimbugak — 50 g",
+    "weight": "50 g",
+    "type": "Crispy seaweed rice snack (gimbugak)",
+    "flavour": "Hot spicy",
+    "packaging": "Resealable pouch",
+    "storage": "Cool, dry place away from sunlight",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "BIBIGO SPICY GIMBUGAK · 50 G · HOT SPICY",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "HOT SPICY · 50 G",
+    "fact_style": "red"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "SG": 6.9,
+    "MY": 19.9,
+    "VN": 131000
+   },
+   "bait_discount_pct": {
+    "SG": 42.0,
+    "MY": 47.5,
+    "VN": 49.8
+   },
+   "bait_scheme": {
+    "SG": "1번",
+    "MY": "1번(50%상한)",
+    "VN": "1번(50%상한)"
+   }
+  },
+  {
+   "no": "12",
+   "code": "D1",
+   "folder": "12_bichobi_korea_edition_2box",
+   "slug": "bichobi_korea_edition_2box",
+   "tier": "main",
+   "brand": "Orion Bichobi",
+   "title": "Orion Bichobi Korea Edition 2 Boxes 250g | Korean Chocolate Sandwich Biscuits | Made in Korea",
+   "description": "ORION BICHOBI KOREA EDITION — CHOCOLATE SANDWICH BISCUITS IN A KOREAN HANBOK BOX, 125 G × 2 BOXES (250 G), 5 PACKS PER BOX, MADE IN KOREA.\nSNACK · GIFT BOX · KOREA SOUVENIR · TEA TIME — ONE BICHOBI KOREA EDITION 2 BOXES, MANY WAYS TO USE IT.\nBichobi is one of Korea's best-known chocolate sandwich biscuits — two crisp biscuits around a chocolate filling. This Korea Edition box is decorated with hanbok figures, tassels and Korean patterns, and each 125 g box holds five small packs. This bundle brings two boxes — 250 g in total — so there is plenty to share or keep in the cupboard.\n\nWHY YOU'LL LOVE IT\n· Chocolate sandwich biscuit — A crisp biscuit with a chocolate filling in the middle.\n· Korea Edition hanbok box — The box art shows hanbok figures, tassels and Korean patterns.\n· 125 g × 2 boxes — Two boxes, 250 g in total — 5 small packs per box.\n· Share or store — Ten small packs in all — easy to share or keep sealed.\n· Made in Korea — Made and packed in Korea.\n\nMANY WAYS TO USE IT\n· Snack\n· Gift box\n· Korea souvenir\n· Tea time\n· Share pack\n· Lunch box\n\nOrion Bichobi Korea Edition · 125 g × 2 boxes · 250 g · chocolate sandwich biscuits · made in Korea.\n\nWHAT YOU GET\n2 × Orion Bichobi Korea Edition 125 g boxes (250 g in total).\n\nHOW TO USE\n1. Open a box — Lift the lid of the Korea Edition box.\n2. Take a small pack — Each box holds five small packs of biscuits.\n3. Enjoy — Eat with tea, coffee or milk — or share the second box.\n\nWHEN IT'S BEST\n· Tea time · sharing · Korean souvenir · small gift.\n· At home, in a lunch box, at tea time, or as a Korean souvenir.\n\nSIZE & SPECS\n2 × Orion Bichobi Korea Edition — 125 g per box (5 packs per box), 250 g in total · made in Korea\n\nCARE & CAUTIONS\nOpen a box and take out one of the five small packs. Keep sealed in a cool, dry place away from sunlight. Close the box after opening.\n\nKeywords: bichobi, orion biscuit, korean chocolate biscuit, korea edition, hanbok box, korean snack, chocolate sandwich biscuit, korean souvenir, korean food, made in korea snack",
+   "parent_sku": "EBT-B97-12-KR-ORION-BICHOBI-KOREA-EDITION-2BOX",
+   "category_path": "Food & Beverages > Snacks > Biscuits, Cookies & Wafers",
+   "global_category_id": 100787,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 593,
+       "original_value_name": "12 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100061,
+     "attribute_value_list": [
+      {
+       "value_id": 0,
+       "original_value_name": "1830096000"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100253,
+     "attribute_value_list": [
+      {
+       "value_id": 254,
+       "original_value_name": "Others"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100095,
+     "attribute_value_list": [
+      {
+       "value_id": 586,
+       "original_value_name": "250g"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100042,
+     "attribute_value_list": [
+      {
+       "value_id": 75,
+       "original_value_name": "Sandwich & Filled"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100249,
+     "attribute_value_list": [
+      {
+       "value_id": 178,
+       "original_value_name": "Chocolate"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101050,
+     "attribute_value_list": [
+      {
+       "value_id": 6231,
+       "original_value_name": "Normal"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100040,
+     "attribute_value_list": [
+      {
+       "value_id": 29,
+       "original_value_name": "Yes"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101410,
+     "attribute_value_list": [
+      {
+       "value_id": 12936,
+       "original_value_name": "No"
+      }
+     ]
+    },
+    {
+     "attribute_id": 101219,
+     "attribute_value_list": [
+      {
+       "value_id": 7222,
+       "original_value_name": "No"
+      }
+     ]
+    }
+   ],
+   "krw_price": 17243,
+   "prices": {
+    "PH": 829,
+    "MY": 50.9,
+    "VN": 334000
+   },
+   "markets": [
+    "PH",
+    "MY",
+    "VN"
+   ],
+   "addon_sub_price": {
+    "PH": 779,
+    "MY": 47.9,
+    "VN": 317000
+   },
+   "net_krw_std_after_addon5": {
+    "PH": 3602,
+    "MY": 3692,
+    "VN": 3514
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.33,
+   "package_size_cm": {
+    "length": 17,
+    "width": 24,
+    "height": 6
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825al-mxdrrd09qdjtad",
+    "sg-11134201-8258f-mxdrrd1ny80l07",
+    "sg-11134201-8259s-mxdrrcv39hj548",
+    "sg-11134201-8259b-mxdrrcv3m68m66",
+    "sg-11134201-8258k-mxdrrcuitfyu5f",
+    "sg-11134201-825ap-mxdrrdz38nia40",
+    "sg-11134201-8258q-mxdrrdwndcm1e6",
+    "sg-11134201-8258w-mxdrre83hd6pe3",
+    "sg-11134201-825b9-mxdrre34uuxq9f"
+   ],
+   "localized": {
+    "VN": {
+     "title": "Bánh quy Orion Bichobi bản Hàn Quốc 2 hộp 250g | Bánh quy sô cô la kẹp nhân Hàn Quốc | Sản xuất tại Hàn Quốc",
+     "description": "Orion Bichobi bản Hàn Quốc (Korea Edition) — phiên bản áo Hanbok của bánh quy Bichobi: bánh quy giòn kẹp nhân sô cô la. Combo gồm 2 hộp 125 g (tổng 250 g), mỗi hộp 5 gói nhỏ, vỏ hộp trang trí hình áo Hanbok và tua rua. Sản xuất tại Hàn Quốc.\n\nVÌ SAO ĐÁNG DÙNG\n- Bánh quy kẹp sô cô la: bánh quy giòn với nhân sô cô la ở giữa.\n- Hộp Korea Edition: hình áo Hanbok, tua rua và hoa văn Hàn Quốc.\n- 125 g × 2 hộp: tổng 250 g, mỗi hộp 5 gói nhỏ.\n- Chia sẻ hoặc cất giữ: 10 gói nhỏ tất cả.\n- Sản xuất tại Hàn Quốc.\n\nCÁCH DÙNG\n1. Mở một hộp.\n2. Lấy một gói nhỏ bên trong.\n3. Ăn với trà, cà phê hoặc sữa — hoặc tặng hộp thứ hai.\n\nTHÔNG TIN\n- Số lượng: 2 hộp × 125 g (250 g)\n- Khối lượng: 125 g mỗi hộp · 250 g tổng\n- Thành phần: bánh quy kẹp sô cô la — 5 gói nhỏ mỗi hộp\n- Phiên bản: Korea Edition (vỏ hộp áo Hanbok)\n- Dị ứng: lúa mì, sữa, đậu nành, hạt phỉ — xem nhãn trên hộp\n- Bảo quản: nơi khô ráo, tránh nắng\n- Xuất xứ: Hàn Quốc\n\nLƯU Ý: Mỗi đơn 2 hộp 125 g (250 g). Có chứa lúa mì, sữa, đậu nành, hạt phỉ — xem nhãn dị ứng trên hộp trước khi mua.\n\nHàng Hàn Quốc chính hãng — kiểm tra và đóng gói tại Hàn Quốc, gửi kèm mã vận đơn."
+    }
+   },
+   "exceptions": [],
+   "keywords": [
+    "bichobi",
+    "orion biscuit",
+    "korean chocolate biscuit",
+    "korea edition",
+    "hanbok box",
+    "korean snack",
+    "chocolate sandwich biscuit",
+    "korean souvenir",
+    "korean food",
+    "made in korea snack"
+   ],
+   "specs": {
+    "product": "Orion Bichobi Korea Edition — 125 g × 2 boxes",
+    "weight": "125 g per box · 250 g total",
+    "contents": "Chocolate sandwich biscuits — 5 small packs per box",
+    "edition": "Korea Edition (hanbok box art)",
+    "allergens": "Wheat, milk, soybean, hazelnut — check the box label",
+    "storage": "Cool, dry place away from sunlight",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "BICHOBI KOREA EDITION · 125 G × 2 · 250 G",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "2 BOXES · 250 G",
+    "fact_style": "brown"
+   },
+   "requires_lock": false
+  }
+ ],
+ "addon_deal": {
+  "name": "EB Addon B97 Souvenir 5%",
+  "end_time": 1806332400,
+  "promotion_purchase_limit": 5,
+  "sub_item_limit": 1000000,
+  "main": {
+   "SG": [
+    "01",
+    "02",
+    "04",
+    "08",
+    "10",
+    "11"
+   ],
+   "PH": [
+    "01",
+    "02",
+    "04",
+    "08"
+   ],
+   "MY": [
+    "01",
+    "02",
+    "04",
+    "08",
+    "10",
+    "11"
+   ],
+   "VN": [
+    "01",
+    "02",
+    "04",
+    "08",
+    "10",
+    "11"
+   ],
+   "BR": [
+    "01",
+    "02",
+    "04",
+    "08"
+   ],
+   "MX": [
+    "01",
+    "02",
+    "04",
+    "08"
+   ]
+  },
+  "sub": {
+   "SG": [
+    "03",
+    "05",
+    "06",
+    "07",
+    "09"
+   ],
+   "PH": [
+    "03",
+    "05",
+    "06",
+    "07",
+    "09",
+    "12"
+   ],
+   "MY": [
+    "03",
+    "05",
+    "06",
+    "07",
+    "09",
+    "12"
+   ],
+   "VN": [
+    "03",
+    "05",
+    "06",
+    "07",
+    "09",
+    "12"
+   ],
+   "BR": [
+    "03",
+    "05",
+    "06",
+    "07",
+    "09"
+   ],
+   "MX": [
+    "03",
+    "05",
+    "06",
+    "07",
+    "09"
+   ]
+  }
+ },
+ "bait_discount_plan": {
+  "rule": "1번 방식: 정직한 정상가(정상 수수료 순익 +3,500원 선) 등록 + Discount Promotion BEP 할인 + purchase_limit=1 + promotion_stock=15 (50% 상한 적용)",
+  "name": "EB Bait B97 Souvenir",
+  "purchase_limit": 1,
+  "item_promotion_stock": 15,
+  "end_time": 1806332400,
+  "note": "batch97: 동대문 기념품 12종 = 63 SKU (비식품 9종×6국 54 + 비비고 김부각 2종×SG·MY·VN 6 + 비쵸비 대한민국 2박스 번들×PH·MY·VN 3). 미끼 6종(01·02·04·08·10·11) 1번 방식 — 전 마켓 1번(50% 상한 포함)·2번 전환 0건, 할인 90일 순익 전건 양수. 본품 6종(03·05·06·07·09·12) Add-on Sub 5% 할인 후 정상 수수료 순익 ≥ +3,500원 (PH는 MDV +5%·바우처 사다리 반영). PH 가격은 MDV min(p×5%, ₱200)+샵 바우처 사다리(₱40@1,300·₱90@1,500·₱150@2,500) 중첩 기준으로 산출 — 90일 역마진 0건(단품 20건·조합 24건)."
+ },
+ "shop_categories": {
+  "SG": [
+   {
+    "name": "Korean Souvenirs & Snacks",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08",
+     "09",
+     "10",
+     "11"
+    ]
+   }
+  ],
+  "PH": [
+   {
+    "name": "Korean Souvenirs & Snacks",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08",
+     "09",
+     "12"
+    ]
+   }
+  ],
+  "MY": [
+   {
+    "name": "Korean Souvenirs & Snacks",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08",
+     "09",
+     "10",
+     "11",
+     "12"
+    ]
+   }
+  ],
+  "VN": [
+   {
+    "name": "Korean Souvenirs & Snacks",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08",
+     "09",
+     "10",
+     "11",
+     "12"
+    ]
+   }
+  ],
+  "BR": [
+   {
+    "name": "Korean Souvenirs & Snacks",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08",
+     "09"
+    ]
+   }
+  ],
+  "MX": [
+   {
+    "name": "Korean Souvenirs & Snacks",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08",
+     "09"
+    ]
+   }
+  ]
+ },
+ "browser_check": {
+  "representative_markets": [
+   "SG",
+   "PH"
+  ],
+  "max_representative": 2
+ }
+}

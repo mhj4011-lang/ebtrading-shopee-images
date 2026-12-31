@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:24:16+09:00",
+  "generated_at": "2026-12-31T12:29:47+09:00",
   "spec": "/workspace/work/b96_build/batch_spec.json",
   "out_root": "/workspace/downloads/shopee_batch96_oliveyoung_ph_2026-12-31",
   "strict": true,
@@ -8,7 +8,7 @@
     {
       "folder": "01_molvany_lha_chestnut_gel_cleanser_250ml",
       "mode": "beauty",
-      "seconds": 1.77,
+      "seconds": 2.03,
       "images": [
         "01.jpg",
         "02.jpg",
@@ -102,7 +102,7 @@
     {
       "folder": "02_eiom_trouble_biome_patch_mask_3sheets",
       "mode": "beauty",
-      "seconds": 0.85,
+      "seconds": 0.91,
       "images": [
         "01.jpg",
         "02.jpg",
@@ -191,7 +191,7 @@
     {
       "folder": "03_aromatica_soothing_aloe_vera_gel_300ml",
       "mode": "beauty",
-      "seconds": 0.87,
+      "seconds": 0.9,
       "images": [
         "01.jpg",
         "02.jpg",
@@ -285,7 +285,7 @@
     {
       "folder": "04_hanskin_cleansing_oil_blackhead_180ml",
       "mode": "beauty",
-      "seconds": 0.88,
+      "seconds": 0.95,
       "images": [
         "01.jpg",
         "02.jpg",
@@ -369,7 +369,7 @@
     {
       "folder": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p",
       "mode": "beauty",
-      "seconds": 0.83,
+      "seconds": 0.91,
       "images": [
         "01.jpg",
         "02.jpg",
@@ -458,7 +458,7 @@
     {
       "folder": "06_menokin_30s_quick_bubble_mask_moist_95ml",
       "mode": "beauty",
-      "seconds": 0.87,
+      "seconds": 0.95,
       "images": [
         "01.jpg",
         "02.jpg",
@@ -557,7 +557,7 @@
     {
       "folder": "07_frommedi_hydrogel_mask_azulene_cica_4sheets",
       "mode": "beauty",
-      "seconds": 0.86,
+      "seconds": 0.94,
       "images": [
         "01.jpg",
         "02.jpg",
@@ -631,7 +631,7 @@
     {
       "folder": "08_ataga_snow_sun_serum_30ml",
       "mode": "beauty",
-      "seconds": 0.82,
+      "seconds": 0.87,
       "images": [
         "01.jpg",
         "02.jpg",
@@ -716,7 +716,7 @@
   "warnings": [],
   "summary": {
     "products": 8,
-    "elapsed_seconds": 7.78,
+    "elapsed_seconds": 8.5,
     "overflows": 0,
     "auto_shrinks": 79,
     "guard_findings": 0,

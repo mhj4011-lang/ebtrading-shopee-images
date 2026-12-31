@@ -1,0 +1,588 @@
+{
+ "checked_at": "2026-12-31T12:29:02",
+ "commit": "08c7539",
+ "path": "shopee_batch96_oliveyoung_ph_2026-12-31",
+ "total": 72,
+ "http_200": 72,
+ "http_200_main": 72,
+ "http_200_sha": 72,
+ "bad": [],
+ "urls": [
+  {
+   "folder": "01_molvany_lha_chestnut_gel_cleanser_250ml",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_molvany_lha_chestnut_gel_cleanser_250ml",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_molvany_lha_chestnut_gel_cleanser_250ml",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_molvany_lha_chestnut_gel_cleanser_250ml",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_molvany_lha_chestnut_gel_cleanser_250ml",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_molvany_lha_chestnut_gel_cleanser_250ml",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_molvany_lha_chestnut_gel_cleanser_250ml",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_molvany_lha_chestnut_gel_cleanser_250ml",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "01_molvany_lha_chestnut_gel_cleanser_250ml",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/01_molvany_lha_chestnut_gel_cleanser_250ml/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_eiom_trouble_biome_patch_mask_3sheets",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_eiom_trouble_biome_patch_mask_3sheets",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_eiom_trouble_biome_patch_mask_3sheets",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_eiom_trouble_biome_patch_mask_3sheets",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_eiom_trouble_biome_patch_mask_3sheets",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_eiom_trouble_biome_patch_mask_3sheets",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_eiom_trouble_biome_patch_mask_3sheets",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_eiom_trouble_biome_patch_mask_3sheets",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "02_eiom_trouble_biome_patch_mask_3sheets",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/02_eiom_trouble_biome_patch_mask_3sheets/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_aromatica_soothing_aloe_vera_gel_300ml",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_aromatica_soothing_aloe_vera_gel_300ml",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_aromatica_soothing_aloe_vera_gel_300ml",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_aromatica_soothing_aloe_vera_gel_300ml",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_aromatica_soothing_aloe_vera_gel_300ml",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_aromatica_soothing_aloe_vera_gel_300ml",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_aromatica_soothing_aloe_vera_gel_300ml",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_aromatica_soothing_aloe_vera_gel_300ml",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "03_aromatica_soothing_aloe_vera_gel_300ml",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/03_aromatica_soothing_aloe_vera_gel_300ml/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_hanskin_cleansing_oil_blackhead_180ml",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_hanskin_cleansing_oil_blackhead_180ml",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_hanskin_cleansing_oil_blackhead_180ml",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_hanskin_cleansing_oil_blackhead_180ml",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_hanskin_cleansing_oil_blackhead_180ml",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_hanskin_cleansing_oil_blackhead_180ml",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_hanskin_cleansing_oil_blackhead_180ml",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_hanskin_cleansing_oil_blackhead_180ml",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "04_hanskin_cleansing_oil_blackhead_180ml",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/04_hanskin_cleansing_oil_blackhead_180ml/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/05_molvany_artichoke_soothing_acne_pore_toner_pad_70p/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_menokin_30s_quick_bubble_mask_moist_95ml",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_menokin_30s_quick_bubble_mask_moist_95ml",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_menokin_30s_quick_bubble_mask_moist_95ml",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_menokin_30s_quick_bubble_mask_moist_95ml",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_menokin_30s_quick_bubble_mask_moist_95ml",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_menokin_30s_quick_bubble_mask_moist_95ml",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_menokin_30s_quick_bubble_mask_moist_95ml",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_menokin_30s_quick_bubble_mask_moist_95ml",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "06_menokin_30s_quick_bubble_mask_moist_95ml",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/06_menokin_30s_quick_bubble_mask_moist_95ml/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_frommedi_hydrogel_mask_azulene_cica_4sheets",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_frommedi_hydrogel_mask_azulene_cica_4sheets",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_frommedi_hydrogel_mask_azulene_cica_4sheets",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_frommedi_hydrogel_mask_azulene_cica_4sheets",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_frommedi_hydrogel_mask_azulene_cica_4sheets",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_frommedi_hydrogel_mask_azulene_cica_4sheets",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_frommedi_hydrogel_mask_azulene_cica_4sheets",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_frommedi_hydrogel_mask_azulene_cica_4sheets",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "07_frommedi_hydrogel_mask_azulene_cica_4sheets",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/07_frommedi_hydrogel_mask_azulene_cica_4sheets/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_ataga_snow_sun_serum_30ml",
+   "n": "01",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/01.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/01.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_ataga_snow_sun_serum_30ml",
+   "n": "02",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/02.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/02.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_ataga_snow_sun_serum_30ml",
+   "n": "03",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/03.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/03.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_ataga_snow_sun_serum_30ml",
+   "n": "04",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/04.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/04.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_ataga_snow_sun_serum_30ml",
+   "n": "05",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/05.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/05.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_ataga_snow_sun_serum_30ml",
+   "n": "06",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/06.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/06.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_ataga_snow_sun_serum_30ml",
+   "n": "07",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/07.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/07.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_ataga_snow_sun_serum_30ml",
+   "n": "08",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/08.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/08.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  },
+  {
+   "folder": "08_ataga_snow_sun_serum_30ml",
+   "n": "09",
+   "url_main": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/main/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/09.jpg",
+   "url_sha": "https://raw.githubusercontent.com/mhj4011-lang/ebtrading-shopee-images/08c7539/shopee_batch96_oliveyoung_ph_2026-12-31/08_ataga_snow_sun_serum_30ml/09.jpg",
+   "status_main": "200",
+   "status_sha": "200"
+  }
+ ]
+}

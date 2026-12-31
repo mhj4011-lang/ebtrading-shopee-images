@@ -1,0 +1,184 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "FROMMEDI",
+  "title": "frommedi Hydrogel Mask Pack Azulene Cica Calming 4 Sheets 30g | Guaiazulene + Centella Hydrogel Mask | Made in Korea",
+  "desc_parts": {
+    "hook": "AZULENE CICA HYDROGEL MASK — GUAIAZULENE + CENTELLA + MADEACASSOSIDE, 4 SHEETS, 1,122 REVIEWS AT ★4.8.",
+    "range": "OVERNIGHT MASK · CALMING NIGHT · AFTER SUN · EVENT PREP — ONE AZULENE HYDROGEL MASK, MANY WAYS TO USE IT.",
+    "lead": "frommedi Azulene Cica Calming Mask is a hydrogel — not a fabric — sheet mask that sticks to the face and delivers essence slowly for 2–3 hours or overnight. Guaiazulene is the blue behind the colour, joined by centella extract, madecassoside, panthenol, allantoin, ceramide NP, niacinamide and adenosine. It is a two-piece mask for the upper and lower face; peel both films, smooth it on and take it off when the gel turns clear. Four sheets per pack, 30 g each, made in Korea. 1,122 Korean reviews at ★4.8.",
+    "benefits": [
+      [
+        "Guaiazulene (azulene)",
+        "The deep blue component that gives the mask its colour and name."
+      ],
+      [
+        "Centella extract + madecassoside",
+        "Cica-side extracts for a calm, comfortable feel."
+      ],
+      [
+        "Ceramide NP + panthenol + allantoin",
+        "Barrier-side moisture and soothing ingredients in the same gel."
+      ],
+      [
+        "Niacinamide + adenosine",
+        "Two functional ingredients for bright, firm-looking skin."
+      ],
+      [
+        "2–3 hours or overnight",
+        "Wear it for hours or as a sleeping pack — 1,122 Korean reviews at ★4.8."
+      ]
+    ],
+    "multi_use": [
+      "Overnight mask",
+      "Calming night",
+      "After sun",
+      "Event prep",
+      "Weekend mask",
+      "Travel night"
+    ],
+    "also_uses": "frommedi Azulene Cica Calming Mask · 4 sheets · 30 g each · made in Korea.",
+    "getting": "1 × frommedi Azulene Cica Calming Mask — 4 sheets (30 g each).",
+    "how_to_use": [
+      [
+        "Tone the skin",
+        "After cleansing, prep the skin with toner."
+      ],
+      [
+        "Peel both films and apply",
+        "Remove the protective film from the upper and lower pieces and place them around the eyes and mouth."
+      ],
+      [
+        "Wait 2–3 hours or overnight",
+        "Leave it on until the gel turns transparent, then remove and tap in the remaining essence."
+      ]
+    ],
+    "when": [
+      "Evening · 2–3 hours or overnight · one to three times a week.",
+      "Face — the cheeks, forehead and chin; keep it away from the eye area."
+    ],
+    "specs": "1 × frommedi Azulene Cica Calming Mask — 4 sheets · 30 g each · made in Korea",
+    "care": "Patch test first if your skin is very reactive. Keep the sealed sachets away from direct sunlight.",
+    "keywords": [
+      "hydrogel mask",
+      "azulene mask",
+      "cica mask",
+      "korean mask pack",
+      "overnight mask",
+      "blue mask",
+      "ceramide mask",
+      "korean skincare",
+      "soothing mask",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.16,
+  "dims_cm": {
+    "w": 14,
+    "l": 11,
+    "h": 3
+  },
+  "package_size_cm": {
+    "length": 11,
+    "width": 14,
+    "height": 3,
+    "note": "ESTIMATE for four 30 g hydrogel sachets in a box — measure before shipping."
+  },
+  "target_php": 1509,
+  "krw_price": 31387,
+  "krw_price_formula": "PH ₱1,509 × 20.8 = 31387원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 1509
+  },
+  "net_krw": {
+    "PH": 4925
+  },
+  "net_krw_std": {
+    "PH": 4925
+  },
+  "margin_pct": {
+    "PH": 15.7
+  },
+  "margin_pct_std": {
+    "PH": 15.7
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "PH": 1429
+  },
+  "net_krw_std_after_addon5": {
+    "PH": 3591
+  },
+  "cogs_krw": 18500,
+  "billed_g": 160,
+  "vol_g": 64,
+  "category": "Beauty > Skincare > Face Mask & Packs",
+  "category_id": "100898",
+  "parent_sku": "EBT-B96-07-KR-FRMDI-ACC4",
+  "specs": {
+    "product": "frommedi Azulene Cica Calming Mask",
+    "size": "4 sheets · 30 g each",
+    "type": "Hydrogel mask",
+    "key_look": "Guaiazulene · centella · madecassoside",
+    "use": "2–3 hours or overnight",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "hydrogel mask",
+    "azulene mask",
+    "cica mask",
+    "korean mask pack",
+    "overnight mask",
+    "blue mask",
+    "ceramide mask",
+    "korean skincare",
+    "soothing mask",
+    "made in korea"
+  ],
+  "sourcing_note": "프롬메디 하이드로겔 마스크팩 3종(EOL 알파) 아줄렌 시카 카밍 4매 · 18,500원(정가 19,500원) · 마스크팩 랭킹 60위 · 리뷰 1,122 ★4.8 · 2026-12-31",
+  "notes": "프롬메디(frommedi) 하이드로겔 마스크팩 3종 중 아줄렌 시카 카밍 4매(30g×4) · 구아이아줄렌·병풀추출물·마데카소사이드·세라마이드엔피·판테놀·나이아신아마이드·아데노신 · 2~3시간 또는 수면팩 사용. OY 전용. PH KPTOWN from medi+ 4매 ₱2,500 · OY Global US$21.82/4매. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch96_oliveyoung_ph_2026-12-31",
+  "local_price_evidence": "PH: KPTOWN Philippines ₱2,500 for a 4-sheet box of the from medi+ collagen mask (2026-12-31); Olive Young Global frommedi 4-sheet mask US$21.82 (list US$23); no Shopee Mall official frommedi store found in PH. Korean listing 1,122 reviews ★4.8 (18,500원).",
+  "bestseller_rank": "프롬메디 하이드로겔 마스크팩 3종(트러블/탄력/미백) · 18,500원(정가 19,500원) · 마스크팩 랭킹 60위 · 리뷰 1,122 ★4.8 · PH ₱2,500 (KPTOWN, 4매)",
+  "source_platform": "Shopee PH · Lazada PH",
+  "claim_badge": "AZULENE · 4 SHEETS",
+  "index": 7,
+  "folder": "07_frommedi_hydrogel_mask_azulene_cica_4sheets",
+  "slug": "frommedi_hydrogel_mask_azulene_cica_4sheets",
+  "mode": "beauty",
+  "dims_cm_source": "11×14×2.5 cm → 올림 정수 11×14×3 cm (템플릿 정수 cm 요구)",
+  "description": "AZULENE CICA HYDROGEL MASK — GUAIAZULENE + CENTELLA + MADEACASSOSIDE, 4 SHEETS, 1,122 REVIEWS AT ★4.8.\nOVERNIGHT MASK · CALMING NIGHT · AFTER SUN · EVENT PREP — ONE AZULENE HYDROGEL MASK, MANY WAYS TO USE IT.\nfrommedi Azulene Cica Calming Mask is a hydrogel — not a fabric — sheet mask that sticks to the face and delivers essence slowly for 2–3 hours or overnight. Guaiazulene is the blue behind the colour, joined by centella extract, madecassoside, panthenol, allantoin, ceramide NP, niacinamide and adenosine. It is a two-piece mask for the upper and lower face; peel both films, smooth it on and take it off when the gel turns clear. Four sheets per pack, 30 g each, made in Korea. 1,122 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· Guaiazulene (azulene) — The deep blue component that gives the mask its colour and name.\n· Centella extract + madecassoside — Cica-side extracts for a calm, comfortable feel.\n· Ceramide NP + panthenol + allantoin — Barrier-side moisture and soothing ingredients in the same gel.\n· Niacinamide + adenosine — Two functional ingredients for bright, firm-looking skin.\n· 2–3 hours or overnight — Wear it for hours or as a sleeping pack — 1,122 Korean reviews at ★4.8.\n\nMANY WAYS TO USE IT\n· Overnight mask\n· Calming night\n· After sun\n· Event prep\n· Weekend mask\n· Travel night\n\nfrommedi Azulene Cica Calming Mask · 4 sheets · 30 g each · made in Korea.\n\nWHAT YOU GET\n1 × frommedi Azulene Cica Calming Mask — 4 sheets (30 g each).\n\nHOW TO USE\n1. Tone the skin — After cleansing, prep the skin with toner.\n2. Peel both films and apply — Remove the protective film from the upper and lower pieces and place them around the eyes and mouth.\n3. Wait 2–3 hours or overnight — Leave it on until the gel turns transparent, then remove and tap in the remaining essence.\n\nWHEN IT'S BEST\n· Evening · 2–3 hours or overnight · one to three times a week.\n· Face — the cheeks, forehead and chin; keep it away from the eye area.\n\nSIZE & SPECS\n1 × frommedi Azulene Cica Calming Mask — 4 sheets · 30 g each · made in Korea\n\nCARE & CAUTIONS\nPatch test first if your skin is very reactive. Keep the sealed sachets away from direct sunlight.\n\nKeywords: hydrogel mask, azulene mask, cica mask, korean mask pack, overnight mask, blue mask, ceramide mask, korean skincare, soothing mask, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-82581-mxdg92u4xlp359",
+    "sg-11134201-8259v-mxdg932z0dmq20",
+    "sg-11134201-8258n-mxdg92tvoni997",
+    "sg-11134201-825av-mxdg92wpenmbc0",
+    "sg-11134201-825av-mxdg92syk4yhfb",
+    "sg-11134201-8259x-mxdg93zarxfm98",
+    "sg-11134201-825a2-mxdg93wk7qwxbc",
+    "sg-11134201-8258x-mxdg93zap4arb8",
+    "sg-11134201-82581-mxdg93z7591g29"
+  ]
+}

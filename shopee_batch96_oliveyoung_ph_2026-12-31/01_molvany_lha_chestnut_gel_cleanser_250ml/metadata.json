@@ -1,0 +1,186 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "MOLVANY",
+  "title": "MOLVANY Hypoallergenic LHA Chestnut Gel Cleanser 200ml + 50ml Bonus | Daily Pore Cleanser | Made in Korea",
+  "desc_parts": {
+    "hook": "LHA CHESTNUT GEL CLEANSER — 200 ML + 50 ML BONUS, 8 HYALURONIC ACIDS, 778 KOREAN REVIEWS.",
+    "range": "DAILY CLEANSER · OILY T-ZONE · BLACKHEAD CARE · FIRST CLEANSE — ONE LHA CHESTNUT CLEANSER, MANY WAYS TO USE IT.",
+    "lead": "MOLVANY Hypoallergenic LHA Chestnut Shell Gel Cleanser is a daily gel cleanser that carries LHA (capryloyl salicylic acid), Korean chestnut shell extract, chestnut shell powder, 8 kinds of hyaluronic acid and cica leaf. It is formulated to be gentle — the brand lists a completed hypoallergenic test and eight clinical tests — and it lathers into a soft foam that rinses clean without the tight feeling after washing. One 200 ml pump bottle plus one 50 ml bonus tube, 250 ml total, made in Korea.",
+    "benefits": [
+      [
+        "LHA (capryloyl salicylic acid)",
+        "A gentle exfoliating acid for dead skin and clogged-looking pores."
+      ],
+      [
+        "Korean chestnut shell extract + powder",
+        "Chestnut shell extract and fine shell powder give a light everyday polish."
+      ],
+      [
+        "8 kinds of hyaluronic acid",
+        "A multi-size hyaluronic acid blend for a fresh, non-tight finish after rinsing."
+      ],
+      [
+        "Cica leaf + low-irritation formula",
+        "Cica leaf rounds out the gel; the brand lists a completed hypoallergenic test."
+      ],
+      [
+        "250 ml set · 778 reviews",
+        "Full-size 200 ml pump bottle plus a 50 ml bonus tube — 778 Korean reviews at ★4.83."
+      ]
+    ],
+    "multi_use": [
+      "Daily cleanser",
+      "Oily t-zone",
+      "Blackhead care",
+      "First cleanse",
+      "Mask-day wash",
+      "Back & shoulders"
+    ],
+    "also_uses": "MOLVANY Hypoallergenic LHA Chestnut Shell Gel Cleanser · 250 ml set · made in Korea.",
+    "getting": "1 × MOLVANY LHA Chestnut Shell Gel Cleanser 200 ml + 1 × 50 ml bonus tube.",
+    "how_to_use": [
+      [
+        "Dampen the face",
+        "Wet the face with lukewarm water and pump 2–3 times into the palm."
+      ],
+      [
+        "Lather and massage",
+        "Work into a soft foam and massage gently over the T-zone and cheeks for about 30 seconds."
+      ],
+      [
+        "Add water and rinse",
+        "Add a little water, keep massaging briefly, then rinse well with lukewarm water."
+      ]
+    ],
+    "when": [
+      "Morning and evening · after a day of sunscreen or makeup.",
+      "Face — the T-zone, nose and forehead where pores look clogged."
+    ],
+    "specs": "1 × MOLVANY Hypoallergenic LHA Chestnut Shell Gel Cleanser 200 ml + 1 × 50 ml bonus tube · made in Korea",
+    "care": "Patch test first if your skin reacts easily to exfoliating acids. Close the pump and keep away from direct sunlight.",
+    "keywords": [
+      "lha cleanser",
+      "korean gel cleanser",
+      "chestnut cleanser",
+      "pore cleanser",
+      "daily cleanser",
+      "low ph cleanser",
+      "molvany",
+      "korean skincare",
+      "blackhead cleanser",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.34,
+  "dims_cm": {
+    "w": 6,
+    "l": 6,
+    "h": 19
+  },
+  "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 19,
+    "note": "ESTIMATE for one 200 ml pump bottle plus a 50 ml tube with carton — measure before shipping."
+  },
+  "target_php": 1339,
+  "krw_price": 27851,
+  "krw_price_formula": "PH ₱1,339 × 20.8 = 27851원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 1339
+  },
+  "net_krw": {
+    "PH": 187
+  },
+  "net_krw_std": {
+    "PH": 3567
+  },
+  "margin_pct": {
+    "PH": 1.0
+  },
+  "margin_pct_std": {
+    "PH": 12.8
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "PH": 939
+  },
+  "bait_discount_pct": {
+    "PH": 29.9
+  },
+  "bait_scheme": {
+    "PH": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 15900,
+  "billed_g": 340,
+  "vol_g": 93,
+  "category": "Beauty > Skincare > Facial Cleanser",
+  "category_id": "100891",
+  "parent_sku": "EBT-B96-01-KR-MLVNY-LHACL250",
+  "specs": {
+    "product": "MOLVANY Hypoallergenic LHA Chestnut Shell Gel Cleanser",
+    "volume": "200 ml + 50 ml (250 ml total)",
+    "type": "Gel cleanser",
+    "key_look": "LHA · chestnut shell extract + powder",
+    "use": "Daily cleanser · morning and evening",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "lha cleanser",
+    "korean gel cleanser",
+    "chestnut cleanser",
+    "pore cleanser",
+    "daily cleanser",
+    "low ph cleanser",
+    "molvany",
+    "korean skincare",
+    "blackhead cleanser",
+    "made in korea"
+  ],
+  "sourcing_note": "몰바니 저자극 LHA 율피 젤 클렌저 200ml+50ml 추가 증정기획 · 15,900원(정가 28,000원) · 클렌징 랭킹 59위 · 2026-12-31",
+  "notes": "몰바니(MOLVANY) 저자극 LHA 율피 젤 클렌저 200ml+50ml 기획 · LHA(카프릴로일살리실산)·밤나무(율피) 추출물·율피 분말·8종 히알루론산·병풀잎 · 저자극 테스트 완료 표기. PH 실측 최저 ₱1,880(iHerb PH 200ml) / US $28 · Ulta $28. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch96_oliveyoung_ph_2026-12-31",
+  "local_price_evidence": "PH: iHerb Philippines ₱1,879.95 for the 200 ml (2026-12-31); US $28 at molvany.com and Ulta; no Shopee Mall official MOLVANY store found in PH. Korean listing 778 reviews at ★4.83 (Korean shopping listing, 16,600원); Korean review community 85 reviews ★4.38.",
+  "bestseller_rank": "몰바니 저자극 LHA 율피 젤 클렌저 200ml+50ml 추가 증정기획 · 15,900원(정가 28,000원) · 클렌징 랭킹 59위 · 리뷰 778 ★4.83 · PH ₱1,880 (iHerb PH, 200ml)",
+  "source_platform": "Shopee PH · Lazada PH",
+  "claim_badge": "LHA GEL · 250 ML SET",
+  "index": 1,
+  "folder": "01_molvany_lha_chestnut_gel_cleanser_250ml",
+  "slug": "molvany_lha_chestnut_gel_cleanser_250ml",
+  "mode": "beauty",
+  "dims_cm_source": "5.5×5.5×18.5 cm → 올림 정수 6×6×19 cm (템플릿 정수 cm 요구)",
+  "description": "LHA CHESTNUT GEL CLEANSER — 200 ML + 50 ML BONUS, 8 HYALURONIC ACIDS, 778 KOREAN REVIEWS.\nDAILY CLEANSER · OILY T-ZONE · BLACKHEAD CARE · FIRST CLEANSE — ONE LHA CHESTNUT CLEANSER, MANY WAYS TO USE IT.\nMOLVANY Hypoallergenic LHA Chestnut Shell Gel Cleanser is a daily gel cleanser that carries LHA (capryloyl salicylic acid), Korean chestnut shell extract, chestnut shell powder, 8 kinds of hyaluronic acid and cica leaf. It is formulated to be gentle — the brand lists a completed hypoallergenic test and eight clinical tests — and it lathers into a soft foam that rinses clean without the tight feeling after washing. One 200 ml pump bottle plus one 50 ml bonus tube, 250 ml total, made in Korea.\n\nWHY YOU'LL LOVE IT\n· LHA (capryloyl salicylic acid) — A gentle exfoliating acid for dead skin and clogged-looking pores.\n· Korean chestnut shell extract + powder — Chestnut shell extract and fine shell powder give a light everyday polish.\n· 8 kinds of hyaluronic acid — A multi-size hyaluronic acid blend for a fresh, non-tight finish after rinsing.\n· Cica leaf + low-irritation formula — Cica leaf rounds out the gel; the brand lists a completed hypoallergenic test.\n· 250 ml set · 778 reviews — Full-size 200 ml pump bottle plus a 50 ml bonus tube — 778 Korean reviews at ★4.83.\n\nMANY WAYS TO USE IT\n· Daily cleanser\n· Oily t-zone\n· Blackhead care\n· First cleanse\n· Mask-day wash\n· Back & shoulders\n\nMOLVANY Hypoallergenic LHA Chestnut Shell Gel Cleanser · 250 ml set · made in Korea.\n\nWHAT YOU GET\n1 × MOLVANY LHA Chestnut Shell Gel Cleanser 200 ml + 1 × 50 ml bonus tube.\n\nHOW TO USE\n1. Dampen the face — Wet the face with lukewarm water and pump 2–3 times into the palm.\n2. Lather and massage — Work into a soft foam and massage gently over the T-zone and cheeks for about 30 seconds.\n3. Add water and rinse — Add a little water, keep massaging briefly, then rinse well with lukewarm water.\n\nWHEN IT'S BEST\n· Morning and evening · after a day of sunscreen or makeup.\n· Face — the T-zone, nose and forehead where pores look clogged.\n\nSIZE & SPECS\n1 × MOLVANY Hypoallergenic LHA Chestnut Shell Gel Cleanser 200 ml + 1 × 50 ml bonus tube · made in Korea\n\nCARE & CAUTIONS\nPatch test first if your skin reacts easily to exfoliating acids. Close the pump and keep away from direct sunlight.\n\nKeywords: lha cleanser, korean gel cleanser, chestnut cleanser, pore cleanser, daily cleanser, low ph cleanser, molvany, korean skincare, blackhead cleanser, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825av-mxdgd3ecfin414",
+    "sg-11134201-82596-mxdg8phq4j5vaa",
+    "sg-11134201-825b6-mxdg8pbn2pem7c",
+    "sg-11134201-8258c-mxdg8pczt6afd2",
+    "sg-11134201-8259k-mxdg8pbzhdz47f",
+    "sg-11134201-8258r-mxdg8qem6f42d6",
+    "sg-11134201-825a8-mxdg8qecb1g8cf",
+    "sg-11134201-8257v-mxdg8qkjykn6c6",
+    "sg-11134201-825a8-mxdg8qftvor777"
+  ]
+}

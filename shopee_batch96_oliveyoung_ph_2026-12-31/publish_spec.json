@@ -1,0 +1,1317 @@
+{
+ "spec_version": "publish_spec.v1",
+ "batch": {
+  "id": "shopee_batch96_oliveyoung_ph_2026-12-31",
+  "out_root": "/workspace/downloads/shopee_batch96_oliveyoung_ph_2026-12-31",
+  "name_short": "B96 OY Best",
+  "default_markets": [
+   "PH"
+  ],
+  "global_image_market": "PH",
+  "brand_name": "NoBrand",
+  "prohibited_allow": [],
+  "upload_workers": 6,
+  "poll_timeout_sec": 300
+ },
+ "products": [
+  {
+   "no": "01",
+   "folder": "01_molvany_lha_chestnut_gel_cleanser_250ml",
+   "slug": "molvany_lha_chestnut_gel_cleanser_250ml",
+   "tier": "bait",
+   "brand": "MOLVANY",
+   "title": "MOLVANY Hypoallergenic LHA Chestnut Gel Cleanser 200ml + 50ml Bonus | Daily Pore Cleanser | Made in Korea",
+   "description": "LHA CHESTNUT GEL CLEANSER — 200 ML + 50 ML BONUS, 8 HYALURONIC ACIDS, 778 KOREAN REVIEWS.\nDAILY CLEANSER · OILY T-ZONE · BLACKHEAD CARE · FIRST CLEANSE — ONE LHA CHESTNUT CLEANSER, MANY WAYS TO USE IT.\nMOLVANY Hypoallergenic LHA Chestnut Shell Gel Cleanser is a daily gel cleanser that carries LHA (capryloyl salicylic acid), Korean chestnut shell extract, chestnut shell powder, 8 kinds of hyaluronic acid and cica leaf. It is formulated to be gentle — the brand lists a completed hypoallergenic test and eight clinical tests — and it lathers into a soft foam that rinses clean without the tight feeling after washing. One 200 ml pump bottle plus one 50 ml bonus tube, 250 ml total, made in Korea.\n\nWHY YOU'LL LOVE IT\n· LHA (capryloyl salicylic acid) — A gentle exfoliating acid for dead skin and clogged-looking pores.\n· Korean chestnut shell extract + powder — Chestnut shell extract and fine shell powder give a light everyday polish.\n· 8 kinds of hyaluronic acid — A multi-size hyaluronic acid blend for a fresh, non-tight finish after rinsing.\n· Cica leaf + low-irritation formula — Cica leaf rounds out the gel; the brand lists a completed hypoallergenic test.\n· 250 ml set · 778 reviews — Full-size 200 ml pump bottle plus a 50 ml bonus tube — 778 Korean reviews at ★4.83.\n\nMANY WAYS TO USE IT\n· Daily cleanser\n· Oily t-zone\n· Blackhead care\n· First cleanse\n· Mask-day wash\n· Back & shoulders\n\nMOLVANY Hypoallergenic LHA Chestnut Shell Gel Cleanser · 250 ml set · made in Korea.\n\nWHAT YOU GET\n1 × MOLVANY LHA Chestnut Shell Gel Cleanser 200 ml + 1 × 50 ml bonus tube.\n\nHOW TO USE\n1. Dampen the face — Wet the face with lukewarm water and pump 2–3 times into the palm.\n2. Lather and massage — Work into a soft foam and massage gently over the T-zone and cheeks for about 30 seconds.\n3. Add water and rinse — Add a little water, keep massaging briefly, then rinse well with lukewarm water.\n\nWHEN IT'S BEST\n· Morning and evening · after a day of sunscreen or makeup.\n· Face — the T-zone, nose and forehead where pores look clogged.\n\nSIZE & SPECS\n1 × MOLVANY Hypoallergenic LHA Chestnut Shell Gel Cleanser 200 ml + 1 × 50 ml bonus tube · made in Korea\n\nCARE & CAUTIONS\nPatch test first if your skin reacts easily to exfoliating acids. Close the pump and keep away from direct sunlight.\n\nKeywords: lha cleanser, korean gel cleanser, chestnut cleanser, pore cleanser, daily cleanser, low ph cleanser, molvany, korean skincare, blackhead cleanser, made in korea",
+   "parent_sku": "EBT-B96-01-KR-MLVNY-LHACL250",
+   "category_path": "Beauty > Skincare > Facial Cleanser",
+   "global_category_id": 100891,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 696,
+       "original_value_name": "Gel"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 774,
+       "original_value_name": "Clogged Pores"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12122,
+       "original_value_name": "Exfoliating"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 900,
+       "original_value_name": "Dullness/Uneven texture"
+      }
+     ]
+    }
+   ],
+   "krw_price": 27851,
+   "prices": {
+    "PH": 1339
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.34,
+   "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 19
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825av-mxdgd3ecfin414",
+    "sg-11134201-82596-mxdg8phq4j5vaa",
+    "sg-11134201-825b6-mxdg8pbn2pem7c",
+    "sg-11134201-8258c-mxdg8pczt6afd2",
+    "sg-11134201-8259k-mxdg8pbzhdz47f",
+    "sg-11134201-8258r-mxdg8qem6f42d6",
+    "sg-11134201-825a8-mxdg8qecb1g8cf",
+    "sg-11134201-8257v-mxdg8qkjykn6c6",
+    "sg-11134201-825a8-mxdg8qftvor777"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "lha cleanser",
+    "korean gel cleanser",
+    "chestnut cleanser",
+    "pore cleanser",
+    "daily cleanser",
+    "low ph cleanser",
+    "molvany",
+    "korean skincare",
+    "blackhead cleanser",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "MOLVANY Hypoallergenic LHA Chestnut Shell Gel Cleanser",
+    "volume": "200 ml + 50 ml (250 ml total)",
+    "type": "Gel cleanser",
+    "key_look": "LHA · chestnut shell extract + powder",
+    "use": "Daily cleanser · morning and evening",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "LHA CHESTNUT GEL CLEANSER · 250 ML · 8 HA",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "close",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "LHA GEL · 250 ML SET",
+    "fact_style": "red"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "PH": 939
+   },
+   "bait_discount_pct": {
+    "PH": 29.9
+   },
+   "bait_scheme": {
+    "PH": "1번"
+   }
+  },
+  {
+   "no": "02",
+   "folder": "02_eiom_trouble_biome_patch_mask_3sheets",
+   "slug": "eiom_trouble_biome_patch_mask_3sheets",
+   "tier": "bait",
+   "brand": "EIOM",
+   "title": "EIOM Trouble Biome Patch Mask 3 Sheets 20ml | Tea Tree Biome + Probiotic Lysate Mesh Patch | Made in Korea",
+   "description": "TROUBLE BIOME PATCH MASK — TEA TREE BIOME, 9.5 BILLION PROBIOTIC LYSATE, 3 SHEETS, 7,340 REVIEWS.\nTROUBLE NIGHT · OILY T-ZONE · AFTER CLEANSING · WEEKEND MASK — ONE TROUBLE PATCH MASK, MANY WAYS TO USE IT.\nEIOM Trouble Biome Patch Mask is a mesh-type mask made for trouble-prone, oily skin. The mesh side goes straight onto dry, clean skin and clings without dripping; over 40 minutes or more the essence soaks in and the patch turns clear. The formula centres on Control Bio 95™ and Tea Tree Biome™ — 9.5 billion probiotic lysate with 4-terpineol and white tea tree — with the patented sebum-care complex Anti Sebum P and laurel leaf extract. It comes as three sheets of 20 ml each, made in Korea.\n\nWHY YOU'LL LOVE IT\n· Tea Tree Biome™ + Control Bio 95™ — 9.5 billion probiotic lysate with 4-terpineol and white tea tree.\n· Anti Sebum P (patented) — A pore and sebum-care complex of evening primrose, kudzu, pine needle and elm root extracts.\n· Laurel leaf extract (AROMAX-AC) — A botanical extract included for oily-looking skin.\n· Mesh patch, no dripping — Sticks flat to bare skin and needs no rinsing — peel off when it turns clear.\n· 7,340 reviews · suitability test — ★4.5 on the global listing; the brand lists a completed suitability test for trouble-prone skin.\n\nMANY WAYS TO USE IT\n· Trouble night\n· Oily t-zone\n· After cleansing\n· Weekend mask\n· T-zone patch\n· Event week\n\nEIOM Trouble Biome Patch Mask · 3 sheets · 20 ml each · made in Korea.\n\nWHAT YOU GET\n1 × EIOM Trouble Biome Patch Mask — 3 sheets (20 ml each).\n\nHOW TO USE\n1. Cleanse and dry — Wash the face and let it dry completely — no toner before applying.\n2. Apply the mesh side — Open the pouch, peel the mesh from one side and press the exposed side onto the face.\n3. Wait, then peel off — Leave it on for 40 minutes or more until the essence is absorbed and the sheet is clear, then peel and finish with your usual care.\n\nWHEN IT'S BEST\n· Evening · after cleansing · once or twice a week.\n· Face — the T-zone, cheeks and chin on clean, dry skin.\n\nSIZE & SPECS\n1 × EIOM Trouble Biome Patch Mask — 3 sheets · 20 ml each · made in Korea\n\nCARE & CAUTIONS\nApply on clean, dry skin with no toner underneath. Keep the pouch sealed until use and store away from direct sunlight.\n\nKeywords: patch mask, tea tree mask, trouble mask, korean mask pack, oily skin mask, sebum care, eiom, korean skincare, calming mask, made in korea",
+   "parent_sku": "EBT-B96-02-KR-EIOM-TBPM3",
+   "category_path": "Beauty > Skincare > Face Mask & Packs",
+   "global_category_id": 100898,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100064,
+     "attribute_value_list": [
+      {
+       "value_id": 756,
+       "original_value_name": "Regular Mask"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 774,
+       "original_value_name": "Clogged Pores"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 900,
+       "original_value_name": "Dullness/Uneven texture"
+      }
+     ]
+    }
+   ],
+   "krw_price": 24523,
+   "prices": {
+    "PH": 1179
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.1,
+   "package_size_cm": {
+    "length": 10,
+    "width": 13,
+    "height": 3
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-82585-mxdgd4noq87n0a",
+    "sg-11134201-825an-mxdg8rtdkhsv04",
+    "sg-11134201-8258o-mxdg8rmfjd36aa",
+    "sg-11134201-8257z-mxdg8rn3ng2c49",
+    "sg-11134201-825ac-mxdg8rmu4phv96",
+    "sg-11134201-825ap-mxdg8soxa1p0a1",
+    "sg-11134201-82598-mxdg8spsq5ue7c",
+    "sg-11134201-825aa-mxdg8ss7b5lpad",
+    "sg-11134201-82593-mxdg8spb62ah81"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "patch mask",
+    "tea tree mask",
+    "trouble mask",
+    "korean mask pack",
+    "oily skin mask",
+    "sebum care",
+    "eiom",
+    "korean skincare",
+    "calming mask",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "EIOM Trouble Biome Patch Mask",
+    "size": "3 sheets · 20 ml each",
+    "type": "Mesh patch mask",
+    "key_look": "Tea tree biome · 9.5 billion probiotic lysate",
+    "use": "On clean, dry skin · 40 minutes or more",
+    "skin": "Trouble-prone, oily skin",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "TROUBLE PATCH MASK · 3 SHEETS · 20 ML",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "TEA TREE BIOME · 3 SHEETS",
+    "fact_style": "red"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "PH": 799
+   },
+   "bait_discount_pct": {
+    "PH": 32.2
+   },
+   "bait_scheme": {
+    "PH": "1번"
+   }
+  },
+  {
+   "no": "03",
+   "folder": "03_aromatica_soothing_aloe_vera_gel_300ml",
+   "slug": "aromatica_soothing_aloe_vera_gel_300ml",
+   "tier": "bait",
+   "brand": "AROMATICA",
+   "title": "AROMATICA Soothing Aloe Vera Gel 300ml | 96% Aloe Leaf Juice, Vegan, Face & Body Cooling Gel | Made in Korea",
+   "description": "SOOTHING ALOE VERA GEL — 96% ALOE LEAF JUICE, 9 INGREDIENTS, VEGAN, 300 ML, 14,502 KOREAN REVIEWS.\nAFTER SUN · DAILY MOISTURE · FACE & BODY · AFTER SHAVING — ONE ALOE VERA GEL, MANY WAYS TO USE IT.\nAROMATICA Soothing Aloe Vera Gel is a light water gel built on 96% aloe vera leaf juice, with propanediol, 1,2-hexanediol, rosemary leaf water, sodium carbomer, star anise extract, scutellaria (golden) extract and maltodextrin. It spreads fresh, absorbs without stickiness and is simple enough for the whole family — face, arms, legs and the back after a day in the sun. One 300 ml pump bottle, vegan and EWG-verified, made in Korea. 14,502 Korean reviews at ★4.7.\n\nWHY YOU'LL LOVE IT\n· Aloe vera leaf juice 96% — Almost the whole bottle is aloe leaf juice, the first ingredient.\n· Light, non-sticky water gel — Sinks in fresh and leaves no sticky film on skin or clothes.\n· Rosemary leaf water + plant extracts — Rosemary leaf water, star anise and scutellaria extracts round out the gel.\n· Face, body and after-sun — A big 300 ml pump bottle for the face, arms, legs and back.\n· 14,502 Korean reviews — ★4.7 from 14,502 buyers — one of the most reviewed aloe gels in Korea.\n\nMANY WAYS TO USE IT\n· After sun\n· Daily moisture\n· Face & body\n· After shaving\n· Hot-day cooling\n· Hand & leg care\n\nAROMATICA Soothing Aloe Vera Gel · 300 ml · aloe leaf juice 96% · made in Korea.\n\nWHAT YOU GET\n1 × AROMATICA Soothing Aloe Vera Gel (300 ml).\n\nHOW TO USE\n1. Pump onto the palm — Take an appropriate amount into the palm — one or two pumps is plenty for the face.\n2. Spread and let it sink in — Smooth gently over the face and body like a light moisturiser.\n3. Use it cool — Keep the bottle in the fridge for a cooler feel on hot days.\n\nWHEN IT'S BEST\n· After sun · after a shower · whenever skin feels warm and tight.\n· Face and body — cheeks, arms, legs and the back after sun.\n\nSIZE & SPECS\n1 × AROMATICA Soothing Aloe Vera Gel — 300 ml pump bottle · made in Korea\n\nCARE & CAUTIONS\nPatch test first if your skin is very sensitive. Close the pump and keep away from direct sunlight; refrigerate for a cooler feel.\n\nKeywords: aloe vera gel, soothing gel, after sun gel, aloe gel 300ml, korean aloe, aromatica, vegan skincare, moisturizing gel, body gel, made in korea",
+   "parent_sku": "EBT-B96-03-KR-AROMC-AVG300",
+   "category_path": "Beauty > Skincare > Facial Moisturizer",
+   "global_category_id": 100893,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 696,
+       "original_value_name": "Gel"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12111,
+       "original_value_name": "Moisturizing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 868,
+       "original_value_name": "Redness"
+      }
+     ]
+    }
+   ],
+   "krw_price": 24315,
+   "prices": {
+    "PH": 1169
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.36,
+   "package_size_cm": {
+    "length": 7,
+    "width": 7,
+    "height": 10
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8258r-mxdgd5zhr57h18",
+    "sg-11134201-825ak-mxdg8u0t2neo06",
+    "sg-11134201-82591-mxdg8tyqs7q519",
+    "sg-11134201-8258i-mxdg8ttnmpzqab",
+    "sg-11134201-8258b-mxdg8tu7q2v7c9",
+    "sg-11134201-8258t-mxdg8ux32y3kbe",
+    "sg-11134201-825af-mxdg8uxpwpwe59",
+    "sg-11134201-825a5-mxdg8v0bigp0a8",
+    "sg-11134201-825ba-mxdg8v1wtwxv78"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "aloe vera gel",
+    "soothing gel",
+    "after sun gel",
+    "aloe gel 300ml",
+    "korean aloe",
+    "aromatica",
+    "vegan skincare",
+    "moisturizing gel",
+    "body gel",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "AROMATICA Soothing Aloe Vera Gel",
+    "volume": "300 ml",
+    "type": "Aloe soothing gel",
+    "key_look": "Aloe vera leaf juice 96%",
+    "use": "Face and body · after sun · daily moisture",
+    "skin": "All skin types",
+    "origin": "Korea"
+   },
+   "thumb": {
+    "spec_line": "SOOTHING ALOE VERA GEL · 300 ML · 96% ALOE",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "close",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "ALOE 96% · 300 ML",
+    "fact_style": "red"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "PH": 799
+   },
+   "bait_discount_pct": {
+    "PH": 31.7
+   },
+   "bait_scheme": {
+    "PH": "1번"
+   }
+  },
+  {
+   "no": "04",
+   "folder": "04_hanskin_cleansing_oil_blackhead_180ml",
+   "slug": "hanskin_cleansing_oil_blackhead_180ml",
+   "tier": "bait",
+   "brand": "HANSKIN",
+   "title": "HANSKIN Pore Cleansing Oil & Blackhead PHA 150ml + 30ml Bonus | Gentle PHA Cleansing Oil | Made in Korea",
+   "description": "PHA CLEANSING OIL — GLUCONOLACTONE, PLANT OILS, 180 ML SET, 1,490 KOREAN REVIEWS AT ★4.9.\nFIRST CLEANSE · BLACKHEAD CARE · SUNSCREEN OFF · MAKEUP OFF — ONE PHA CLEANSING OIL, MANY WAYS TO USE IT.\nHANSKIN Pore Cleansing Oil & Blackhead PHA is a rinse-off first cleanser for sensitive and combination skin: PHA (gluconolactone) with soybean, sunflower and jojoba oils, tea tree leaf oil and green tea extract. It glides over dry skin, turns milky with a splash of water and rinses clean without the slippery film some oils leave. It is the PHA version of the three-type HANSKIN cleansing oil line. One 150 ml pump bottle plus a 30 ml bonus bottle, 180 ml in total, made in Korea. 1,490 Korean reviews at ★4.9.\n\nWHY YOU'LL LOVE IT\n· PHA (gluconolactone) — A gentle exfoliating acid that helps clear pore-clogging dead skin while cleansing.\n· Soybean, sunflower and jojoba oils — A plant oil blend that dissolves makeup, sunscreen and sebum.\n· Tea tree leaf oil + green tea extract — Botanical oils and extracts for a fresh, comfortable after-feel.\n· Milky emulsify, clean rinse — Adds water to turn milky and rinses away without a greasy residue.\n· 1,490 Korean reviews — ★4.9 from 1,490 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· First cleanse\n· Blackhead care\n· Sunscreen off\n· Makeup off\n· Sensitive skin nights\n· Massage step\n\nHANSKIN Pore Cleansing Oil & Blackhead PHA · 180 ml set · made in Korea.\n\nWHAT YOU GET\n1 × HANSKIN Pore Cleansing Oil & Blackhead PHA 150 ml + 1 × 30 ml bonus bottle.\n\nHOW TO USE\n1. Two to three pumps on dry skin — Dispense onto dry palms and spread over a dry face.\n2. Massage about 30 seconds — Gently massage over the nose, forehead and cheeks to melt makeup and sebum.\n3. Emulsify and rinse — Add a little water, massage until the oil turns milky, then rinse with lukewarm water.\n\nWHEN IT'S BEST\n· Evening · as the first step of your cleanse.\n· Face — the nose, forehead and cheeks where blackheads and sebum collect.\n\nSIZE & SPECS\n1 × HANSKIN Pore Cleansing Oil & Blackhead PHA 150 ml + 1 × 30 ml bonus bottle · made in Korea\n\nCARE & CAUTIONS\nUse on dry skin, and patch test first if you react to fragrance. Close the pump and keep away from direct sunlight.\n\nKeywords: cleansing oil, pha cleansing oil, korean cleansing oil, blackhead cleansing oil, hanskin, gentle cleansing oil, makeup remover, korean skincare, sensitive skin cleanser, made in korea",
+   "parent_sku": "EBT-B96-04-KR-HANSK-PCO180",
+   "category_path": "Beauty > Skincare > Cleansing Oil",
+   "global_category_id": 100891,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 633,
+       "original_value_name": "Oil"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 774,
+       "original_value_name": "Clogged Pores"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 762,
+       "original_value_name": "Blackheads"
+      }
+     ]
+    }
+   ],
+   "krw_price": 23275,
+   "prices": {
+    "PH": 1119
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.24,
+   "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 18
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8259a-mxdgd79n5s0mf7",
+    "sg-11134201-825bd-mxdg8wbom9zq1a",
+    "sg-11134201-8258g-mxdg8w55c5j42a",
+    "sg-11134201-8258g-mxdg8w6ttfdff0",
+    "sg-11134201-8258v-mxdg8w6qp0d427",
+    "sg-11134201-8259s-mxdg8x9ov0gl66",
+    "sg-11134201-8258c-mxdg8xcwjvuofa",
+    "sg-11134201-8258r-mxdg8xbejsao60",
+    "sg-11134201-8259n-mxdg8x9b60pfb1"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "cleansing oil",
+    "pha cleansing oil",
+    "korean cleansing oil",
+    "blackhead cleansing oil",
+    "hanskin",
+    "gentle cleansing oil",
+    "makeup remover",
+    "korean skincare",
+    "sensitive skin cleanser",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "HANSKIN Pore Cleansing Oil & Blackhead PHA",
+    "volume": "150 ml + 30 ml (180 ml total)",
+    "type": "Cleansing oil",
+    "key_look": "PHA (gluconolactone) · plant oils",
+    "use": "First cleanse · evening",
+    "skin": "Sensitive, combination skin",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "PHA CLEANSING OIL · 180 ML · GLUCONOLACTONE",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "close",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "PHA OIL · 180 ML SET",
+    "fact_style": "red"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "PH": 759
+   },
+   "bait_discount_pct": {
+    "PH": 32.2
+   },
+   "bait_scheme": {
+    "PH": "1번"
+   }
+  },
+  {
+   "no": "05",
+   "folder": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p",
+   "slug": "molvany_artichoke_soothing_acne_pore_toner_pad_70p",
+   "tier": "main",
+   "brand": "MOLVANY",
+   "title": "MOLVANY Artichoke Soothing Pore Toner Pad 70 Pads 160g | Artichoke, Heartleaf & Niacinamide Toner Pad | Made in Korea",
+   "description": "ARTICHOKE PORE TONER PAD — 70 PADS, HEARTLEAF + NIACINAMIDE, 65 MM PADS, 160 G JAR.\nAFTER CLEANSING · OILY T-ZONE · QUICK PAD PACK · MORNING TONER — ONE ARTICHOKE TONER PAD, MANY WAYS TO USE IT.\nMOLVANY Artichoke Soothing Pore Toner Pad is a jar of 70 toner pads for skin that looks oily by afternoon and sensitive at the same time. The essence brings artichoke extract, heartleaf and niacinamide to cool and balance the look of pores. Each pad is 65 × 65 mm with a centre tear line to split it for smaller areas, and tweezers sit inside the flip lid so you never have to reach in with wet fingers. One 160 g jar, made in Korea.\n\nWHY YOU'LL LOVE IT\n· Artichoke extract — The lead botanical in this soothing pore-care pad.\n· Heartleaf + niacinamide — Heartleaf cools and niacinamide supports a clearer, balanced-looking tone.\n· 70 pads with a tear line — Each 65 × 65 mm pad has a centre tear line so it splits for cheeks and nose.\n· Tweezers inside the lid — A pair of tweezers sits in the flip lid for hygienic pad pickup.\n· Tested for sensitive, oil-prone skin — The brand lists suitability testing for sensitive and trouble-prone skin — 154 Korean reviews at ★4.8.\n\nMANY WAYS TO USE IT\n· After cleansing\n· Oily t-zone\n· Quick pad pack\n· Morning toner\n· Neck & chest\n· Makeup prep\n\nMOLVANY Artichoke Soothing Pore Toner Pad · 70 pads · 160 g · made in Korea.\n\nWHAT YOU GET\n1 × MOLVANY Artichoke Soothing Pore Toner Pad — 70 pads (160 g jar).\n\nHOW TO USE\n1. Swipe after cleansing — Pick a pad with the tweezers and wipe gently from the centre of the face outward.\n2. Split for small areas — Tear the pad along the centre line to fit the nose and chin.\n3. Or leave it on — Leave pads on the cheeks for a few minutes as a quick cooling pack, then tap in the rest.\n\nWHEN IT'S BEST\n· Morning and evening after cleansing · before serum.\n· Face — cheeks, nose, forehead and chin; also the neck and chest.\n\nSIZE & SPECS\n1 × MOLVANY Artichoke Soothing Pore Toner Pad — 70 pads · 160 g jar · made in Korea\n\nCARE & CAUTIONS\nPatch test first if your skin is very reactive. Close the flip lid tightly and keep away from direct sunlight.\n\nKeywords: toner pad, artichoke toner pad, korean toner pad, pore pad, soothing pad, heartleaf pad, molvany, korean skincare, niacinamide pad, made in korea",
+   "parent_sku": "EBT-B96-05-KR-MLVNY-ATPD70",
+   "category_path": "Beauty > Skincare > Toner",
+   "global_category_id": 100892,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 708,
+       "original_value_name": "Liquid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 774,
+       "original_value_name": "Clogged Pores"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12114,
+       "original_value_name": "Pore Control"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 900,
+       "original_value_name": "Dullness/Uneven texture"
+      }
+     ]
+    }
+   ],
+   "krw_price": 29515,
+   "prices": {
+    "PH": 1419
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {
+    "PH": 1339
+   },
+   "net_krw_std_after_addon5": {
+    "PH": 3591
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.24,
+   "package_size_cm": {
+    "length": 9,
+    "width": 9,
+    "height": 8
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825b0-mxdg8ydfv3tk4c",
+    "sg-11134201-825a6-mxdg8yk2874je1",
+    "sg-11134201-82595-mxdg8yf8ef4id5",
+    "sg-11134201-8259v-mxdg8yd6jcidce",
+    "sg-11134201-8259d-mxdg8yemz7rqaa",
+    "sg-11134201-8259m-mxdg8zf6n2u087",
+    "sg-11134201-8258g-mxdg8zg62k2c97",
+    "sg-11134201-8258e-mxdg8zgp6srde6",
+    "sg-11134201-8258g-mxdg8zhakljr9f"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "toner pad",
+    "artichoke toner pad",
+    "korean toner pad",
+    "pore pad",
+    "soothing pad",
+    "heartleaf pad",
+    "molvany",
+    "korean skincare",
+    "niacinamide pad",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "MOLVANY Artichoke Soothing Pore Toner Pad",
+    "quantity": "70 pads · 160 g jar",
+    "type": "Toner pad",
+    "key_look": "Artichoke extract · heartleaf · niacinamide",
+    "use": "After cleansing · wipe or quick pad pack",
+    "skin": "Sensitive, oil-prone skin",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "ARTICHOKE TONER PAD · 70 PADS · 160 G",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "close",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "70 PADS · 160 G",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "06",
+   "folder": "06_menokin_30s_quick_bubble_mask_moist_95ml",
+   "slug": "menokin_30s_quick_bubble_mask_moist_95ml",
+   "tier": "main",
+   "brand": "MENOKIN",
+   "title": "MENOKIN 30 Seconds Quick Bubble Mask Moist 95ml | Hyaluronic Acid & Cica Bubble Mask, No Rinse | Made in Korea",
+   "description": "30-SECOND QUICK BUBBLE MASK — 8 HYALURONIC ACIDS, CICA, NO RINSE, 95 ML, 506 REVIEWS.\n30-SECOND MASK · MORNING PREP · BEFORE MAKEUP · AFTER A LATE NIGHT — ONE QUICK BUBBLE MASK, MANY WAYS TO USE IT.\nMENOKIN 30 Seconds Quick Bubble Mask Moist is the pump-bottle bubble mask that made the format famous in Korea. One pump spreads a light gel that foams into fine bubbles in about 30 seconds — micro bubbles lift the look of impurities while 8 kinds of hyaluronic acid, madecassoside, niacinamide and centella asiatica extract leave skin feeling hydrated and bouncy. No sheet to unfold, no rinsing: just pump, spread and let it finish. One 95 ml bottle lasts 20+ uses, made in Korea.\n\nWHY YOU'LL LOVE IT\n· 30-second bubble format — Pump, spread and let the fine bubbles rise — done in about 30 seconds.\n· 8 kinds of hyaluronic acid — A multi-size hyaluronic acid blend for a hydrated, plump look.\n· Madecassoside + centella — Cica and madecassoside for a calm, comfortable finish.\n· Niacinamide inside — Niacinamide rounds out the moisture-side formula.\n· No sheet, no rinse · 506 reviews — No sheet to unfold and nothing to rinse off — ★4.37 from 506 reviews.\n\nMANY WAYS TO USE IT\n· 30-second mask\n· Morning prep\n· Before makeup\n· After a late night\n· Travel\n· Weekend at home\n\nMENOKIN 30 Seconds Quick Bubble Mask Moist · 95 ml · made in Korea.\n\nWHAT YOU GET\n1 × MENOKIN 30 Seconds Quick Bubble Mask Moist (95 ml).\n\nHOW TO USE\n1. Pump 2–3 times — Dispense 2–3 pumps into the palm.\n2. Spread over the face — Smooth a thin layer over the face and wait about 30 seconds as it foams.\n3. Let it absorb — No need to rinse — pat gently and follow with your usual care.\n\nWHEN IT'S BEST\n· Morning before makeup · evening after cleansing · whenever skin feels dry.\n· Face — the whole face, or the cheeks and forehead that feel dry.\n\nSIZE & SPECS\n1 × MENOKIN 30 Seconds Quick Bubble Mask Moist — 95 ml pump bottle · made in Korea\n\nCARE & CAUTIONS\nPatch test first if your skin is very reactive. Close the pump and keep away from direct sunlight.\n\nKeywords: bubble mask, quick mask, korean mask, menokin, hyaluronic acid mask, no rinse mask, 30 second mask, korean skincare, cica mask, made in korea",
+   "parent_sku": "EBT-B96-06-KR-MENOK-QBM95",
+   "category_path": "Beauty > Skincare > Face Mask & Packs",
+   "global_category_id": 100898,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100064,
+     "attribute_value_list": [
+      {
+       "value_id": 756,
+       "original_value_name": "Regular Mask"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12111,
+       "original_value_name": "Moisturizing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12119,
+       "original_value_name": "Glowing"
+      }
+     ]
+    }
+   ],
+   "krw_price": 38459,
+   "prices": {
+    "PH": 1849
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {
+    "PH": 1749
+   },
+   "net_krw_std_after_addon5": {
+    "PH": 3626
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.16,
+   "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 16
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825ay-mxdg90iiry8417",
+    "sg-11134201-825b4-mxdg90t22ot39f",
+    "sg-11134201-8258z-mxdg90k9fvvk43",
+    "sg-11134201-8258m-mxdg90iszz0k10",
+    "sg-11134201-8259w-mxdg90jvbcoy5f",
+    "sg-11134201-8258z-mxdg91lc6l1ca6",
+    "sg-11134201-825b5-mxdg91kmbaji43",
+    "sg-11134201-825an-mxdg91qewo4747",
+    "sg-11134201-8259j-mxdg91lx95ar42"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "bubble mask",
+    "quick mask",
+    "korean mask",
+    "menokin",
+    "hyaluronic acid mask",
+    "no rinse mask",
+    "30 second mask",
+    "korean skincare",
+    "cica mask",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "MENOKIN 30 Seconds Quick Bubble Mask Moist",
+    "volume": "95 ml",
+    "type": "Quick bubble mask",
+    "key_look": "8 hyaluronic acids · madecassoside · centella",
+    "use": "Pump · spread · 30 seconds, no rinse",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "30-SECOND BUBBLE MASK · 95 ML · NO RINSE",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "close",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "30 SEC · 95 ML",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "07",
+   "folder": "07_frommedi_hydrogel_mask_azulene_cica_4sheets",
+   "slug": "frommedi_hydrogel_mask_azulene_cica_4sheets",
+   "tier": "main",
+   "brand": "FROMMEDI",
+   "title": "frommedi Hydrogel Mask Pack Azulene Cica Calming 4 Sheets 30g | Guaiazulene + Centella Hydrogel Mask | Made in Korea",
+   "description": "AZULENE CICA HYDROGEL MASK — GUAIAZULENE + CENTELLA + MADEACASSOSIDE, 4 SHEETS, 1,122 REVIEWS AT ★4.8.\nOVERNIGHT MASK · CALMING NIGHT · AFTER SUN · EVENT PREP — ONE AZULENE HYDROGEL MASK, MANY WAYS TO USE IT.\nfrommedi Azulene Cica Calming Mask is a hydrogel — not a fabric — sheet mask that sticks to the face and delivers essence slowly for 2–3 hours or overnight. Guaiazulene is the blue behind the colour, joined by centella extract, madecassoside, panthenol, allantoin, ceramide NP, niacinamide and adenosine. It is a two-piece mask for the upper and lower face; peel both films, smooth it on and take it off when the gel turns clear. Four sheets per pack, 30 g each, made in Korea. 1,122 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· Guaiazulene (azulene) — The deep blue component that gives the mask its colour and name.\n· Centella extract + madecassoside — Cica-side extracts for a calm, comfortable feel.\n· Ceramide NP + panthenol + allantoin — Barrier-side moisture and soothing ingredients in the same gel.\n· Niacinamide + adenosine — Two functional ingredients for bright, firm-looking skin.\n· 2–3 hours or overnight — Wear it for hours or as a sleeping pack — 1,122 Korean reviews at ★4.8.\n\nMANY WAYS TO USE IT\n· Overnight mask\n· Calming night\n· After sun\n· Event prep\n· Weekend mask\n· Travel night\n\nfrommedi Azulene Cica Calming Mask · 4 sheets · 30 g each · made in Korea.\n\nWHAT YOU GET\n1 × frommedi Azulene Cica Calming Mask — 4 sheets (30 g each).\n\nHOW TO USE\n1. Tone the skin — After cleansing, prep the skin with toner.\n2. Peel both films and apply — Remove the protective film from the upper and lower pieces and place them around the eyes and mouth.\n3. Wait 2–3 hours or overnight — Leave it on until the gel turns transparent, then remove and tap in the remaining essence.\n\nWHEN IT'S BEST\n· Evening · 2–3 hours or overnight · one to three times a week.\n· Face — the cheeks, forehead and chin; keep it away from the eye area.\n\nSIZE & SPECS\n1 × frommedi Azulene Cica Calming Mask — 4 sheets · 30 g each · made in Korea\n\nCARE & CAUTIONS\nPatch test first if your skin is very reactive. Keep the sealed sachets away from direct sunlight.\n\nKeywords: hydrogel mask, azulene mask, cica mask, korean mask pack, overnight mask, blue mask, ceramide mask, korean skincare, soothing mask, made in korea",
+   "parent_sku": "EBT-B96-07-KR-FRMDI-ACC4",
+   "category_path": "Beauty > Skincare > Face Mask & Packs",
+   "global_category_id": 100898,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100064,
+     "attribute_value_list": [
+      {
+       "value_id": 756,
+       "original_value_name": "Regular Mask"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12111,
+       "original_value_name": "Moisturizing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 868,
+       "original_value_name": "Redness"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12119,
+       "original_value_name": "Glowing"
+      }
+     ]
+    }
+   ],
+   "krw_price": 31387,
+   "prices": {
+    "PH": 1509
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {
+    "PH": 1429
+   },
+   "net_krw_std_after_addon5": {
+    "PH": 3591
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.16,
+   "package_size_cm": {
+    "length": 11,
+    "width": 14,
+    "height": 3
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-82581-mxdg92u4xlp359",
+    "sg-11134201-8259v-mxdg932z0dmq20",
+    "sg-11134201-8258n-mxdg92tvoni997",
+    "sg-11134201-825av-mxdg92wpenmbc0",
+    "sg-11134201-825av-mxdg92syk4yhfb",
+    "sg-11134201-8259x-mxdg93zarxfm98",
+    "sg-11134201-825a2-mxdg93wk7qwxbc",
+    "sg-11134201-8258x-mxdg93zap4arb8",
+    "sg-11134201-82581-mxdg93z7591g29"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "hydrogel mask",
+    "azulene mask",
+    "cica mask",
+    "korean mask pack",
+    "overnight mask",
+    "blue mask",
+    "ceramide mask",
+    "korean skincare",
+    "soothing mask",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "frommedi Azulene Cica Calming Mask",
+    "size": "4 sheets · 30 g each",
+    "type": "Hydrogel mask",
+    "key_look": "Guaiazulene · centella · madecassoside",
+    "use": "2–3 hours or overnight",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "AZULENE CICA HYDROGEL MASK · 4 SHEETS · 30 G",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "close",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "AZULENE · 4 SHEETS",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "08",
+   "folder": "08_ataga_snow_sun_serum_30ml",
+   "slug": "ataga_snow_sun_serum_30ml",
+   "tier": "main",
+   "brand": "ATAGA",
+   "title": "ATAGA Snow Sun Serum SPF50+ PA++++ 30ml + Puff | Triple Functional Tone-Up Sun Serum | Made in Korea",
+   "description": "SNOW SUN SERUM — SPF50+ PA++++, TONE-UP COVERAGE, EDELWEISS + GLUTATHIONE, 30 ML + PUFF.\nMORNING LAST STEP · TONE-UP DAY · UNDER MAKEUP · AFTERNOON REAPPLY — ONE SNOW SUN SERUM, MANY WAYS TO USE IT.\nATAGA Snow Sun Serum is the tone-up sun serum that sold out again and again in Korea: a 30 ml pump bottle that combines SPF50+ PA++++ with a brightening, even-looking tone and light coverage. It is a triple-functional cosmetic — UV protection, brightening and wrinkle care — with edelweiss extract, glutathione and the birch-derived Aquaxyl™ inside. One pump spreads thin and a puff evens it out; the set includes the puff. One 30 ml bottle, made in Korea.\n\nWHY YOU'LL LOVE IT\n· SPF50+ PA++++ — High daily UV protection in a serum texture.\n· Triple functional — UV protection, brightening and wrinkle-care functional claims in one step.\n· Edelweiss extract + glutathione — Botanical extract and glutathione for a bright, clear-looking half of the formula.\n· Aquaxyl™ from birch — A birch-derived ingredient for a comfortable, hydrated feel.\n· Tone-up with a puff — A light, even tone-up finish — press it in with the puff in the set.\n\nMANY WAYS TO USE IT\n· Morning last step\n· Tone-up day\n· Under makeup\n· Afternoon reapply\n· Outdoor days\n· Travel\n\nATAGA Snow Sun Serum · 30 ml · SPF50+ PA++++ · made in Korea.\n\nWHAT YOU GET\n1 × ATAGA Snow Sun Serum (30 ml) + 1 × puff.\n\nHOW TO USE\n1. Pump 1–2 times — Dispense 1–2 pumps onto the back of the hand at the end of your routine.\n2. Spread and press with the puff — Spread over the face and press gently with the puff for an even finish.\n3. Reapply every 2–3 hours outdoors — When you are outside for long, reapply every 2–3 hours.\n\nWHEN IT'S BEST\n· Every morning · reapply every 2–3 hours outdoors.\n· Face and neck — the last step of your morning routine.\n\nSIZE & SPECS\n1 × ATAGA Snow Sun Serum 30 ml + 1 × puff · made in Korea\n\nCARE & CAUTIONS\nPatch test first if your skin is very reactive. Close the pump and keep away from direct sunlight.\n\nKeywords: tone up sunscreen, sun serum, spf50 sunscreen, korean sunscreen, tone up sun cream, ataga, snow sun serum, korean skincare, brightening sunscreen, made in korea",
+   "parent_sku": "EBT-B96-08-KR-ATAGA-SSS30",
+   "category_path": "Beauty > Skincare > Face Sunscreen",
+   "global_category_id": 100901,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 708,
+       "original_value_name": "Liquid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100248,
+     "attribute_value_list": [
+      {
+       "value_id": 524,
+       "original_value_name": "30ml"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100258,
+     "attribute_value_list": [
+      {
+       "value_id": 4843,
+       "original_value_name": "50"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12112,
+       "original_value_name": "Whitening"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12119,
+       "original_value_name": "Glowing"
+      }
+     ]
+    }
+   ],
+   "krw_price": 39291,
+   "prices": {
+    "PH": 1889
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {
+    "PH": 1789
+   },
+   "net_krw_std_after_addon5": {
+    "PH": 3634
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.09,
+   "package_size_cm": {
+    "length": 5,
+    "width": 5,
+    "height": 13
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-82586-mxdg95318b9v0d",
+    "sg-11134201-8258q-mxdg951aolcjf0",
+    "sg-11134201-82592-mxdg952zmpzx78",
+    "sg-11134201-82586-mxdg954vptdu19",
+    "sg-11134201-8258e-mxdg951btbtq1b",
+    "sg-11134201-8259o-mxdg962hy9zxb8",
+    "sg-11134201-825b8-mxdg9668j09r0e",
+    "sg-11134201-825a9-mxdg9676igwp02",
+    "sg-11134201-8259n-mxdg963suom1ef"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "tone up sunscreen",
+    "sun serum",
+    "spf50 sunscreen",
+    "korean sunscreen",
+    "tone up sun cream",
+    "ataga",
+    "snow sun serum",
+    "korean skincare",
+    "brightening sunscreen",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "ATAGA Snow Sun Serum",
+    "volume": "30 ml + puff",
+    "type": "Tone-up sun serum",
+    "key_look": "SPF50+ PA++++ · edelweiss + glutathione",
+    "use": "Last step of the morning routine",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "SNOW SUN SERUM · 30 ML · SPF50+ PA++++",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "close",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "SPF50+ · TONE-UP",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  }
+ ],
+ "addon_deal": {
+  "name": "EB Addon B96 OY 5%",
+  "end_time": 1806332400,
+  "promotion_purchase_limit": 5,
+  "sub_item_limit": 1000000,
+  "main": {
+   "PH": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ]
+  },
+  "sub": {
+   "PH": [
+    "05",
+    "06",
+    "07",
+    "08"
+   ]
+  }
+ },
+ "bait_discount_plan": {
+  "rule": "1번 방식: 정직한 정상가(정상 수수료 순익 +3,500원 선) 등록 + Discount Promotion BEP 할인 + purchase_limit=1 + promotion_stock=15",
+  "name": "EB Bait B96 OY",
+  "purchase_limit": 1,
+  "item_promotion_stock": 15,
+  "end_time": 1806332400,
+  "note": "batch96: PH 단독 — 미끼 4종 × PH 모두 1번 방식(할인율 29.9~32.2%, 50% 상한 이하) — 50% 상한 조정 0건 · 2번 방식 전환 0건. 할인 90일 순익 전건 0~+1,000원(+60 ~ +187원)."
+ },
+ "shop_categories": {
+  "PH": [
+   {
+    "name": "Beauty & Personal Care",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08"
+    ]
+   }
+  ]
+ },
+ "browser_check": {
+  "representative_markets": [
+   "PH"
+  ],
+  "max_representative": 1
+ }
+}

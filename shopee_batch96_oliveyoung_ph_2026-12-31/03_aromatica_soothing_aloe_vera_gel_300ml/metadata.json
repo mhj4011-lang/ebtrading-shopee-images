@@ -1,0 +1,186 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "AROMATICA",
+  "title": "AROMATICA Soothing Aloe Vera Gel 300ml | 96% Aloe Leaf Juice, Vegan, Face & Body Cooling Gel | Made in Korea",
+  "desc_parts": {
+    "hook": "SOOTHING ALOE VERA GEL — 96% ALOE LEAF JUICE, 9 INGREDIENTS, VEGAN, 300 ML, 14,502 KOREAN REVIEWS.",
+    "range": "AFTER SUN · DAILY MOISTURE · FACE & BODY · AFTER SHAVING — ONE ALOE VERA GEL, MANY WAYS TO USE IT.",
+    "lead": "AROMATICA Soothing Aloe Vera Gel is a light water gel built on 96% aloe vera leaf juice, with propanediol, 1,2-hexanediol, rosemary leaf water, sodium carbomer, star anise extract, scutellaria (golden) extract and maltodextrin. It spreads fresh, absorbs without stickiness and is simple enough for the whole family — face, arms, legs and the back after a day in the sun. One 300 ml pump bottle, vegan and EWG-verified, made in Korea. 14,502 Korean reviews at ★4.7.",
+    "benefits": [
+      [
+        "Aloe vera leaf juice 96%",
+        "Almost the whole bottle is aloe leaf juice, the first ingredient."
+      ],
+      [
+        "Light, non-sticky water gel",
+        "Sinks in fresh and leaves no sticky film on skin or clothes."
+      ],
+      [
+        "Rosemary leaf water + plant extracts",
+        "Rosemary leaf water, star anise and scutellaria extracts round out the gel."
+      ],
+      [
+        "Face, body and after-sun",
+        "A big 300 ml pump bottle for the face, arms, legs and back."
+      ],
+      [
+        "14,502 Korean reviews",
+        "★4.7 from 14,502 buyers — one of the most reviewed aloe gels in Korea."
+      ]
+    ],
+    "multi_use": [
+      "After sun",
+      "Daily moisture",
+      "Face & body",
+      "After shaving",
+      "Hot-day cooling",
+      "Hand & leg care"
+    ],
+    "also_uses": "AROMATICA Soothing Aloe Vera Gel · 300 ml · aloe leaf juice 96% · made in Korea.",
+    "getting": "1 × AROMATICA Soothing Aloe Vera Gel (300 ml).",
+    "how_to_use": [
+      [
+        "Pump onto the palm",
+        "Take an appropriate amount into the palm — one or two pumps is plenty for the face."
+      ],
+      [
+        "Spread and let it sink in",
+        "Smooth gently over the face and body like a light moisturiser."
+      ],
+      [
+        "Use it cool",
+        "Keep the bottle in the fridge for a cooler feel on hot days."
+      ]
+    ],
+    "when": [
+      "After sun · after a shower · whenever skin feels warm and tight.",
+      "Face and body — cheeks, arms, legs and the back after sun."
+    ],
+    "specs": "1 × AROMATICA Soothing Aloe Vera Gel — 300 ml pump bottle · made in Korea",
+    "care": "Patch test first if your skin is very sensitive. Close the pump and keep away from direct sunlight; refrigerate for a cooler feel.",
+    "keywords": [
+      "aloe vera gel",
+      "soothing gel",
+      "after sun gel",
+      "aloe gel 300ml",
+      "korean aloe",
+      "aromatica",
+      "vegan skincare",
+      "moisturizing gel",
+      "body gel",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.36,
+  "dims_cm": {
+    "w": 7,
+    "l": 7,
+    "h": 10
+  },
+  "package_size_cm": {
+    "length": 7,
+    "width": 7,
+    "height": 10,
+    "note": "ESTIMATE for one 300 ml pump bottle with carton — measure before shipping."
+  },
+  "target_php": 1169,
+  "krw_price": 24315,
+  "krw_price_formula": "PH ₱1,169 × 20.8 = 24315원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 1169
+  },
+  "net_krw": {
+    "PH": 137
+  },
+  "net_krw_std": {
+    "PH": 3508
+  },
+  "margin_pct": {
+    "PH": 0.8
+  },
+  "margin_pct_std": {
+    "PH": 14.4
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "PH": 799
+  },
+  "bait_discount_pct": {
+    "PH": 31.7
+  },
+  "bait_scheme": {
+    "PH": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 13000,
+  "billed_g": 360,
+  "vol_g": 78,
+  "category": "Beauty > Skincare > Facial Moisturizer",
+  "category_id": "100893",
+  "parent_sku": "EBT-B96-03-KR-AROMC-AVG300",
+  "specs": {
+    "product": "AROMATICA Soothing Aloe Vera Gel",
+    "volume": "300 ml",
+    "type": "Aloe soothing gel",
+    "key_look": "Aloe vera leaf juice 96%",
+    "use": "Face and body · after sun · daily moisture",
+    "skin": "All skin types",
+    "origin": "Korea"
+  },
+  "keywords": [
+    "aloe vera gel",
+    "soothing gel",
+    "after sun gel",
+    "aloe gel 300ml",
+    "korean aloe",
+    "aromatica",
+    "vegan skincare",
+    "moisturizing gel",
+    "body gel",
+    "made in korea"
+  ],
+  "sourcing_note": "아로마티카 수딩 알로에 베라 젤 300ml · 13,000원(정가 19,000원) · 선케어 랭킹 44위 · 리뷰 14,502 ★4.7 · 2026-12-31",
+  "notes": "아로마티카(AROMATICA) 수딩 알로에 베라 젤 300ml · 전성분 9종(알로에베라잎즙 96%, 프로판다이올, 1,2-헥산다이올, 로즈마리잎수, 소듐카보머, 부틸렌글라이콜, 스타아니스추출물, 황금추출물, 말토덱스트린) · 비건·EWG 인증 표기. PH ₱800(AROMATICA Global PH, 세일 ₱680)·₱900(Luxiface, 정가 ₱1,000). 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch96_oliveyoung_ph_2026-12-31",
+  "local_price_evidence": "PH: AROMATICA Global Philippines ₱800 (₱680 sale, sold out, 2026-12-31); Luxiface PH ₱900 (regular ₱1,000); KPTOWN PH ₱2,200; Olive Young Global 500ml ₱1,045→₱781. Korean listing 14,502 reviews ★4.7; category rank #3.",
+  "bestseller_rank": "아로마티카 수딩 알로에 베라 젤 300ml · 13,000원(정가 19,000원) · 선케어 랭킹 44위 · 리뷰 14,502 ★4.7 · PH ₱800 (AROMATICA PH) / ₱900 (Luxiface)",
+  "source_platform": "Shopee PH · Lazada PH",
+  "claim_badge": "ALOE 96% · 300 ML",
+  "index": 3,
+  "folder": "03_aromatica_soothing_aloe_vera_gel_300ml",
+  "slug": "aromatica_soothing_aloe_vera_gel_300ml",
+  "mode": "beauty",
+  "dims_cm_source": "7×7×9.5 cm → 올림 정수 7×7×10 cm (템플릿 정수 cm 요구)",
+  "description": "SOOTHING ALOE VERA GEL — 96% ALOE LEAF JUICE, 9 INGREDIENTS, VEGAN, 300 ML, 14,502 KOREAN REVIEWS.\nAFTER SUN · DAILY MOISTURE · FACE & BODY · AFTER SHAVING — ONE ALOE VERA GEL, MANY WAYS TO USE IT.\nAROMATICA Soothing Aloe Vera Gel is a light water gel built on 96% aloe vera leaf juice, with propanediol, 1,2-hexanediol, rosemary leaf water, sodium carbomer, star anise extract, scutellaria (golden) extract and maltodextrin. It spreads fresh, absorbs without stickiness and is simple enough for the whole family — face, arms, legs and the back after a day in the sun. One 300 ml pump bottle, vegan and EWG-verified, made in Korea. 14,502 Korean reviews at ★4.7.\n\nWHY YOU'LL LOVE IT\n· Aloe vera leaf juice 96% — Almost the whole bottle is aloe leaf juice, the first ingredient.\n· Light, non-sticky water gel — Sinks in fresh and leaves no sticky film on skin or clothes.\n· Rosemary leaf water + plant extracts — Rosemary leaf water, star anise and scutellaria extracts round out the gel.\n· Face, body and after-sun — A big 300 ml pump bottle for the face, arms, legs and back.\n· 14,502 Korean reviews — ★4.7 from 14,502 buyers — one of the most reviewed aloe gels in Korea.\n\nMANY WAYS TO USE IT\n· After sun\n· Daily moisture\n· Face & body\n· After shaving\n· Hot-day cooling\n· Hand & leg care\n\nAROMATICA Soothing Aloe Vera Gel · 300 ml · aloe leaf juice 96% · made in Korea.\n\nWHAT YOU GET\n1 × AROMATICA Soothing Aloe Vera Gel (300 ml).\n\nHOW TO USE\n1. Pump onto the palm — Take an appropriate amount into the palm — one or two pumps is plenty for the face.\n2. Spread and let it sink in — Smooth gently over the face and body like a light moisturiser.\n3. Use it cool — Keep the bottle in the fridge for a cooler feel on hot days.\n\nWHEN IT'S BEST\n· After sun · after a shower · whenever skin feels warm and tight.\n· Face and body — cheeks, arms, legs and the back after sun.\n\nSIZE & SPECS\n1 × AROMATICA Soothing Aloe Vera Gel — 300 ml pump bottle · made in Korea\n\nCARE & CAUTIONS\nPatch test first if your skin is very sensitive. Close the pump and keep away from direct sunlight; refrigerate for a cooler feel.\n\nKeywords: aloe vera gel, soothing gel, after sun gel, aloe gel 300ml, korean aloe, aromatica, vegan skincare, moisturizing gel, body gel, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8258r-mxdgd5zhr57h18",
+    "sg-11134201-825ak-mxdg8u0t2neo06",
+    "sg-11134201-82591-mxdg8tyqs7q519",
+    "sg-11134201-8258i-mxdg8ttnmpzqab",
+    "sg-11134201-8258b-mxdg8tu7q2v7c9",
+    "sg-11134201-8258t-mxdg8ux32y3kbe",
+    "sg-11134201-825af-mxdg8uxpwpwe59",
+    "sg-11134201-825a5-mxdg8v0bigp0a8",
+    "sg-11134201-825ba-mxdg8v1wtwxv78"
+  ]
+}

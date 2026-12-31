@@ -1,0 +1,184 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "ATAGA",
+  "title": "ATAGA Snow Sun Serum SPF50+ PA++++ 30ml + Puff | Triple Functional Tone-Up Sun Serum | Made in Korea",
+  "desc_parts": {
+    "hook": "SNOW SUN SERUM — SPF50+ PA++++, TONE-UP COVERAGE, EDELWEISS + GLUTATHIONE, 30 ML + PUFF.",
+    "range": "MORNING LAST STEP · TONE-UP DAY · UNDER MAKEUP · AFTERNOON REAPPLY — ONE SNOW SUN SERUM, MANY WAYS TO USE IT.",
+    "lead": "ATAGA Snow Sun Serum is the tone-up sun serum that sold out again and again in Korea: a 30 ml pump bottle that combines SPF50+ PA++++ with a brightening, even-looking tone and light coverage. It is a triple-functional cosmetic — UV protection, brightening and wrinkle care — with edelweiss extract, glutathione and the birch-derived Aquaxyl™ inside. One pump spreads thin and a puff evens it out; the set includes the puff. One 30 ml bottle, made in Korea.",
+    "benefits": [
+      [
+        "SPF50+ PA++++",
+        "High daily UV protection in a serum texture."
+      ],
+      [
+        "Triple functional",
+        "UV protection, brightening and wrinkle-care functional claims in one step."
+      ],
+      [
+        "Edelweiss extract + glutathione",
+        "Botanical extract and glutathione for a bright, clear-looking half of the formula."
+      ],
+      [
+        "Aquaxyl™ from birch",
+        "A birch-derived ingredient for a comfortable, hydrated feel."
+      ],
+      [
+        "Tone-up with a puff",
+        "A light, even tone-up finish — press it in with the puff in the set."
+      ]
+    ],
+    "multi_use": [
+      "Morning last step",
+      "Tone-up day",
+      "Under makeup",
+      "Afternoon reapply",
+      "Outdoor days",
+      "Travel"
+    ],
+    "also_uses": "ATAGA Snow Sun Serum · 30 ml · SPF50+ PA++++ · made in Korea.",
+    "getting": "1 × ATAGA Snow Sun Serum (30 ml) + 1 × puff.",
+    "how_to_use": [
+      [
+        "Pump 1–2 times",
+        "Dispense 1–2 pumps onto the back of the hand at the end of your routine."
+      ],
+      [
+        "Spread and press with the puff",
+        "Spread over the face and press gently with the puff for an even finish."
+      ],
+      [
+        "Reapply every 2–3 hours outdoors",
+        "When you are outside for long, reapply every 2–3 hours."
+      ]
+    ],
+    "when": [
+      "Every morning · reapply every 2–3 hours outdoors.",
+      "Face and neck — the last step of your morning routine."
+    ],
+    "specs": "1 × ATAGA Snow Sun Serum 30 ml + 1 × puff · made in Korea",
+    "care": "Patch test first if your skin is very reactive. Close the pump and keep away from direct sunlight.",
+    "keywords": [
+      "tone up sunscreen",
+      "sun serum",
+      "spf50 sunscreen",
+      "korean sunscreen",
+      "tone up sun cream",
+      "ataga",
+      "snow sun serum",
+      "korean skincare",
+      "brightening sunscreen",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.09,
+  "dims_cm": {
+    "w": 5,
+    "l": 5,
+    "h": 13
+  },
+  "package_size_cm": {
+    "length": 5,
+    "width": 5,
+    "height": 13,
+    "note": "ESTIMATE for one 30 ml pump bottle with puff and carton — measure before shipping."
+  },
+  "target_php": 1889,
+  "krw_price": 39291,
+  "krw_price_formula": "PH ₱1,889 × 20.8 = 39291원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 1889
+  },
+  "net_krw": {
+    "PH": 5418
+  },
+  "net_krw_std": {
+    "PH": 5418
+  },
+  "margin_pct": {
+    "PH": 13.8
+  },
+  "margin_pct_std": {
+    "PH": 13.8
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "PH": 1789
+  },
+  "net_krw_std_after_addon5": {
+    "PH": 3634
+  },
+  "cogs_krw": 24900,
+  "billed_g": 90,
+  "vol_g": 44,
+  "category": "Beauty > Skincare > Face Sunscreen",
+  "category_id": "100901",
+  "parent_sku": "EBT-B96-08-KR-ATAGA-SSS30",
+  "specs": {
+    "product": "ATAGA Snow Sun Serum",
+    "volume": "30 ml + puff",
+    "type": "Tone-up sun serum",
+    "key_look": "SPF50+ PA++++ · edelweiss + glutathione",
+    "use": "Last step of the morning routine",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "tone up sunscreen",
+    "sun serum",
+    "spf50 sunscreen",
+    "korean sunscreen",
+    "tone up sun cream",
+    "ataga",
+    "snow sun serum",
+    "korean skincare",
+    "brightening sunscreen",
+    "made in korea"
+  ],
+  "sourcing_note": "아타가 스노우 선세럼 30ml 퍼프 단독 기획세트 · 24,900원(정가 34,900원) · 선케어 랭킹 30위 · 리뷰 4,200 · 2026-12-31",
+  "notes": "아타가(ATAGA) 스노우 선세럼 30ml 퍼프 기획 · SPF50+ PA++++ · 3중 기능성(미백·주름개선·자외선차단) · 에델바이스 추출물·글루타치온·자작나무 Aquaxyl™ · 톤업 커버. PH 기준 OY Global ₱1,916.64(세일 ₱1,367.21, 일시품절) · 브랜드몰 정가 34,900원. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch96_oliveyoung_ph_2026-12-31",
+  "local_price_evidence": "PH: Olive Young Global PH ataga Snow Sun Serum 30ml ₱1,916.64 (sale ₱1,367.21, temporarily out of stock, 2026-12-31); Ballagrio US$32.20; no Shopee Mall official ATAGA store found in PH. Korean brand store 4,200 reviews; Korean shopping listing 187 reviews ★4.58; 34,900원 list.",
+  "bestseller_rank": "아타가 스노우 선세럼 30ml 퍼프 단독 기획세트 · 24,900원(정가 34,900원) · 선케어 랭킹 30위 · 리뷰 4,200 (브랜드몰) · PH ₱1,917 (Olive Young Global PH)",
+  "source_platform": "Shopee PH · Lazada PH",
+  "claim_badge": "SPF50+ · TONE-UP",
+  "index": 8,
+  "folder": "08_ataga_snow_sun_serum_30ml",
+  "slug": "ataga_snow_sun_serum_30ml",
+  "mode": "beauty",
+  "dims_cm_source": "4.5×4.5×13 cm → 올림 정수 5×5×13 cm (템플릿 정수 cm 요구)",
+  "description": "SNOW SUN SERUM — SPF50+ PA++++, TONE-UP COVERAGE, EDELWEISS + GLUTATHIONE, 30 ML + PUFF.\nMORNING LAST STEP · TONE-UP DAY · UNDER MAKEUP · AFTERNOON REAPPLY — ONE SNOW SUN SERUM, MANY WAYS TO USE IT.\nATAGA Snow Sun Serum is the tone-up sun serum that sold out again and again in Korea: a 30 ml pump bottle that combines SPF50+ PA++++ with a brightening, even-looking tone and light coverage. It is a triple-functional cosmetic — UV protection, brightening and wrinkle care — with edelweiss extract, glutathione and the birch-derived Aquaxyl™ inside. One pump spreads thin and a puff evens it out; the set includes the puff. One 30 ml bottle, made in Korea.\n\nWHY YOU'LL LOVE IT\n· SPF50+ PA++++ — High daily UV protection in a serum texture.\n· Triple functional — UV protection, brightening and wrinkle-care functional claims in one step.\n· Edelweiss extract + glutathione — Botanical extract and glutathione for a bright, clear-looking half of the formula.\n· Aquaxyl™ from birch — A birch-derived ingredient for a comfortable, hydrated feel.\n· Tone-up with a puff — A light, even tone-up finish — press it in with the puff in the set.\n\nMANY WAYS TO USE IT\n· Morning last step\n· Tone-up day\n· Under makeup\n· Afternoon reapply\n· Outdoor days\n· Travel\n\nATAGA Snow Sun Serum · 30 ml · SPF50+ PA++++ · made in Korea.\n\nWHAT YOU GET\n1 × ATAGA Snow Sun Serum (30 ml) + 1 × puff.\n\nHOW TO USE\n1. Pump 1–2 times — Dispense 1–2 pumps onto the back of the hand at the end of your routine.\n2. Spread and press with the puff — Spread over the face and press gently with the puff for an even finish.\n3. Reapply every 2–3 hours outdoors — When you are outside for long, reapply every 2–3 hours.\n\nWHEN IT'S BEST\n· Every morning · reapply every 2–3 hours outdoors.\n· Face and neck — the last step of your morning routine.\n\nSIZE & SPECS\n1 × ATAGA Snow Sun Serum 30 ml + 1 × puff · made in Korea\n\nCARE & CAUTIONS\nPatch test first if your skin is very reactive. Close the pump and keep away from direct sunlight.\n\nKeywords: tone up sunscreen, sun serum, spf50 sunscreen, korean sunscreen, tone up sun cream, ataga, snow sun serum, korean skincare, brightening sunscreen, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-82586-mxdg95318b9v0d",
+    "sg-11134201-8258q-mxdg951aolcjf0",
+    "sg-11134201-82592-mxdg952zmpzx78",
+    "sg-11134201-82586-mxdg954vptdu19",
+    "sg-11134201-8258e-mxdg951btbtq1b",
+    "sg-11134201-8259o-mxdg962hy9zxb8",
+    "sg-11134201-825b8-mxdg9668j09r0e",
+    "sg-11134201-825a9-mxdg9676igwp02",
+    "sg-11134201-8259n-mxdg963suom1ef"
+  ]
+}

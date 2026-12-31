@@ -1,0 +1,186 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "EIOM",
+  "title": "EIOM Trouble Biome Patch Mask 3 Sheets 20ml | Tea Tree Biome + Probiotic Lysate Mesh Patch | Made in Korea",
+  "desc_parts": {
+    "hook": "TROUBLE BIOME PATCH MASK — TEA TREE BIOME, 9.5 BILLION PROBIOTIC LYSATE, 3 SHEETS, 7,340 REVIEWS.",
+    "range": "TROUBLE NIGHT · OILY T-ZONE · AFTER CLEANSING · WEEKEND MASK — ONE TROUBLE PATCH MASK, MANY WAYS TO USE IT.",
+    "lead": "EIOM Trouble Biome Patch Mask is a mesh-type mask made for trouble-prone, oily skin. The mesh side goes straight onto dry, clean skin and clings without dripping; over 40 minutes or more the essence soaks in and the patch turns clear. The formula centres on Control Bio 95™ and Tea Tree Biome™ — 9.5 billion probiotic lysate with 4-terpineol and white tea tree — with the patented sebum-care complex Anti Sebum P and laurel leaf extract. It comes as three sheets of 20 ml each, made in Korea.",
+    "benefits": [
+      [
+        "Tea Tree Biome™ + Control Bio 95™",
+        "9.5 billion probiotic lysate with 4-terpineol and white tea tree."
+      ],
+      [
+        "Anti Sebum P (patented)",
+        "A pore and sebum-care complex of evening primrose, kudzu, pine needle and elm root extracts."
+      ],
+      [
+        "Laurel leaf extract (AROMAX-AC)",
+        "A botanical extract included for oily-looking skin."
+      ],
+      [
+        "Mesh patch, no dripping",
+        "Sticks flat to bare skin and needs no rinsing — peel off when it turns clear."
+      ],
+      [
+        "7,340 reviews · suitability test",
+        "★4.5 on the global listing; the brand lists a completed suitability test for trouble-prone skin."
+      ]
+    ],
+    "multi_use": [
+      "Trouble night",
+      "Oily t-zone",
+      "After cleansing",
+      "Weekend mask",
+      "T-zone patch",
+      "Event week"
+    ],
+    "also_uses": "EIOM Trouble Biome Patch Mask · 3 sheets · 20 ml each · made in Korea.",
+    "getting": "1 × EIOM Trouble Biome Patch Mask — 3 sheets (20 ml each).",
+    "how_to_use": [
+      [
+        "Cleanse and dry",
+        "Wash the face and let it dry completely — no toner before applying."
+      ],
+      [
+        "Apply the mesh side",
+        "Open the pouch, peel the mesh from one side and press the exposed side onto the face."
+      ],
+      [
+        "Wait, then peel off",
+        "Leave it on for 40 minutes or more until the essence is absorbed and the sheet is clear, then peel and finish with your usual care."
+      ]
+    ],
+    "when": [
+      "Evening · after cleansing · once or twice a week.",
+      "Face — the T-zone, cheeks and chin on clean, dry skin."
+    ],
+    "specs": "1 × EIOM Trouble Biome Patch Mask — 3 sheets · 20 ml each · made in Korea",
+    "care": "Apply on clean, dry skin with no toner underneath. Keep the pouch sealed until use and store away from direct sunlight.",
+    "keywords": [
+      "patch mask",
+      "tea tree mask",
+      "trouble mask",
+      "korean mask pack",
+      "oily skin mask",
+      "sebum care",
+      "eiom",
+      "korean skincare",
+      "calming mask",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.1,
+  "dims_cm": {
+    "w": 13,
+    "l": 10,
+    "h": 3
+  },
+  "package_size_cm": {
+    "length": 10,
+    "width": 13,
+    "height": 3,
+    "note": "ESTIMATE for three 20 ml pouches in a small box — measure before shipping."
+  },
+  "target_php": 1179,
+  "krw_price": 24523,
+  "krw_price_formula": "PH ₱1,179 × 20.8 = 24523원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 1179
+  },
+  "net_krw": {
+    "PH": 60
+  },
+  "net_krw_std": {
+    "PH": 3597
+  },
+  "margin_pct": {
+    "PH": 0.4
+  },
+  "margin_pct_std": {
+    "PH": 14.7
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "PH": 799
+  },
+  "bait_discount_pct": {
+    "PH": 32.2
+  },
+  "bait_scheme": {
+    "PH": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 14700,
+  "billed_g": 100,
+  "vol_g": 54,
+  "category": "Beauty > Skincare > Face Mask & Packs",
+  "category_id": "100898",
+  "parent_sku": "EBT-B96-02-KR-EIOM-TBPM3",
+  "specs": {
+    "product": "EIOM Trouble Biome Patch Mask",
+    "size": "3 sheets · 20 ml each",
+    "type": "Mesh patch mask",
+    "key_look": "Tea tree biome · 9.5 billion probiotic lysate",
+    "use": "On clean, dry skin · 40 minutes or more",
+    "skin": "Trouble-prone, oily skin",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "patch mask",
+    "tea tree mask",
+    "trouble mask",
+    "korean mask pack",
+    "oily skin mask",
+    "sebum care",
+    "eiom",
+    "korean skincare",
+    "calming mask",
+    "made in korea"
+  ],
+  "sourcing_note": "이옴 트러블 바이옴 패치 마스크 3매 · 14,700원(정가 21,000원) · 마스크팩 랭킹 50위 · 2026-12-31",
+  "notes": "이옴(EIOM) 트러블 바이옴 패치 마스크 3매(20ml×3) · 티트리바이옴·프로바이오틱 95억·안티세범P·월계수잎 추출물 · 여드름성 피부 적합성 테스트 완료 표기(브랜드). PH ₱2,500(KPTOWN) / OY Global US$25. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch96_oliveyoung_ph_2026-12-31",
+  "local_price_evidence": "PH: KPTOWN Philippines ₱2,500 for the 3-sheet box (2026-12-31); Olive Young Global lists US$25.00 (best deal US$17.50); no Shopee Mall official EIOM store found in PH. Korean listing 329 reviews at ★4.7 (Korean shopping listing, 28,000원); Olive Young Global 7,340 reviews ★4.5.",
+  "bestseller_rank": "이옴 트러블 바이옴 패치 마스크 3매 · 14,700원(정가 21,000원) · 마스크팩 랭킹 50위 · OY Global 리뷰 7,340 ★4.5 · PH ₱2,500 (KPTOWN)",
+  "source_platform": "Shopee PH · Lazada PH",
+  "claim_badge": "TEA TREE BIOME · 3 SHEETS",
+  "index": 2,
+  "folder": "02_eiom_trouble_biome_patch_mask_3sheets",
+  "slug": "eiom_trouble_biome_patch_mask_3sheets",
+  "mode": "beauty",
+  "dims_cm_source": "10×13×2.5 cm → 올림 정수 10×13×3 cm (템플릿 정수 cm 요구)",
+  "description": "TROUBLE BIOME PATCH MASK — TEA TREE BIOME, 9.5 BILLION PROBIOTIC LYSATE, 3 SHEETS, 7,340 REVIEWS.\nTROUBLE NIGHT · OILY T-ZONE · AFTER CLEANSING · WEEKEND MASK — ONE TROUBLE PATCH MASK, MANY WAYS TO USE IT.\nEIOM Trouble Biome Patch Mask is a mesh-type mask made for trouble-prone, oily skin. The mesh side goes straight onto dry, clean skin and clings without dripping; over 40 minutes or more the essence soaks in and the patch turns clear. The formula centres on Control Bio 95™ and Tea Tree Biome™ — 9.5 billion probiotic lysate with 4-terpineol and white tea tree — with the patented sebum-care complex Anti Sebum P and laurel leaf extract. It comes as three sheets of 20 ml each, made in Korea.\n\nWHY YOU'LL LOVE IT\n· Tea Tree Biome™ + Control Bio 95™ — 9.5 billion probiotic lysate with 4-terpineol and white tea tree.\n· Anti Sebum P (patented) — A pore and sebum-care complex of evening primrose, kudzu, pine needle and elm root extracts.\n· Laurel leaf extract (AROMAX-AC) — A botanical extract included for oily-looking skin.\n· Mesh patch, no dripping — Sticks flat to bare skin and needs no rinsing — peel off when it turns clear.\n· 7,340 reviews · suitability test — ★4.5 on the global listing; the brand lists a completed suitability test for trouble-prone skin.\n\nMANY WAYS TO USE IT\n· Trouble night\n· Oily t-zone\n· After cleansing\n· Weekend mask\n· T-zone patch\n· Event week\n\nEIOM Trouble Biome Patch Mask · 3 sheets · 20 ml each · made in Korea.\n\nWHAT YOU GET\n1 × EIOM Trouble Biome Patch Mask — 3 sheets (20 ml each).\n\nHOW TO USE\n1. Cleanse and dry — Wash the face and let it dry completely — no toner before applying.\n2. Apply the mesh side — Open the pouch, peel the mesh from one side and press the exposed side onto the face.\n3. Wait, then peel off — Leave it on for 40 minutes or more until the essence is absorbed and the sheet is clear, then peel and finish with your usual care.\n\nWHEN IT'S BEST\n· Evening · after cleansing · once or twice a week.\n· Face — the T-zone, cheeks and chin on clean, dry skin.\n\nSIZE & SPECS\n1 × EIOM Trouble Biome Patch Mask — 3 sheets · 20 ml each · made in Korea\n\nCARE & CAUTIONS\nApply on clean, dry skin with no toner underneath. Keep the pouch sealed until use and store away from direct sunlight.\n\nKeywords: patch mask, tea tree mask, trouble mask, korean mask pack, oily skin mask, sebum care, eiom, korean skincare, calming mask, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-82585-mxdgd4noq87n0a",
+    "sg-11134201-825an-mxdg8rtdkhsv04",
+    "sg-11134201-8258o-mxdg8rmfjd36aa",
+    "sg-11134201-8257z-mxdg8rn3ng2c49",
+    "sg-11134201-825ac-mxdg8rmu4phv96",
+    "sg-11134201-825ap-mxdg8soxa1p0a1",
+    "sg-11134201-82598-mxdg8spsq5ue7c",
+    "sg-11134201-825aa-mxdg8ss7b5lpad",
+    "sg-11134201-82593-mxdg8spb62ah81"
+  ]
+}

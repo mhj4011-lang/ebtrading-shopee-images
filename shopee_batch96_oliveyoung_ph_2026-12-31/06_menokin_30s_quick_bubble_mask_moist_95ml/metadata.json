@@ -1,0 +1,184 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "MENOKIN",
+  "title": "MENOKIN 30 Seconds Quick Bubble Mask Moist 95ml | Hyaluronic Acid & Cica Bubble Mask, No Rinse | Made in Korea",
+  "desc_parts": {
+    "hook": "30-SECOND QUICK BUBBLE MASK — 8 HYALURONIC ACIDS, CICA, NO RINSE, 95 ML, 506 REVIEWS.",
+    "range": "30-SECOND MASK · MORNING PREP · BEFORE MAKEUP · AFTER A LATE NIGHT — ONE QUICK BUBBLE MASK, MANY WAYS TO USE IT.",
+    "lead": "MENOKIN 30 Seconds Quick Bubble Mask Moist is the pump-bottle bubble mask that made the format famous in Korea. One pump spreads a light gel that foams into fine bubbles in about 30 seconds — micro bubbles lift the look of impurities while 8 kinds of hyaluronic acid, madecassoside, niacinamide and centella asiatica extract leave skin feeling hydrated and bouncy. No sheet to unfold, no rinsing: just pump, spread and let it finish. One 95 ml bottle lasts 20+ uses, made in Korea.",
+    "benefits": [
+      [
+        "30-second bubble format",
+        "Pump, spread and let the fine bubbles rise — done in about 30 seconds."
+      ],
+      [
+        "8 kinds of hyaluronic acid",
+        "A multi-size hyaluronic acid blend for a hydrated, plump look."
+      ],
+      [
+        "Madecassoside + centella",
+        "Cica and madecassoside for a calm, comfortable finish."
+      ],
+      [
+        "Niacinamide inside",
+        "Niacinamide rounds out the moisture-side formula."
+      ],
+      [
+        "No sheet, no rinse · 506 reviews",
+        "No sheet to unfold and nothing to rinse off — ★4.37 from 506 reviews."
+      ]
+    ],
+    "multi_use": [
+      "30-second mask",
+      "Morning prep",
+      "Before makeup",
+      "After a late night",
+      "Travel",
+      "Weekend at home"
+    ],
+    "also_uses": "MENOKIN 30 Seconds Quick Bubble Mask Moist · 95 ml · made in Korea.",
+    "getting": "1 × MENOKIN 30 Seconds Quick Bubble Mask Moist (95 ml).",
+    "how_to_use": [
+      [
+        "Pump 2–3 times",
+        "Dispense 2–3 pumps into the palm."
+      ],
+      [
+        "Spread over the face",
+        "Smooth a thin layer over the face and wait about 30 seconds as it foams."
+      ],
+      [
+        "Let it absorb",
+        "No need to rinse — pat gently and follow with your usual care."
+      ]
+    ],
+    "when": [
+      "Morning before makeup · evening after cleansing · whenever skin feels dry.",
+      "Face — the whole face, or the cheeks and forehead that feel dry."
+    ],
+    "specs": "1 × MENOKIN 30 Seconds Quick Bubble Mask Moist — 95 ml pump bottle · made in Korea",
+    "care": "Patch test first if your skin is very reactive. Close the pump and keep away from direct sunlight.",
+    "keywords": [
+      "bubble mask",
+      "quick mask",
+      "korean mask",
+      "menokin",
+      "hyaluronic acid mask",
+      "no rinse mask",
+      "30 second mask",
+      "korean skincare",
+      "cica mask",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.16,
+  "dims_cm": {
+    "w": 6,
+    "l": 6,
+    "h": 16
+  },
+  "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 16,
+    "note": "ESTIMATE for one 95 ml pump bottle with carton — measure before shipping."
+  },
+  "target_php": 1849,
+  "krw_price": 38459,
+  "krw_price_formula": "PH ₱1,849 × 20.8 = 38459원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 1849
+  },
+  "net_krw": {
+    "PH": 5367
+  },
+  "net_krw_std": {
+    "PH": 5367
+  },
+  "margin_pct": {
+    "PH": 14.0
+  },
+  "margin_pct_std": {
+    "PH": 14.0
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "PH": 1749
+  },
+  "net_krw_std_after_addon5": {
+    "PH": 3626
+  },
+  "cogs_krw": 23800,
+  "billed_g": 160,
+  "vol_g": 81,
+  "category": "Beauty > Skincare > Face Mask & Packs",
+  "category_id": "100898",
+  "parent_sku": "EBT-B96-06-KR-MENOK-QBM95",
+  "specs": {
+    "product": "MENOKIN 30 Seconds Quick Bubble Mask Moist",
+    "volume": "95 ml",
+    "type": "Quick bubble mask",
+    "key_look": "8 hyaluronic acids · madecassoside · centella",
+    "use": "Pump · spread · 30 seconds, no rinse",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "bubble mask",
+    "quick mask",
+    "korean mask",
+    "menokin",
+    "hyaluronic acid mask",
+    "no rinse mask",
+    "30 second mask",
+    "korean skincare",
+    "cica mask",
+    "made in korea"
+  ],
+  "sourcing_note": "메노킨 30초 퀵 버블 마스크 모이스트 95ml · 23,800원(정가 28,500원) · 마스크팩 랭킹 4위/23위 · 리뷰 플랫폼 506 ★4.37 · 2026-12-31",
+  "notes": "메노킨(MENOKIN) 30초 퀵 버블 마스크 모이스트 95ml · 8종 히알루론산·마데카소사이드·나이아신아마이드·병풀추출물 · 시트 없음·세안 불필요. 리뷰 플랫폼 4.37(506) 버블팩 1위, OY Global $29.29, PH Luxiface ₱2,000(정가 ₱2,100). 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch96_oliveyoung_ph_2026-12-31",
+  "local_price_evidence": "PH: Luxiface.com PH 30 Seconds Quick Bubble Mask 95ml ₱2,000 (regular ₱2,100, in stock, 2026-12-31); Olive Young Global US$29.29; Carousell PH listings ₱500–₱700 (individual sellers). No Shopee Mall official MENOKIN store found in PH. Korean review platform 506 reviews ★4.37, bubble-mask No.1.",
+  "bestseller_rank": "메노킨 30초 퀵 버블 마스크 95ml · 23,800원(정가 28,500원) · 마스크팩 랭킹 4위 / 23위 · 리뷰 506 ★4.37 (리뷰 플랫폼, 버블팩 1위) · PH ₱2,000 (Luxiface)",
+  "source_platform": "Shopee PH · Lazada PH",
+  "claim_badge": "30 SEC · 95 ML",
+  "index": 6,
+  "folder": "06_menokin_30s_quick_bubble_mask_moist_95ml",
+  "slug": "menokin_30s_quick_bubble_mask_moist_95ml",
+  "mode": "beauty",
+  "dims_cm_source": "5.5×5.5×16 cm → 올림 정수 6×6×16 cm (템플릿 정수 cm 요구)",
+  "description": "30-SECOND QUICK BUBBLE MASK — 8 HYALURONIC ACIDS, CICA, NO RINSE, 95 ML, 506 REVIEWS.\n30-SECOND MASK · MORNING PREP · BEFORE MAKEUP · AFTER A LATE NIGHT — ONE QUICK BUBBLE MASK, MANY WAYS TO USE IT.\nMENOKIN 30 Seconds Quick Bubble Mask Moist is the pump-bottle bubble mask that made the format famous in Korea. One pump spreads a light gel that foams into fine bubbles in about 30 seconds — micro bubbles lift the look of impurities while 8 kinds of hyaluronic acid, madecassoside, niacinamide and centella asiatica extract leave skin feeling hydrated and bouncy. No sheet to unfold, no rinsing: just pump, spread and let it finish. One 95 ml bottle lasts 20+ uses, made in Korea.\n\nWHY YOU'LL LOVE IT\n· 30-second bubble format — Pump, spread and let the fine bubbles rise — done in about 30 seconds.\n· 8 kinds of hyaluronic acid — A multi-size hyaluronic acid blend for a hydrated, plump look.\n· Madecassoside + centella — Cica and madecassoside for a calm, comfortable finish.\n· Niacinamide inside — Niacinamide rounds out the moisture-side formula.\n· No sheet, no rinse · 506 reviews — No sheet to unfold and nothing to rinse off — ★4.37 from 506 reviews.\n\nMANY WAYS TO USE IT\n· 30-second mask\n· Morning prep\n· Before makeup\n· After a late night\n· Travel\n· Weekend at home\n\nMENOKIN 30 Seconds Quick Bubble Mask Moist · 95 ml · made in Korea.\n\nWHAT YOU GET\n1 × MENOKIN 30 Seconds Quick Bubble Mask Moist (95 ml).\n\nHOW TO USE\n1. Pump 2–3 times — Dispense 2–3 pumps into the palm.\n2. Spread over the face — Smooth a thin layer over the face and wait about 30 seconds as it foams.\n3. Let it absorb — No need to rinse — pat gently and follow with your usual care.\n\nWHEN IT'S BEST\n· Morning before makeup · evening after cleansing · whenever skin feels dry.\n· Face — the whole face, or the cheeks and forehead that feel dry.\n\nSIZE & SPECS\n1 × MENOKIN 30 Seconds Quick Bubble Mask Moist — 95 ml pump bottle · made in Korea\n\nCARE & CAUTIONS\nPatch test first if your skin is very reactive. Close the pump and keep away from direct sunlight.\n\nKeywords: bubble mask, quick mask, korean mask, menokin, hyaluronic acid mask, no rinse mask, 30 second mask, korean skincare, cica mask, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825ay-mxdg90iiry8417",
+    "sg-11134201-825b4-mxdg90t22ot39f",
+    "sg-11134201-8258z-mxdg90k9fvvk43",
+    "sg-11134201-8258m-mxdg90iszz0k10",
+    "sg-11134201-8259w-mxdg90jvbcoy5f",
+    "sg-11134201-8258z-mxdg91lc6l1ca6",
+    "sg-11134201-825b5-mxdg91kmbaji43",
+    "sg-11134201-825an-mxdg91qewo4747",
+    "sg-11134201-8259j-mxdg91lx95ar42"
+  ]
+}

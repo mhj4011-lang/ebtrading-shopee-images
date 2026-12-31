@@ -1,0 +1,186 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "HANSKIN",
+  "title": "HANSKIN Pore Cleansing Oil & Blackhead PHA 150ml + 30ml Bonus | Gentle PHA Cleansing Oil | Made in Korea",
+  "desc_parts": {
+    "hook": "PHA CLEANSING OIL — GLUCONOLACTONE, PLANT OILS, 180 ML SET, 1,490 KOREAN REVIEWS AT ★4.9.",
+    "range": "FIRST CLEANSE · BLACKHEAD CARE · SUNSCREEN OFF · MAKEUP OFF — ONE PHA CLEANSING OIL, MANY WAYS TO USE IT.",
+    "lead": "HANSKIN Pore Cleansing Oil & Blackhead PHA is a rinse-off first cleanser for sensitive and combination skin: PHA (gluconolactone) with soybean, sunflower and jojoba oils, tea tree leaf oil and green tea extract. It glides over dry skin, turns milky with a splash of water and rinses clean without the slippery film some oils leave. It is the PHA version of the three-type HANSKIN cleansing oil line. One 150 ml pump bottle plus a 30 ml bonus bottle, 180 ml in total, made in Korea. 1,490 Korean reviews at ★4.9.",
+    "benefits": [
+      [
+        "PHA (gluconolactone)",
+        "A gentle exfoliating acid that helps clear pore-clogging dead skin while cleansing."
+      ],
+      [
+        "Soybean, sunflower and jojoba oils",
+        "A plant oil blend that dissolves makeup, sunscreen and sebum."
+      ],
+      [
+        "Tea tree leaf oil + green tea extract",
+        "Botanical oils and extracts for a fresh, comfortable after-feel."
+      ],
+      [
+        "Milky emulsify, clean rinse",
+        "Adds water to turn milky and rinses away without a greasy residue."
+      ],
+      [
+        "1,490 Korean reviews",
+        "★4.9 from 1,490 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "First cleanse",
+      "Blackhead care",
+      "Sunscreen off",
+      "Makeup off",
+      "Sensitive skin nights",
+      "Massage step"
+    ],
+    "also_uses": "HANSKIN Pore Cleansing Oil & Blackhead PHA · 180 ml set · made in Korea.",
+    "getting": "1 × HANSKIN Pore Cleansing Oil & Blackhead PHA 150 ml + 1 × 30 ml bonus bottle.",
+    "how_to_use": [
+      [
+        "Two to three pumps on dry skin",
+        "Dispense onto dry palms and spread over a dry face."
+      ],
+      [
+        "Massage about 30 seconds",
+        "Gently massage over the nose, forehead and cheeks to melt makeup and sebum."
+      ],
+      [
+        "Emulsify and rinse",
+        "Add a little water, massage until the oil turns milky, then rinse with lukewarm water."
+      ]
+    ],
+    "when": [
+      "Evening · as the first step of your cleanse.",
+      "Face — the nose, forehead and cheeks where blackheads and sebum collect."
+    ],
+    "specs": "1 × HANSKIN Pore Cleansing Oil & Blackhead PHA 150 ml + 1 × 30 ml bonus bottle · made in Korea",
+    "care": "Use on dry skin, and patch test first if you react to fragrance. Close the pump and keep away from direct sunlight.",
+    "keywords": [
+      "cleansing oil",
+      "pha cleansing oil",
+      "korean cleansing oil",
+      "blackhead cleansing oil",
+      "hanskin",
+      "gentle cleansing oil",
+      "makeup remover",
+      "korean skincare",
+      "sensitive skin cleanser",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.24,
+  "dims_cm": {
+    "w": 6,
+    "l": 6,
+    "h": 18
+  },
+  "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 18,
+    "note": "ESTIMATE for one 150 ml pump bottle plus a 30 ml bottle with carton — measure before shipping."
+  },
+  "target_php": 1119,
+  "krw_price": 23275,
+  "krw_price_formula": "PH ₱1,119 × 20.8 = 23275원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 1119
+  },
+  "net_krw": {
+    "PH": 179
+  },
+  "net_krw_std": {
+    "PH": 3523
+  },
+  "margin_pct": {
+    "PH": 1.1
+  },
+  "margin_pct_std": {
+    "PH": 15.1
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "PH": 759
+  },
+  "bait_discount_pct": {
+    "PH": 32.2
+  },
+  "bait_scheme": {
+    "PH": "1번"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 12900,
+  "billed_g": 240,
+  "vol_g": 91,
+  "category": "Beauty > Skincare > Cleansing Oil",
+  "category_id": "100891",
+  "parent_sku": "EBT-B96-04-KR-HANSK-PCO180",
+  "specs": {
+    "product": "HANSKIN Pore Cleansing Oil & Blackhead PHA",
+    "volume": "150 ml + 30 ml (180 ml total)",
+    "type": "Cleansing oil",
+    "key_look": "PHA (gluconolactone) · plant oils",
+    "use": "First cleanse · evening",
+    "skin": "Sensitive, combination skin",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "cleansing oil",
+    "pha cleansing oil",
+    "korean cleansing oil",
+    "blackhead cleansing oil",
+    "hanskin",
+    "gentle cleansing oil",
+    "makeup remover",
+    "korean skincare",
+    "sensitive skin cleanser",
+    "made in korea"
+  ],
+  "sourcing_note": "한스킨 클렌징오일&블랙헤드 피부타입 3종 150ml 기획(+30ml 증정) · 12,900원(정가 18,000원) · 클렌징 랭킹 50위 · 리뷰 1,490 ★4.9 · 2026-12-31",
+  "notes": "한스킨(HANSKIN) 클렌징오일&블랙헤드 PHA 150ml+30ml 기획 · PHA(글루코노락톤)·대두/해바라기/호호바 오일·티트리잎오일·녹차추출물, 리모넨(향료성분) 표기. PH 300ml 실측 SweetCare ₱1,421(정가 ₱1,459)·Luxiface ₱1,600(정가 ₱1,800). 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch96_oliveyoung_ph_2026-12-31",
+  "local_price_evidence": "PH: SweetCare Philippines 300ml PHP 1,421.22 (list 1,459.20); Luxiface PH 300ml PHP 1,600 (regular 1,800); Shopee SG reseller listings; no Shopee Mall official HANSKIN store found in PH. Korean listing 1,490 reviews ★4.9 (12,900원, list 18,000원).",
+  "bestseller_rank": "한스킨 클렌징오일&블랙헤드 피부타입 3종 150ml 기획(+30ml 증정) · 12,900원(정가 18,000원) · 클렌징 랭킹 50위 · 리뷰 1,490 ★4.9 · PH ₱1,421 (SweetCare, 300ml)",
+  "source_platform": "Shopee PH · Lazada PH",
+  "claim_badge": "PHA OIL · 180 ML SET",
+  "index": 4,
+  "folder": "04_hanskin_cleansing_oil_blackhead_180ml",
+  "slug": "hanskin_cleansing_oil_blackhead_180ml",
+  "mode": "beauty",
+  "dims_cm_source": "5.5×5.5×18 cm → 올림 정수 6×6×18 cm (템플릿 정수 cm 요구)",
+  "description": "PHA CLEANSING OIL — GLUCONOLACTONE, PLANT OILS, 180 ML SET, 1,490 KOREAN REVIEWS AT ★4.9.\nFIRST CLEANSE · BLACKHEAD CARE · SUNSCREEN OFF · MAKEUP OFF — ONE PHA CLEANSING OIL, MANY WAYS TO USE IT.\nHANSKIN Pore Cleansing Oil & Blackhead PHA is a rinse-off first cleanser for sensitive and combination skin: PHA (gluconolactone) with soybean, sunflower and jojoba oils, tea tree leaf oil and green tea extract. It glides over dry skin, turns milky with a splash of water and rinses clean without the slippery film some oils leave. It is the PHA version of the three-type HANSKIN cleansing oil line. One 150 ml pump bottle plus a 30 ml bonus bottle, 180 ml in total, made in Korea. 1,490 Korean reviews at ★4.9.\n\nWHY YOU'LL LOVE IT\n· PHA (gluconolactone) — A gentle exfoliating acid that helps clear pore-clogging dead skin while cleansing.\n· Soybean, sunflower and jojoba oils — A plant oil blend that dissolves makeup, sunscreen and sebum.\n· Tea tree leaf oil + green tea extract — Botanical oils and extracts for a fresh, comfortable after-feel.\n· Milky emulsify, clean rinse — Adds water to turn milky and rinses away without a greasy residue.\n· 1,490 Korean reviews — ★4.9 from 1,490 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· First cleanse\n· Blackhead care\n· Sunscreen off\n· Makeup off\n· Sensitive skin nights\n· Massage step\n\nHANSKIN Pore Cleansing Oil & Blackhead PHA · 180 ml set · made in Korea.\n\nWHAT YOU GET\n1 × HANSKIN Pore Cleansing Oil & Blackhead PHA 150 ml + 1 × 30 ml bonus bottle.\n\nHOW TO USE\n1. Two to three pumps on dry skin — Dispense onto dry palms and spread over a dry face.\n2. Massage about 30 seconds — Gently massage over the nose, forehead and cheeks to melt makeup and sebum.\n3. Emulsify and rinse — Add a little water, massage until the oil turns milky, then rinse with lukewarm water.\n\nWHEN IT'S BEST\n· Evening · as the first step of your cleanse.\n· Face — the nose, forehead and cheeks where blackheads and sebum collect.\n\nSIZE & SPECS\n1 × HANSKIN Pore Cleansing Oil & Blackhead PHA 150 ml + 1 × 30 ml bonus bottle · made in Korea\n\nCARE & CAUTIONS\nUse on dry skin, and patch test first if you react to fragrance. Close the pump and keep away from direct sunlight.\n\nKeywords: cleansing oil, pha cleansing oil, korean cleansing oil, blackhead cleansing oil, hanskin, gentle cleansing oil, makeup remover, korean skincare, sensitive skin cleanser, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259a-mxdgd79n5s0mf7",
+    "sg-11134201-825bd-mxdg8wbom9zq1a",
+    "sg-11134201-8258g-mxdg8w55c5j42a",
+    "sg-11134201-8258g-mxdg8w6ttfdff0",
+    "sg-11134201-8258v-mxdg8w6qp0d427",
+    "sg-11134201-8259s-mxdg8x9ov0gl66",
+    "sg-11134201-8258c-mxdg8xcwjvuofa",
+    "sg-11134201-8258r-mxdg8xbejsao60",
+    "sg-11134201-8259n-mxdg8x9b60pfb1"
+  ]
+}

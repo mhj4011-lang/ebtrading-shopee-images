@@ -1,0 +1,725 @@
+{
+  "generated_at": "2026-12-31T12:24:16+09:00",
+  "spec": "/workspace/work/b96_build/batch_spec.json",
+  "out_root": "/workspace/downloads/shopee_batch96_oliveyoung_ph_2026-12-31",
+  "strict": true,
+  "guard_source": "imported from /workspace/work/shopee_mass_upload/build_mass_upload.py",
+  "products": [
+    {
+      "folder": "01_molvany_lha_chestnut_gel_cleanser_250ml",
+      "mode": "beauty",
+      "seconds": 1.77,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "01_molvany_lha_chestnut_gel_cleanser_250ml:02",
+          "where": "p02.sub",
+          "msg": "14.5->12.1pt lines=4 end=251/252 :: 'MOLVANY Hypoallergenic LHA Chestnut Shell Gel Cleanser is a '"
+        },
+        {
+          "page": "01_molvany_lha_chestnut_gel_cleanser_250ml:02",
+          "where": "p02.big",
+          "msg": "36->27.0pt width 322/322 :: 'LHA chestnut gel cleanser'"
+        },
+        {
+          "page": "01_molvany_lha_chestnut_gel_cleanser_250ml:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->8.9pt width 316/322 :: 'LHA · chestnut shell extract + powder · 8 hyaluronic acids ·'"
+        },
+        {
+          "page": "01_molvany_lha_chestnut_gel_cleanser_250ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 311/322 :: 'Chestnut shell extract and fine shell powder give a light ev'"
+        },
+        {
+          "page": "01_molvany_lha_chestnut_gel_cleanser_250ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 307/322 :: 'A multi-size hyaluronic acid blend for a fresh, non-tight fi'"
+        },
+        {
+          "page": "01_molvany_lha_chestnut_gel_cleanser_250ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 312/322 :: 'Cica leaf rounds out the gel; the brand lists a completed hy'"
+        },
+        {
+          "page": "01_molvany_lha_chestnut_gel_cleanser_250ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 296/322 :: 'Full-size 200 ml pump bottle plus a 50 ml bonus tube — 778 K'"
+        },
+        {
+          "page": "01_molvany_lha_chestnut_gel_cleanser_250ml:02",
+          "where": "p02.what",
+          "msg": "12.2->10.2pt lines=6 end=833/834 :: 'MOLVANY Hypoallergenic LHA Chestnut Shell Gel Cleanser is a '"
+        },
+        {
+          "page": "01_molvany_lha_chestnut_gel_cleanser_250ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->10.9pt lines=3 end=229/232 :: 'MOLVANY Hypoallergenic LHA Chestnut Shell Gel Cleanser is a '"
+        },
+        {
+          "page": "01_molvany_lha_chestnut_gel_cleanser_250ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN GEL CLEANSER · 250 ML · 200 ML + 50 ML BONUS…"
+        },
+        {
+          "page": "01_molvany_lha_chestnut_gel_cleanser_250ml:08",
+          "where": "p08.uses",
+          "msg": "12.5->11.0pt width 881/888 :: 'DAILY CLEANSER   ·   OILY T-ZONE   ·   BLACKHEAD CARE   ·   '"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 105,
+        "desc_len": 2462,
+        "krw_price": 27851,
+        "category_id": "100891",
+        "dims_cm": {
+          "w": 6,
+          "l": 6,
+          "h": 19
+        },
+        "weight_kg": 0.34,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 306
+    },
+    {
+      "folder": "02_eiom_trouble_biome_patch_mask_3sheets",
+      "mode": "beauty",
+      "seconds": 0.85,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "02_eiom_trouble_biome_patch_mask_3sheets:02",
+          "where": "p02.sub",
+          "msg": "14.5->13.3pt lines=3 end=239/252 :: 'EIOM Trouble Biome Patch Mask is a new-format mask: a mesh s'"
+        },
+        {
+          "page": "02_eiom_trouble_biome_patch_mask_3sheets:02",
+          "where": "p02.big",
+          "msg": "36->26.0pt width 313/322 :: 'Trouble biome patch mask'"
+        },
+        {
+          "page": "02_eiom_trouble_biome_patch_mask_3sheets:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->10.4pt width 319/322 :: 'Tea tree biome · 9.5 billion probiotic lysate · 3 sheets · 2'"
+        },
+        {
+          "page": "02_eiom_trouble_biome_patch_mask_3sheets:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.1pt width 304/322 :: 'A pore and sebum-care complex of evening primrose, kudzu, pi'"
+        },
+        {
+          "page": "02_eiom_trouble_biome_patch_mask_3sheets:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 309/322 :: 'Sticks flat to bare skin and needs no rinsing — peel off whe'"
+        },
+        {
+          "page": "02_eiom_trouble_biome_patch_mask_3sheets:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 322/322 :: '★4.5 on the global listing; the brand lists a completed suit'"
+        },
+        {
+          "page": "02_eiom_trouble_biome_patch_mask_3sheets:02",
+          "where": "p02.what",
+          "msg": "12.2->10.6pt lines=5 end=822/834 :: 'EIOM Trouble Biome Patch Mask is a new-format mask: a mesh s'"
+        },
+        {
+          "page": "02_eiom_trouble_biome_patch_mask_3sheets:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'EIOM Trouble Biome Patch Mask is a new-format mask: a mesh s'"
+        },
+        {
+          "page": "02_eiom_trouble_biome_patch_mask_3sheets:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.0pt kicker :: REAL PRODUCT & TEXTURE · KOREAN TROUBLE-CARE PATCH MASK · 3 SHEETS · 20 ML E…"
+        },
+        {
+          "page": "02_eiom_trouble_biome_patch_mask_3sheets:08",
+          "where": "p08.uses",
+          "msg": "12.5->12.0pt width 872/888 :: 'TROUBLE NIGHT   ·   OILY T-ZONE   ·   AFTER CLEANSING   ·   '"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 106,
+        "desc_len": 2396,
+        "krw_price": 24523,
+        "category_id": "100898",
+        "dims_cm": {
+          "w": 13,
+          "l": 10,
+          "h": 3
+        },
+        "weight_kg": 0.1,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 301
+    },
+    {
+      "folder": "03_aromatica_soothing_aloe_vera_gel_300ml",
+      "mode": "beauty",
+      "seconds": 0.87,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "03_aromatica_soothing_aloe_vera_gel_300ml:02",
+          "where": "p02.headline",
+          "msg": "34->23.5pt width 886/888 :: 'A 96% aloe leaf gel — cool, calm moisture for face and body,'"
+        },
+        {
+          "page": "03_aromatica_soothing_aloe_vera_gel_300ml:02",
+          "where": "p02.sub",
+          "msg": "14.5->13.3pt lines=3 end=239/252 :: 'AROMATICA Soothing Aloe Vera Gel is 96% aloe vera leaf juice'"
+        },
+        {
+          "page": "03_aromatica_soothing_aloe_vera_gel_300ml:02",
+          "where": "p02.big",
+          "msg": "36->31.0pt width 309/322 :: 'Soothing aloe vera gel'"
+        },
+        {
+          "page": "03_aromatica_soothing_aloe_vera_gel_300ml:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->9.4pt width 308/322 :: 'Aloe leaf juice 96% · 9 ingredients · vegan · 300 ml · 14,50'"
+        },
+        {
+          "page": "03_aromatica_soothing_aloe_vera_gel_300ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 318/322 :: 'Rosemary leaf water, star anise and scutellaria extracts rou'"
+        },
+        {
+          "page": "03_aromatica_soothing_aloe_vera_gel_300ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 305/322 :: '★4.7 from 14,502 buyers — one of the most reviewed aloe gels'"
+        },
+        {
+          "page": "03_aromatica_soothing_aloe_vera_gel_300ml:02",
+          "where": "p02.what",
+          "msg": "12.2->10.6pt lines=5 end=822/834 :: 'AROMATICA Soothing Aloe Vera Gel is 96% aloe vera leaf juice'"
+        },
+        {
+          "page": "03_aromatica_soothing_aloe_vera_gel_300ml:03",
+          "where": "p03.headline",
+          "msg": "30->23.5pt width 886/888 :: 'A 96% aloe leaf gel — cool, calm moisture for face and body,'"
+        },
+        {
+          "page": "03_aromatica_soothing_aloe_vera_gel_300ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'AROMATICA Soothing Aloe Vera Gel is 96% aloe vera leaf juice'"
+        },
+        {
+          "page": "03_aromatica_soothing_aloe_vera_gel_300ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN ALOE SOOTHING GEL · 300 ML · 1 PUMP BOTTLE ·…"
+        },
+        {
+          "page": "03_aromatica_soothing_aloe_vera_gel_300ml:08",
+          "where": "p08.uses",
+          "msg": "12.5->11.5pt width 860/888 :: 'AFTER SUN   ·   DAILY MOISTURE   ·   FACE & BODY   ·   AFTER'"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 108,
+        "desc_len": 2257,
+        "krw_price": 24315,
+        "category_id": "100893",
+        "dims_cm": {
+          "w": 7,
+          "l": 7,
+          "h": 10
+        },
+        "weight_kg": 0.36,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 293
+    },
+    {
+      "folder": "04_hanskin_cleansing_oil_blackhead_180ml",
+      "mode": "beauty",
+      "seconds": 0.88,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "04_hanskin_cleansing_oil_blackhead_180ml:02",
+          "where": "p02.headline",
+          "msg": "34->30.0pt width 883/888 :: 'A gentle PHA cleansing oil that melts blackheads and sunscre'"
+        },
+        {
+          "page": "04_hanskin_cleansing_oil_blackhead_180ml:02",
+          "where": "p02.sub",
+          "msg": "14.5->12.1pt lines=4 end=251/252 :: 'HANSKIN Pore Cleansing Oil & Blackhead PHA is the sensitive-'"
+        },
+        {
+          "page": "04_hanskin_cleansing_oil_blackhead_180ml:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->9.9pt width 320/322 :: 'PHA (gluconolactone) · plant oils · tea tree leaf oil · 180 '"
+        },
+        {
+          "page": "04_hanskin_cleansing_oil_blackhead_180ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 310/322 :: 'A gentle exfoliating acid that helps clear pore-clogging dea'"
+        },
+        {
+          "page": "04_hanskin_cleansing_oil_blackhead_180ml:02",
+          "where": "p02.what",
+          "msg": "12.2->10.2pt lines=6 end=833/834 :: 'HANSKIN Pore Cleansing Oil & Blackhead PHA is the sensitive-'"
+        },
+        {
+          "page": "04_hanskin_cleansing_oil_blackhead_180ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'HANSKIN Pore Cleansing Oil & Blackhead PHA is the sensitive-'"
+        },
+        {
+          "page": "04_hanskin_cleansing_oil_blackhead_180ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN CLEANSING OIL · 180 ML · 150 ML + 30 ML BONU…"
+        },
+        {
+          "page": "04_hanskin_cleansing_oil_blackhead_180ml:06",
+          "where": "p06.kicker",
+          "msg": "12.5->12.0pt kicker :: ROUTINE & HOW TO USE · FIRST · BLACKHEAD · SUNSCREEN · 180 ML · 150 ML + 3…"
+        },
+        {
+          "page": "04_hanskin_cleansing_oil_blackhead_180ml:08",
+          "where": "p08.uses",
+          "msg": "12.5->11.0pt width 887/888 :: 'FIRST CLEANSE   ·   BLACKHEAD CARE   ·   SUNSCREEN OFF   ·  '"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 104,
+        "desc_len": 2396,
+        "krw_price": 23275,
+        "category_id": "100891",
+        "dims_cm": {
+          "w": 6,
+          "l": 6,
+          "h": 18
+        },
+        "weight_kg": 0.24,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 299
+    },
+    {
+      "folder": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p",
+      "mode": "beauty",
+      "seconds": 0.83,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p:02",
+          "where": "p02.sub",
+          "msg": "14.5->13.3pt lines=3 end=239/252 :: 'MOLVANY Artichoke Soothing Pore Toner Pad is a jar of 70 ess'"
+        },
+        {
+          "page": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p:02",
+          "where": "p02.big",
+          "msg": "36->24.0pt width 321/322 :: 'Artichoke soothing toner pad'"
+        },
+        {
+          "page": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->8.9pt width 322/322 :: 'Artichoke + heartleaf + niacinamide · 70 pads · 65 mm · twee'"
+        },
+        {
+          "page": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 322/322 :: 'Heartleaf cools and niacinamide supports a clearer, balanced'"
+        },
+        {
+          "page": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 315/322 :: 'Each 65 × 65 mm pad has a centre tear line so it splits for '"
+        },
+        {
+          "page": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 306/322 :: 'The brand lists suitability testing for sensitive and troubl'"
+        },
+        {
+          "page": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p:02",
+          "where": "p02.what",
+          "msg": "12.2->10.6pt lines=5 end=822/834 :: 'MOLVANY Artichoke Soothing Pore Toner Pad is a jar of 70 ess'"
+        },
+        {
+          "page": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'MOLVANY Artichoke Soothing Pore Toner Pad is a jar of 70 ess'"
+        },
+        {
+          "page": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN TONER PAD · 70 PADS · 160 G JAR · REAL PHOTOS"
+        },
+        {
+          "page": "05_molvany_artichoke_soothing_acne_pore_toner_pad_70p:08",
+          "where": "p08.uses",
+          "msg": "12.5->11.5pt width 863/888 :: 'AFTER CLEANSING   ·   OILY T-ZONE   ·   QUICK PAD PACK   ·  '"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 117,
+        "desc_len": 2282,
+        "krw_price": 29515,
+        "category_id": "100892",
+        "dims_cm": {
+          "w": 9,
+          "l": 9,
+          "h": 8
+        },
+        "weight_kg": 0.24,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 298
+    },
+    {
+      "folder": "06_menokin_30s_quick_bubble_mask_moist_95ml",
+      "mode": "beauty",
+      "seconds": 0.87,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "06_menokin_30s_quick_bubble_mask_moist_95ml:02",
+          "where": "p02.headline",
+          "msg": "34->28.0pt width 883/888 :: 'A 30-second bubble mask — pump, let it foam, no sheet and no'"
+        },
+        {
+          "page": "06_menokin_30s_quick_bubble_mask_moist_95ml:02",
+          "where": "p02.sub",
+          "msg": "14.5->12.5pt lines=3 end=236/252 :: 'MENOKIN 30 Seconds Quick Bubble Mask Moist is a pump bottle '"
+        },
+        {
+          "page": "06_menokin_30s_quick_bubble_mask_moist_95ml:02",
+          "where": "p02.big",
+          "msg": "36->23.0pt width 318/322 :: '30-second quick bubble mask'"
+        },
+        {
+          "page": "06_menokin_30s_quick_bubble_mask_moist_95ml:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->10.4pt width 307/322 :: '8 hyaluronic acids · madecassoside · no sheet · no rinse · 9'"
+        },
+        {
+          "page": "06_menokin_30s_quick_bubble_mask_moist_95ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 303/322 :: 'Pump, spread and let the fine bubbles rise — done in about 3'"
+        },
+        {
+          "page": "06_menokin_30s_quick_bubble_mask_moist_95ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 316/322 :: 'No sheet to unfold and nothing to rinse off — ★4.37 from 506'"
+        },
+        {
+          "page": "06_menokin_30s_quick_bubble_mask_moist_95ml:02",
+          "where": "p02.what",
+          "msg": "12.2->10.2pt lines=6 end=833/834 :: 'MENOKIN 30 Seconds Quick Bubble Mask Moist is a pump bottle '"
+        },
+        {
+          "page": "06_menokin_30s_quick_bubble_mask_moist_95ml:03",
+          "where": "p03.headline",
+          "msg": "30->28.0pt width 883/888 :: 'A 30-second bubble mask — pump, let it foam, no sheet and no'"
+        },
+        {
+          "page": "06_menokin_30s_quick_bubble_mask_moist_95ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'MENOKIN 30 Seconds Quick Bubble Mask Moist is a pump bottle '"
+        },
+        {
+          "page": "06_menokin_30s_quick_bubble_mask_moist_95ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN QUICK BUBBLE MASK · 95 ML · 1 PUMP BOTTLE ·…"
+        },
+        {
+          "page": "06_menokin_30s_quick_bubble_mask_moist_95ml:06",
+          "where": "p06.kicker",
+          "msg": "12.5->12.0pt kicker :: ROUTINE & HOW TO USE · 30-SECOND · MORNING · BEFORE · 95 ML · 1 PUMP BOTTLE"
+        },
+        {
+          "page": "06_menokin_30s_quick_bubble_mask_moist_95ml:08",
+          "where": "p08.uses",
+          "msg": "12.5->11.0pt width 865/888 :: '30-SECOND MASK   ·   MORNING PREP   ·   BEFORE MAKEUP   ·   '"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 110,
+        "desc_len": 2186,
+        "krw_price": 38459,
+        "category_id": "100898",
+        "dims_cm": {
+          "w": 6,
+          "l": 6,
+          "h": 16
+        },
+        "weight_kg": 0.16,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 296
+    },
+    {
+      "folder": "07_frommedi_hydrogel_mask_azulene_cica_4sheets",
+      "mode": "beauty",
+      "seconds": 0.86,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "07_frommedi_hydrogel_mask_azulene_cica_4sheets:02",
+          "where": "p02.sub",
+          "msg": "14.5->12.1pt lines=3 end=234/252 :: 'frommedi Azulene Cica Calming Mask is a hydrogel sheet mask '"
+        },
+        {
+          "page": "07_frommedi_hydrogel_mask_azulene_cica_4sheets:02",
+          "where": "p02.big",
+          "msg": "36->25.5pt width 321/322 :: 'Azulene cica hydrogel mask'"
+        },
+        {
+          "page": "07_frommedi_hydrogel_mask_azulene_cica_4sheets:02",
+          "where": "p02.big_sub",
+          "msg": "11.4->8.9pt width 321/322 :: 'Guaiazulene · centella · madecassoside · ceramide NP · 4 she'"
+        },
+        {
+          "page": "07_frommedi_hydrogel_mask_azulene_cica_4sheets:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 302/322 :: 'Wear it for hours or as a sleeping pack — 1,122 Korean revie'"
+        },
+        {
+          "page": "07_frommedi_hydrogel_mask_azulene_cica_4sheets:02",
+          "where": "p02.what",
+          "msg": "12.2->10.2pt lines=5 end=819/834 :: 'frommedi Azulene Cica Calming Mask is a hydrogel sheet mask '"
+        },
+        {
+          "page": "07_frommedi_hydrogel_mask_azulene_cica_4sheets:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'frommedi Azulene Cica Calming Mask is a hydrogel sheet mask '"
+        },
+        {
+          "page": "07_frommedi_hydrogel_mask_azulene_cica_4sheets:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN HYDROGEL MASK · 4 SHEETS · 30 G EACH · REAL…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 116,
+        "desc_len": 2311,
+        "krw_price": 31387,
+        "category_id": "100898",
+        "dims_cm": {
+          "w": 14,
+          "l": 11,
+          "h": 3
+        },
+        "weight_kg": 0.16,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 293
+    },
+    {
+      "folder": "08_ataga_snow_sun_serum_30ml",
+      "mode": "beauty",
+      "seconds": 0.82,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "08_ataga_snow_sun_serum_30ml:02",
+          "where": "p02.sub",
+          "msg": "14.5->13.7pt lines=3 end=241/252 :: 'ATAGA Snow Sun Serum is a triple-functional sun serum — SPF5'"
+        },
+        {
+          "page": "08_ataga_snow_sun_serum_30ml:02",
+          "where": "p02.big",
+          "msg": "36->28.5pt width 322/322 :: 'Snow sun serum SPF50+'"
+        },
+        {
+          "page": "08_ataga_snow_sun_serum_30ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 320/322 :: 'UV protection, brightening and wrinkle-care functional claim'"
+        },
+        {
+          "page": "08_ataga_snow_sun_serum_30ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 306/322 :: 'Botanical extract and glutathione for a bright, clear-lookin'"
+        },
+        {
+          "page": "08_ataga_snow_sun_serum_30ml:02",
+          "where": "p02.what",
+          "msg": "12.2->10.6pt lines=5 end=822/834 :: 'ATAGA Snow Sun Serum is a triple-functional sun serum — SPF5'"
+        },
+        {
+          "page": "08_ataga_snow_sun_serum_30ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'ATAGA Snow Sun Serum is a triple-functional sun serum — SPF5'"
+        },
+        {
+          "page": "08_ataga_snow_sun_serum_30ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN TONE-UP SUN SERUM · 30 ML · 1 PUMP BOTTLE +…"
+        },
+        {
+          "page": "08_ataga_snow_sun_serum_30ml:06",
+          "where": "p06.kicker",
+          "msg": "12.5->12.0pt kicker :: ROUTINE & HOW TO USE · MORNING · TONE-UP · UNDER · 30 ML · 1 PUMP BOTTLE +…"
+        },
+        {
+          "page": "08_ataga_snow_sun_serum_30ml:08",
+          "where": "p08.uses",
+          "msg": "12.5->11.5pt width 874/888 :: 'MORNING LAST STEP   ·   TONE-UP DAY   ·   UNDER MAKEUP   ·  '"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 100,
+        "desc_len": 2160,
+        "krw_price": 39291,
+        "category_id": "100901",
+        "dims_cm": {
+          "w": 5,
+          "l": 5,
+          "h": 13
+        },
+        "weight_kg": 0.09,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 297
+    }
+  ],
+  "warnings": [],
+  "summary": {
+    "products": 8,
+    "elapsed_seconds": 7.78,
+    "overflows": 0,
+    "auto_shrinks": 79,
+    "guard_findings": 0,
+    "comparison_sheet": null
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "Madeca21",
+  "title": "Madeca21 Clear Spot Patch 24 Patches (10mm x 12 + 12mm x 12) | Thin Hydrocolloid Spot Cover | Made in Korea",
+  "desc_parts": {
+    "hook": "CLEAR SPOT PATCH — 24 HYDROCOLLOID PATCHES, 10 MM + 12 MM, RESEALABLE POUCH, 5,454 KOREAN REVIEWS.",
+    "range": "DAYTIME COVER · OVERNIGHT PATCH · AFTER CLEANSING · T-ZONE SPOTS — ONE CLEAR SPOT PATCH, MANY WAYS TO USE IT.",
+    "lead": "Madeca21 Clear Spot Patch packs 24 thin hydrocolloid patches in two sizes: twelve 10 mm and twelve 12 mm. The clear patch sits flat over a spot, helps block outside dirt and fingers, and turns cloudy white as it absorbs. Peeling one off the sheet takes a second, and the resealable pouch keeps the rest clean and dry. Made in Korea. 5,454 Korean reviews at ★4.8.",
+    "benefits": [
+      [
+        "24 patches in one pouch",
+        "Twelve 10 mm and twelve 12 mm patches in a resealable pouch."
+      ],
+      [
+        "Thin hydrocolloid",
+        "A clear, low-profile patch that sits flat on the skin."
+      ],
+      [
+        "Two sizes",
+        "Smaller 10 mm patches for tiny spots, 12 mm for larger areas."
+      ],
+      [
+        "Resealable pouch",
+        "Zip the pouch closed and keep the rest clean and dry."
+      ],
+      [
+        "5,454 Korean reviews",
+        "★4.8 from 5,454 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Daytime cover",
+      "Overnight patch",
+      "After cleansing",
+      "T-zone spots",
+      "Chin & jaw",
+      "Travel pouch"
+    ],
+    "also_uses": "Clear Spot Patch · 24 hydrocolloid patches · 10 mm + 12 mm · made in Korea.",
+    "getting": "1 × Madeca21 Clear Spot Patch (24 patches: 12 x 10 mm + 12 x 12 mm).",
+    "how_to_use": [
+      [
+        "Cleanse and dry",
+        "Wash the area and dry it fully — no skincare under the patch."
+      ],
+      [
+        "Peel and place",
+        "Lift a patch from the sheet and press it over the spot."
+      ],
+      [
+        "Change when white",
+        "Swap for a fresh patch when it turns cloudy white."
+      ]
+    ],
+    "when": [
+      "Daytime cover · overnight · travel",
+      "Spots on the face, chin, jaw line or back."
+    ],
+    "specs": "1 × Madeca21 Clear Spot Patch pouch — 24 patches (12 x 10 mm + 12 x 12 mm) · made in Korea",
+    "care": "Cleanse the spot and dry it fully before applying. Close the pouch and store in a cool, dry place.",
+    "keywords": [
+      "spot patch",
+      "hydrocolloid patch",
+      "pimple patch",
+      "blemish patch",
+      "madeca21",
+      "korean patch",
+      "spot cover",
+      "thin patch",
+      "overnight patch",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.03,
+  "dims_cm": {
+    "w": 11,
+    "l": 16,
+    "h": 1
+  },
+  "package_size_cm": {
+    "length": 16,
+    "width": 11,
+    "height": 1,
+    "note": "ESTIMATE for one resealable pouch with carton — measure before shipping."
+  },
+  "target_php": 399,
+  "krw_price": 8299,
+  "krw_price_formula": "PH ₱399 × 20.8 = 8299원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 399
+  },
+  "net_krw": {
+    "PH": 1168
+  },
+  "net_krw_std": {
+    "PH": 3604
+  },
+  "margin_pct": {
+    "PH": 26.9
+  },
+  "margin_pct_std": {
+    "PH": 43.4
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "PH": 209
+  },
+  "bait_discount_pct": {
+    "PH": 47.6
+  },
+  "bait_scheme": {
+    "PH": "1번(50%상한)"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 2000,
+  "billed_g": 30,
+  "vol_g": 18,
+  "category": "Beauty > Skincare > Acne Treatment",
+  "category_id": "100904",
+  "parent_sku": "EBT-B95-02-KR-MD21-SPOT24",
+  "specs": {
+    "product": "Madeca21 Clear Spot Patch",
+    "count": "24 patches",
+    "sizes": "10 mm x 12 + 12 mm x 12",
+    "material": "Hydrocolloid",
+    "pack": "Resealable pouch",
+    "use": "Spot cover · day or night",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "spot patch",
+    "hydrocolloid patch",
+    "pimple patch",
+    "blemish patch",
+    "madeca21",
+    "korean patch",
+    "spot cover",
+    "thin patch",
+    "overnight patch",
+    "made in korea"
+  ],
+  "sourcing_note": "마데카21 클리어 스팟큐어패치 24매 · 2,000원(다이소몰 품번 1044557) · ★4.8(5,454) · 일간 랭킹 26위 · 4만개+ 구매 · 매장픽업 오늘 픽업가능 (2026-12-31)",
+  "notes": "동국제약 마데카21, 제조 (주)코바스, 제조국 대한민국. 하이드로콜로이드 패치 24매(10mm×12매 + 12mm×12매). 원산지 대한민국. 무게·치수 추정. 카피 금지어(의료·cure·acne 등) 회피 — 'Clear Spot Patch'로 표기.",
+  "sourcing_batch": "shopee_batch95_daiso_kbeauty_ph_2026-12-31",
+  "local_price_evidence": "Daiso Mall 1044557 (★★★★4.8, 5,454건, 4만개+ 구매, 매장픽업, 2026-12-31). PH anchor: Dal and Byeol PH(다이소 리셀러) [DAISO] MADECA21 Clear Patch 24pcs ₱200; Jesminda $2.00. PH live 같은 계열 Madeca21 Relief Spot Care Patch 68매 ₱179.",
+  "bestseller_rank": "마데카21 클리어 스팟큐어패치 24매 · 2,000원 · ★4.8(5,454) · 일간 랭킹 26위 · 4만개+ 구매 (다이소몰 2026-12-31)",
+  "source_platform": "Shopee PH",
+  "claim_badge": "24 PATCHES · 2 SIZES",
+  "index": 2,
+  "folder": "02_madeca21_clear_spot_cure_patch_24",
+  "slug": "madeca21_clear_spot_cure_patch_24",
+  "mode": "beauty",
+  "dims_cm_source": "16.0×11.0×0.6 cm → 올림 정수 16×11×1 cm (템플릿 정수 cm 요구)",
+  "description": "CLEAR SPOT PATCH — 24 HYDROCOLLOID PATCHES, 10 MM + 12 MM, RESEALABLE POUCH, 5,454 KOREAN REVIEWS.\nDAYTIME COVER · OVERNIGHT PATCH · AFTER CLEANSING · T-ZONE SPOTS — ONE CLEAR SPOT PATCH, MANY WAYS TO USE IT.\nMadeca21 Clear Spot Patch packs 24 thin hydrocolloid patches in two sizes: twelve 10 mm and twelve 12 mm. The clear patch sits flat over a spot, helps block outside dirt and fingers, and turns cloudy white as it absorbs. Peeling one off the sheet takes a second, and the resealable pouch keeps the rest clean and dry. Made in Korea. 5,454 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· 24 patches in one pouch — Twelve 10 mm and twelve 12 mm patches in a resealable pouch.\n· Thin hydrocolloid — A clear, low-profile patch that sits flat on the skin.\n· Two sizes — Smaller 10 mm patches for tiny spots, 12 mm for larger areas.\n· Resealable pouch — Zip the pouch closed and keep the rest clean and dry.\n· 5,454 Korean reviews — ★4.8 from 5,454 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Daytime cover\n· Overnight patch\n· After cleansing\n· T-zone spots\n· Chin & jaw\n· Travel pouch\n\nClear Spot Patch · 24 hydrocolloid patches · 10 mm + 12 mm · made in Korea.\n\nWHAT YOU GET\n1 × Madeca21 Clear Spot Patch (24 patches: 12 x 10 mm + 12 x 12 mm).\n\nHOW TO USE\n1. Cleanse and dry — Wash the area and dry it fully — no skincare under the patch.\n2. Peel and place — Lift a patch from the sheet and press it over the spot.\n3. Change when white — Swap for a fresh patch when it turns cloudy white.\n\nWHEN IT'S BEST\n· Daytime cover · overnight · travel\n· Spots on the face, chin, jaw line or back.\n\nSIZE & SPECS\n1 × Madeca21 Clear Spot Patch pouch — 24 patches (12 x 10 mm + 12 x 12 mm) · made in Korea\n\nCARE & CAUTIONS\nCleanse the spot and dry it fully before applying. Close the pouch and store in a cool, dry place.\n\nKeywords: spot patch, hydrocolloid patch, pimple patch, blemish patch, madeca21, korean patch, spot cover, thin patch, overnight patch, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259l-mxdgn9jsqlnica",
+    "sg-11134201-825ba-mxdgkz24xqfmb1",
+    "sg-11134201-825av-mxdgkz16y9swdb",
+    "sg-11134201-82594-mxdgkz1qruac35",
+    "sg-11134201-82582-mxdgkz3d6mf54a",
+    "sg-11134201-825az-mxdgl03gxds4d6",
+    "sg-11134201-8257x-mxdgl080rkeb03",
+    "sg-11134201-8258i-mxdgl055snpg32",
+    "sg-11134201-825ai-mxdgl043vbq6b0"
+  ]
+}

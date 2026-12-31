@@ -1,0 +1,186 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "VT COSMETICS",
+  "title": "VT PDRN Glow Lifting Mask 27g + Essence 1.5ml | 2-Step Chin & Jawline Sheet Mask | Made in Korea",
+  "desc_parts": {
+    "hook": "PDRN LIFTING MASK — CHIN & JAWLINE SHEET + 1.5 ML PDRN ESSENCE, 2 STEPS, 80,000+ SOLD.",
+    "range": "JAWLINE · CHIN & DOUBLE CHIN · PRE-MAKEUP · NIGHT CARE — ONE PDRN LIFTING MASK, MANY WAYS TO USE IT.",
+    "lead": "VT PDRN Glow Lifting Mask is a 2-step pouch built around the chin and jawline: a thick, stretchy sheet that hooks under the chin and pulls along the jaw, then a 1.5 ml PDRN glow essence to pat in. It is registered for wrinkle care and brightening and tested for low irritation. Wear the sheet 10–20 minutes. Made in Korea. 2,712 Korean reviews at ★4.8.",
+    "benefits": [
+      [
+        "2 steps in one pouch",
+        "Step 1 lifting sheet, then Step 2 glow essence in the same sachet."
+      ],
+      [
+        "Chin and jawline wrap",
+        "The sheet is cut to hook under the chin and pull up along the jaw."
+      ],
+      [
+        "Stretchy, thick sheet",
+        "A dense, stretchy sheet that hugs the jaw line while you wear it."
+      ],
+      [
+        "PDRN essence step",
+        "A 1.5 ml PDRN glow essence to press in after the mask."
+      ],
+      [
+        "2,712 Korean reviews",
+        "★4.8 from 2,712 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Jawline",
+      "Chin & double chin",
+      "Pre-makeup",
+      "Night care",
+      "Special day",
+      "Travel pouch"
+    ],
+    "also_uses": "VT PDRN Glow Lifting Mask · 27 g sheet + 1.5 ml essence · made in Korea.",
+    "getting": "1 × VT PDRN Glow Lifting Mask pouch — 1 sheet (27 g) + 1 essence (1.5 ml).",
+    "how_to_use": [
+      [
+        "Place and hook",
+        "Unfold the sheet, fit the chin part and pull the sides up along the jaw."
+      ],
+      [
+        "Wear 10–20 minutes",
+        "Leave it on for 10–20 minutes, then remove."
+      ],
+      [
+        "Press in the essence",
+        "Open the 1.5 ml essence and pat it over the area."
+      ]
+    ],
+    "when": [
+      "Before an event · night care · travel · special days",
+      "Chin, jawline and lower cheeks."
+    ],
+    "specs": "1 × VT PDRN Glow Lifting Mask — 1 sheet (27 g) + 1 essence (1.5 ml) · made in Korea",
+    "care": "Start on clean, dry skin after toner. Store the pouch flat in a cool, dry place.",
+    "keywords": [
+      "lifting mask",
+      "jawline mask",
+      "chin mask",
+      "pdrn mask",
+      "vt pdrn",
+      "korean sheet mask",
+      "2 step mask",
+      "v line mask",
+      "double chin mask",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.05,
+  "dims_cm": {
+    "w": 12,
+    "l": 16,
+    "h": 2
+  },
+  "package_size_cm": {
+    "length": 16,
+    "width": 12,
+    "height": 2,
+    "note": "ESTIMATE for one flat pouch — measure before shipping."
+  },
+  "target_php": 399,
+  "krw_price": 8299,
+  "krw_price_formula": "PH ₱399 × 20.8 = 8299원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 399
+  },
+  "net_krw": {
+    "PH": 1168
+  },
+  "net_krw_std": {
+    "PH": 3604
+  },
+  "margin_pct": {
+    "PH": 26.9
+  },
+  "margin_pct_std": {
+    "PH": 43.4
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "PH": 209
+  },
+  "bait_discount_pct": {
+    "PH": 47.6
+  },
+  "bait_scheme": {
+    "PH": "1번(50%상한)"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 2000,
+  "billed_g": 50,
+  "vol_g": 48,
+  "category": "Beauty > Skincare > Face Mask & Packs",
+  "category_id": "100898",
+  "parent_sku": "EBT-B95-04-KR-VT-PDRN-LIFT1",
+  "specs": {
+    "product": "VT PDRN Glow Lifting Mask",
+    "contents": "1 sheet 27 g + 1 essence 1.5 ml",
+    "type": "2-step lifting sheet mask",
+    "functional": "Wrinkle care + brightening",
+    "skin": "All skin types",
+    "wear_time": "10–20 minutes",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "lifting mask",
+    "jawline mask",
+    "chin mask",
+    "pdrn mask",
+    "vt pdrn",
+    "korean sheet mask",
+    "2 step mask",
+    "v line mask",
+    "double chin mask",
+    "made in korea"
+  ],
+  "sourcing_note": "VT PDRN 광채리프팅마스크 1매 27g+광채에센스 1.5ml · 2,000원(다이소몰 품번 1067500) · ★4.8(2,712) · 마스크팩 12위 · 8만개+ 구매 · 매장픽업 오늘 픽업가능 (2026-12-31)",
+  "notes": "다이소 전용 VT PDRN 라인. 주름개선·미백 기능성, 저자극 임상. 2단계(리프팅 시트 + 광채 에센스). 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch95_daiso_kbeauty_ph_2026-12-31",
+  "local_price_evidence": "Daiso Mall 1067500 (★★★★4.8, 2,712건, 8만개+ 구매, 마스크팩 12위, 매장픽업, 2026-12-31). PH live 같은 라인 VT PDRN Glow Sheet Mask 1매 ₱119 · Tone-On Jelly Skin Pack 60매 ₱699. PH 리스팅 미확인.",
+  "bestseller_rank": "VT PDRN 광채리프팅마스크 1매 27g+광채에센스 1.5ml · 2,000원 · ★4.8(2,712) · 마스크팩 12위 · 8만개+ 구매 (다이소몰 2026-12-31)",
+  "source_platform": "Shopee PH",
+  "claim_badge": "2-STEP · 27 G + 1.5 ML",
+  "index": 4,
+  "folder": "04_vt_pdrn_glow_lifting_mask",
+  "slug": "vt_pdrn_glow_lifting_mask",
+  "mode": "beauty",
+  "dims_cm_source": "16.0×12.0×1.5 cm → 올림 정수 16×12×2 cm (템플릿 정수 cm 요구)",
+  "description": "PDRN LIFTING MASK — CHIN & JAWLINE SHEET + 1.5 ML PDRN ESSENCE, 2 STEPS, 80,000+ SOLD.\nJAWLINE · CHIN & DOUBLE CHIN · PRE-MAKEUP · NIGHT CARE — ONE PDRN LIFTING MASK, MANY WAYS TO USE IT.\nVT PDRN Glow Lifting Mask is a 2-step pouch built around the chin and jawline: a thick, stretchy sheet that hooks under the chin and pulls along the jaw, then a 1.5 ml PDRN glow essence to pat in. It is registered for wrinkle care and brightening and tested for low irritation. Wear the sheet 10–20 minutes. Made in Korea. 2,712 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· 2 steps in one pouch — Step 1 lifting sheet, then Step 2 glow essence in the same sachet.\n· Chin and jawline wrap — The sheet is cut to hook under the chin and pull up along the jaw.\n· Stretchy, thick sheet — A dense, stretchy sheet that hugs the jaw line while you wear it.\n· PDRN essence step — A 1.5 ml PDRN glow essence to press in after the mask.\n· 2,712 Korean reviews — ★4.8 from 2,712 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Jawline\n· Chin & double chin\n· Pre-makeup\n· Night care\n· Special day\n· Travel pouch\n\nVT PDRN Glow Lifting Mask · 27 g sheet + 1.5 ml essence · made in Korea.\n\nWHAT YOU GET\n1 × VT PDRN Glow Lifting Mask pouch — 1 sheet (27 g) + 1 essence (1.5 ml).\n\nHOW TO USE\n1. Place and hook — Unfold the sheet, fit the chin part and pull the sides up along the jaw.\n2. Wear 10–20 minutes — Leave it on for 10–20 minutes, then remove.\n3. Press in the essence — Open the 1.5 ml essence and pat it over the area.\n\nWHEN IT'S BEST\n· Before an event · night care · travel · special days\n· Chin, jawline and lower cheeks.\n\nSIZE & SPECS\n1 × VT PDRN Glow Lifting Mask — 1 sheet (27 g) + 1 essence (1.5 ml) · made in Korea\n\nCARE & CAUTIONS\nStart on clean, dry skin after toner. Store the pouch flat in a cool, dry place.\n\nKeywords: lifting mask, jawline mask, chin mask, pdrn mask, vt pdrn, korean sheet mask, 2 step mask, v line mask, double chin mask, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259q-mxdgnc5bk8pj89",
+    "sg-11134201-82590-mxdgl3rj0hlsa9",
+    "sg-11134201-825b7-mxdgl3lfnf9x91",
+    "sg-11134201-82591-mxdgl3lb5vz3f8",
+    "sg-11134201-82590-mxdgl3mckyl545",
+    "sg-11134201-8258k-mxdgl4oinncw92",
+    "sg-11134201-825aj-mxdgl4oojpjre9",
+    "sg-11134201-8258e-mxdgl4o1ssgoff",
+    "sg-11134201-8259p-mxdgl4p6dn2w6d"
+  ]
+}

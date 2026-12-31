@@ -1,0 +1,184 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "dinsee",
+  "title": "dinsee The Glow Aurora NMN + PDRN Glow Prep Serum 30ml | Pearly Makeup-Prep Serum | Made in Korea",
+  "desc_parts": {
+    "hook": "GLOW PREP SERUM — NMN + GRAPE PDRN, PEARLY GLOW, MAKEUP-PREP SERUM, 30 ML, 373 KOREAN REVIEWS.",
+    "range": "BEFORE MAKEUP · AFTER TONER · GLOW LAYER · NECK & HANDS — ONE GLOW PREP SERUM, MANY WAYS TO USE IT.",
+    "lead": "dinsee The Glow Aurora Glow Prep Serum is built as a makeup-prep step: a 30 ml serum with a fine pearly sheen that helps skin look smooth and lit before base. It carries NMN, grape PDRN, collagen, hyaluronic acid, panthenol and niacinamide, and is registered for wrinkle care and brightening. It is tested on sensitive skin and described by buyers as a moist, makeup-gripping prep step. Made in Korea. 373 Korean reviews at ★4.7.",
+    "benefits": [
+      [
+        "Pearly glow finish",
+        "A fine pearl sheen that catches light for a lit-from-within look."
+      ],
+      [
+        "NMN + grape PDRN",
+        "Nicotinamide mononucleotide and grape-derived PDRN lead the line."
+      ],
+      [
+        "Collagen + hyaluronic acid",
+        "Two moisture and firmness ingredients for a plump feel."
+      ],
+      [
+        "Makeup-prep step",
+        "Helps skin feel smooth and keeps base makeup sitting well."
+      ],
+      [
+        "Wrinkle & brightening · 373 reviews",
+        "Dual functional; ★4.7 from 373 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Before makeup",
+      "After toner",
+      "Glow layer",
+      "Neck & hands",
+      "Night step",
+      "Mix with cream"
+    ],
+    "also_uses": "dinsee The Glow Aurora Glow Prep Serum · 30 ml · NMN + PDRN · made in Korea.",
+    "getting": "1 × dinsee The Glow Aurora Glow Prep Serum (30 ml).",
+    "how_to_use": [
+      [
+        "After toner",
+        "Apply two or three drops after toner on clean skin."
+      ],
+      [
+        "Press over face",
+        "Press over cheeks, forehead and chin until absorbed."
+      ],
+      [
+        "Follow with cream or makeup",
+        "Layer cream on top, or go straight to base makeup."
+      ]
+    ],
+    "when": [
+      "After toner · before makeup · night routine",
+      "Face and neck — cheeks, forehead, chin and neck."
+    ],
+    "specs": "1 × dinsee The Glow Aurora Glow Prep Serum — 30 ml pump bottle · made in Korea",
+    "care": "Apply after toner on clean skin. Close the pump and keep away from direct sunlight and heat.",
+    "keywords": [
+      "glow serum",
+      "prep serum",
+      "makeup primer serum",
+      "pdrn serum",
+      "nmn serum",
+      "pearl glow",
+      "korean serum",
+      "dinsee",
+      "hydrating serum",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.1,
+  "dims_cm": {
+    "w": 4,
+    "l": 4,
+    "h": 12
+  },
+  "package_size_cm": {
+    "length": 4,
+    "width": 4,
+    "height": 12,
+    "note": "ESTIMATE for one 30 ml pump bottle with carton — measure before shipping."
+  },
+  "target_php": 639,
+  "krw_price": 13291,
+  "krw_price_formula": "PH ₱639 × 20.8 = 13291원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 639
+  },
+  "net_krw": {
+    "PH": 4293
+  },
+  "net_krw_std": {
+    "PH": 4293
+  },
+  "margin_pct": {
+    "PH": 32.3
+  },
+  "margin_pct_std": {
+    "PH": 32.3
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "PH": 599
+  },
+  "net_krw_std_after_addon5": {
+    "PH": 3626
+  },
+  "cogs_krw": 5000,
+  "billed_g": 100,
+  "vol_g": 24,
+  "category": "Beauty > Skincare > Facial Serum & Essence",
+  "category_id": "100896",
+  "parent_sku": "EBT-B95-07-KR-DINSEE-PREP30",
+  "specs": {
+    "product": "dinsee The Glow Aurora Glow Prep Serum",
+    "volume": "30 ml",
+    "type": "Glow prep serum",
+    "key_ingredients": "NMN, grape PDRN, collagen, hyaluronic acid, panthenol, niacinamide",
+    "functional": "Wrinkle care + brightening",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "glow serum",
+    "prep serum",
+    "makeup primer serum",
+    "pdrn serum",
+    "nmn serum",
+    "pearl glow",
+    "korean serum",
+    "dinsee",
+    "hydrating serum",
+    "made in korea"
+  ],
+  "sourcing_note": "딘시 더글로우 오로라 NMN 피디알엔 광채프렙 세럼 30ml · 5,000원(다이소몰 품번 1079086) · ★4.7(373) · 매장픽업 오늘 픽업가능 (2026-12-31)",
+  "notes": "유한양행 책임판매 · 제조국 대한민국. 주름개선·미백 기능성, 민감성 임상. 펄 광채 프렙 세럼. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch95_daiso_kbeauty_ph_2026-12-31",
+  "local_price_evidence": "Daiso Mall 1079086 (★★★★4.7, 373건, 매장픽업, 2026-12-31). PH Shopee/Lazada 리스팅 미확인.",
+  "bestseller_rank": "딘시 더글로우 오로라 NMN 피디알엔 광채프렙 세럼 30ml · 5,000원 · ★4.7(373) (다이소몰 2026-12-31)",
+  "source_platform": "Shopee PH",
+  "claim_badge": "NMN + PDRN · PEARL GLOW",
+  "index": 7,
+  "folder": "07_dinsee_aurora_glow_prep_serum_30ml",
+  "slug": "dinsee_aurora_glow_prep_serum_30ml",
+  "mode": "beauty",
+  "dims_cm_source": "3.5×3.5×12.0 cm → 올림 정수 4×4×12 cm (템플릿 정수 cm 요구)",
+  "description": "GLOW PREP SERUM — NMN + GRAPE PDRN, PEARLY GLOW, MAKEUP-PREP SERUM, 30 ML, 373 KOREAN REVIEWS.\nBEFORE MAKEUP · AFTER TONER · GLOW LAYER · NECK & HANDS — ONE GLOW PREP SERUM, MANY WAYS TO USE IT.\ndinsee The Glow Aurora Glow Prep Serum is built as a makeup-prep step: a 30 ml serum with a fine pearly sheen that helps skin look smooth and lit before base. It carries NMN, grape PDRN, collagen, hyaluronic acid, panthenol and niacinamide, and is registered for wrinkle care and brightening. It is tested on sensitive skin and described by buyers as a moist, makeup-gripping prep step. Made in Korea. 373 Korean reviews at ★4.7.\n\nWHY YOU'LL LOVE IT\n· Pearly glow finish — A fine pearl sheen that catches light for a lit-from-within look.\n· NMN + grape PDRN — Nicotinamide mononucleotide and grape-derived PDRN lead the line.\n· Collagen + hyaluronic acid — Two moisture and firmness ingredients for a plump feel.\n· Makeup-prep step — Helps skin feel smooth and keeps base makeup sitting well.\n· Wrinkle & brightening · 373 reviews — Dual functional; ★4.7 from 373 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Before makeup\n· After toner\n· Glow layer\n· Neck & hands\n· Night step\n· Mix with cream\n\ndinsee The Glow Aurora Glow Prep Serum · 30 ml · NMN + PDRN · made in Korea.\n\nWHAT YOU GET\n1 × dinsee The Glow Aurora Glow Prep Serum (30 ml).\n\nHOW TO USE\n1. After toner — Apply two or three drops after toner on clean skin.\n2. Press over face — Press over cheeks, forehead and chin until absorbed.\n3. Follow with cream or makeup — Layer cream on top, or go straight to base makeup.\n\nWHEN IT'S BEST\n· After toner · before makeup · night routine\n· Face and neck — cheeks, forehead, chin and neck.\n\nSIZE & SPECS\n1 × dinsee The Glow Aurora Glow Prep Serum — 30 ml pump bottle · made in Korea\n\nCARE & CAUTIONS\nApply after toner on clean skin. Close the pump and keep away from direct sunlight and heat.\n\nKeywords: glow serum, prep serum, makeup primer serum, pdrn serum, nmn serum, pearl glow, korean serum, dinsee, hydrating serum, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259u-mxdglae29qfzb9",
+    "sg-11134201-8259u-mxdglahgjy8nd6",
+    "sg-11134201-8258z-mxdgladr6rko7a",
+    "sg-11134201-825as-mxdgladi0o4ede",
+    "sg-11134201-8259c-mxdgladgyqs8ec",
+    "sg-11134201-8258j-mxdglbf5myal0f",
+    "sg-11134201-825bd-mxdglbg26ec450",
+    "sg-11134201-82598-mxdglbfv6yona8",
+    "sg-11134201-8259k-mxdglbfqe8es56"
+  ]
+}

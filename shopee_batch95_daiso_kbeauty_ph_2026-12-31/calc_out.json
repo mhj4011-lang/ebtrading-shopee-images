@@ -1,0 +1,312 @@
+[
+ {
+  "id": "01",
+  "slug": "aloe_cica_soothing_gel_150ml",
+  "tier": "bait",
+  "uc": 3000,
+  "w": 200,
+  "billed": 200,
+  "vol_g": 71,
+  "dims": [
+   5.0,
+   5.0,
+   17.0
+  ],
+  "markets": [
+   "PH"
+  ],
+  "PH": {
+   "price": 509,
+   "bep_free": 249,
+   "bep_free_net": 39,
+   "discount_price": 259,
+   "discount_pct": 49.1,
+   "scheme": "1번(50%상한)",
+   "net_std": 3502,
+   "mg_std": 33.1,
+   "net_free_at_disc": 241,
+   "sls": 76,
+   "rev_krw": 10587,
+   "disc_krw": 5387,
+   "gate_ratio": 1.108
+  },
+  "krw_price": 10587
+ },
+ {
+  "id": "02",
+  "slug": "madeca21_clear_spot_cure_patch_24",
+  "tier": "bait",
+  "uc": 2000,
+  "w": 30,
+  "billed": 30,
+  "vol_g": 18,
+  "dims": [
+   11.0,
+   16.0,
+   0.6
+  ],
+  "markets": [
+   "PH"
+  ],
+  "PH": {
+   "price": 399,
+   "bep_free": 159,
+   "bep_free_net": 159,
+   "discount_price": 209,
+   "discount_pct": 47.6,
+   "scheme": "1번(50%상한)",
+   "net_std": 3604,
+   "mg_std": 43.4,
+   "net_free_at_disc": 1168,
+   "sls": 31.0,
+   "rev_krw": 8299,
+   "disc_krw": 4347,
+   "gate_ratio": 1.108
+  },
+  "krw_price": 8299
+ },
+ {
+  "id": "03",
+  "slug": "vt_pdrn_glow_essence_vial",
+  "tier": "bait",
+  "uc": 3000,
+  "w": 50,
+  "billed": 50,
+  "vol_g": 15,
+  "dims": [
+   3.5,
+   2.5,
+   10.0
+  ],
+  "markets": [
+   "PH"
+  ],
+  "PH": {
+   "price": 459,
+   "bep_free": 209,
+   "bep_free_net": 168,
+   "discount_price": 239,
+   "discount_pct": 47.9,
+   "scheme": "1번(50%상한)",
+   "net_std": 3604,
+   "mg_std": 37.8,
+   "net_free_at_disc": 773,
+   "sls": 31.0,
+   "rev_krw": 9547,
+   "disc_krw": 4971,
+   "gate_ratio": 1.108
+  },
+  "krw_price": 9547
+ },
+ {
+  "id": "04",
+  "slug": "vt_pdrn_glow_lifting_mask",
+  "tier": "bait",
+  "uc": 2000,
+  "w": 50,
+  "billed": 50,
+  "vol_g": 48,
+  "dims": [
+   12.0,
+   16.0,
+   1.5
+  ],
+  "markets": [
+   "PH"
+  ],
+  "PH": {
+   "price": 399,
+   "bep_free": 159,
+   "bep_free_net": 159,
+   "discount_price": 209,
+   "discount_pct": 47.6,
+   "scheme": "1번(50%상한)",
+   "net_std": 3604,
+   "mg_std": 43.4,
+   "net_free_at_disc": 1168,
+   "sls": 31.0,
+   "rev_krw": 8299,
+   "disc_krw": 4347,
+   "gate_ratio": 1.108
+  },
+  "krw_price": 8299
+ },
+ {
+  "id": "05",
+  "slug": "aloe_cica_aloe_jelly_mask_1",
+  "tier": "bait",
+  "uc": 1000,
+  "w": 40,
+  "billed": 40,
+  "vol_g": 28,
+  "dims": [
+   11.0,
+   15.0,
+   1.0
+  ],
+  "markets": [
+   "PH"
+  ],
+  "PH": {
+   "price": 339,
+   "bep_free": 109,
+   "bep_free_net": 150,
+   "discount_price": 179,
+   "discount_pct": 47.2,
+   "scheme": "1번(50%상한)",
+   "net_std": 3603,
+   "mg_std": 51.1,
+   "net_free_at_disc": 1563,
+   "sls": 31.0,
+   "rev_krw": 7051,
+   "disc_krw": 3723,
+   "gate_ratio": 1.108
+  },
+  "krw_price": 7051
+ },
+ {
+  "id": "06",
+  "slug": "dinsee_aurora_purple_tone_up_sun_cream_40ml",
+  "tier": "main",
+  "uc": 5000,
+  "w": 80,
+  "billed": 80,
+  "vol_g": 42,
+  "dims": [
+   3.5,
+   5.5,
+   13.0
+  ],
+  "markets": [
+   "PH"
+  ],
+  "PH": {
+   "price": 629,
+   "sub_price": 589,
+   "net_std": 4251,
+   "mg_std": 32.5,
+   "net_std_after_addon5": 3585,
+   "mg_std_after_addon5": 29.3,
+   "sls": 40,
+   "rev_krw": 13083,
+   "gate_ratio": 1.108
+  },
+  "krw_price": 13083
+ },
+ {
+  "id": "07",
+  "slug": "dinsee_aurora_glow_prep_serum_30ml",
+  "tier": "main",
+  "uc": 5000,
+  "w": 100,
+  "billed": 100,
+  "vol_g": 24,
+  "dims": [
+   3.5,
+   3.5,
+   12.0
+  ],
+  "markets": [
+   "PH"
+  ],
+  "PH": {
+   "price": 639,
+   "sub_price": 599,
+   "net_std": 4293,
+   "mg_std": 32.3,
+   "net_std_after_addon5": 3626,
+   "mg_std_after_addon5": 29.1,
+   "sls": 46,
+   "rev_krw": 13291,
+   "gate_ratio": 1.108
+  },
+  "krw_price": 13291
+ },
+ {
+  "id": "08",
+  "slug": "dinsee_aurora_glow_cream_50ml",
+  "tier": "main",
+  "uc": 5000,
+  "w": 130,
+  "billed": 130,
+  "vol_g": 33,
+  "dims": [
+   5.0,
+   5.0,
+   8.0
+  ],
+  "markets": [
+   "PH"
+  ],
+  "PH": {
+   "price": 649,
+   "sub_price": 609,
+   "net_std": 4273,
+   "mg_std": 31.7,
+   "net_std_after_addon5": 3606,
+   "mg_std_after_addon5": 28.5,
+   "sls": 55,
+   "rev_krw": 13499,
+   "gate_ratio": 1.108
+  },
+  "krw_price": 13499
+ },
+ {
+  "id": "09",
+  "slug": "vt_pdrn_tone_on_jelly_essence_50ml",
+  "tier": "main",
+  "uc": 5000,
+  "w": 100,
+  "billed": 100,
+  "vol_g": 24,
+  "dims": [
+   3.5,
+   3.5,
+   12.0
+  ],
+  "markets": [
+   "PH"
+  ],
+  "PH": {
+   "price": 639,
+   "sub_price": 599,
+   "net_std": 4293,
+   "mg_std": 32.3,
+   "net_std_after_addon5": 3626,
+   "mg_std_after_addon5": 29.1,
+   "sls": 46,
+   "rev_krw": 13291,
+   "gate_ratio": 1.108
+  },
+  "krw_price": 13291
+ },
+ {
+  "id": "10",
+  "slug": "vt_pdrn_glow_cream_50ml",
+  "tier": "main",
+  "uc": 5000,
+  "w": 140,
+  "billed": 140,
+  "vol_g": 38,
+  "dims": [
+   5.5,
+   5.5,
+   7.5
+  ],
+  "markets": [
+   "PH"
+  ],
+  "PH": {
+   "price": 649,
+   "sub_price": 609,
+   "net_std": 4211,
+   "mg_std": 31.2,
+   "net_std_after_addon5": 3544,
+   "mg_std_after_addon5": 28.0,
+   "sls": 58,
+   "rev_krw": 13499,
+   "gate_ratio": 1.108
+  },
+  "krw_price": 13499
+ }
+]

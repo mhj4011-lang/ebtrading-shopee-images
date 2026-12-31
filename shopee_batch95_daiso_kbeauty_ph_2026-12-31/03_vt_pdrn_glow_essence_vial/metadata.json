@@ -1,0 +1,186 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "VT COSMETICS",
+  "title": "VT PDRN Glow Essence 2ml x 6 Vials | Plant PDRN Daily Glow Serum | Travel Size | Made in Korea",
+  "desc_parts": {
+    "hook": "PDRN GLOW ESSENCE — 6 SINGLE-USE VIALS, PLANT PDRN, DEWY GLOW, 3,617 KOREAN REVIEWS.",
+    "range": "AFTER TONER · BEFORE MAKEUP · TRAVEL VIAL · NECK & HANDS — ONE PDRN GLOW ESSENCE, MANY WAYS TO USE IT.",
+    "lead": "VT PDRN Glow Essence comes in six 2 ml vials, each enough for one face application. The milky essence leads with plant PDRN from ginseng root extract, plus panthenol and sodium hyaluronate, and is registered as a dual functional cosmetic for wrinkle care and brightening. It absorbs without stickiness and sits well under makeup. Made in Korea. 3,617 Korean reviews at ★4.9.",
+    "benefits": [
+      [
+        "Plant PDRN from ginseng",
+        "Ginseng root extract is the headline ingredient of the PDRN glow line."
+      ],
+      [
+        "6 vials × 2 ml",
+        "Single-use vials that stay fresh until you open them."
+      ],
+      [
+        "Milky, non-sticky essence",
+        "Spreads smoothly and leaves a dewy glow without a heavy film."
+      ],
+      [
+        "Dual functional",
+        "Registered for wrinkle care and brightening."
+      ],
+      [
+        "3,617 Korean reviews",
+        "★4.9 from 3,617 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "After toner",
+      "Before makeup",
+      "Travel vial",
+      "Neck & hands",
+      "Night layer",
+      "Sleeping mask step"
+    ],
+    "also_uses": "VT PDRN Glow Essence · 2 ml x 6 vials · plant PDRN · made in Korea.",
+    "getting": "1 × VT PDRN Glow Essence — 6 vials of 2 ml.",
+    "how_to_use": [
+      [
+        "Cleanse and tone",
+        "Start on clean skin after toner."
+      ],
+      [
+        "Tear one vial",
+        "Open a 2 ml vial and spread the essence over face and neck."
+      ],
+      [
+        "Press and layer",
+        "Pat in with the palms, then follow with cream or sunscreen."
+      ]
+    ],
+    "when": [
+      "After toner · before makeup · travel · night routine",
+      "Face and neck — spread a thin layer over cheeks, forehead and neck."
+    ],
+    "specs": "1 × VT PDRN Glow Essence — 6 vials × 2 ml · made in Korea",
+    "care": "Start on clean skin after toner. Keep the vials in a cool place away from direct sunlight.",
+    "keywords": [
+      "pdrn essence",
+      "vt pdrn",
+      "glow essence",
+      "korean essence",
+      "pdrn serum",
+      "niacinamide essence",
+      "dewy glow",
+      "travel vial",
+      "vt cosmetics",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.05,
+  "dims_cm": {
+    "w": 4,
+    "l": 3,
+    "h": 10
+  },
+  "package_size_cm": {
+    "length": 3,
+    "width": 4,
+    "height": 10,
+    "note": "ESTIMATE for one carton of six 2 ml vials — measure before shipping."
+  },
+  "target_php": 459,
+  "krw_price": 9547,
+  "krw_price_formula": "PH ₱459 × 20.8 = 9547원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 459
+  },
+  "net_krw": {
+    "PH": 773
+  },
+  "net_krw_std": {
+    "PH": 3604
+  },
+  "margin_pct": {
+    "PH": 15.6
+  },
+  "margin_pct_std": {
+    "PH": 37.8
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "PH": 239
+  },
+  "bait_discount_pct": {
+    "PH": 47.9
+  },
+  "bait_scheme": {
+    "PH": "1번(50%상한)"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 3000,
+  "billed_g": 50,
+  "vol_g": 15,
+  "category": "Beauty > Skincare > Facial Serum & Essence",
+  "category_id": "100896",
+  "parent_sku": "EBT-B95-03-KR-VT-PDRN-ESS2X6",
+  "specs": {
+    "product": "VT PDRN Glow Essence",
+    "volume": "2 ml x 6 vials (12 ml)",
+    "type": "Milky glow essence",
+    "key_ingredients": "Plant PDRN (ginseng root extract), panthenol, sodium hyaluronate",
+    "functional": "Wrinkle care + brightening",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "pdrn essence",
+    "vt pdrn",
+    "glow essence",
+    "korean essence",
+    "pdrn serum",
+    "niacinamide essence",
+    "dewy glow",
+    "travel vial",
+    "vt cosmetics",
+    "made in korea"
+  ],
+  "sourcing_note": "VT PDRN 광채 에센스 2ml 6개입 · 3,000원(다이소몰 품번 1067496) · ★4.9(3,617) · 7만개+ 구매 · 매장픽업 오늘 픽업가능 (2026-12-31)",
+  "notes": "다이소 전용 VT PDRN 라인. 산양삼(인삼 뿌리) 유래 저분자 식물성 PDRN. 주름개선·미백 2중 기능성. 무게·치수 추정. 'essence' 단독·'serum' 혼용 가능하나 한글·금지어 회피.",
+  "sourcing_batch": "shopee_batch95_daiso_kbeauty_ph_2026-12-31",
+  "local_price_evidence": "Daiso Mall 1067496 (★★★★4.9, 3,617건, 7만개+ 구매, 매장픽업, 2026-12-31). PH live 같은 라인 VT PDRN Glow Toner 200ml ₱369 · PDRN Glow Sheet Mask 1매 ₱119 · PDRN Tone-On Jelly Skin Pack 60매 ₱699 · Reedle Shot 100 2ml×6 ₱299. PH Shopee 리스팅 미확인(해외 리셀러 ~$5).",
+  "bestseller_rank": "VT PDRN 광채 에센스 2ml 6개입 · 3,000원 · ★4.9(3,617) · 7.1만개+ 구매 (다이소몰 2026-12-31)",
+  "source_platform": "Shopee PH",
+  "claim_badge": "2 ML × 6 · PLANT PDRN",
+  "index": 3,
+  "folder": "03_vt_pdrn_glow_essence_vial",
+  "slug": "vt_pdrn_glow_essence_vial",
+  "mode": "beauty",
+  "dims_cm_source": "2.5×3.5×10.0 cm → 올림 정수 3×4×10 cm (템플릿 정수 cm 요구)",
+  "description": "PDRN GLOW ESSENCE — 6 SINGLE-USE VIALS, PLANT PDRN, DEWY GLOW, 3,617 KOREAN REVIEWS.\nAFTER TONER · BEFORE MAKEUP · TRAVEL VIAL · NECK & HANDS — ONE PDRN GLOW ESSENCE, MANY WAYS TO USE IT.\nVT PDRN Glow Essence comes in six 2 ml vials, each enough for one face application. The milky essence leads with plant PDRN from ginseng root extract, plus panthenol and sodium hyaluronate, and is registered as a dual functional cosmetic for wrinkle care and brightening. It absorbs without stickiness and sits well under makeup. Made in Korea. 3,617 Korean reviews at ★4.9.\n\nWHY YOU'LL LOVE IT\n· Plant PDRN from ginseng — Ginseng root extract is the headline ingredient of the PDRN glow line.\n· 6 vials × 2 ml — Single-use vials that stay fresh until you open them.\n· Milky, non-sticky essence — Spreads smoothly and leaves a dewy glow without a heavy film.\n· Dual functional — Registered for wrinkle care and brightening.\n· 3,617 Korean reviews — ★4.9 from 3,617 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· After toner\n· Before makeup\n· Travel vial\n· Neck & hands\n· Night layer\n· Sleeping mask step\n\nVT PDRN Glow Essence · 2 ml x 6 vials · plant PDRN · made in Korea.\n\nWHAT YOU GET\n1 × VT PDRN Glow Essence — 6 vials of 2 ml.\n\nHOW TO USE\n1. Cleanse and tone — Start on clean skin after toner.\n2. Tear one vial — Open a 2 ml vial and spread the essence over face and neck.\n3. Press and layer — Pat in with the palms, then follow with cream or sunscreen.\n\nWHEN IT'S BEST\n· After toner · before makeup · travel · night routine\n· Face and neck — spread a thin layer over cheeks, forehead and neck.\n\nSIZE & SPECS\n1 × VT PDRN Glow Essence — 6 vials × 2 ml · made in Korea\n\nCARE & CAUTIONS\nStart on clean skin after toner. Keep the vials in a cool place away from direct sunlight.\n\nKeywords: pdrn essence, vt pdrn, glow essence, korean essence, pdrn serum, niacinamide essence, dewy glow, travel vial, vt cosmetics, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259d-mxdgnauor66u7c",
+    "sg-11134201-8259b-mxdgl1comccyfb",
+    "sg-11134201-8258d-mxdgl1px2qkyf1",
+    "sg-11134201-8258x-mxdgl1d1hxc138",
+    "sg-11134201-825ax-mxdgl1bmnncxe1",
+    "sg-11134201-8258j-mxdgl2di6zog36",
+    "sg-11134201-8258j-mxdgl2fwyyom5e",
+    "sg-11134201-82581-mxdgl2ibwjyse5",
+    "sg-11134201-825ae-mxdgl2golic560"
+  ]
+}

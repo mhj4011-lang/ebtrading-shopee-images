@@ -1,0 +1,17 @@
+spec: publish_spec · downloads/shopee_batch95_daiso_kbeauty_ph_2026-12-31/publish_spec.json  (batch shopee_batch95_daiso_kbeauty_ph_2026-12-31)
+사전 하드 게이트 결과: PASS — FAIL 0 · WARN 0
+  [PASS] ① 가격/환율
+  [PASS] ② Add-on 마진
+  [PASS] ③ Add-on 역할
+  [PASS] ④ MOQ/금지품목
+  [PASS] ⑤ 이미지 가드
+  [PASS] ⑥ 카테고리 검증
+  [PASS] ⑦ 화장품 PH 단독
+[DRY-RUN] 게시 계획 (API 호출·큐 저장 없음)
+  제품 10종 · 게시 예정 10 SKU  PH 10
+  Global 생성 10건 · Publish task 10건
+  이미지: 글로벌(PH) shopee_image_ids 9장×10종 재사용
+  마켓 이미지 교체 0 SKU · 샵 카테고리 그룹 1개
+  Add-on 'EB Addon B95 Daiso 5%': PH Main 5·Sub 5
+  현지어 1차 반영: 없음
+[DRY-RUN] 완료 — 라이브 API 호출 0회, 상태/큐 파일 변경 없음

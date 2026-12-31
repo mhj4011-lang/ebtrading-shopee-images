@@ -1,0 +1,1511 @@
+{
+ "spec_version": "publish_spec.v1",
+ "batch": {
+  "id": "shopee_batch95_daiso_kbeauty_ph_2026-12-31",
+  "out_root": "/workspace/downloads/shopee_batch95_daiso_kbeauty_ph_2026-12-31",
+  "name_short": "B95 Daiso KB",
+  "default_markets": [
+   "PH"
+  ],
+  "global_image_market": "PH",
+  "brand_name": "NoBrand",
+  "prohibited_allow": [],
+  "upload_workers": 6,
+  "poll_timeout_sec": 300
+ },
+ "products": [
+  {
+   "no": "01",
+   "folder": "01_aloe_cica_soothing_gel_150ml",
+   "slug": "aloe_cica_soothing_gel_150ml",
+   "tier": "bait",
+   "brand": "Kim Jung Moon Aloe",
+   "title": "Kim Jung Moon Aloe Aloe Cica Soothing Gel 150ml | Aloe 75% + Cica Face & Body Gel | Made in Korea",
+   "description": "ALOE CICA SOOTHING GEL — ALOE VERA LEAF WATER 75% + CENTELLA 1.9%, 150 ML, FRAGRANCE-FREE, 4,570 KOREAN REVIEWS.\nAFTER SUN · FACE & BODY · AFTER SHAVE · SCALP & HAIR — ONE ALOE CICA SOOTHING GEL, MANY WAYS TO USE IT.\nKim Jung Moon Aloe Aloe Cica Soothing Gel keeps the formula simple: aloe vera leaf water 75% grown on Jeju, centella leaf water 1.9%, panthenol, hyaluronic acid, a cica complex and tea tree extract. The clear water-gel spreads easily over face, arms, legs and scalp, sinks in fast and leaves no sticky film. One 150 ml tube, made in Korea. 4,570 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· Aloe vera leaf water 75% — Jeju-grown aloe leaf water makes up three quarters of the gel.\n· Centella leaf water 1.9% — Cica leaf water adds a gentle calming step to the aloe base.\n· Panthenol + hyaluronic acid — Two hydrating helpers for a comfortably moist finish.\n· Clear water-gel texture — Spreads thinly, absorbs fast and leaves no sticky film.\n· Fragrance-free · 4,570 reviews — No fragrance is listed; ★4.8 from 4,570 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· After sun\n· Face & body\n· After shave\n· Scalp & hair\n· After shower\n· Warm-day reset\n\nAloe Cica Soothing Gel · 150 ml · aloe 75% · fragrance-free · made in Korea.\n\nWHAT YOU GET\n1 × Kim Jung Moon Aloe Aloe Cica Soothing Gel (150 ml).\n\nHOW TO USE\n1. Squeeze out a small amount — Dispense a coin-sized amount of the clear gel onto your palm or fingertip.\n2. Spread over the area — Glide it over the face, arms, legs, neck or scalp in a thin layer.\n3. Pat in and reapply — Let it sink in without rubbing, and add another layer wherever skin feels dry.\n\nWHEN IT'S BEST\n· After sun · after shower · after shaving · any time skin feels dry or warm.\n· Face, body and scalp — cheeks, arms, legs, neck and anywhere that feels dry or warm.\n\nSIZE & SPECS\n1 × Kim Jung Moon Aloe Aloe Cica Soothing Gel — 150 ml tube · made in Korea\n\nCARE & CAUTIONS\nApply to clean skin as a light hydrating step. Close the cap and keep away from direct sunlight; refrigerate for a cooler feel.\n\nKeywords: aloe soothing gel, aloe cica gel, aloe vera gel, korean soothing gel, after sun gel, face and body gel, fragrance free gel, aloe 75%, hydrating gel, made in korea",
+   "parent_sku": "EBT-B95-01-KR-KJM-ALOECICA150",
+   "category_path": "Beauty > Skincare > Facial Moisturizer",
+   "global_category_id": 100893,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 696,
+       "original_value_name": "Gel"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12111,
+       "original_value_name": "Moisturizing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 868,
+       "original_value_name": "Redness"
+      }
+     ]
+    }
+   ],
+   "krw_price": 10587,
+   "prices": {
+    "PH": 509
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.2,
+   "package_size_cm": {
+    "length": 5,
+    "width": 5,
+    "height": 17
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825b5-mxdgn8a1c8pf6f",
+    "sg-11134201-8259g-mxdgkwvvvuov41",
+    "sg-11134201-825b0-mxdgkwrr9hjr2e",
+    "sg-11134201-8258d-mxdgkwpv24ux63",
+    "sg-11134201-8259a-mxdgkwpmphqr29",
+    "sg-11134201-825bc-mxdgkxs1mzus99",
+    "sg-11134201-82597-mxdgkxso9p9a50",
+    "sg-11134201-825a4-mxdgkxw54o477e",
+    "sg-11134201-825a5-mxdgkxymipkzd8"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "aloe soothing gel",
+    "aloe cica gel",
+    "aloe vera gel",
+    "korean soothing gel",
+    "after sun gel",
+    "face and body gel",
+    "fragrance free gel",
+    "aloe 75%",
+    "hydrating gel",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "Kim Jung Moon Aloe Aloe Cica Soothing Gel",
+    "volume": "150 ml",
+    "type": "Aloe water-gel",
+    "key_ingredients": "Aloe vera leaf water 75%, centella leaf water 1.9%, panthenol, hyaluronic acid",
+    "skin": "All skin types · face, body and scalp",
+    "use": "After sun · after shaving · after shower",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "ALOE CICA GEL · 150 ML · ALOE 75%",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "ALOE 75% · CICA 1.9%",
+    "fact_style": "green"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "PH": 259
+   },
+   "bait_discount_pct": {
+    "PH": 49.1
+   },
+   "bait_scheme": {
+    "PH": "1번(50%상한)"
+   }
+  },
+  {
+   "no": "02",
+   "folder": "02_madeca21_clear_spot_cure_patch_24",
+   "slug": "madeca21_clear_spot_cure_patch_24",
+   "tier": "bait",
+   "brand": "Madeca21",
+   "title": "Madeca21 Clear Spot Patch 24 Patches (10mm x 12 + 12mm x 12) | Thin Hydrocolloid Spot Cover | Made in Korea",
+   "description": "CLEAR SPOT PATCH — 24 HYDROCOLLOID PATCHES, 10 MM + 12 MM, RESEALABLE POUCH, 5,454 KOREAN REVIEWS.\nDAYTIME COVER · OVERNIGHT PATCH · AFTER CLEANSING · T-ZONE SPOTS — ONE CLEAR SPOT PATCH, MANY WAYS TO USE IT.\nMadeca21 Clear Spot Patch packs 24 thin hydrocolloid patches in two sizes: twelve 10 mm and twelve 12 mm. The clear patch sits flat over a spot, helps block outside dirt and fingers, and turns cloudy white as it absorbs. Peeling one off the sheet takes a second, and the resealable pouch keeps the rest clean and dry. Made in Korea. 5,454 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· 24 patches in one pouch — Twelve 10 mm and twelve 12 mm patches in a resealable pouch.\n· Thin hydrocolloid — A clear, low-profile patch that sits flat on the skin.\n· Two sizes — Smaller 10 mm patches for tiny spots, 12 mm for larger areas.\n· Resealable pouch — Zip the pouch closed and keep the rest clean and dry.\n· 5,454 Korean reviews — ★4.8 from 5,454 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Daytime cover\n· Overnight patch\n· After cleansing\n· T-zone spots\n· Chin & jaw\n· Travel pouch\n\nClear Spot Patch · 24 hydrocolloid patches · 10 mm + 12 mm · made in Korea.\n\nWHAT YOU GET\n1 × Madeca21 Clear Spot Patch (24 patches: 12 x 10 mm + 12 x 12 mm).\n\nHOW TO USE\n1. Cleanse and dry — Wash the area and dry it fully — no skincare under the patch.\n2. Peel and place — Lift a patch from the sheet and press it over the spot.\n3. Change when white — Swap for a fresh patch when it turns cloudy white.\n\nWHEN IT'S BEST\n· Daytime cover · overnight · travel\n· Spots on the face, chin, jaw line or back.\n\nSIZE & SPECS\n1 × Madeca21 Clear Spot Patch pouch — 24 patches (12 x 10 mm + 12 x 12 mm) · made in Korea\n\nCARE & CAUTIONS\nCleanse the spot and dry it fully before applying. Close the pouch and store in a cool, dry place.\n\nKeywords: spot patch, hydrocolloid patch, pimple patch, blemish patch, madeca21, korean patch, spot cover, thin patch, overnight patch, made in korea",
+   "parent_sku": "EBT-B95-02-KR-MD21-SPOT24",
+   "category_path": "Beauty > Skincare > Acne Treatment",
+   "global_category_id": 100904,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    }
+   ],
+   "krw_price": 8299,
+   "prices": {
+    "PH": 399
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.03,
+   "package_size_cm": {
+    "length": 16,
+    "width": 11,
+    "height": 1
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8259l-mxdgn9jsqlnica",
+    "sg-11134201-825ba-mxdgkz24xqfmb1",
+    "sg-11134201-825av-mxdgkz16y9swdb",
+    "sg-11134201-82594-mxdgkz1qruac35",
+    "sg-11134201-82582-mxdgkz3d6mf54a",
+    "sg-11134201-825az-mxdgl03gxds4d6",
+    "sg-11134201-8257x-mxdgl080rkeb03",
+    "sg-11134201-8258i-mxdgl055snpg32",
+    "sg-11134201-825ai-mxdgl043vbq6b0"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "spot patch",
+    "hydrocolloid patch",
+    "pimple patch",
+    "blemish patch",
+    "madeca21",
+    "korean patch",
+    "spot cover",
+    "thin patch",
+    "overnight patch",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "Madeca21 Clear Spot Patch",
+    "count": "24 patches",
+    "sizes": "10 mm x 12 + 12 mm x 12",
+    "material": "Hydrocolloid",
+    "pack": "Resealable pouch",
+    "use": "Spot cover · day or night",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "CLEAR SPOT PATCH · 24 PATCHES · 10 + 12 MM",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "24 PATCHES · 2 SIZES",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "PH": 209
+   },
+   "bait_discount_pct": {
+    "PH": 47.6
+   },
+   "bait_scheme": {
+    "PH": "1번(50%상한)"
+   }
+  },
+  {
+   "no": "03",
+   "folder": "03_vt_pdrn_glow_essence_vial",
+   "slug": "vt_pdrn_glow_essence_vial",
+   "tier": "bait",
+   "brand": "VT COSMETICS",
+   "title": "VT PDRN Glow Essence 2ml x 6 Vials | Plant PDRN Daily Glow Serum | Travel Size | Made in Korea",
+   "description": "PDRN GLOW ESSENCE — 6 SINGLE-USE VIALS, PLANT PDRN, DEWY GLOW, 3,617 KOREAN REVIEWS.\nAFTER TONER · BEFORE MAKEUP · TRAVEL VIAL · NECK & HANDS — ONE PDRN GLOW ESSENCE, MANY WAYS TO USE IT.\nVT PDRN Glow Essence comes in six 2 ml vials, each enough for one face application. The milky essence leads with plant PDRN from ginseng root extract, plus panthenol and sodium hyaluronate, and is registered as a dual functional cosmetic for wrinkle care and brightening. It absorbs without stickiness and sits well under makeup. Made in Korea. 3,617 Korean reviews at ★4.9.\n\nWHY YOU'LL LOVE IT\n· Plant PDRN from ginseng — Ginseng root extract is the headline ingredient of the PDRN glow line.\n· 6 vials × 2 ml — Single-use vials that stay fresh until you open them.\n· Milky, non-sticky essence — Spreads smoothly and leaves a dewy glow without a heavy film.\n· Dual functional — Registered for wrinkle care and brightening.\n· 3,617 Korean reviews — ★4.9 from 3,617 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· After toner\n· Before makeup\n· Travel vial\n· Neck & hands\n· Night layer\n· Sleeping mask step\n\nVT PDRN Glow Essence · 2 ml x 6 vials · plant PDRN · made in Korea.\n\nWHAT YOU GET\n1 × VT PDRN Glow Essence — 6 vials of 2 ml.\n\nHOW TO USE\n1. Cleanse and tone — Start on clean skin after toner.\n2. Tear one vial — Open a 2 ml vial and spread the essence over face and neck.\n3. Press and layer — Pat in with the palms, then follow with cream or sunscreen.\n\nWHEN IT'S BEST\n· After toner · before makeup · travel · night routine\n· Face and neck — spread a thin layer over cheeks, forehead and neck.\n\nSIZE & SPECS\n1 × VT PDRN Glow Essence — 6 vials × 2 ml · made in Korea\n\nCARE & CAUTIONS\nStart on clean skin after toner. Keep the vials in a cool place away from direct sunlight.\n\nKeywords: pdrn essence, vt pdrn, glow essence, korean essence, pdrn serum, niacinamide essence, dewy glow, travel vial, vt cosmetics, made in korea",
+   "parent_sku": "EBT-B95-03-KR-VT-PDRN-ESS2X6",
+   "category_path": "Beauty > Skincare > Facial Serum & Essence",
+   "global_category_id": 100896,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 708,
+       "original_value_name": "Liquid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12119,
+       "original_value_name": "Glowing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12111,
+       "original_value_name": "Moisturizing"
+      }
+     ]
+    }
+   ],
+   "krw_price": 9547,
+   "prices": {
+    "PH": 459
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.05,
+   "package_size_cm": {
+    "length": 3,
+    "width": 4,
+    "height": 10
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8259d-mxdgnauor66u7c",
+    "sg-11134201-8259b-mxdgl1comccyfb",
+    "sg-11134201-8258d-mxdgl1px2qkyf1",
+    "sg-11134201-8258x-mxdgl1d1hxc138",
+    "sg-11134201-825ax-mxdgl1bmnncxe1",
+    "sg-11134201-8258j-mxdgl2di6zog36",
+    "sg-11134201-8258j-mxdgl2fwyyom5e",
+    "sg-11134201-82581-mxdgl2ibwjyse5",
+    "sg-11134201-825ae-mxdgl2golic560"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "pdrn essence",
+    "vt pdrn",
+    "glow essence",
+    "korean essence",
+    "pdrn serum",
+    "niacinamide essence",
+    "dewy glow",
+    "travel vial",
+    "vt cosmetics",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "VT PDRN Glow Essence",
+    "volume": "2 ml x 6 vials (12 ml)",
+    "type": "Milky glow essence",
+    "key_ingredients": "Plant PDRN (ginseng root extract), panthenol, sodium hyaluronate",
+    "functional": "Wrinkle care + brightening",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "PDRN GLOW ESSENCE · 2 ML × 6 VIALS",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "2 ML × 6 · PLANT PDRN",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "PH": 239
+   },
+   "bait_discount_pct": {
+    "PH": 47.9
+   },
+   "bait_scheme": {
+    "PH": "1번(50%상한)"
+   }
+  },
+  {
+   "no": "04",
+   "folder": "04_vt_pdrn_glow_lifting_mask",
+   "slug": "vt_pdrn_glow_lifting_mask",
+   "tier": "bait",
+   "brand": "VT COSMETICS",
+   "title": "VT PDRN Glow Lifting Mask 27g + Essence 1.5ml | 2-Step Chin & Jawline Sheet Mask | Made in Korea",
+   "description": "PDRN LIFTING MASK — CHIN & JAWLINE SHEET + 1.5 ML PDRN ESSENCE, 2 STEPS, 80,000+ SOLD.\nJAWLINE · CHIN & DOUBLE CHIN · PRE-MAKEUP · NIGHT CARE — ONE PDRN LIFTING MASK, MANY WAYS TO USE IT.\nVT PDRN Glow Lifting Mask is a 2-step pouch built around the chin and jawline: a thick, stretchy sheet that hooks under the chin and pulls along the jaw, then a 1.5 ml PDRN glow essence to pat in. It is registered for wrinkle care and brightening and tested for low irritation. Wear the sheet 10–20 minutes. Made in Korea. 2,712 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· 2 steps in one pouch — Step 1 lifting sheet, then Step 2 glow essence in the same sachet.\n· Chin and jawline wrap — The sheet is cut to hook under the chin and pull up along the jaw.\n· Stretchy, thick sheet — A dense, stretchy sheet that hugs the jaw line while you wear it.\n· PDRN essence step — A 1.5 ml PDRN glow essence to press in after the mask.\n· 2,712 Korean reviews — ★4.8 from 2,712 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Jawline\n· Chin & double chin\n· Pre-makeup\n· Night care\n· Special day\n· Travel pouch\n\nVT PDRN Glow Lifting Mask · 27 g sheet + 1.5 ml essence · made in Korea.\n\nWHAT YOU GET\n1 × VT PDRN Glow Lifting Mask pouch — 1 sheet (27 g) + 1 essence (1.5 ml).\n\nHOW TO USE\n1. Place and hook — Unfold the sheet, fit the chin part and pull the sides up along the jaw.\n2. Wear 10–20 minutes — Leave it on for 10–20 minutes, then remove.\n3. Press in the essence — Open the 1.5 ml essence and pat it over the area.\n\nWHEN IT'S BEST\n· Before an event · night care · travel · special days\n· Chin, jawline and lower cheeks.\n\nSIZE & SPECS\n1 × VT PDRN Glow Lifting Mask — 1 sheet (27 g) + 1 essence (1.5 ml) · made in Korea\n\nCARE & CAUTIONS\nStart on clean, dry skin after toner. Store the pouch flat in a cool, dry place.\n\nKeywords: lifting mask, jawline mask, chin mask, pdrn mask, vt pdrn, korean sheet mask, 2 step mask, v line mask, double chin mask, made in korea",
+   "parent_sku": "EBT-B95-04-KR-VT-PDRN-LIFT1",
+   "category_path": "Beauty > Skincare > Face Mask & Packs",
+   "global_category_id": 100898,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100064,
+     "attribute_value_list": [
+      {
+       "value_id": 756,
+       "original_value_name": "Regular Mask"
+      }
+     ]
+    }
+   ],
+   "krw_price": 8299,
+   "prices": {
+    "PH": 399
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.05,
+   "package_size_cm": {
+    "length": 16,
+    "width": 12,
+    "height": 2
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8259q-mxdgnc5bk8pj89",
+    "sg-11134201-82590-mxdgl3rj0hlsa9",
+    "sg-11134201-825b7-mxdgl3lfnf9x91",
+    "sg-11134201-82591-mxdgl3lb5vz3f8",
+    "sg-11134201-82590-mxdgl3mckyl545",
+    "sg-11134201-8258k-mxdgl4oinncw92",
+    "sg-11134201-825aj-mxdgl4oojpjre9",
+    "sg-11134201-8258e-mxdgl4o1ssgoff",
+    "sg-11134201-8259p-mxdgl4p6dn2w6d"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "lifting mask",
+    "jawline mask",
+    "chin mask",
+    "pdrn mask",
+    "vt pdrn",
+    "korean sheet mask",
+    "2 step mask",
+    "v line mask",
+    "double chin mask",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "VT PDRN Glow Lifting Mask",
+    "contents": "1 sheet 27 g + 1 essence 1.5 ml",
+    "type": "2-step lifting sheet mask",
+    "functional": "Wrinkle care + brightening",
+    "skin": "All skin types",
+    "wear_time": "10–20 minutes",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "PDRN LIFTING MASK · 2-STEP · CHIN & JAWLINE",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "2-STEP · 27 G + 1.5 ML",
+    "fact_style": "navy"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "PH": 209
+   },
+   "bait_discount_pct": {
+    "PH": 47.6
+   },
+   "bait_scheme": {
+    "PH": "1번(50%상한)"
+   }
+  },
+  {
+   "no": "05",
+   "folder": "05_aloe_cica_aloe_jelly_mask_1",
+   "slug": "aloe_cica_aloe_jelly_mask_1",
+   "tier": "bait",
+   "brand": "Kim Jung Moon Aloe",
+   "title": "Kim Jung Moon Aloe Aloe Jelly Mask 1 Sheet 27ml | Aloe 4% + Cica Semi-Gel Sheet Mask | Made in Korea",
+   "description": "ALOE JELLY MASK — SEMI-GEL SHEET, ALOE VERA LEAF WATER 4% + CICA, 27 ML, 1,322 KOREAN REVIEWS.\nCOOLING · DAILY CARE · AFTER SUN · BEFORE MAKEUP — ONE ALOE JELLY MASK, MANY WAYS TO USE IT.\nKim Jung Moon Aloe Aloe Jelly Mask is a 27 ml sheet mask with a semi-gel texture that sits between a fabric sheet and a thick gel mask: it clings like aloe flesh and does not lift at the edges. Aloe vera leaf water 4% leads, with a cica complex, panthenol, allantoin, sodium hyaluronate, niacinamide and adenosine. Leave it on for 10–20 minutes. Made in Korea. 1,322 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· Semi-gel jelly sheet — Sits between a fabric sheet and a thick gel mask, and clings without lifting.\n· Aloe vera leaf water 4% — Aloe leaf water leads the formula.\n· Cica complex + panthenol — A calming pair with allantoin and sodium hyaluronate alongside.\n· Niacinamide + adenosine — A brightening and wrinkle-care functional pair.\n· 1,322 Korean reviews — ★4.8 from 1,322 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Cooling\n· Daily care\n· After sun\n· Before makeup\n· Night mask\n· Travel\n\nAloe Jelly Mask · 27 ml · 1 sheet · aloe 4% · made in Korea.\n\nWHAT YOU GET\n1 × Kim Jung Moon Aloe Aloe Jelly Mask (1 sheet, 27 ml).\n\nHOW TO USE\n1. Cleanse and tone — Start on clean skin after toner.\n2. Unfold and place — Unfold the sheet and fit it around the eyes and mouth.\n3. Leave 10–20 minutes — Remove and pat the rest of the essence into the skin.\n\nWHEN IT'S BEST\n· After sun · before makeup · night care · travel\n· Face and neck; leftover essence on the arms.\n\nSIZE & SPECS\n1 × Kim Jung Moon Aloe Aloe Jelly Mask — 1 sheet, 27 ml · made in Korea\n\nCARE & CAUTIONS\nStart on clean skin after toner. Keep the pouch in a cool place; refrigerate for a cooler feel.\n\nKeywords: aloe mask, jelly mask, sheet mask, aloe vera mask, cooling mask, cica mask, korean sheet mask, daily mask, semi gel mask, made in korea",
+   "parent_sku": "EBT-B95-05-KR-KJM-JELLY1",
+   "category_path": "Beauty > Skincare > Face Mask & Packs",
+   "global_category_id": 100898,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100064,
+     "attribute_value_list": [
+      {
+       "value_id": 756,
+       "original_value_name": "Regular Mask"
+      }
+     ]
+    }
+   ],
+   "krw_price": 7051,
+   "prices": {
+    "PH": 339
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {},
+   "net_krw_std_after_addon5": {},
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.04,
+   "package_size_cm": {
+    "length": 15,
+    "width": 11,
+    "height": 1
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8259a-mxdgndhm9fcw09",
+    "sg-11134201-825b7-mxdgl5uqqi3hae",
+    "sg-11134201-8257z-mxdgl5uamf4k20",
+    "sg-11134201-825a2-mxdgl5u1sx7812",
+    "sg-11134201-825ah-mxdgl5uwmluo1a",
+    "sg-11134201-825af-mxdgl6w0i4nr94",
+    "sg-11134201-825ba-mxdgl70dtqfn88",
+    "sg-11134201-8258l-mxdgl71xb5zo38",
+    "sg-11134201-825al-mxdgl6xvrq538a"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "aloe mask",
+    "jelly mask",
+    "sheet mask",
+    "aloe vera mask",
+    "cooling mask",
+    "cica mask",
+    "korean sheet mask",
+    "daily mask",
+    "semi gel mask",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "Kim Jung Moon Aloe Aloe Jelly Mask",
+    "volume": "27 ml",
+    "count": "1 sheet",
+    "type": "Semi-gel sheet mask",
+    "key_ingredients": "Aloe vera leaf water 4%, cica complex, panthenol, allantoin",
+    "use": "Cooling · daily · before makeup",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "ALOE JELLY MASK · 27 ML · 1 SHEET",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "alt",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "ALOE 4% · 27 ML · 1 SHEET",
+    "fact_style": "green"
+   },
+   "requires_lock": false,
+   "bait_discount_price": {
+    "PH": 179
+   },
+   "bait_discount_pct": {
+    "PH": 47.2
+   },
+   "bait_scheme": {
+    "PH": "1번(50%상한)"
+   }
+  },
+  {
+   "no": "06",
+   "folder": "06_dinsee_aurora_purple_tone_up_sun_cream_40ml",
+   "slug": "dinsee_aurora_purple_tone_up_sun_cream_40ml",
+   "tier": "main",
+   "brand": "dinsee",
+   "title": "dinsee The Glow Aurora NMN + PDRN Purple Tone-Up Sun Cream 40ml SPF50+ PA++++ | Violet Tone Up Sunscreen | Made in Korea",
+   "description": "PURPLE TONE-UP SUN CREAM — SPF50+ PA++++, NMN + GRAPE PDRN, 40 ML, TRIPLE FUNCTIONAL, 395 KOREAN REVIEWS.\nMORNING SUN CARE · TONE-UP BASE · NO-BASE DAY · NECK & HANDS — ONE PURPLE TONE-UP SUN CREAM, MANY WAYS TO USE IT.\ndinsee The Glow Aurora Purple Tone-Up Sun Cream pairs a violet tint with high sun protection: SPF50+ PA++++, and a triple-functional formula for brightening, wrinkle care and UV protection. The ingredient list includes NMN (nicotinamide mononucleotide), grape-derived PDRN, niacinamide, ceramide NP, squalane, lavender flower extract and hyaluronic acid. It spreads moist and thin, and leaves a natural bright finish for a no-base day. 40 ml, made in Korea. 395 Korean reviews at ★4.6.\n\nWHY YOU'LL LOVE IT\n· SPF50+ PA++++ — High daily UV protection in a tone-up cream.\n· Purple tone-up tint — A violet tint that helps tone down sallow-looking skin.\n· NMN + grape PDRN — Nicotinamide mononucleotide and grape-derived PDRN lead the line.\n· Ceramide NP + squalane — Barrier and moisture ingredients join niacinamide and hyaluronic acid.\n· Triple functional · 395 reviews — Brightening, wrinkle care and UV protection; ★4.66 on the Korean listing.\n\nMANY WAYS TO USE IT\n· Morning sun care\n· Tone-up base\n· No-base day\n· Neck & hands\n· Under makeup\n· Outdoor day\n\ndinsee The Glow Aurora Purple Tone-Up Sun Cream · 40 ml · SPF50+ PA++++ · made in Korea.\n\nWHAT YOU GET\n1 × dinsee The Glow Aurora Purple Tone-Up Sun Cream (40 ml).\n\nHOW TO USE\n1. Start after basic care — Apply after your serum or cream on clean skin.\n2. Dab a small amount — Dot a small amount on cheeks and forehead and blend in thin layers.\n3. Top up through the day — Reapply every few hours outdoors. At night, cleanse thoroughly.\n\nWHEN IT'S BEST\n· Morning routine · outdoor days · no-base days · under makeup\n· Face and neck — also good on the neck when it is a different tone from the face.\n\nSIZE & SPECS\n1 × dinsee The Glow Aurora Purple Tone-Up Sun Cream — 40 ml tube · made in Korea\n\nCARE & CAUTIONS\nApply after basic skincare, before makeup. Cleanse thoroughly at night. Close the cap and keep away from direct sunlight and heat.\n\nKeywords: tone up sun cream, purple sun cream, sunscreen spf50, tone up sunscreen, pdrn sun cream, nmn sunscreen, korean sunscreen, brightening sun cream, dinsee, made in korea",
+   "parent_sku": "EBT-B95-06-KR-DINSEE-PURPLE40",
+   "category_path": "Beauty > Skincare > Face Sunscreen",
+   "global_category_id": 100901,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100258,
+     "attribute_value_list": [
+      {
+       "value_id": 4843,
+       "original_value_name": "50"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12112,
+       "original_value_name": "Whitening"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12119,
+       "original_value_name": "Glowing"
+      }
+     ]
+    }
+   ],
+   "krw_price": 13083,
+   "prices": {
+    "PH": 629
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {
+    "PH": 589
+   },
+   "net_krw_std_after_addon5": {
+    "PH": 3585
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.08,
+   "package_size_cm": {
+    "length": 6,
+    "width": 4,
+    "height": 13
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825ab-mxdgl86jvl7k99",
+    "sg-11134201-8258m-mxdgl8a7buvo01",
+    "sg-11134201-8259j-mxdgl86kqg48e4",
+    "sg-11134201-825au-mxdgl84c1n9fb7",
+    "sg-11134201-825b3-mxdgl85nc1z8f6",
+    "sg-11134201-8259a-mxdgl9622z29d1",
+    "sg-11134201-82592-mxdgl991glxx17",
+    "sg-11134201-825a9-mxdgl9anipeh79",
+    "sg-11134201-82599-mxdgl9am9stb33"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "tone up sun cream",
+    "purple sun cream",
+    "sunscreen spf50",
+    "tone up sunscreen",
+    "pdrn sun cream",
+    "nmn sunscreen",
+    "korean sunscreen",
+    "brightening sun cream",
+    "dinsee",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "dinsee The Glow Aurora Purple Tone-Up Sun Cream",
+    "volume": "40 ml",
+    "spf": "SPF50+ PA++++",
+    "key_ingredients": "NMN, grape PDRN, niacinamide, ceramide NP, squalane, hyaluronic acid",
+    "functional": "Brightening + wrinkle care + UV protection",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "PURPLE TONE-UP SUN CREAM · SPF50+ PA++++ · 40 ML",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "SPF50+ PA++++ · NMN + PDRN",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "07",
+   "folder": "07_dinsee_aurora_glow_prep_serum_30ml",
+   "slug": "dinsee_aurora_glow_prep_serum_30ml",
+   "tier": "main",
+   "brand": "dinsee",
+   "title": "dinsee The Glow Aurora NMN + PDRN Glow Prep Serum 30ml | Pearly Makeup-Prep Serum | Made in Korea",
+   "description": "GLOW PREP SERUM — NMN + GRAPE PDRN, PEARLY GLOW, MAKEUP-PREP SERUM, 30 ML, 373 KOREAN REVIEWS.\nBEFORE MAKEUP · AFTER TONER · GLOW LAYER · NECK & HANDS — ONE GLOW PREP SERUM, MANY WAYS TO USE IT.\ndinsee The Glow Aurora Glow Prep Serum is built as a makeup-prep step: a 30 ml serum with a fine pearly sheen that helps skin look smooth and lit before base. It carries NMN, grape PDRN, collagen, hyaluronic acid, panthenol and niacinamide, and is registered for wrinkle care and brightening. It is tested on sensitive skin and described by buyers as a moist, makeup-gripping prep step. Made in Korea. 373 Korean reviews at ★4.7.\n\nWHY YOU'LL LOVE IT\n· Pearly glow finish — A fine pearl sheen that catches light for a lit-from-within look.\n· NMN + grape PDRN — Nicotinamide mononucleotide and grape-derived PDRN lead the line.\n· Collagen + hyaluronic acid — Two moisture and firmness ingredients for a plump feel.\n· Makeup-prep step — Helps skin feel smooth and keeps base makeup sitting well.\n· Wrinkle & brightening · 373 reviews — Dual functional; ★4.7 from 373 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Before makeup\n· After toner\n· Glow layer\n· Neck & hands\n· Night step\n· Mix with cream\n\ndinsee The Glow Aurora Glow Prep Serum · 30 ml · NMN + PDRN · made in Korea.\n\nWHAT YOU GET\n1 × dinsee The Glow Aurora Glow Prep Serum (30 ml).\n\nHOW TO USE\n1. After toner — Apply two or three drops after toner on clean skin.\n2. Press over face — Press over cheeks, forehead and chin until absorbed.\n3. Follow with cream or makeup — Layer cream on top, or go straight to base makeup.\n\nWHEN IT'S BEST\n· After toner · before makeup · night routine\n· Face and neck — cheeks, forehead, chin and neck.\n\nSIZE & SPECS\n1 × dinsee The Glow Aurora Glow Prep Serum — 30 ml pump bottle · made in Korea\n\nCARE & CAUTIONS\nApply after toner on clean skin. Close the pump and keep away from direct sunlight and heat.\n\nKeywords: glow serum, prep serum, makeup primer serum, pdrn serum, nmn serum, pearl glow, korean serum, dinsee, hydrating serum, made in korea",
+   "parent_sku": "EBT-B95-07-KR-DINSEE-PREP30",
+   "category_path": "Beauty > Skincare > Facial Serum & Essence",
+   "global_category_id": 100896,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 708,
+       "original_value_name": "Liquid"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12119,
+       "original_value_name": "Glowing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 819,
+       "original_value_name": "Fineline/ Wrinkles"
+      }
+     ]
+    }
+   ],
+   "krw_price": 13291,
+   "prices": {
+    "PH": 639
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {
+    "PH": 599
+   },
+   "net_krw_std_after_addon5": {
+    "PH": 3626
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.1,
+   "package_size_cm": {
+    "length": 4,
+    "width": 4,
+    "height": 12
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-8259u-mxdglae29qfzb9",
+    "sg-11134201-8259u-mxdglahgjy8nd6",
+    "sg-11134201-8258z-mxdgladr6rko7a",
+    "sg-11134201-825as-mxdgladi0o4ede",
+    "sg-11134201-8259c-mxdgladgyqs8ec",
+    "sg-11134201-8258j-mxdglbf5myal0f",
+    "sg-11134201-825bd-mxdglbg26ec450",
+    "sg-11134201-82598-mxdglbfv6yona8",
+    "sg-11134201-8259k-mxdglbfqe8es56"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "glow serum",
+    "prep serum",
+    "makeup primer serum",
+    "pdrn serum",
+    "nmn serum",
+    "pearl glow",
+    "korean serum",
+    "dinsee",
+    "hydrating serum",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "dinsee The Glow Aurora Glow Prep Serum",
+    "volume": "30 ml",
+    "type": "Glow prep serum",
+    "key_ingredients": "NMN, grape PDRN, collagen, hyaluronic acid, panthenol, niacinamide",
+    "functional": "Wrinkle care + brightening",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "GLOW PREP SERUM · 30 ML · NMN + PDRN",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "NMN + PDRN · PEARL GLOW",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "08",
+   "folder": "08_dinsee_aurora_glow_cream_50ml",
+   "slug": "dinsee_aurora_glow_cream_50ml",
+   "tier": "main",
+   "brand": "dinsee",
+   "title": "dinsee The Glow Aurora NMN + PDRN Glow Cream 50ml | Ceramide Glow Moisturizer | Made in Korea",
+   "description": "GLOW CREAM — NMN + GRAPE PDRN, CERAMIDE + HYALURONIC ACID, VIOLET-TINT CREAM, 50 ML, 207 KOREAN REVIEWS.\nFACE CREAM · NECK & HANDS · MAKEUP BASE · NIGHT CARE — ONE GLOW CREAM, MANY WAYS TO USE IT.\ndinsee The Glow Aurora Glow Cream is the moisturizer step of the Aurora line: a 50 ml cream with NMN, grape PDRN, ceramide, hyaluronic acid, panthenol and niacinamide. It has a soft violet tint, spreads light and bouncy, and leaves a settled, dewy finish that works under makeup. Registered for wrinkle care and brightening. Made in Korea. 207 Korean reviews at ★4.7.\n\nWHY YOU'LL LOVE IT\n· Light violet-tint cream — A soft lavender-tinted cream that spreads light and bouncy.\n· NMN + grape PDRN — Nicotinamide mononucleotide and grape-derived PDRN lead the line.\n· Ceramide + hyaluronic acid — Barrier and moisture ingredients for a comfortable finish.\n· Sits well under makeup — Leaves a settled, dewy finish that base makeup grips to.\n· Wrinkle & brightening · 207 reviews — Dual functional; ★4.7 from 207 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Face cream\n· Neck & hands\n· Makeup base\n· Night care\n· Dry patches\n· Layer with serum\n\ndinsee The Glow Aurora Glow Cream · 50 ml · NMN + PDRN · made in Korea.\n\nWHAT YOU GET\n1 × dinsee The Glow Aurora Glow Cream (50 ml).\n\nHOW TO USE\n1. After serum — Apply after the glow prep serum or your usual serum.\n2. Press over the face — Press a small amount over cheeks, forehead and chin.\n3. Seal with sunscreen — Finish the morning routine with sunscreen, or use alone at night.\n\nWHEN IT'S BEST\n· Morning and night · after serum · under makeup\n· Face and neck — cheeks, forehead, chin and neck.\n\nSIZE & SPECS\n1 × dinsee The Glow Aurora Glow Cream — 50 ml tube · made in Korea\n\nCARE & CAUTIONS\nApply after serum on clean skin. Close the cap and keep away from direct sunlight and heat.\n\nKeywords: glow cream, tone up cream, face moisturizer, pdrn cream, nmn cream, korean moisturizer, ceramide cream, dewy cream, dinsee, made in korea",
+   "parent_sku": "EBT-B95-08-KR-DINSEE-CREAM50",
+   "category_path": "Beauty > Skincare > Facial Moisturizer",
+   "global_category_id": 100893,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 678,
+       "original_value_name": "Cream"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12119,
+       "original_value_name": "Glowing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12111,
+       "original_value_name": "Moisturizing"
+      }
+     ]
+    }
+   ],
+   "krw_price": 13499,
+   "prices": {
+    "PH": 649
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {
+    "PH": 609
+   },
+   "net_krw_std_after_addon5": {
+    "PH": 3606
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.13,
+   "package_size_cm": {
+    "length": 5,
+    "width": 5,
+    "height": 8
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825af-mxdglcid0ety97",
+    "sg-11134201-8257x-mxdglcje8glu4e",
+    "sg-11134201-825b6-mxdglcj4hc7n7d",
+    "sg-11134201-825aq-mxdglciqwil3e9",
+    "sg-11134201-825a7-mxdglcjhwjk13f",
+    "sg-11134201-825am-mxdgldk3h6v8d6",
+    "sg-11134201-82587-mxdgldkxitr166",
+    "sg-11134201-8257x-mxdgldmdngg1fc",
+    "sg-11134201-825ac-mxdgldm9v5sv5e"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "glow cream",
+    "tone up cream",
+    "face moisturizer",
+    "pdrn cream",
+    "nmn cream",
+    "korean moisturizer",
+    "ceramide cream",
+    "dewy cream",
+    "dinsee",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "dinsee The Glow Aurora Glow Cream",
+    "volume": "50 ml",
+    "type": "Glow moisturizer",
+    "key_ingredients": "NMN, grape PDRN, ceramide, hyaluronic acid, panthenol, niacinamide",
+    "functional": "Wrinkle care + brightening",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "GLOW CREAM · 50 ML · NMN + PDRN",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "NMN + PDRN · CERAMIDE",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "09",
+   "folder": "09_vt_pdrn_tone_on_jelly_essence_50ml",
+   "slug": "vt_pdrn_tone_on_jelly_essence_50ml",
+   "tier": "main",
+   "brand": "VT COSMETICS",
+   "title": "VT PDRN Tone-On Jelly Essence 50ml | Niacinamide 5% Jelly Essence for Tone Care | Made in Korea",
+   "description": "TONE-ON JELLY ESSENCE — NIACINAMIDE 5% + PLANT PDRN, JELLY TEXTURE, 50 ML, 1,326 KOREAN REVIEWS.\nAFTER TONER · TONE CARE · BEFORE CREAM · MAKEUP PREP — ONE TONE-ON JELLY ESSENCE, MANY WAYS TO USE IT.\nVT PDRN Tone-On Jelly Essence is the tone-care step of the PDRN line: a 50 ml jelly essence with plant PDRN from ginseng, niacinamide 5%, glutathione, ascorbic acid, panthenol and sodium hyaluronate. It glides on light and dewy, absorbs without stickiness and sits well under cream or makeup. Registered for wrinkle care and brightening. Made in Korea. 1,326 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· Niacinamide 5% — A 5% niacinamide essence for a clearer, more even-looking tone.\n· Plant PDRN from ginseng — The signature ingredient of VT's PDRN line.\n· Jelly essence texture — A bouncy jelly that glides light and dewy without stickiness.\n· Glutathione + panthenol — Antioxidant and comfort ingredients alongside sodium hyaluronate.\n· Dual functional · 1,326 reviews — Wrinkle care and brightening; ★4.8 from 1,326 buyers.\n\nMANY WAYS TO USE IT\n· After toner\n· Tone care\n· Before cream\n· Makeup prep\n· Neck & hands\n· Night layer\n\nVT PDRN Tone-On Jelly Essence · 50 ml · niacinamide 5% · made in Korea.\n\nWHAT YOU GET\n1 × VT PDRN Tone-On Jelly Essence (50 ml).\n\nHOW TO USE\n1. After toner — Start on clean skin after toner.\n2. Press two pumps — Spread the jelly essence over cheeks, forehead and chin.\n3. Seal with cream — Layer cream on top, or go straight to makeup in the morning.\n\nWHEN IT'S BEST\n· After toner · morning and night · before cream\n· Face and neck — cheeks, forehead, chin and neck.\n\nSIZE & SPECS\n1 × VT PDRN Tone-On Jelly Essence — 50 ml dropper bottle · made in Korea\n\nCARE & CAUTIONS\nStart on clean skin after toner. Close the dropper cap and keep away from direct sunlight.\n\nKeywords: jelly essence, niacinamide essence, pdrn essence, tone care essence, vt pdrn, korean essence, brightening essence, glow essence, hydrating essence, made in korea",
+   "parent_sku": "EBT-B95-09-KR-VT-PDRN-TONE50",
+   "category_path": "Beauty > Skincare > Facial Serum & Essence",
+   "global_category_id": 100896,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 696,
+       "original_value_name": "Gel"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12119,
+       "original_value_name": "Glowing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12112,
+       "original_value_name": "Whitening"
+      }
+     ]
+    }
+   ],
+   "krw_price": 13291,
+   "prices": {
+    "PH": 639
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {
+    "PH": 599
+   },
+   "net_krw_std_after_addon5": {
+    "PH": 3626
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.1,
+   "package_size_cm": {
+    "length": 4,
+    "width": 4,
+    "height": 12
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-825bd-mxdgler4bbpu16",
+    "sg-11134201-82581-mxdglewhvv312f",
+    "sg-11134201-82599-mxdgles3nzsw8d",
+    "sg-11134201-825b2-mxdgles2ovml9b",
+    "sg-11134201-8259f-mxdgleqg7aboaf",
+    "sg-11134201-8258a-mxdglfx6nqja4a",
+    "sg-11134201-82586-mxdglfss1s01dd",
+    "sg-11134201-825b2-mxdglfujx98yab",
+    "sg-11134201-825a5-mxdglfuwu7886d"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "jelly essence",
+    "niacinamide essence",
+    "pdrn essence",
+    "tone care essence",
+    "vt pdrn",
+    "korean essence",
+    "brightening essence",
+    "glow essence",
+    "hydrating essence",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "VT PDRN Tone-On Jelly Essence",
+    "volume": "50 ml",
+    "type": "Jelly essence",
+    "key_ingredients": "Niacinamide 5%, plant PDRN, glutathione, panthenol, sodium hyaluronate",
+    "functional": "Wrinkle care + brightening",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "TONE-ON JELLY ESSENCE · 50 ML · NIACINAMIDE 5%",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "NIACINAMIDE 5% · JELLY",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  },
+  {
+   "no": "10",
+   "folder": "10_vt_pdrn_glow_cream_50ml",
+   "slug": "vt_pdrn_glow_cream_50ml",
+   "tier": "main",
+   "brand": "VT COSMETICS",
+   "title": "VT PDRN Glow Cream 50ml | Plant PDRN + Collagen Glow Moisturizer | Made in Korea",
+   "description": "PDRN GLOW CREAM — PLANT PDRN, BOUNCY GLOW TEXTURE, 50 ML, 7,295 KOREAN REVIEWS, CREAM NO.1.\nFACE CREAM · MAKEUP BASE · NECK & HANDS · NIGHT CARE — ONE PDRN GLOW CREAM, MANY WAYS TO USE IT.\nVT PDRN Glow Cream is the moisturizer of the PDRN glow line: a 50 ml bouncy cream with plant PDRN from ginseng root extract, panthenol and sodium hyaluronate, dotted with small blue capsules. It spreads like a light moisture cream, leaves a dewy glow and sits well under makeup. Registered for wrinkle care and brightening. Made in Korea. 7,295 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· Plant PDRN from ginseng — Ginseng root extract is the headline ingredient of the PDRN glow line.\n· Bouncy glow texture — A light, bouncy cream that spreads smoothly and leaves a dewy finish.\n· Blue capsules — Small blue capsules are dotted through the cream and burst as you spread.\n· Panthenol + sodium hyaluronate — Comfort and moisture ingredients beside the PDRN.\n· Dual functional · 7,295 reviews — Wrinkle care and brightening; ★4.8 from 7,295 buyers.\n\nMANY WAYS TO USE IT\n· Face cream\n· Makeup base\n· Neck & hands\n· Night care\n· Dry patches\n· After toner\n\nVT PDRN Glow Cream · 50 ml · plant PDRN · made in Korea.\n\nWHAT YOU GET\n1 × VT PDRN Glow Cream (50 ml).\n\nHOW TO USE\n1. After essence — Apply after the PDRN tone-on jelly essence or your usual serum.\n2. Press over the face — Press a small amount over cheeks, forehead and chin.\n3. Seal with sunscreen — Finish the morning routine with sunscreen, or use alone at night.\n\nWHEN IT'S BEST\n· Morning and night · after essence · under makeup\n· Face and neck — cheeks, forehead, chin and neck.\n\nSIZE & SPECS\n1 × VT PDRN Glow Cream — 50 ml tube · made in Korea\n\nCARE & CAUTIONS\nApply after essence on clean skin. Close the cap and keep away from direct sunlight and heat.\n\nKeywords: pdrn cream, glow cream, vt pdrn, face moisturizer, korean moisturizer, wrinkle cream, brightening cream, dewy cream, glow moisturizer, made in korea",
+   "parent_sku": "EBT-B95-10-KR-VT-PDRN-CREAM50",
+   "category_path": "Beauty > Skincare > Facial Moisturizer",
+   "global_category_id": 100893,
+   "attributes": [
+    {
+     "attribute_id": 100010,
+     "attribute_value_list": [
+      {
+       "value_id": 605,
+       "original_value_name": "24 Months"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100037,
+     "attribute_value_list": [
+      {
+       "value_id": 48,
+       "original_value_name": "Korea"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100016,
+     "attribute_value_list": [
+      {
+       "value_id": 394,
+       "original_value_name": "Single"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100036,
+     "attribute_value_list": [
+      {
+       "value_id": 678,
+       "original_value_name": "Cream"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100049,
+     "attribute_value_list": [
+      {
+       "value_id": 780,
+       "original_value_name": "All Skin Type"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 12119,
+       "original_value_name": "Glowing"
+      }
+     ]
+    },
+    {
+     "attribute_id": 100099,
+     "attribute_value_list": [
+      {
+       "value_id": 819,
+       "original_value_name": "Fineline/ Wrinkles"
+      }
+     ]
+    }
+   ],
+   "krw_price": 13499,
+   "prices": {
+    "PH": 649
+   },
+   "markets": [
+    "PH"
+   ],
+   "addon_sub_price": {
+    "PH": 609
+   },
+   "net_krw_std_after_addon5": {
+    "PH": 3544
+   },
+   "moq": 1,
+   "min_purchase_limit": null,
+   "stock": 60,
+   "weight_kg": 0.14,
+   "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 8
+   },
+   "dts_days": 1,
+   "shopee_image_ids": [
+    "sg-11134201-82597-mxdglh2h59gg7c",
+    "sg-11134201-8259f-mxdglhak3spkc5",
+    "sg-11134201-8258j-mxdglh5aa5fmf1",
+    "sg-11134201-8259h-mxdglh43bm6t26",
+    "sg-11134201-825a4-mxdglh3rgjyse2",
+    "sg-11134201-8258t-mxdgli45w8ieba",
+    "sg-11134201-82585-mxdgli571fktdc",
+    "sg-11134201-825av-mxdgli4n53i9b5",
+    "sg-11134201-825bd-mxdgli7711ck9c"
+   ],
+   "localized": {},
+   "exceptions": [],
+   "keywords": [
+    "pdrn cream",
+    "glow cream",
+    "vt pdrn",
+    "face moisturizer",
+    "korean moisturizer",
+    "wrinkle cream",
+    "brightening cream",
+    "dewy cream",
+    "glow moisturizer",
+    "made in korea"
+   ],
+   "specs": {
+    "product": "VT PDRN Glow Cream",
+    "volume": "50 ml",
+    "type": "Glow moisturizer",
+    "key_ingredients": "Plant PDRN (ginseng root extract), panthenol, sodium hyaluronate",
+    "functional": "Wrinkle care + brightening",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+   },
+   "thumb": {
+    "spec_line": "PDRN GLOW CREAM · 50 ML · PLANT PDRN",
+    "photos": [
+     [
+      "hero",
+      442
+     ],
+     [
+      "model",
+      442
+     ]
+    ],
+    "gap": 26,
+    "fact_badge": "PLANT PDRN · 50 ML",
+    "fact_style": "navy"
+   },
+   "requires_lock": false
+  }
+ ],
+ "addon_deal": {
+  "name": "EB Addon B95 Daiso 5%",
+  "end_time": 1806332400,
+  "promotion_purchase_limit": 5,
+  "sub_item_limit": 1000000,
+  "main": {
+   "PH": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05"
+   ]
+  },
+  "sub": {
+   "PH": [
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+   ]
+  }
+ },
+ "bait_discount_plan": {
+  "rule": "1번 방식: 정직한 정상가(정상 수수료 순익 +3,500원 선) 등록 + Discount Promotion BEP 할인 + purchase_limit=1 + promotion_stock=15 (50% 상한 시 상한가)",
+  "name": "EB Bait B95 Daiso",
+  "purchase_limit": 1,
+  "item_promotion_stock": 15,
+  "end_time": 1806332400,
+  "note": "batch95: PH 단독 — 미끼 5종 × PH 5건 모두 1번(50% 상한) 방식(할인율 47.2~49.1%, 90일 순익 +241~+1,563원). 2번 방식 전환 0건."
+ },
+ "shop_categories": {
+  "PH": [
+   {
+    "name": "Beauty & Personal Care",
+    "products": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05",
+     "06",
+     "07",
+     "08",
+     "09",
+     "10"
+    ]
+   }
+  ]
+ },
+ "browser_check": {
+  "representative_markets": [
+   "PH"
+  ],
+  "max_representative": 1
+ }
+}

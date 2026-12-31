@@ -1,0 +1,183 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "dinsee",
+  "title": "dinsee The Glow Aurora NMN + PDRN Glow Cream 50ml | Ceramide Glow Moisturizer | Made in Korea",
+  "desc_parts": {
+    "hook": "GLOW CREAM — NMN + GRAPE PDRN, CERAMIDE + HYALURONIC ACID, VIOLET-TINT CREAM, 50 ML, 207 KOREAN REVIEWS.",
+    "range": "FACE CREAM · NECK & HANDS · MAKEUP BASE · NIGHT CARE — ONE GLOW CREAM, MANY WAYS TO USE IT.",
+    "lead": "dinsee The Glow Aurora Glow Cream is the moisturizer step of the Aurora line: a 50 ml cream with NMN, grape PDRN, ceramide, hyaluronic acid, panthenol and niacinamide. It has a soft violet tint, spreads light and bouncy, and leaves a settled, dewy finish that works under makeup. Registered for wrinkle care and brightening. Made in Korea. 207 Korean reviews at ★4.7.",
+    "benefits": [
+      [
+        "Light violet-tint cream",
+        "A soft lavender-tinted cream that spreads light and bouncy."
+      ],
+      [
+        "NMN + grape PDRN",
+        "Nicotinamide mononucleotide and grape-derived PDRN lead the line."
+      ],
+      [
+        "Ceramide + hyaluronic acid",
+        "Barrier and moisture ingredients for a comfortable finish."
+      ],
+      [
+        "Sits well under makeup",
+        "Leaves a settled, dewy finish that base makeup grips to."
+      ],
+      [
+        "Wrinkle & brightening · 207 reviews",
+        "Dual functional; ★4.7 from 207 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Face cream",
+      "Neck & hands",
+      "Makeup base",
+      "Night care",
+      "Dry patches",
+      "Layer with serum"
+    ],
+    "also_uses": "dinsee The Glow Aurora Glow Cream · 50 ml · NMN + PDRN · made in Korea.",
+    "getting": "1 × dinsee The Glow Aurora Glow Cream (50 ml).",
+    "how_to_use": [
+      [
+        "After serum",
+        "Apply after the glow prep serum or your usual serum."
+      ],
+      [
+        "Press over the face",
+        "Press a small amount over cheeks, forehead and chin."
+      ],
+      [
+        "Seal with sunscreen",
+        "Finish the morning routine with sunscreen, or use alone at night."
+      ]
+    ],
+    "when": [
+      "Morning and night · after serum · under makeup",
+      "Face and neck — cheeks, forehead, chin and neck."
+    ],
+    "specs": "1 × dinsee The Glow Aurora Glow Cream — 50 ml tube · made in Korea",
+    "care": "Apply after serum on clean skin. Close the cap and keep away from direct sunlight and heat.",
+    "keywords": [
+      "glow cream",
+      "tone up cream",
+      "face moisturizer",
+      "pdrn cream",
+      "nmn cream",
+      "korean moisturizer",
+      "ceramide cream",
+      "dewy cream",
+      "dinsee",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.13,
+  "dims_cm": {
+    "w": 5,
+    "l": 5,
+    "h": 8
+  },
+  "package_size_cm": {
+    "length": 5,
+    "width": 5,
+    "height": 8,
+    "note": "ESTIMATE for one 50 ml tube with carton — measure before shipping."
+  },
+  "target_php": 649,
+  "krw_price": 13499,
+  "krw_price_formula": "PH ₱649 × 20.8 = 13499원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 649
+  },
+  "net_krw": {
+    "PH": 4273
+  },
+  "net_krw_std": {
+    "PH": 4273
+  },
+  "margin_pct": {
+    "PH": 31.7
+  },
+  "margin_pct_std": {
+    "PH": 31.7
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "PH": 609
+  },
+  "net_krw_std_after_addon5": {
+    "PH": 3606
+  },
+  "cogs_krw": 5000,
+  "billed_g": 130,
+  "vol_g": 33,
+  "category": "Beauty > Skincare > Facial Moisturizer",
+  "category_id": "100893",
+  "parent_sku": "EBT-B95-08-KR-DINSEE-CREAM50",
+  "specs": {
+    "product": "dinsee The Glow Aurora Glow Cream",
+    "volume": "50 ml",
+    "type": "Glow moisturizer",
+    "key_ingredients": "NMN, grape PDRN, ceramide, hyaluronic acid, panthenol, niacinamide",
+    "functional": "Wrinkle care + brightening",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "glow cream",
+    "tone up cream",
+    "face moisturizer",
+    "pdrn cream",
+    "nmn cream",
+    "korean moisturizer",
+    "ceramide cream",
+    "dewy cream",
+    "dinsee",
+    "made in korea"
+  ],
+  "sourcing_note": "딘시 더글로우 오로라 NMN 피디알엔 광채크림 50ml · 5,000원(다이소몰 품번 1079087) · ★4.7(207) · 매장픽업 오늘 픽업가능 (2026-12-31)",
+  "notes": "유한양행 책임판매 · 제조국 대한민국. 주름개선·미백 기능성, 민감성 임상. 보랏빛 제형. 향료 포함. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch95_daiso_kbeauty_ph_2026-12-31",
+  "local_price_evidence": "Daiso Mall 1079087 (★★★★4.7, 207건, 매장픽업, 2026-12-31). PH Shopee/Lazada 리스팅 미확인.",
+  "bestseller_rank": "딘시 더글로우 오로라 NMN 피디알엔 광채크림 50ml · 5,000원 · ★4.7(207) (다이소몰 2026-12-31)",
+  "source_platform": "Shopee PH",
+  "claim_badge": "NMN + PDRN · CERAMIDE",
+  "index": 8,
+  "folder": "08_dinsee_aurora_glow_cream_50ml",
+  "slug": "dinsee_aurora_glow_cream_50ml",
+  "mode": "beauty",
+  "description": "GLOW CREAM — NMN + GRAPE PDRN, CERAMIDE + HYALURONIC ACID, VIOLET-TINT CREAM, 50 ML, 207 KOREAN REVIEWS.\nFACE CREAM · NECK & HANDS · MAKEUP BASE · NIGHT CARE — ONE GLOW CREAM, MANY WAYS TO USE IT.\ndinsee The Glow Aurora Glow Cream is the moisturizer step of the Aurora line: a 50 ml cream with NMN, grape PDRN, ceramide, hyaluronic acid, panthenol and niacinamide. It has a soft violet tint, spreads light and bouncy, and leaves a settled, dewy finish that works under makeup. Registered for wrinkle care and brightening. Made in Korea. 207 Korean reviews at ★4.7.\n\nWHY YOU'LL LOVE IT\n· Light violet-tint cream — A soft lavender-tinted cream that spreads light and bouncy.\n· NMN + grape PDRN — Nicotinamide mononucleotide and grape-derived PDRN lead the line.\n· Ceramide + hyaluronic acid — Barrier and moisture ingredients for a comfortable finish.\n· Sits well under makeup — Leaves a settled, dewy finish that base makeup grips to.\n· Wrinkle & brightening · 207 reviews — Dual functional; ★4.7 from 207 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Face cream\n· Neck & hands\n· Makeup base\n· Night care\n· Dry patches\n· Layer with serum\n\ndinsee The Glow Aurora Glow Cream · 50 ml · NMN + PDRN · made in Korea.\n\nWHAT YOU GET\n1 × dinsee The Glow Aurora Glow Cream (50 ml).\n\nHOW TO USE\n1. After serum — Apply after the glow prep serum or your usual serum.\n2. Press over the face — Press a small amount over cheeks, forehead and chin.\n3. Seal with sunscreen — Finish the morning routine with sunscreen, or use alone at night.\n\nWHEN IT'S BEST\n· Morning and night · after serum · under makeup\n· Face and neck — cheeks, forehead, chin and neck.\n\nSIZE & SPECS\n1 × dinsee The Glow Aurora Glow Cream — 50 ml tube · made in Korea\n\nCARE & CAUTIONS\nApply after serum on clean skin. Close the cap and keep away from direct sunlight and heat.\n\nKeywords: glow cream, tone up cream, face moisturizer, pdrn cream, nmn cream, korean moisturizer, ceramide cream, dewy cream, dinsee, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825af-mxdglcid0ety97",
+    "sg-11134201-8257x-mxdglcje8glu4e",
+    "sg-11134201-825b6-mxdglcj4hc7n7d",
+    "sg-11134201-825aq-mxdglciqwil3e9",
+    "sg-11134201-825a7-mxdglcjhwjk13f",
+    "sg-11134201-825am-mxdgldk3h6v8d6",
+    "sg-11134201-82587-mxdgldkxitr166",
+    "sg-11134201-8257x-mxdgldmdngg1fc",
+    "sg-11134201-825ac-mxdgldm9v5sv5e"
+  ]
+}

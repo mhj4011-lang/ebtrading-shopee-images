@@ -1,0 +1,185 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "Kim Jung Moon Aloe",
+  "title": "Kim Jung Moon Aloe Aloe Cica Soothing Gel 150ml | Aloe 75% + Cica Face & Body Gel | Made in Korea",
+  "desc_parts": {
+    "hook": "ALOE CICA SOOTHING GEL — ALOE VERA LEAF WATER 75% + CENTELLA 1.9%, 150 ML, FRAGRANCE-FREE, 4,570 KOREAN REVIEWS.",
+    "range": "AFTER SUN · FACE & BODY · AFTER SHAVE · SCALP & HAIR — ONE ALOE CICA SOOTHING GEL, MANY WAYS TO USE IT.",
+    "lead": "Kim Jung Moon Aloe Aloe Cica Soothing Gel keeps the formula simple: aloe vera leaf water 75% grown on Jeju, centella leaf water 1.9%, panthenol, hyaluronic acid, a cica complex and tea tree extract. The clear water-gel spreads easily over face, arms, legs and scalp, sinks in fast and leaves no sticky film. One 150 ml tube, made in Korea. 4,570 Korean reviews at ★4.8.",
+    "benefits": [
+      [
+        "Aloe vera leaf water 75%",
+        "Jeju-grown aloe leaf water makes up three quarters of the gel."
+      ],
+      [
+        "Centella leaf water 1.9%",
+        "Cica leaf water adds a gentle calming step to the aloe base."
+      ],
+      [
+        "Panthenol + hyaluronic acid",
+        "Two hydrating helpers for a comfortably moist finish."
+      ],
+      [
+        "Clear water-gel texture",
+        "Spreads thinly, absorbs fast and leaves no sticky film."
+      ],
+      [
+        "Fragrance-free · 4,570 reviews",
+        "No fragrance is listed; ★4.8 from 4,570 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "After sun",
+      "Face & body",
+      "After shave",
+      "Scalp & hair",
+      "After shower",
+      "Warm-day reset"
+    ],
+    "also_uses": "Aloe Cica Soothing Gel · 150 ml · aloe 75% · fragrance-free · made in Korea.",
+    "getting": "1 × Kim Jung Moon Aloe Aloe Cica Soothing Gel (150 ml).",
+    "how_to_use": [
+      [
+        "Squeeze out a small amount",
+        "Dispense a coin-sized amount of the clear gel onto your palm or fingertip."
+      ],
+      [
+        "Spread over the area",
+        "Glide it over the face, arms, legs, neck or scalp in a thin layer."
+      ],
+      [
+        "Pat in and reapply",
+        "Let it sink in without rubbing, and add another layer wherever skin feels dry."
+      ]
+    ],
+    "when": [
+      "After sun · after shower · after shaving · any time skin feels dry or warm.",
+      "Face, body and scalp — cheeks, arms, legs, neck and anywhere that feels dry or warm."
+    ],
+    "specs": "1 × Kim Jung Moon Aloe Aloe Cica Soothing Gel — 150 ml tube · made in Korea",
+    "care": "Apply to clean skin as a light hydrating step. Close the cap and keep away from direct sunlight; refrigerate for a cooler feel.",
+    "keywords": [
+      "aloe soothing gel",
+      "aloe cica gel",
+      "aloe vera gel",
+      "korean soothing gel",
+      "after sun gel",
+      "face and body gel",
+      "fragrance free gel",
+      "aloe 75%",
+      "hydrating gel",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.2,
+  "dims_cm": {
+    "w": 5,
+    "l": 5,
+    "h": 17
+  },
+  "package_size_cm": {
+    "length": 5,
+    "width": 5,
+    "height": 17,
+    "note": "ESTIMATE for one 150 ml tube with carton — measure before shipping."
+  },
+  "target_php": 509,
+  "krw_price": 10587,
+  "krw_price_formula": "PH ₱509 × 20.8 = 10587원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 509
+  },
+  "net_krw": {
+    "PH": 241
+  },
+  "net_krw_std": {
+    "PH": 3502
+  },
+  "margin_pct": {
+    "PH": 4.5
+  },
+  "margin_pct_std": {
+    "PH": 33.1
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "PH": 259
+  },
+  "bait_discount_pct": {
+    "PH": 49.1
+  },
+  "bait_scheme": {
+    "PH": "1번(50%상한)"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 3000,
+  "billed_g": 200,
+  "vol_g": 71,
+  "category": "Beauty > Skincare > Facial Moisturizer",
+  "category_id": "100893",
+  "parent_sku": "EBT-B95-01-KR-KJM-ALOECICA150",
+  "specs": {
+    "product": "Kim Jung Moon Aloe Aloe Cica Soothing Gel",
+    "volume": "150 ml",
+    "type": "Aloe water-gel",
+    "key_ingredients": "Aloe vera leaf water 75%, centella leaf water 1.9%, panthenol, hyaluronic acid",
+    "skin": "All skin types · face, body and scalp",
+    "use": "After sun · after shaving · after shower",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "aloe soothing gel",
+    "aloe cica gel",
+    "aloe vera gel",
+    "korean soothing gel",
+    "after sun gel",
+    "face and body gel",
+    "fragrance free gel",
+    "aloe 75%",
+    "hydrating gel",
+    "made in korea"
+  ],
+  "sourcing_note": "김정문알로에 큐어알파 알로에시카 수딩젤 150ml · 3,000원(다이소몰 품번 1067515) · ★4.8(4,570) · 선케어 3위 · 3만개+ 구매 · 매장픽업 오늘 픽업가능 (2026-12-31)",
+  "notes": "동대문 던던동대문점 매장 구매 가능. 전성분 21종 — 알로에베라잎수 75%, 병풀잎수 1.9%, 판테놀, 히알루론산, 시카 콤플렉스, 티트리 추출물. 향료·알코올 미표기. 대마·CBD·수은·하이드로퀴논·스테로이드 0. 제조 (주)남원로에, 제조국 대한민국. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch95_daiso_kbeauty_ph_2026-12-31",
+  "local_price_evidence": "Daiso Mall 1067515 (★★★★4.8, 4,570건, 3만개+ 구매, 선케어 3위, 2026-12-31). PH: Shopee PH 리스팅 미확인 — Kim Jung Moon Aloe 기존 PH 라이브 Real:oe 수딩젤 150ml ₱650이 같은 카테고리 기준선. KPTOWN PH Cure Re:Aloe 150ml ₱2,100.",
+  "bestseller_rank": "김정문알로에 큐어알파 알로에시카 수딩젤 150ml · 3,000원 · ★4.8(4,570) · 선케어 3위 · 3만개+ 구매 (다이소몰 2026-12-31)",
+  "source_platform": "Shopee PH",
+  "claim_badge": "ALOE 75% · CICA 1.9%",
+  "index": 1,
+  "folder": "01_aloe_cica_soothing_gel_150ml",
+  "slug": "aloe_cica_soothing_gel_150ml",
+  "mode": "beauty",
+  "description": "ALOE CICA SOOTHING GEL — ALOE VERA LEAF WATER 75% + CENTELLA 1.9%, 150 ML, FRAGRANCE-FREE, 4,570 KOREAN REVIEWS.\nAFTER SUN · FACE & BODY · AFTER SHAVE · SCALP & HAIR — ONE ALOE CICA SOOTHING GEL, MANY WAYS TO USE IT.\nKim Jung Moon Aloe Aloe Cica Soothing Gel keeps the formula simple: aloe vera leaf water 75% grown on Jeju, centella leaf water 1.9%, panthenol, hyaluronic acid, a cica complex and tea tree extract. The clear water-gel spreads easily over face, arms, legs and scalp, sinks in fast and leaves no sticky film. One 150 ml tube, made in Korea. 4,570 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· Aloe vera leaf water 75% — Jeju-grown aloe leaf water makes up three quarters of the gel.\n· Centella leaf water 1.9% — Cica leaf water adds a gentle calming step to the aloe base.\n· Panthenol + hyaluronic acid — Two hydrating helpers for a comfortably moist finish.\n· Clear water-gel texture — Spreads thinly, absorbs fast and leaves no sticky film.\n· Fragrance-free · 4,570 reviews — No fragrance is listed; ★4.8 from 4,570 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· After sun\n· Face & body\n· After shave\n· Scalp & hair\n· After shower\n· Warm-day reset\n\nAloe Cica Soothing Gel · 150 ml · aloe 75% · fragrance-free · made in Korea.\n\nWHAT YOU GET\n1 × Kim Jung Moon Aloe Aloe Cica Soothing Gel (150 ml).\n\nHOW TO USE\n1. Squeeze out a small amount — Dispense a coin-sized amount of the clear gel onto your palm or fingertip.\n2. Spread over the area — Glide it over the face, arms, legs, neck or scalp in a thin layer.\n3. Pat in and reapply — Let it sink in without rubbing, and add another layer wherever skin feels dry.\n\nWHEN IT'S BEST\n· After sun · after shower · after shaving · any time skin feels dry or warm.\n· Face, body and scalp — cheeks, arms, legs, neck and anywhere that feels dry or warm.\n\nSIZE & SPECS\n1 × Kim Jung Moon Aloe Aloe Cica Soothing Gel — 150 ml tube · made in Korea\n\nCARE & CAUTIONS\nApply to clean skin as a light hydrating step. Close the cap and keep away from direct sunlight; refrigerate for a cooler feel.\n\nKeywords: aloe soothing gel, aloe cica gel, aloe vera gel, korean soothing gel, after sun gel, face and body gel, fragrance free gel, aloe 75%, hydrating gel, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825b5-mxdgn8a1c8pf6f",
+    "sg-11134201-8259g-mxdgkwvvvuov41",
+    "sg-11134201-825b0-mxdgkwrr9hjr2e",
+    "sg-11134201-8258d-mxdgkwpv24ux63",
+    "sg-11134201-8259a-mxdgkwpmphqr29",
+    "sg-11134201-825bc-mxdgkxs1mzus99",
+    "sg-11134201-82597-mxdgkxso9p9a50",
+    "sg-11134201-825a4-mxdgkxw54o477e",
+    "sg-11134201-825a5-mxdgkxymipkzd8"
+  ]
+}

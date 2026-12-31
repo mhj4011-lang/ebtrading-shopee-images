@@ -1,0 +1,184 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "dinsee",
+  "title": "dinsee The Glow Aurora NMN + PDRN Purple Tone-Up Sun Cream 40ml SPF50+ PA++++ | Violet Tone Up Sunscreen | Made in Korea",
+  "desc_parts": {
+    "hook": "PURPLE TONE-UP SUN CREAM — SPF50+ PA++++, NMN + GRAPE PDRN, 40 ML, TRIPLE FUNCTIONAL, 395 KOREAN REVIEWS.",
+    "range": "MORNING SUN CARE · TONE-UP BASE · NO-BASE DAY · NECK & HANDS — ONE PURPLE TONE-UP SUN CREAM, MANY WAYS TO USE IT.",
+    "lead": "dinsee The Glow Aurora Purple Tone-Up Sun Cream pairs a violet tint with high sun protection: SPF50+ PA++++, and a triple-functional formula for brightening, wrinkle care and UV protection. The ingredient list includes NMN (nicotinamide mononucleotide), grape-derived PDRN, niacinamide, ceramide NP, squalane, lavender flower extract and hyaluronic acid. It spreads moist and thin, and leaves a natural bright finish for a no-base day. 40 ml, made in Korea. 395 Korean reviews at ★4.6.",
+    "benefits": [
+      [
+        "SPF50+ PA++++",
+        "High daily UV protection in a tone-up cream."
+      ],
+      [
+        "Purple tone-up tint",
+        "A violet tint that helps tone down sallow-looking skin."
+      ],
+      [
+        "NMN + grape PDRN",
+        "Nicotinamide mononucleotide and grape-derived PDRN lead the line."
+      ],
+      [
+        "Ceramide NP + squalane",
+        "Barrier and moisture ingredients join niacinamide and hyaluronic acid."
+      ],
+      [
+        "Triple functional · 395 reviews",
+        "Brightening, wrinkle care and UV protection; ★4.66 on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Morning sun care",
+      "Tone-up base",
+      "No-base day",
+      "Neck & hands",
+      "Under makeup",
+      "Outdoor day"
+    ],
+    "also_uses": "dinsee The Glow Aurora Purple Tone-Up Sun Cream · 40 ml · SPF50+ PA++++ · made in Korea.",
+    "getting": "1 × dinsee The Glow Aurora Purple Tone-Up Sun Cream (40 ml).",
+    "how_to_use": [
+      [
+        "Start after basic care",
+        "Apply after your serum or cream on clean skin."
+      ],
+      [
+        "Dab a small amount",
+        "Dot a small amount on cheeks and forehead and blend in thin layers."
+      ],
+      [
+        "Top up through the day",
+        "Reapply every few hours outdoors. At night, cleanse thoroughly."
+      ]
+    ],
+    "when": [
+      "Morning routine · outdoor days · no-base days · under makeup",
+      "Face and neck — also good on the neck when it is a different tone from the face."
+    ],
+    "specs": "1 × dinsee The Glow Aurora Purple Tone-Up Sun Cream — 40 ml tube · made in Korea",
+    "care": "Apply after basic skincare, before makeup. Cleanse thoroughly at night. Close the cap and keep away from direct sunlight and heat.",
+    "keywords": [
+      "tone up sun cream",
+      "purple sun cream",
+      "sunscreen spf50",
+      "tone up sunscreen",
+      "pdrn sun cream",
+      "nmn sunscreen",
+      "korean sunscreen",
+      "brightening sun cream",
+      "dinsee",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.08,
+  "dims_cm": {
+    "w": 4,
+    "l": 6,
+    "h": 13
+  },
+  "package_size_cm": {
+    "length": 6,
+    "width": 4,
+    "height": 13,
+    "note": "ESTIMATE for one 40 ml tube with carton — measure before shipping."
+  },
+  "target_php": 629,
+  "krw_price": 13083,
+  "krw_price_formula": "PH ₱629 × 20.8 = 13083원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 629
+  },
+  "net_krw": {
+    "PH": 4251
+  },
+  "net_krw_std": {
+    "PH": 4251
+  },
+  "margin_pct": {
+    "PH": 32.5
+  },
+  "margin_pct_std": {
+    "PH": 32.5
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "PH": 589
+  },
+  "net_krw_std_after_addon5": {
+    "PH": 3585
+  },
+  "cogs_krw": 5000,
+  "billed_g": 80,
+  "vol_g": 42,
+  "category": "Beauty > Skincare > Face Sunscreen",
+  "category_id": "100901",
+  "parent_sku": "EBT-B95-06-KR-DINSEE-PURPLE40",
+  "specs": {
+    "product": "dinsee The Glow Aurora Purple Tone-Up Sun Cream",
+    "volume": "40 ml",
+    "spf": "SPF50+ PA++++",
+    "key_ingredients": "NMN, grape PDRN, niacinamide, ceramide NP, squalane, hyaluronic acid",
+    "functional": "Brightening + wrinkle care + UV protection",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "tone up sun cream",
+    "purple sun cream",
+    "sunscreen spf50",
+    "tone up sunscreen",
+    "pdrn sun cream",
+    "nmn sunscreen",
+    "korean sunscreen",
+    "brightening sun cream",
+    "dinsee",
+    "made in korea"
+  ],
+  "sourcing_note": "딘시 더글로우 오로라 NMN 피디알엔 퍼플톤업 선크림 40ml · 5,000원(다이소몰 품번 1079088) · ★4.6(395) · 매장픽업 오늘 픽업가능 (2026-12-31)",
+  "notes": "유한양행 책임판매 · 코스메카코리아 제조 · 제조국 대한민국. 3중 기능성(미백·주름개선·자외선차단) SPF50+ PA++++. 한국비건인증. 향료 포함. 전성분 62종(티타늄디옥사이드·유기자외선차단제·나이아신아마이드·세라마이드엔피·스쿠알란·NMN·소듐디엔에이·포도추출물·레틴알 등). 대마·CBD·수은·하이드로퀴논·스테로이드 0. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch95_daiso_kbeauty_ph_2026-12-31",
+  "local_price_evidence": "Daiso Mall 1079088 (★★★★4.6, 395건, 매장픽업, 2026-12-31). Hwahae Global $3.76 (Korean MSRP) · KOREADEPART $6.61. PH Shopee/Lazada 리스팅 미확인 — 같은 라인 dinsee는 PH 미진입.",
+  "bestseller_rank": "딘시 더글로우 오로라 NMN 피디알엔 퍼플톤업 선크림 40ml · 5,000원 · ★4.6(395) (다이소몰 2026-12-31)",
+  "source_platform": "Shopee PH",
+  "claim_badge": "SPF50+ PA++++ · NMN + PDRN",
+  "index": 6,
+  "folder": "06_dinsee_aurora_purple_tone_up_sun_cream_40ml",
+  "slug": "dinsee_aurora_purple_tone_up_sun_cream_40ml",
+  "mode": "beauty",
+  "dims_cm_source": "5.5×3.5×13.0 cm → 올림 정수 6×4×13 cm (템플릿 정수 cm 요구)",
+  "description": "PURPLE TONE-UP SUN CREAM — SPF50+ PA++++, NMN + GRAPE PDRN, 40 ML, TRIPLE FUNCTIONAL, 395 KOREAN REVIEWS.\nMORNING SUN CARE · TONE-UP BASE · NO-BASE DAY · NECK & HANDS — ONE PURPLE TONE-UP SUN CREAM, MANY WAYS TO USE IT.\ndinsee The Glow Aurora Purple Tone-Up Sun Cream pairs a violet tint with high sun protection: SPF50+ PA++++, and a triple-functional formula for brightening, wrinkle care and UV protection. The ingredient list includes NMN (nicotinamide mononucleotide), grape-derived PDRN, niacinamide, ceramide NP, squalane, lavender flower extract and hyaluronic acid. It spreads moist and thin, and leaves a natural bright finish for a no-base day. 40 ml, made in Korea. 395 Korean reviews at ★4.6.\n\nWHY YOU'LL LOVE IT\n· SPF50+ PA++++ — High daily UV protection in a tone-up cream.\n· Purple tone-up tint — A violet tint that helps tone down sallow-looking skin.\n· NMN + grape PDRN — Nicotinamide mononucleotide and grape-derived PDRN lead the line.\n· Ceramide NP + squalane — Barrier and moisture ingredients join niacinamide and hyaluronic acid.\n· Triple functional · 395 reviews — Brightening, wrinkle care and UV protection; ★4.66 on the Korean listing.\n\nMANY WAYS TO USE IT\n· Morning sun care\n· Tone-up base\n· No-base day\n· Neck & hands\n· Under makeup\n· Outdoor day\n\ndinsee The Glow Aurora Purple Tone-Up Sun Cream · 40 ml · SPF50+ PA++++ · made in Korea.\n\nWHAT YOU GET\n1 × dinsee The Glow Aurora Purple Tone-Up Sun Cream (40 ml).\n\nHOW TO USE\n1. Start after basic care — Apply after your serum or cream on clean skin.\n2. Dab a small amount — Dot a small amount on cheeks and forehead and blend in thin layers.\n3. Top up through the day — Reapply every few hours outdoors. At night, cleanse thoroughly.\n\nWHEN IT'S BEST\n· Morning routine · outdoor days · no-base days · under makeup\n· Face and neck — also good on the neck when it is a different tone from the face.\n\nSIZE & SPECS\n1 × dinsee The Glow Aurora Purple Tone-Up Sun Cream — 40 ml tube · made in Korea\n\nCARE & CAUTIONS\nApply after basic skincare, before makeup. Cleanse thoroughly at night. Close the cap and keep away from direct sunlight and heat.\n\nKeywords: tone up sun cream, purple sun cream, sunscreen spf50, tone up sunscreen, pdrn sun cream, nmn sunscreen, korean sunscreen, brightening sun cream, dinsee, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-825ab-mxdgl86jvl7k99",
+    "sg-11134201-8258m-mxdgl8a7buvo01",
+    "sg-11134201-8259j-mxdgl86kqg48e4",
+    "sg-11134201-825au-mxdgl84c1n9fb7",
+    "sg-11134201-825b3-mxdgl85nc1z8f6",
+    "sg-11134201-8259a-mxdgl9622z29d1",
+    "sg-11134201-82592-mxdgl991glxx17",
+    "sg-11134201-825a9-mxdgl9anipeh79",
+    "sg-11134201-82599-mxdgl9am9stb33"
+  ]
+}

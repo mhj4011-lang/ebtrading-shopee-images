@@ -1,0 +1,185 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "Kim Jung Moon Aloe",
+  "title": "Kim Jung Moon Aloe Aloe Jelly Mask 1 Sheet 27ml | Aloe 4% + Cica Semi-Gel Sheet Mask | Made in Korea",
+  "desc_parts": {
+    "hook": "ALOE JELLY MASK — SEMI-GEL SHEET, ALOE VERA LEAF WATER 4% + CICA, 27 ML, 1,322 KOREAN REVIEWS.",
+    "range": "COOLING · DAILY CARE · AFTER SUN · BEFORE MAKEUP — ONE ALOE JELLY MASK, MANY WAYS TO USE IT.",
+    "lead": "Kim Jung Moon Aloe Aloe Jelly Mask is a 27 ml sheet mask with a semi-gel texture that sits between a fabric sheet and a thick gel mask: it clings like aloe flesh and does not lift at the edges. Aloe vera leaf water 4% leads, with a cica complex, panthenol, allantoin, sodium hyaluronate, niacinamide and adenosine. Leave it on for 10–20 minutes. Made in Korea. 1,322 Korean reviews at ★4.8.",
+    "benefits": [
+      [
+        "Semi-gel jelly sheet",
+        "Sits between a fabric sheet and a thick gel mask, and clings without lifting."
+      ],
+      [
+        "Aloe vera leaf water 4%",
+        "Aloe leaf water leads the formula."
+      ],
+      [
+        "Cica complex + panthenol",
+        "A calming pair with allantoin and sodium hyaluronate alongside."
+      ],
+      [
+        "Niacinamide + adenosine",
+        "A brightening and wrinkle-care functional pair."
+      ],
+      [
+        "1,322 Korean reviews",
+        "★4.8 from 1,322 buyers on the Korean listing."
+      ]
+    ],
+    "multi_use": [
+      "Cooling",
+      "Daily care",
+      "After sun",
+      "Before makeup",
+      "Night mask",
+      "Travel"
+    ],
+    "also_uses": "Aloe Jelly Mask · 27 ml · 1 sheet · aloe 4% · made in Korea.",
+    "getting": "1 × Kim Jung Moon Aloe Aloe Jelly Mask (1 sheet, 27 ml).",
+    "how_to_use": [
+      [
+        "Cleanse and tone",
+        "Start on clean skin after toner."
+      ],
+      [
+        "Unfold and place",
+        "Unfold the sheet and fit it around the eyes and mouth."
+      ],
+      [
+        "Leave 10–20 minutes",
+        "Remove and pat the rest of the essence into the skin."
+      ]
+    ],
+    "when": [
+      "After sun · before makeup · night care · travel",
+      "Face and neck; leftover essence on the arms."
+    ],
+    "specs": "1 × Kim Jung Moon Aloe Aloe Jelly Mask — 1 sheet, 27 ml · made in Korea",
+    "care": "Start on clean skin after toner. Keep the pouch in a cool place; refrigerate for a cooler feel.",
+    "keywords": [
+      "aloe mask",
+      "jelly mask",
+      "sheet mask",
+      "aloe vera mask",
+      "cooling mask",
+      "cica mask",
+      "korean sheet mask",
+      "daily mask",
+      "semi gel mask",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.04,
+  "dims_cm": {
+    "w": 11,
+    "l": 15,
+    "h": 1
+  },
+  "package_size_cm": {
+    "length": 15,
+    "width": 11,
+    "height": 1,
+    "note": "ESTIMATE for one sheet mask pouch — measure before shipping."
+  },
+  "target_php": 339,
+  "krw_price": 7051,
+  "krw_price_formula": "PH ₱339 × 20.8 = 7051원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 339
+  },
+  "net_krw": {
+    "PH": 1563
+  },
+  "net_krw_std": {
+    "PH": 3603
+  },
+  "margin_pct": {
+    "PH": 42.0
+  },
+  "margin_pct_std": {
+    "PH": 51.1
+  },
+  "tier": "bait",
+  "bait_discount": {
+    "PH": 179
+  },
+  "bait_discount_pct": {
+    "PH": 47.2
+  },
+  "bait_scheme": {
+    "PH": "1번(50%상한)"
+  },
+  "addon_sub_price": {},
+  "net_krw_std_after_addon5": {},
+  "cogs_krw": 1000,
+  "billed_g": 40,
+  "vol_g": 28,
+  "category": "Beauty > Skincare > Face Mask & Packs",
+  "category_id": "100898",
+  "parent_sku": "EBT-B95-05-KR-KJM-JELLY1",
+  "specs": {
+    "product": "Kim Jung Moon Aloe Aloe Jelly Mask",
+    "volume": "27 ml",
+    "count": "1 sheet",
+    "type": "Semi-gel sheet mask",
+    "key_ingredients": "Aloe vera leaf water 4%, cica complex, panthenol, allantoin",
+    "use": "Cooling · daily · before makeup",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "aloe mask",
+    "jelly mask",
+    "sheet mask",
+    "aloe vera mask",
+    "cooling mask",
+    "cica mask",
+    "korean sheet mask",
+    "daily mask",
+    "semi gel mask",
+    "made in korea"
+  ],
+  "sourcing_note": "김정문알로에 큐어알파 알로에 젤리 마스크 1매 · 1,000원(다이소몰 품번 1076663) · ★4.8(1,322) · 4만개+ 구매 · 매장픽업 오늘 픽업가능 (2026-12-31)",
+  "notes": "동대문 던던동대문점 매장 구매 가능. 알로에베라잎수 4%, 시카 콤플렉스, 판테놀, 알란토인, 소듐하이알루로네이트, 나이아신아마이드, 아데노신. 미백·주름 2중 기능성. 제조 (주)웰메이드건강 / 판매 (주)김정문알로에. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch95_daiso_kbeauty_ph_2026-12-31",
+  "local_price_evidence": "Daiso Mall 1076663 (★★★★4.8, 1,322건, 4만개+ 구매, 매장픽업, 2026-12-31). PH live 기준선: SIKMULWON Aloe Fresh Soothing Mask Sheet 1매 ₱199 · The Face Shop Real Nature Aloe 1매 ₱149 · MISSHA Airy Fit Aloe 1매 ₱129.",
+  "bestseller_rank": "김정문알로에 큐어알파 알로에 젤리 마스크 1매 · 1,000원 · ★4.8(1,322) · 4만개+ 구매 (다이소몰 2026-12-31)",
+  "source_platform": "Shopee PH",
+  "claim_badge": "ALOE 4% · 27 ML · 1 SHEET",
+  "index": 5,
+  "folder": "05_aloe_cica_aloe_jelly_mask_1",
+  "slug": "aloe_cica_aloe_jelly_mask_1",
+  "mode": "beauty",
+  "description": "ALOE JELLY MASK — SEMI-GEL SHEET, ALOE VERA LEAF WATER 4% + CICA, 27 ML, 1,322 KOREAN REVIEWS.\nCOOLING · DAILY CARE · AFTER SUN · BEFORE MAKEUP — ONE ALOE JELLY MASK, MANY WAYS TO USE IT.\nKim Jung Moon Aloe Aloe Jelly Mask is a 27 ml sheet mask with a semi-gel texture that sits between a fabric sheet and a thick gel mask: it clings like aloe flesh and does not lift at the edges. Aloe vera leaf water 4% leads, with a cica complex, panthenol, allantoin, sodium hyaluronate, niacinamide and adenosine. Leave it on for 10–20 minutes. Made in Korea. 1,322 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· Semi-gel jelly sheet — Sits between a fabric sheet and a thick gel mask, and clings without lifting.\n· Aloe vera leaf water 4% — Aloe leaf water leads the formula.\n· Cica complex + panthenol — A calming pair with allantoin and sodium hyaluronate alongside.\n· Niacinamide + adenosine — A brightening and wrinkle-care functional pair.\n· 1,322 Korean reviews — ★4.8 from 1,322 buyers on the Korean listing.\n\nMANY WAYS TO USE IT\n· Cooling\n· Daily care\n· After sun\n· Before makeup\n· Night mask\n· Travel\n\nAloe Jelly Mask · 27 ml · 1 sheet · aloe 4% · made in Korea.\n\nWHAT YOU GET\n1 × Kim Jung Moon Aloe Aloe Jelly Mask (1 sheet, 27 ml).\n\nHOW TO USE\n1. Cleanse and tone — Start on clean skin after toner.\n2. Unfold and place — Unfold the sheet and fit it around the eyes and mouth.\n3. Leave 10–20 minutes — Remove and pat the rest of the essence into the skin.\n\nWHEN IT'S BEST\n· After sun · before makeup · night care · travel\n· Face and neck; leftover essence on the arms.\n\nSIZE & SPECS\n1 × Kim Jung Moon Aloe Aloe Jelly Mask — 1 sheet, 27 ml · made in Korea\n\nCARE & CAUTIONS\nStart on clean skin after toner. Keep the pouch in a cool place; refrigerate for a cooler feel.\n\nKeywords: aloe mask, jelly mask, sheet mask, aloe vera mask, cooling mask, cica mask, korean sheet mask, daily mask, semi gel mask, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-8259a-mxdgndhm9fcw09",
+    "sg-11134201-825b7-mxdgl5uqqi3hae",
+    "sg-11134201-8257z-mxdgl5uamf4k20",
+    "sg-11134201-825a2-mxdgl5u1sx7812",
+    "sg-11134201-825ah-mxdgl5uwmluo1a",
+    "sg-11134201-825af-mxdgl6w0i4nr94",
+    "sg-11134201-825ba-mxdgl70dtqfn88",
+    "sg-11134201-8258l-mxdgl71xb5zo38",
+    "sg-11134201-825al-mxdgl6xvrq538a"
+  ]
+}

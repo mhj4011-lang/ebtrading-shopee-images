@@ -1,0 +1,184 @@
+{
+  "brand_id": 0,
+  "stock": 60,
+  "dts_days": 1,
+  "shelf_life": "24 Months",
+  "origin": "Korea",
+  "target_markets": [
+    "PH"
+  ],
+  "brand": "VT COSMETICS",
+  "title": "VT PDRN Glow Cream 50ml | Plant PDRN + Collagen Glow Moisturizer | Made in Korea",
+  "desc_parts": {
+    "hook": "PDRN GLOW CREAM — PLANT PDRN, BOUNCY GLOW TEXTURE, 50 ML, 7,295 KOREAN REVIEWS, CREAM NO.1.",
+    "range": "FACE CREAM · MAKEUP BASE · NECK & HANDS · NIGHT CARE — ONE PDRN GLOW CREAM, MANY WAYS TO USE IT.",
+    "lead": "VT PDRN Glow Cream is the moisturizer of the PDRN glow line: a 50 ml bouncy cream with plant PDRN from ginseng root extract, panthenol and sodium hyaluronate, dotted with small blue capsules. It spreads like a light moisture cream, leaves a dewy glow and sits well under makeup. Registered for wrinkle care and brightening. Made in Korea. 7,295 Korean reviews at ★4.8.",
+    "benefits": [
+      [
+        "Plant PDRN from ginseng",
+        "Ginseng root extract is the headline ingredient of the PDRN glow line."
+      ],
+      [
+        "Bouncy glow texture",
+        "A light, bouncy cream that spreads smoothly and leaves a dewy finish."
+      ],
+      [
+        "Blue capsules",
+        "Small blue capsules are dotted through the cream and burst as you spread."
+      ],
+      [
+        "Panthenol + sodium hyaluronate",
+        "Comfort and moisture ingredients beside the PDRN."
+      ],
+      [
+        "Dual functional · 7,295 reviews",
+        "Wrinkle care and brightening; ★4.8 from 7,295 buyers."
+      ]
+    ],
+    "multi_use": [
+      "Face cream",
+      "Makeup base",
+      "Neck & hands",
+      "Night care",
+      "Dry patches",
+      "After toner"
+    ],
+    "also_uses": "VT PDRN Glow Cream · 50 ml · plant PDRN · made in Korea.",
+    "getting": "1 × VT PDRN Glow Cream (50 ml).",
+    "how_to_use": [
+      [
+        "After essence",
+        "Apply after the PDRN tone-on jelly essence or your usual serum."
+      ],
+      [
+        "Press over the face",
+        "Press a small amount over cheeks, forehead and chin."
+      ],
+      [
+        "Seal with sunscreen",
+        "Finish the morning routine with sunscreen, or use alone at night."
+      ]
+    ],
+    "when": [
+      "Morning and night · after essence · under makeup",
+      "Face and neck — cheeks, forehead, chin and neck."
+    ],
+    "specs": "1 × VT PDRN Glow Cream — 50 ml tube · made in Korea",
+    "care": "Apply after essence on clean skin. Close the cap and keep away from direct sunlight and heat.",
+    "keywords": [
+      "pdrn cream",
+      "glow cream",
+      "vt pdrn",
+      "face moisturizer",
+      "korean moisturizer",
+      "wrinkle cream",
+      "brightening cream",
+      "dewy cream",
+      "glow moisturizer",
+      "made in korea"
+    ]
+  },
+  "weight_kg": 0.14,
+  "dims_cm": {
+    "w": 6,
+    "l": 6,
+    "h": 8
+  },
+  "package_size_cm": {
+    "length": 6,
+    "width": 6,
+    "height": 8,
+    "note": "ESTIMATE for one 50 ml tube with carton — measure before shipping."
+  },
+  "target_php": 649,
+  "krw_price": 13499,
+  "krw_price_formula": "PH ₱649 × 20.8 = 13499원 (PH 단독 · 고시 1 KRW = 0.043385 PHP)",
+  "prices": {
+    "PH": 649
+  },
+  "net_krw": {
+    "PH": 4211
+  },
+  "net_krw_std": {
+    "PH": 4211
+  },
+  "margin_pct": {
+    "PH": 31.2
+  },
+  "margin_pct_std": {
+    "PH": 31.2
+  },
+  "tier": "main",
+  "bait_discount": {},
+  "bait_discount_pct": {},
+  "bait_scheme": {},
+  "addon_sub_price": {
+    "PH": 609
+  },
+  "net_krw_std_after_addon5": {
+    "PH": 3544
+  },
+  "cogs_krw": 5000,
+  "billed_g": 140,
+  "vol_g": 38,
+  "category": "Beauty > Skincare > Facial Moisturizer",
+  "category_id": "100893",
+  "parent_sku": "EBT-B95-10-KR-VT-PDRN-CREAM50",
+  "specs": {
+    "product": "VT PDRN Glow Cream",
+    "volume": "50 ml",
+    "type": "Glow moisturizer",
+    "key_ingredients": "Plant PDRN (ginseng root extract), panthenol, sodium hyaluronate",
+    "functional": "Wrinkle care + brightening",
+    "skin": "All skin types",
+    "origin": "Made in Korea"
+  },
+  "keywords": [
+    "pdrn cream",
+    "glow cream",
+    "vt pdrn",
+    "face moisturizer",
+    "korean moisturizer",
+    "wrinkle cream",
+    "brightening cream",
+    "dewy cream",
+    "glow moisturizer",
+    "made in korea"
+  ],
+  "sourcing_note": "VT PDRN 광채 크림 50ml · 5,000원(다이소몰 품번 1067498) · ★4.8(7,295) · 크림 1위 · 11만개+ 구매 · 매장픽업 오늘 픽업가능 (2026-12-31)",
+  "notes": "다이소 전용 VT PDRN 라인. 산양삼(인삼 뿌리) 유래 저분자 식물성 PDRN. 주름개선·미백 기능성, 저자극 임상. 파란 캡슐 알갱이. 무게·치수 추정.",
+  "sourcing_batch": "shopee_batch95_daiso_kbeauty_ph_2026-12-31",
+  "local_price_evidence": "Daiso Mall 1067498 (★★★★4.8, 7,295건, 11만개+ 구매, 크림 1위, 매장픽업, 2026-12-31). PH anchor: Dal and Byeol(Daiso reseller) 정상 ₱690 → 세일 ₱400 · Seoul Glow PH ₱500 · Lazada PH 리스팅(Betterlife). PH live 같은 라인 Glow Toner 200ml ₱369 · Tone-On Jelly Skin Pack 60매 ₱699.",
+  "bestseller_rank": "VT PDRN 광채 크림 50ml · 5,000원 · ★4.8(7,295) · 크림 1위 · 11만개+ 구매 (다이소몰 2026-12-31)",
+  "source_platform": "Shopee PH",
+  "claim_badge": "PLANT PDRN · 50 ML",
+  "index": 10,
+  "folder": "10_vt_pdrn_glow_cream_50ml",
+  "slug": "vt_pdrn_glow_cream_50ml",
+  "mode": "beauty",
+  "dims_cm_source": "5.5×5.5×7.5 cm → 올림 정수 6×6×8 cm (템플릿 정수 cm 요구)",
+  "description": "PDRN GLOW CREAM — PLANT PDRN, BOUNCY GLOW TEXTURE, 50 ML, 7,295 KOREAN REVIEWS, CREAM NO.1.\nFACE CREAM · MAKEUP BASE · NECK & HANDS · NIGHT CARE — ONE PDRN GLOW CREAM, MANY WAYS TO USE IT.\nVT PDRN Glow Cream is the moisturizer of the PDRN glow line: a 50 ml bouncy cream with plant PDRN from ginseng root extract, panthenol and sodium hyaluronate, dotted with small blue capsules. It spreads like a light moisture cream, leaves a dewy glow and sits well under makeup. Registered for wrinkle care and brightening. Made in Korea. 7,295 Korean reviews at ★4.8.\n\nWHY YOU'LL LOVE IT\n· Plant PDRN from ginseng — Ginseng root extract is the headline ingredient of the PDRN glow line.\n· Bouncy glow texture — A light, bouncy cream that spreads smoothly and leaves a dewy finish.\n· Blue capsules — Small blue capsules are dotted through the cream and burst as you spread.\n· Panthenol + sodium hyaluronate — Comfort and moisture ingredients beside the PDRN.\n· Dual functional · 7,295 reviews — Wrinkle care and brightening; ★4.8 from 7,295 buyers.\n\nMANY WAYS TO USE IT\n· Face cream\n· Makeup base\n· Neck & hands\n· Night care\n· Dry patches\n· After toner\n\nVT PDRN Glow Cream · 50 ml · plant PDRN · made in Korea.\n\nWHAT YOU GET\n1 × VT PDRN Glow Cream (50 ml).\n\nHOW TO USE\n1. After essence — Apply after the PDRN tone-on jelly essence or your usual serum.\n2. Press over the face — Press a small amount over cheeks, forehead and chin.\n3. Seal with sunscreen — Finish the morning routine with sunscreen, or use alone at night.\n\nWHEN IT'S BEST\n· Morning and night · after essence · under makeup\n· Face and neck — cheeks, forehead, chin and neck.\n\nSIZE & SPECS\n1 × VT PDRN Glow Cream — 50 ml tube · made in Korea\n\nCARE & CAUTIONS\nApply after essence on clean skin. Close the cap and keep away from direct sunlight and heat.\n\nKeywords: pdrn cream, glow cream, vt pdrn, face moisturizer, korean moisturizer, wrinkle cream, brightening cream, dewy cream, glow moisturizer, made in korea",
+  "description_source": "composed from meta.desc_parts (benefit-first, multi-use-first)",
+  "images": {
+    "01": "Thumbnail — clean white 1000×1000 (EB TRADING header, MADE IN KOREA badge, key spec line, real photos)",
+    "02": "Cover — headline, 5 chips, real product, WHY IT STANDS OUT, WHAT IT IS, maker's line",
+    "03": "Why it wins — 5 reasons, 2 real photos, by the numbers, at a glance",
+    "04": "Key ingredients — 4 blocks + also inside, real product",
+    "05": "Real product & texture — 3 photos, stats, where to use it",
+    "06": "Routine & how to use — 3 steps, smart tips, when to use it (3 photos)",
+    "07": "Product specs — table, before you use, storage, what you get",
+    "08": "Many ways to use it — use-case line, 3 real-life scenarios, detail close-ups",
+    "09": "Buyer FAQ & why buy now — quick answers, why buy now, shop with confidence"
+  },
+  "shopee_image_ids": [
+    "sg-11134201-82597-mxdglh2h59gg7c",
+    "sg-11134201-8259f-mxdglhak3spkc5",
+    "sg-11134201-8258j-mxdglh5aa5fmf1",
+    "sg-11134201-8259h-mxdglh43bm6t26",
+    "sg-11134201-825a4-mxdglh3rgjyse2",
+    "sg-11134201-8258t-mxdgli45w8ieba",
+    "sg-11134201-82585-mxdgli571fktdc",
+    "sg-11134201-825av-mxdgli4n53i9b5",
+    "sg-11134201-825bd-mxdgli7711ck9c"
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "generated_at": "2026-12-31T12:33:45+09:00",
+  "spec": "/workspace/work/b95_build/batch_spec.json",
+  "out_root": "/workspace/downloads/shopee_batch95_daiso_kbeauty_ph_2026-12-31",
+  "strict": true,
+  "guard_source": "imported from /workspace/work/shopee_mass_upload/build_mass_upload.py",
+  "products": [
+    {
+      "folder": "01_aloe_cica_soothing_gel_150ml",
+      "mode": "beauty",
+      "seconds": 1.64,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "01_aloe_cica_soothing_gel_150ml:02",
+          "where": "p02.big",
+          "msg": "36->31.0pt width 310/322 :: 'Aloe Cica soothing gel'"
+        },
+        {
+          "page": "01_aloe_cica_soothing_gel_150ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 310/322 :: 'No fragrance is listed; ★4.8 from 4,570 buyers on the Korean'"
+        },
+        {
+          "page": "01_aloe_cica_soothing_gel_150ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'Kim Jung Moon Aloe Aloe Cica Soothing Gel is a clear water-g'"
+        },
+        {
+          "page": "01_aloe_cica_soothing_gel_150ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN ALOE SOOTHING GEL · 150 ML · 1 TUBE · REAL P…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 97,
+        "desc_len": 2224,
+        "krw_price": 10587,
+        "category_id": "100893",
+        "dims_cm": {
+          "w": 5,
+          "l": 5,
+          "h": 17
+        },
+        "weight_kg": 0.2,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 296
+    },
+    {
+      "folder": "02_madeca21_clear_spot_cure_patch_24",
+      "mode": "beauty",
+      "seconds": 0.81,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "02_madeca21_clear_spot_cure_patch_24:02",
+          "where": "p02.sub",
+          "msg": "14.5->13.7pt lines=3 end=241/252 :: 'Madeca21 Clear Spot Patch is a hydrocolloid patch pouch with'"
+        },
+        {
+          "page": "02_madeca21_clear_spot_cure_patch_24:02",
+          "where": "p02.big",
+          "msg": "36->23.5pt width 322/322 :: 'Clear Spot hydrocolloid patch'"
+        },
+        {
+          "page": "02_madeca21_clear_spot_cure_patch_24:02",
+          "where": "p02.what",
+          "msg": "12.2->10.6pt lines=5 end=822/834 :: 'Madeca21 Clear Spot Patch is a hydrocolloid patch pouch with'"
+        },
+        {
+          "page": "02_madeca21_clear_spot_cure_patch_24:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'Madeca21 Clear Spot Patch is a hydrocolloid patch pouch with'"
+        },
+        {
+          "page": "02_madeca21_clear_spot_cure_patch_24:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.0pt kicker :: REAL PRODUCT & TEXTURE · KOREAN HYDROCOLLOID SPOT PATCH · 24 PATCHES · 1 POU…"
+        },
+        {
+          "page": "02_madeca21_clear_spot_cure_patch_24:08",
+          "where": "p08.uses",
+          "msg": "12.5->11.5pt width 881/888 :: 'DAYTIME COVER   ·   OVERNIGHT PATCH   ·   AFTER CLEANSING   '"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 107,
+        "desc_len": 1970,
+        "krw_price": 8299,
+        "category_id": "100904",
+        "dims_cm": {
+          "w": 11,
+          "l": 16,
+          "h": 1
+        },
+        "weight_kg": 0.03,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 291
+    },
+    {
+      "folder": "03_vt_pdrn_glow_essence_vial",
+      "mode": "beauty",
+      "seconds": 0.78,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "03_vt_pdrn_glow_essence_vial:02",
+          "where": "p02.sub",
+          "msg": "14.5->14.1pt lines=3 end=242/252 :: 'VT PDRN Glow Essence is a milky, slightly viscous essence in'"
+        },
+        {
+          "page": "03_vt_pdrn_glow_essence_vial:02",
+          "where": "p02.big",
+          "msg": "36->26.0pt width 318/322 :: 'PDRN glow essence, 6 vials'"
+        },
+        {
+          "page": "03_vt_pdrn_glow_essence_vial:02",
+          "where": "p02.what",
+          "msg": "12.2->10.6pt lines=5 end=822/834 :: 'VT PDRN Glow Essence is a milky, slightly viscous essence in'"
+        },
+        {
+          "page": "03_vt_pdrn_glow_essence_vial:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'VT PDRN Glow Essence is a milky, slightly viscous essence in'"
+        },
+        {
+          "page": "03_vt_pdrn_glow_essence_vial:05",
+          "where": "p05.kicker",
+          "msg": "12.5->12.0pt kicker :: REAL PRODUCT & TEXTURE · KOREAN PDRN ESSENCE · 2 ML × 6 VIALS · REAL PHOTOS"
+        },
+        {
+          "page": "03_vt_pdrn_glow_essence_vial:08",
+          "where": "p08.uses",
+          "msg": "12.5->12.0pt width 885/888 :: 'AFTER TONER   ·   BEFORE MAKEUP   ·   TRAVEL VIAL   ·   NECK'"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 94,
+        "desc_len": 1921,
+        "krw_price": 9547,
+        "category_id": "100896",
+        "dims_cm": {
+          "w": 4,
+          "l": 3,
+          "h": 10
+        },
+        "weight_kg": 0.05,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 292
+    },
+    {
+      "folder": "04_vt_pdrn_glow_lifting_mask",
+      "mode": "beauty",
+      "seconds": 0.79,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "04_vt_pdrn_glow_lifting_mask:02",
+          "where": "p02.headline",
+          "msg": "34->31.0pt width 886/888 :: 'A wrap-around sheet for the jawline, plus a PDRN essence ste'"
+        },
+        {
+          "page": "04_vt_pdrn_glow_lifting_mask:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'VT PDRN Glow Lifting Mask is a two-step pouch: a thick, stre'"
+        },
+        {
+          "page": "04_vt_pdrn_glow_lifting_mask:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN 2-STEP LIFTING SHEET MASK · 27 G SHEET + 1.5…"
+        },
+        {
+          "page": "04_vt_pdrn_glow_lifting_mask:06",
+          "where": "p06.kicker",
+          "msg": "12.5->12.0pt kicker :: ROUTINE & HOW TO USE · JAWLINE · CHIN · PRE-MAKEUP · 27 G SHEET + 1.5 ML E…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 96,
+        "desc_len": 1952,
+        "krw_price": 8299,
+        "category_id": "100898",
+        "dims_cm": {
+          "w": 12,
+          "l": 16,
+          "h": 2
+        },
+        "weight_kg": 0.05,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 292
+    },
+    {
+      "folder": "05_aloe_cica_aloe_jelly_mask_1",
+      "mode": "beauty",
+      "seconds": 0.77,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "05_aloe_cica_aloe_jelly_mask_1:02",
+          "where": "p02.big",
+          "msg": "36->31.0pt width 320/322 :: 'Aloe jelly mask, 1 sheet'"
+        },
+        {
+          "page": "05_aloe_cica_aloe_jelly_mask_1:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 310/322 :: 'Sits between a fabric sheet and a thick gel mask, and clings'"
+        },
+        {
+          "page": "05_aloe_cica_aloe_jelly_mask_1:02",
+          "where": "p02.what",
+          "msg": "12.2->11.4pt lines=5 end=828/834 :: 'Kim Jung Moon Aloe Aloe Jelly Mask is a single 27 ml sheet w'"
+        },
+        {
+          "page": "05_aloe_cica_aloe_jelly_mask_1:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'Kim Jung Moon Aloe Aloe Jelly Mask is a single 27 ml sheet w'"
+        },
+        {
+          "page": "05_aloe_cica_aloe_jelly_mask_1:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN SEMI-GEL SHEET MASK · 27 ML · 1 SHEET · REAL…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 100,
+        "desc_len": 1913,
+        "krw_price": 7051,
+        "category_id": "100898",
+        "dims_cm": {
+          "w": 11,
+          "l": 15,
+          "h": 1
+        },
+        "weight_kg": 0.04,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 291
+    },
+    {
+      "folder": "06_dinsee_aurora_purple_tone_up_sun_cream_40ml",
+      "mode": "beauty",
+      "seconds": 0.86,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "06_dinsee_aurora_purple_tone_up_sun_cream_40ml:02",
+          "where": "p02.sub",
+          "msg": "14.5->12.1pt lines=4 end=251/252 :: 'dinsee The Glow Aurora Purple Tone-Up Sun Cream is a violet-'"
+        },
+        {
+          "page": "06_dinsee_aurora_purple_tone_up_sun_cream_40ml:02",
+          "where": "p02.big",
+          "msg": "36->26.5pt width 321/322 :: 'Purple tone-up sun cream'"
+        },
+        {
+          "page": "06_dinsee_aurora_purple_tone_up_sun_cream_40ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 309/322 :: 'Barrier and moisture ingredients join niacinamide and hyalur'"
+        },
+        {
+          "page": "06_dinsee_aurora_purple_tone_up_sun_cream_40ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 314/322 :: 'Brightening, wrinkle care and UV protection; ★4.66 on the Ko'"
+        },
+        {
+          "page": "06_dinsee_aurora_purple_tone_up_sun_cream_40ml:02",
+          "where": "p02.what",
+          "msg": "12.2->10.2pt lines=5 end=819/834 :: 'dinsee The Glow Aurora Purple Tone-Up Sun Cream is a violet-'"
+        },
+        {
+          "page": "06_dinsee_aurora_purple_tone_up_sun_cream_40ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'dinsee The Glow Aurora Purple Tone-Up Sun Cream is a violet-'"
+        },
+        {
+          "page": "06_dinsee_aurora_purple_tone_up_sun_cream_40ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN TONE-UP SUNSCREEN · 40 ML · 1 TUBE · REAL PH…"
+        },
+        {
+          "page": "06_dinsee_aurora_purple_tone_up_sun_cream_40ml:08",
+          "where": "p08.uses",
+          "msg": "12.5->11.5pt width 858/888 :: 'MORNING SUN CARE   ·   TONE-UP BASE   ·   NO-BASE DAY   ·   '"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 120,
+        "desc_len": 2295,
+        "krw_price": 13083,
+        "category_id": "100901",
+        "dims_cm": {
+          "w": 4,
+          "l": 6,
+          "h": 13
+        },
+        "weight_kg": 0.08,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 296
+    },
+    {
+      "folder": "07_dinsee_aurora_glow_prep_serum_30ml",
+      "mode": "beauty",
+      "seconds": 0.77,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "07_dinsee_aurora_glow_prep_serum_30ml:02",
+          "where": "p02.big",
+          "msg": "36->29.0pt width 322/322 :: 'Pearly glow prep serum'"
+        },
+        {
+          "page": "07_dinsee_aurora_glow_prep_serum_30ml:02",
+          "where": "p02.what",
+          "msg": "12.2->11.4pt lines=5 end=828/834 :: 'dinsee The Glow Aurora Glow Prep Serum is a 30 ml serum with'"
+        },
+        {
+          "page": "07_dinsee_aurora_glow_prep_serum_30ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'dinsee The Glow Aurora Glow Prep Serum is a 30 ml serum with'"
+        },
+        {
+          "page": "07_dinsee_aurora_glow_prep_serum_30ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN GLOW PREP SERUM · 30 ML · 1 PUMP BOTTLE · RE…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 97,
+        "desc_len": 2040,
+        "krw_price": 13291,
+        "category_id": "100896",
+        "dims_cm": {
+          "w": 4,
+          "l": 4,
+          "h": 12
+        },
+        "weight_kg": 0.1,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 289
+    },
+    {
+      "folder": "08_dinsee_aurora_glow_cream_50ml",
+      "mode": "beauty",
+      "seconds": 0.76,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "08_dinsee_aurora_glow_cream_50ml:02",
+          "where": "p02.big",
+          "msg": "36->31.0pt width 319/322 :: 'Glow cream, violet tint'"
+        },
+        {
+          "page": "08_dinsee_aurora_glow_cream_50ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'dinsee The Glow Aurora Glow Cream is a 50 ml moisturizer for'"
+        },
+        {
+          "page": "08_dinsee_aurora_glow_cream_50ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN GLOW MOISTURIZER · 50 ML · 1 TUBE · REAL PHO…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 93,
+        "desc_len": 1983,
+        "krw_price": 13499,
+        "category_id": "100893",
+        "dims_cm": {
+          "w": 5,
+          "l": 5,
+          "h": 8
+        },
+        "weight_kg": 0.13,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 291
+    },
+    {
+      "folder": "09_vt_pdrn_tone_on_jelly_essence_50ml",
+      "mode": "beauty",
+      "seconds": 0.78,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "09_vt_pdrn_tone_on_jelly_essence_50ml:02",
+          "where": "p02.headline",
+          "msg": "34->33.5pt width 866/888 :: 'A jelly essence that wakes up tired, uneven-looking tone.'"
+        },
+        {
+          "page": "09_vt_pdrn_tone_on_jelly_essence_50ml:02",
+          "where": "p02.big",
+          "msg": "36->32.5pt width 321/322 :: 'Tone-on jelly essence'"
+        },
+        {
+          "page": "09_vt_pdrn_tone_on_jelly_essence_50ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'VT PDRN Tone-On Jelly Essence is a 50 ml jelly-textured esse'"
+        },
+        {
+          "page": "09_vt_pdrn_tone_on_jelly_essence_50ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN TONE-CARE JELLY ESSENCE · 50 ML · 1 DROPPER…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 95,
+        "desc_len": 1970,
+        "krw_price": 13291,
+        "category_id": "100896",
+        "dims_cm": {
+          "w": 4,
+          "l": 4,
+          "h": 12
+        },
+        "weight_kg": 0.1,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 289
+    },
+    {
+      "folder": "10_vt_pdrn_glow_cream_50ml",
+      "mode": "beauty",
+      "seconds": 0.77,
+      "images": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg",
+        "08.jpg",
+        "09.jpg"
+      ],
+      "overflows": [],
+      "auto_shrinks": [
+        {
+          "page": "10_vt_pdrn_glow_cream_50ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->9.1pt width 320/322 :: 'A light, bouncy cream that spreads smoothly and leaves a dew'"
+        },
+        {
+          "page": "10_vt_pdrn_glow_cream_50ml:02",
+          "where": "p02.row.small",
+          "msg": "9.6->8.6pt width 321/322 :: 'Small blue capsules are dotted through the cream and burst a'"
+        },
+        {
+          "page": "10_vt_pdrn_glow_cream_50ml:03",
+          "where": "p03.sub",
+          "msg": "14.5->11.3pt lines=3 end=231/232 :: 'VT PDRN Glow Cream is a 50 ml moisturizer with plant PDRN fr'"
+        },
+        {
+          "page": "10_vt_pdrn_glow_cream_50ml:05",
+          "where": "p05.kicker",
+          "msg": "12.5->11.5pt kicker :: REAL PRODUCT & TEXTURE · KOREAN GLOW MOISTURIZER · 50 ML · 1 TUBE · REAL PHO…"
+        }
+      ],
+      "guard_findings": [],
+      "metadata_summary": {
+        "title_len": 80,
+        "desc_len": 1964,
+        "krw_price": 13499,
+        "category_id": "100893",
+        "dims_cm": {
+          "w": 6,
+          "l": 6,
+          "h": 8
+        },
+        "weight_kg": 0.14,
+        "shelf_life": "24 Months",
+        "origin": "Korea",
+        "target_markets": [
+          "PH"
+        ]
+      },
+      "warnings": [],
+      "rendered_text_count": 290
+    }
+  ],
+  "warnings": [],
+  "summary": {
+    "products": 10,
+    "elapsed_seconds": 8.92,
+    "overflows": 0,
+    "auto_shrinks": 48,
+    "guard_findings": 0,
+    "comparison_sheet": "/workspace/downloads/shopee_batch95_daiso_kbeauty_ph_2026-12-31/00_comparison_thumbs_vs_sample.jpg"
+  }
+}
